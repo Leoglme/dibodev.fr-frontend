@@ -15,8 +15,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const DRIVING_SCHOOL_CONTRACT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Contrat auto-école${NBSP}: modèle gratuit PDF et Excel (+ suivi)`,
-    description: `Contrat auto-école${NBSP}: modèle gratuit en PDF et Excel, d’après le contrat type en vigueur depuis 2025. Évaluation de départ, prix, échéancier, fiche de suivi.`,
+    title: `Contrat auto-école${NBSP}: modèle gratuit Word, Excel et PDF`,
+    description: `Contrat auto-école${NBSP}: modèle gratuit PDF, Word et Excel, d’après le contrat type en vigueur depuis 2025. Évaluation de départ, prix, échéancier, fiche de suivi.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de contrat de formation à la conduite et de fiche de suivi de l’élève pour auto-école',
   },

@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const LANDSCAPER_MAINTENANCE_CONTRACT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
     title: 'Contrato de mantenimiento de jardín: plantilla gratis',
-    description: `Contrato de mantenimiento de jardín: plantilla francesa gratis en Excel y PDF, con presupuesto de paisajismo. IVA al 10 o 20${NBSP}%, anticipo. Sin registro.`,
+    description: `Contrato de mantenimiento de jardín: plantilla francesa gratis en Excel, Word y PDF, con presupuesto de paisajismo. IVA al 10 o 20${NBSP}%, anticipo. Sin registro.`,
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de contrato de mantenimiento de jardín y de presupuesto de paisajismo',
   },

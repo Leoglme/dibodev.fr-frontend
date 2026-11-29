@@ -12,9 +12,9 @@ import {
 
 export const CARPENTRY_CUTTING_LIST_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Joinery cutting list: free French Excel template (+ quote)',
+    title: 'Joinery cutting list: free French Excel, Word, PDF template',
     description:
-      'Joinery cutting list: free French Excel template, with measured quote, cutting plan and handover report. Cutting sizes and material cost calculated. No sign-up.',
+      'Joinery cutting list: free French Excel and Word template, measured quote, cutting plan and handover report. Sizes and material cost calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout:
       'French cutting list, quote with measurements, cutting plan and handover report template for joiners and carpenters',

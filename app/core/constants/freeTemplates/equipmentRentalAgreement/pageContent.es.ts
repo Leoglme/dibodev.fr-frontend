@@ -19,7 +19,7 @@ export const EQUIPMENT_RENTAL_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplate
   meta: {
     title: 'Contrato de alquiler de material: plantilla francesa gratis',
     description:
-      'Contrato de alquiler de material: plantilla francesa gratis en PDF y Excel, con acta de entrega y devolución. Fianza, roturas, retrasos. Sin registro.',
+      'Contrato de alquiler de material: plantilla francesa gratis en PDF, Word y Excel, con acta de entrega y devolución. Fianza, roturas, retrasos. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de contrato de alquiler de material y de acta de entrega y devolución',
   },

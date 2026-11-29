@@ -15,7 +15,7 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePag
   meta: {
     title: 'Works acceptance report: free French template (PDF + Excel)',
     description:
-      'Works acceptance report: free French template in PDF and Excel, with or without reservations, plus their clearance report and warranty dates. No sign-up.',
+      'Works acceptance report: free French template in PDF, Word and Excel, with or without reservations, plus their clearance report and warranty dates. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French works acceptance report and reservation clearance report template',
   },

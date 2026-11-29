@@ -15,9 +15,9 @@ import { HAIR_SALON_BILL_SOURCE } from '~/core/constants/tradeWebsites/hairSalon
 
 export const BIKE_REPAIR_TICKET_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Bike repair ticket: free French template (PDF + Excel)',
+    title: 'Bike repair ticket: free French template (Word, Excel, PDF)',
     description:
-      'Bike repair ticket and drop-off form: free French template in PDF and Excel, with quote, parts and labour, items left, workshop tracking. No sign-up.',
+      'Bike repair ticket and drop-off form: free French template in PDF, Word and Excel, with quote, parts and labour, items left, workshop tracking. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French bike drop-off and repair ticket template for bike workshops',
   },

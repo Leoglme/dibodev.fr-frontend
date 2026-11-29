@@ -14,7 +14,7 @@ export const BOILER_SERVICE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplate
   meta: {
     title: 'Certificado de mantenimiento de caldera: plantilla gratis',
     description:
-      'Certificado de mantenimiento de caldera en Francia: plantilla gratis en PDF y Excel con las menciones de la orden de 2009, frase de CO y libro de visitas.',
+      'Certificado de mantenimiento de caldera en Francia: plantilla gratis en PDF, Word y Excel con las menciones de la orden de 2009, frase de CO y libro de visitas.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de certificado de mantenimiento de caldera y libro de visitas',
   },

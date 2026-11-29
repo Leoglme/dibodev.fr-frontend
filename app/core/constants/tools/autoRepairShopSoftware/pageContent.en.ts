@@ -70,7 +70,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         name: 'AutoProGestion',
         coverage: 'Quotes, invoices, bookings, customer and vehicle records, stock',
-        price: '€29 or €59 per month',
+        price: '€29 or €59 excl. VAT per month',
         priceCondition: 'No commitment; 100 customers at €29, unlimited and vehicle fleet at €59',
       },
       {
@@ -256,7 +256,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does garage software cost in France?',
         answer:
-          'Gest’Garage costs €19 per month, TDV €19.90 to €79 incl. VAT per month, AutoProGestion €29 or €59 per month and Kwixéo €22 to €89 excl. VAT per month (less when paid yearly). EBP MéCa and GAD Garage are on quote (prices checked on 29 September 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Gest’Garage costs €19 per month, TDV €19.90 to €79 incl. VAT per month, AutoProGestion €29 or €59 excl. VAT per month and Kwixéo €22 to €89 excl. VAT per month (less when paid yearly). EBP MéCa and GAD Garage are on quote (prices checked on 29 September 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Is there free garage software?',

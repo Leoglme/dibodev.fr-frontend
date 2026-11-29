@@ -15,7 +15,7 @@ export const INVENTORY_SHEET_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent
   meta: {
     title: 'Hoja de inventario: plantilla francesa gratis (Excel + PDF)',
     description:
-      'Hoja de inventario: plantilla francesa gratis en Excel y PDF, con parte de recepción de proveedor. Diferencias, exactitud y totales calculados. Sin registro.',
+      'Hoja de inventario: plantilla francesa gratis en Excel, Word y PDF, parte de recepción de proveedor. Diferencias, exactitud y totales calculados. Sin registro.',
     inLanguage: 'es',
     schemaAbout:
       'Plantilla francesa de hoja de inventario rotativo y parte de recepción de proveedor para la gestión de stock',

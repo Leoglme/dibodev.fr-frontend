@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const PLUMBER_QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
     title: 'Presupuesto de fontanero: plantilla francesa gratis (Excel)',
-    description: `Presupuesto de fontanero: plantilla francesa gratis en Excel y PDF, con parte de intervención. IVA 5,5, 10 o 20${NBSP}%, anticipo, menciones al día. Sin registro.`,
+    description: `Presupuesto de fontanero: plantilla francesa gratis en Excel, Word y PDF, parte de intervención. IVA 5,5, 10 o 20${NBSP}%, anticipo, menciones al día. Sin registro.`,
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de presupuesto y parte de intervención para fontaneros y calefactores',
   },

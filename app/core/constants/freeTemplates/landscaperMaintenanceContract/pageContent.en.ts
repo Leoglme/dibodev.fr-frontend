@@ -14,7 +14,7 @@ export const LANDSCAPER_MAINTENANCE_CONTRACT_TEMPLATE_CONTENT_EN: DibodevFreeTem
   meta: {
     title: 'Garden maintenance contract: free French template (+ quote)',
     description:
-      'Garden maintenance contract: free French template in Excel and PDF, with a landscaping quote. 10 or 20% VAT, deposit, home services scheme. No sign-up.',
+      'Garden maintenance contract: free French template in Excel, Word and PDF, with a landscaping quote. 10 or 20% VAT, deposit, home services scheme. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French garden maintenance contract and landscaping quote template',
   },

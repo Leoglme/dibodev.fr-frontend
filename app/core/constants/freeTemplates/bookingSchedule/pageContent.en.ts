@@ -14,7 +14,7 @@ export const BOOKING_SCHEDULE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageConten
   meta: {
     title: 'Leisure booking schedule: free French Excel template',
     description:
-      'Leisure booking schedule: free French Excel template, places and balances calculated, with a registration form and an emergency chart in PDF. No sign-up.',
+      'Leisure booking schedule: free French Excel template, places and balances calculated, with a registration form and emergency chart in PDF and Word. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French booking schedule, registration form and emergency chart template for leisure activities',
   },

@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const TRAINING_ATTENDANCE_SHEET_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Feuille d’émargement formation${NBSP}: modèle gratuit PDF + Excel`,
-    description: `Feuille d’émargement formation gratuite en PDF et Excel${NBSP}: signature par demi-journée, NDA, présences de la semaine, heures calculées. Sans inscription.`,
+    description: `Feuille d’émargement formation gratuite en PDF, Word et Excel${NBSP}: signature par demi-journée, NDA, présences de la semaine, heures calculées. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de feuille d’émargement et de suivi des heures pour organisme de formation et centre de cours',
   },

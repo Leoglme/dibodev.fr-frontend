@@ -71,7 +71,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
       {
         name: 'AutoProGestion',
         coverage: 'Presupuestos, facturas, citas, fichas de clientes y vehículos, stock',
-        price: `29 o 59${NBSP}€ al mes`,
+        price: `29 o 59${NBSP}€ al mes sin IVA`,
         priceCondition: `Sin permanencia; 100 clientes por 29${NBSP}€, ilimitado y flota de vehículos por 59${NBSP}€`,
       },
       {
@@ -264,7 +264,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
       },
       {
         question: '¿Cuánto cuesta un software para talleres mecánicos en Francia?',
-        answer: `Gest’Garage cuesta 19${NBSP}€ al mes, TDV de 19,90 a 79${NBSP}€ al mes con IVA, AutoProGestion 29 o 59${NBSP}€ al mes y Kwixéo de 22 a 89${NBSP}€ al mes sin IVA (menos con pago anual). EBP MéCa y GAD Garage funcionan con presupuesto (tarifas consultadas el 29 de septiembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego de 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Gest’Garage cuesta 19${NBSP}€ al mes, TDV de 19,90 a 79${NBSP}€ al mes con IVA, AutoProGestion 29 o 59${NBSP}€ al mes sin IVA y Kwixéo de 22 a 89${NBSP}€ al mes sin IVA (menos con pago anual). EBP MéCa y GAD Garage funcionan con presupuesto (tarifas consultadas el 29 de septiembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego de 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Existe un software gratuito para talleres mecánicos?',

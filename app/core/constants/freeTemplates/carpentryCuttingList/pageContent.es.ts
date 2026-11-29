@@ -15,7 +15,7 @@ export const CARPENTRY_CUTTING_LIST_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePage
   meta: {
     title: 'Lista de corte de carpintería: plantilla gratis en Excel',
     description:
-      'Lista de corte de carpintería: plantilla francesa gratis en Excel, con presupuesto con mediciones, plan de corte y acta de recepción. Sin registro.',
+      'Lista de corte de carpintería: plantilla francesa gratis en Excel, Word y PDF, con presupuesto con mediciones, plan de corte y acta de recepción. Sin registro.',
     inLanguage: 'es',
     schemaAbout:
       'Plantilla francesa de lista de corte, presupuesto con mediciones, plan de corte y acta de recepción para carpinteros',

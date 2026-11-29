@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const INVENTORY_SHEET_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Fiche d’inventaire${NBSP}: modèle Excel gratuit + bon de réception`,
-    description: `Fiche d’inventaire${NBSP}: modèle Excel gratuit, avec bon de réception fournisseur en PDF et Excel. Écarts, taux d’exactitude et totaux calculés. Sans inscription.`,
+    description: `Fiche d’inventaire${NBSP}: modèle Excel gratuit, bon de réception fournisseur en PDF, Word et Excel. Écarts, taux d’exactitude et totaux calculés. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de fiche d’inventaire tournant et de bon de réception fournisseur pour la gestion de stock',
   },

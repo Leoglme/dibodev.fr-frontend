@@ -14,7 +14,7 @@ export const TRAINING_ATTENDANCE_SHEET_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
   meta: {
     title: 'Training attendance sheet: free French template PDF + Excel',
     description:
-      'Training attendance sheet: free French template in PDF and Excel. Signature per half-day, weekly register, hours and balances calculated. No sign-up.',
+      'Training attendance sheet: free French template in PDF, Word and Excel. Signature per half-day, weekly register, hours and balances calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French attendance sheet and hours tracking template for training organisations and teaching centres',
   },

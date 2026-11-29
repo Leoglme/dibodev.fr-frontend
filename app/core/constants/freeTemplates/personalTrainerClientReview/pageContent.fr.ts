@@ -12,8 +12,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const PERSONAL_TRAINER_CLIENT_REVIEW_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Bilan client coach sportif${NBSP}: modèle gratuit PDF et Excel`,
-    description: `Bilan client coach sportif${NBSP}: modèle gratuit en PDF et Excel, avec carnet de séances. Mesures, tests, tonnage calculé. Sans inscription.`,
+    title: `Bilan client coach sportif${NBSP}: modèle gratuit Word, Excel, PDF`,
+    description: `Bilan client coach sportif${NBSP}: modèle gratuit en PDF, Word et Excel, avec carnet de séances. Mesures, tests, tonnage calculé. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de bilan client et de carnet de séances pour coach sportif',
   },

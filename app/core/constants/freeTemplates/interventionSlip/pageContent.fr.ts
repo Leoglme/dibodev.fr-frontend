@@ -13,8 +13,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const INTERVENTION_SLIP_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Bon d’intervention${NBSP}: modèle PDF et Excel gratuit 2026`,
-    description: `Bon d’intervention${NBSP}: modèle gratuit en PDF et Excel, avec feuille de tournée. Pièces, main-d’œuvre, heures et kilomètres calculés. Sans inscription.`,
+    title: `Bon d’intervention${NBSP}: modèle Word, Excel et PDF gratuit 2026`,
+    description: `Bon d’intervention${NBSP}: modèle gratuit en PDF, Word et Excel, avec feuille de tournée. Pièces, main-d’œuvre, heures et kilomètres calculés. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de bon d’intervention et de feuille de tournée pour techniciens itinérants',
   },

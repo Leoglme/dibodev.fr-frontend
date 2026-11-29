@@ -12,7 +12,7 @@ export const GARAGE_REPAIR_ORDER_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageCon
   meta: {
     title: 'Orden de reparación de taller: plantilla francesa gratis',
     description:
-      'Orden de reparación de taller: plantilla francesa gratis en PDF y Excel, con presupuesto. Kilometraje, piezas de reutilización, totales. Sin registro.',
+      'Orden de reparación de taller: plantilla francesa gratis en PDF, Word y Excel, con presupuesto. Kilometraje, piezas de reutilización, totales. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de orden de reparación y presupuesto para talleres mecánicos',
   },

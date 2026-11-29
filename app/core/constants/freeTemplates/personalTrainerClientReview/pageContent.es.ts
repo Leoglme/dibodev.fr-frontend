@@ -14,7 +14,7 @@ export const PERSONAL_TRAINER_CLIENT_REVIEW_TEMPLATE_CONTENT_ES: DibodevFreeTemp
   meta: {
     title: 'Evaluación de cliente de entrenador: plantilla gratis',
     description:
-      'Evaluación de cliente de entrenador personal: plantilla francesa gratis en PDF y Excel, con cuaderno de sesiones. Medidas, tests, tonelaje. Sin registro.',
+      'Evaluación de cliente de entrenador personal: plantilla francesa gratis en PDF, Word y Excel, con cuaderno de sesiones. Medidas, tests, tonelaje. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de evaluación de cliente y cuaderno de sesiones para entrenadores personales',
   },

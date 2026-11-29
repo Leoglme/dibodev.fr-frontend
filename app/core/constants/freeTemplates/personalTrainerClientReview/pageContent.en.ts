@@ -13,7 +13,7 @@ export const PERSONAL_TRAINER_CLIENT_REVIEW_TEMPLATE_CONTENT_EN: DibodevFreeTemp
   meta: {
     title: 'Personal trainer client assessment: free French template',
     description:
-      'Personal trainer client assessment: free French template in PDF and Excel, with a training log. Measurements, tests, tonnage calculated. No sign-up.',
+      'Personal trainer client assessment: free French template in PDF, Word and Excel, with a training log. Measurements, tests, tonnage calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French client assessment and training log template for personal trainers',
   },

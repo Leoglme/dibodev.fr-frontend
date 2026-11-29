@@ -4,7 +4,7 @@ import type { DibodevToolTeaserContent } from '~/core/types/DibodevToolTeaser'
 import { NBSP } from '~/core/constants/typography'
 
 /** Day the dates and the sources of the page were last re-read: move it at each re-read. */
-export const GOOGLE_UPDATE_IMPACT_PAGE_UPDATED_AT: string = '2026-11-16'
+export const GOOGLE_UPDATE_IMPACT_PAGE_UPDATED_AT: string = '2026-11-29'
 
 export const GOOGLE_UPDATE_IMPACT_ROUTE_NAME: string = 'tools-google-update-impact-check'
 
@@ -53,7 +53,7 @@ export const GOOGLE_UPDATE_IMPACT_CHECK_TEASER: DibodevToolTeaserContent = {
   wording: {
     fr: {
       emphasizedIntro: `Vos visites venant de Google ont bougé depuis le 10 novembre${NBSP}?`,
-      text: `Google déploie une mise à jour générale de son classement depuis le 10 novembre 2026. Déposez l’export de votre Search Console, ou répondez à 5 questions${NBSP}: l’outil vous dit si votre site est touché, et quoi faire.`,
+      text: `Google a déployé une mise à jour générale de son classement du 10 au 24 novembre 2026, et en annonce une autre pour décembre. Déposez l’export de votre Search Console, ou répondez à 5 questions${NBSP}: l’outil vous dit si votre site est touché, et quoi faire.`,
       linkLabel: `Vérifier${NBSP}: mon site est-il touché par la mise à jour Google${NBSP}?`,
       listLabel: `Mise à jour Google${NBSP}: mon site est-il touché${NBSP}?`,
       hubDescription: `Export de la Search Console lu dans votre navigateur, ou test en 5 questions${NBSP}: touché, stable, gagnant ou trop tôt pour le dire, et ce qu’il faut faire, ou ne pas faire.`,
@@ -61,7 +61,7 @@ export const GOOGLE_UPDATE_IMPACT_CHECK_TEASER: DibodevToolTeaserContent = {
     },
     en: {
       emphasizedIntro: 'Has your Google traffic moved since 10 November?',
-      text: 'Google has been rolling out a broad update of its ranking since 10 November 2026. Drop your Search Console export, or answer 5 questions: the tool tells you whether your site is affected, and what to do.',
+      text: 'Google rolled out a broad update of its ranking from 10 to 24 November 2026, and has announced another one for December. Drop your Search Console export, or answer 5 questions: the tool tells you whether your site is affected, and what to do.',
       linkLabel: 'Check: is my site affected by the Google update?',
       listLabel: 'Google update: is my site affected?',
       hubDescription:
@@ -70,7 +70,7 @@ export const GOOGLE_UPDATE_IMPACT_CHECK_TEASER: DibodevToolTeaserContent = {
     },
     es: {
       emphasizedIntro: '¿Tus visitas desde Google han cambiado desde el 10 de noviembre?',
-      text: 'Google despliega una actualización general de su clasificación desde el 10 de noviembre de 2026. Deja la exportación de tu Search Console, o responde a 5 preguntas: la herramienta te dice si tu web está afectada, y qué hacer.',
+      text: 'Google desplegó una actualización general de su clasificación del 10 al 24 de noviembre de 2026, y anuncia otra para diciembre. Deja la exportación de tu Search Console, o responde a 5 preguntas: la herramienta te dice si tu web está afectada, y qué hacer.',
       linkLabel: 'Comprobar: ¿mi web está afectada por la actualización de Google?',
       listLabel: 'Actualización de Google: ¿mi web está afectada?',
       hubDescription:

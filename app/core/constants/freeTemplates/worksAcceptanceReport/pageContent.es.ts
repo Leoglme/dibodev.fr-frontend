@@ -16,7 +16,7 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePag
   meta: {
     title: 'Acta de recepción de obra: plantilla francesa gratis',
     description:
-      'Acta de recepción de obra: plantilla francesa gratis en PDF y Excel, con o sin reservas, acta de levantamiento de reservas y fechas de garantía. Sin registro.',
+      'Acta de recepción de obra: plantilla francesa gratis en PDF, Word y Excel, con o sin reservas, acta de levantamiento y fechas de garantía. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de acta de recepción de obra y de acta de levantamiento de reservas',
   },

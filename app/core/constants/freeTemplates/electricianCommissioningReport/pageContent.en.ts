@@ -14,7 +14,7 @@ export const ELECTRICIAN_COMMISSIONING_REPORT_TEMPLATE_CONTENT_EN: DibodevFreeTe
   meta: {
     title: 'Electrician commissioning report: free French template',
     description:
-      'Electrician commissioning report: free French template in Excel and PDF, with a quote. 5.5, 10 or 20% VAT, tests, Consuel certificate. No sign-up.',
+      'Electrician commissioning report: free French template in Excel, Word and PDF, with a quote. 5.5, 10 or 20% VAT, tests, Consuel certificate. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French commissioning report and quote template for electricians',
   },

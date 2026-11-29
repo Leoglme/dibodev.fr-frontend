@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const BODY_SHOP_CLAIM_TRACKING_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Suivi de sinistre carrosserie${NBSP}: modèle gratuit (+ devis)`,
-    description: `Suivi de sinistre carrosserie${NBSP}: modèle gratuit en Excel et PDF, avec devis carrosserie. Pièces de réemploi, part assureur, relevé photos. Sans inscription.`,
+    description: `Suivi de sinistre carrosserie${NBSP}: modèle gratuit Excel, Word et PDF, avec devis carrosserie. Pièces de réemploi, part assureur, relevé photos. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de fiche de suivi de sinistre et de devis pour carrosserie',
   },

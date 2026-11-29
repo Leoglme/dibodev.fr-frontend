@@ -18,7 +18,7 @@ import { NBSP } from '~/core/constants/typography'
 export const EQUIPMENT_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Contrat de location de matériel${NBSP}: modèle gratuit PDF + Excel`,
-    description: `Contrat de location de matériel${NBSP}: modèle gratuit PDF et Excel, avec état des lieux de sortie et de retour. Dépôt de garantie, casse, retard. Sans inscription.`,
+    description: `Contrat de location de matériel${NBSP}: modèle gratuit PDF, Word et Excel, état des lieux de sortie et de retour. Dépôt de garantie, casse, retard. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de contrat de location de matériel et d’état des lieux de sortie et de retour',
   },

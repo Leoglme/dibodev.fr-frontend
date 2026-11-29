@@ -10,8 +10,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const GARAGE_REPAIR_ORDER_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Ordre de réparation garage${NBSP}: modèle gratuit Excel et PDF`,
-    description: `Ordre de réparation garage${NBSP}: modèle gratuit en PDF et Excel, avec devis. Kilométrage, pièces de réemploi, estimation TTC, totaux calculés. Sans inscription.`,
+    title: `Ordre de réparation garage${NBSP}: modèle gratuit Word, Excel, PDF`,
+    description: `Ordre de réparation garage${NBSP}: modèle gratuit PDF, Word et Excel, avec devis. Kilométrage, pièces de réemploi, estimation TTC, totaux calculés. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle d’ordre de réparation et de devis pour garage automobile',
   },

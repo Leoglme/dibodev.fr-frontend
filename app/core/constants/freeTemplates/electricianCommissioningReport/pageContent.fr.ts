@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const ELECTRICIAN_COMMISSIONING_REPORT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `PV de mise en service électricien${NBSP}: modèle gratuit (+ devis)`,
-    description: `PV de mise en service électricien${NBSP}: modèle gratuit en Excel et PDF, avec devis. TVA 5,5, 10 ou 20${NBSP}%, essais, attestation Consuel. Sans inscription.`,
+    description: `PV de mise en service électricien${NBSP}: modèle gratuit en Excel, Word et PDF, avec devis. TVA 5,5, 10 ou 20${NBSP}%, essais, attestation Consuel. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de procès-verbal de mise en service et de devis pour électricien',
   },

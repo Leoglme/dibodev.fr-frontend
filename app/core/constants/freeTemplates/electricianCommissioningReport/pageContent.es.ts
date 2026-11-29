@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const ELECTRICIAN_COMMISSIONING_REPORT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
     title: 'Acta de puesta en servicio electricista: plantilla gratis',
-    description: `Acta de puesta en servicio de electricista: plantilla francesa gratis en Excel y PDF, con presupuesto. IVA 5,5, 10 o 20${NBSP}%, pruebas, Consuel. Sin registro.`,
+    description: `Acta de puesta en servicio de electricista: plantilla francesa gratis en Excel, Word y PDF, con presupuesto. IVA 5,5, 10 o 20${NBSP}%, pruebas, Consuel. Sin registro.`,
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de acta de puesta en servicio y de presupuesto para electricistas',
   },

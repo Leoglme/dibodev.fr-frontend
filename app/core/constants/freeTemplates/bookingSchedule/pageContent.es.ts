@@ -15,7 +15,7 @@ export const BOOKING_SCHEDULE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConten
   meta: {
     title: 'Planning de reservas: plantilla francesa gratis en Excel',
     description:
-      'Planning de reservas de ocio: plantilla francesa gratis en Excel, plazas y saldos calculados, con ficha de inscripción y cuadro de auxilios. Sin registro.',
+      'Planning de reservas de ocio: plantilla francesa gratis en Excel y Word, plazas y saldos calculados, ficha de inscripción y cuadro de auxilios. Sin registro.',
     inLanguage: 'es',
     schemaAbout:
       'Plantilla francesa de planning de reservas, ficha de inscripción y cuadro de primeros auxilios para actividades de ocio',

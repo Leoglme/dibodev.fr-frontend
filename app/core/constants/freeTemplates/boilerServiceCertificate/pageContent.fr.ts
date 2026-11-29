@@ -13,7 +13,7 @@ import { NBSP } from '~/core/constants/typography'
 export const BOILER_SERVICE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Attestation entretien chaudière${NBSP}: modèle gratuit PDF + Excel`,
-    description: `Attestation d’entretien de chaudière${NBSP}: modèle gratuit en PDF et Excel, avec les mentions de l’arrêté de 2009, la phrase CO et un carnet des visites.`,
+    description: `Attestation d’entretien de chaudière${NBSP}: modèle gratuit en PDF, Word et Excel, avec les mentions de l’arrêté de 2009, la phrase CO et un carnet des visites.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle d’attestation d’entretien annuel de chaudière et de carnet des visites',
   },

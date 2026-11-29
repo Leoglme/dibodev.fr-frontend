@@ -16,9 +16,9 @@ import { NBSP } from '~/core/constants/typography'
 
 export const BIKE_REPAIR_TICKET_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Ficha de reparación de bicicleta gratis: PDF y Excel',
+    title: 'Ficha de reparación de bicicleta gratis: Word, Excel y PDF',
     description:
-      'Ficha de reparación de bicicleta y resguardo de depósito: plantilla francesa gratis en PDF y Excel, con presupuesto, piezas y seguimiento. Sin registro.',
+      'Ficha de reparación de bicicleta y resguardo de depósito: plantilla francesa gratis en PDF, Word y Excel, con presupuesto, piezas y seguimiento. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de ficha de depósito y reparación para talleres de bicicletas',
   },

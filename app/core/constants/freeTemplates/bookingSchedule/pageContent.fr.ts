@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const BOOKING_SCHEDULE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Planning de réservations loisirs${NBSP}: modèle Excel gratuit`,
-    description: `Planning de réservations loisirs${NBSP}: modèle Excel gratuit, places et soldes calculés, avec fiche d’inscription et tableau des secours en PDF. Sans inscription.`,
+    description: `Planning de réservations loisirs${NBSP}: modèle Excel gratuit, places et soldes calculés, fiche d’inscription et tableau des secours en PDF et Word. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout:
       'Modèle de planning des réservations, de fiche d’inscription et de tableau des secours pour les activités de loisirs',

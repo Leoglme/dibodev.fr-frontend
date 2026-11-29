@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const LANDSCAPER_MAINTENANCE_CONTRACT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Contrat d’entretien espaces verts${NBSP}: modèle gratuit (+ devis)`,
-    description: `Contrat d’entretien espaces verts${NBSP}: modèle gratuit en Excel et PDF, avec devis paysagiste. TVA 10 ou 20${NBSP}%, acompte, services à la personne. Sans inscription.`,
+    description: `Contrat d’entretien espaces verts${NBSP}: modèle gratuit Excel, Word et PDF, avec devis paysagiste. TVA 10 ou 20${NBSP}%, acompte, services à la personne. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de contrat d’entretien de jardin et de devis d’aménagement paysager',
   },

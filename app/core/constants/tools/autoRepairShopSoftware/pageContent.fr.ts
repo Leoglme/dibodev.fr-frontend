@@ -66,7 +66,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
       {
         name: 'AutoProGestion',
         coverage: 'Devis, factures, rendez-vous, fiches clients et véhicules, stock',
-        price: `29 ou 59${NBSP}€ par mois`,
+        price: `29 ou 59${NBSP}€ HT par mois`,
         priceCondition: `Sans engagement${NBSP}; 100 clients à 29${NBSP}€, illimité et flotte de véhicules à 59${NBSP}€`,
       },
       {
@@ -246,7 +246,7 @@ export const AUTO_REPAIR_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel de garage automobile${NBSP}?`,
-        answer: `Gest’Garage coûte 19${NBSP}€ par mois, TDV 19,90 à 79${NBSP}€ TTC par mois, AutoProGestion 29 ou 59${NBSP}€ par mois et Kwixéo 22 à 89${NBSP}€ HT par mois (moins à l’année). EBP MéCa et GAD Garage sont sur devis (tarifs relevés le 29 septembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Gest’Garage coûte 19${NBSP}€ par mois, TDV 19,90 à 79${NBSP}€ TTC par mois, AutoProGestion 29 ou 59${NBSP}€ HT par mois et Kwixéo 22 à 89${NBSP}€ HT par mois (moins à l’année). EBP MéCa et GAD Garage sont sur devis (tarifs relevés le 29 septembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel logiciel de facturation pour un garage${NBSP}?`,

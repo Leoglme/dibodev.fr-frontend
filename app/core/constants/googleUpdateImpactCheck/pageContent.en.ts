@@ -9,7 +9,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
   meta: {
     title: 'Google update: is my site affected? Free test',
     description:
-      'Google has been rolling out a ranking update since 10 November 2026. Search Console export or 5 questions: is your site affected?',
+      'Google updated its ranking from 10 to 24 November 2026. Search Console export or 5 questions: is your site affected?',
     inLanguage: 'en-GB',
     schemaAbout: 'Google’s November 2026 core update and its effect on the visibility of a website',
   },
@@ -25,10 +25,10 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
     titleBefore: 'Google update: is my site ',
     titleHighlight: 'affected',
     titleAfter: '?',
-    reassurances: ['Free, no sign-up', 'File read in your browser', 'Dates re-read on Google on 16 November 2026'],
-    briefTitle: 'In short, as of 16 November 2026',
+    reassurances: ['Free, no sign-up', 'File read in your browser', 'Dates re-read on Google on 29 November 2026'],
+    briefTitle: 'In short, as of 29 November 2026',
     brief:
-      'On 10 November 2026, Google launched a broad update of its ranking, the “November 2026 core update”, whose rollout may take up to two weeks. It is not a penalty: Google does not target any particular site or page. Before touching your site, wait for the end of the rollout, then one week, and compare with a week before the start.',
+      'From 10 to 24 November 2026, Google rolled out a broad update of its ranking, the “November 2026 core update”. It is not a penalty: Google does not target any particular site or page. The rollout is over: from 1 December, compare a full week after it with a week before 10 November. Google has already announced another broad update for December 2026, without giving a day.',
     authorIntro: 'Tool designed by',
     authorBio:
       'freelance developer near Rennes, France. I build and take over websites and business tools for small businesses.',
@@ -163,7 +163,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
       {
         contextLabel: 'Up to 2 weeks',
         title: 'A rollout over several days',
-        text: 'The November 2026 update started on 10 November; Google announces a rollout that may take up to two weeks. The March and May 2026 ones lasted 12 days each.',
+        text: 'The November 2026 update lasted 14 days, from 10 to 24 November. The March and May 2026 ones had lasted 12 days each. Google has already announced another one for December 2026.',
         sourceName: 'Google Search Status Dashboard',
         sourceUrl: GOOGLE_SEARCH_STATUS_DASHBOARD_URL,
       },
@@ -195,7 +195,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Calendar',
     title: 'Google’s updates in 2026',
     intro:
-      'The core and spam updates read on the official Google Search Status Dashboard on 16 November 2026. Dates in Pacific time.',
+      'The core and spam updates read on the official Google Search Status Dashboard on 29 November 2026. Dates in Pacific time.',
     nameColumnLabel: 'Update',
     detailColumnLabel: 'Dates',
     linkColumnLabel: 'Source',
@@ -285,7 +285,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'First-hand',
     title: 'What I measured on my own site',
     emphasizedIntro: 'Between 27 October and 12 November 2026,',
-    text: '23 pages of dibodev.fr, in French, English and Spanish, lost all their impressions overnight, while staying indexed. More than half dropped before 10 November: the update is the likely context, not a proven cause. I decided not to touch any of these pages before the end of the rollout, and to compare one week after.',
+    text: '23 pages of dibodev.fr, in French, English and Spanish, lost all their impressions overnight, while staying indexed. More than half dropped before 10 November: the update is the likely context, not a proven cause. I decided not to touch any of these pages before the end of the rollout, on 24 November, and to compare one week after. By 28 November, at least four of them had come back on their own, without any change.',
     footnote: '',
   },
   method: {
@@ -343,7 +343,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
       {
         question: 'How long does a Google update last?',
         answer:
-          'Google usually announces a rollout that may take up to two weeks. In 2026, the March and May core updates lasted 12 days each, and the September spam update 14 days. The November one started on 10 November 2026: its end date shows on Google’s dashboard.',
+          'Google usually announces a rollout that may take up to two weeks. In 2026, the March and May core updates lasted 12 days each, and the September spam update 14 days. The November 2026 one lasted 14 days, from 10 to 24 November. Google has already announced another one for December 2026: its start date will show on its dashboard.',
       },
       {
         question: 'What is a core update?',

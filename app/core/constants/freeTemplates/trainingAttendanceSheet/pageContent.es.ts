@@ -15,7 +15,7 @@ export const TRAINING_ATTENDANCE_SHEET_TEMPLATE_CONTENT_ES: DibodevFreeTemplateP
   meta: {
     title: 'Hoja de firmas de formación: plantilla francesa PDF + Excel',
     description:
-      'Hoja de firmas de formación: plantilla francesa gratis en PDF y Excel. Firma por media jornada, asistencia semanal, horas y saldos calculados. Sin registro.',
+      'Hoja de firmas de formación: plantilla francesa gratis en PDF, Word y Excel. Firma por media jornada, asistencia semanal, horas calculadas. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de hoja de firmas y seguimiento de horas para centros de formación y academias',
   },

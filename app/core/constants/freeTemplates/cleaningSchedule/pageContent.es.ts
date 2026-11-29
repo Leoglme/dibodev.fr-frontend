@@ -14,7 +14,7 @@ export const CLEANING_SCHEDULE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
   meta: {
     title: 'Planning de limpieza: plantilla francesa gratis en Excel',
     description:
-      'Planning de limpieza: plantilla francesa gratis en Excel y PDF, con hoja de control de calidad. Horas y conformidad calculadas. Sin registro.',
+      'Planning de limpieza: plantilla francesa gratis en Excel, Word y PDF, con hoja de control de calidad. Horas y conformidad calculadas. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de planning de visitas y hoja de control de calidad para empresas de limpieza',
   },

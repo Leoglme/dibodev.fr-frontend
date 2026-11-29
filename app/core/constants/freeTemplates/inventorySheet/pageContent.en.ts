@@ -14,7 +14,7 @@ export const INVENTORY_SHEET_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent
   meta: {
     title: 'Inventory sheet: free French Excel template (+ receipt note)',
     description:
-      'Inventory sheet: free French template in Excel and PDF, with a supplier goods receipt note. Differences, accuracy rate and totals calculated. No sign-up.',
+      'Inventory sheet: free French template in Excel, Word and PDF, with a supplier goods receipt note. Differences, accuracy rate and totals calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French cycle count sheet and supplier goods receipt note template for inventory management',
   },

@@ -17,7 +17,7 @@ export const DRIVING_SCHOOL_CONTRACT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePag
   meta: {
     title: 'Contrato de autoescuela: plantilla francesa gratis',
     description:
-      'Contrato de autoescuela: plantilla francesa gratis en PDF y Excel, según el contrato tipo vigente desde 2025. Evaluación inicial, precios, ficha de seguimiento.',
+      'Contrato de autoescuela: plantilla francesa gratis en PDF, Word y Excel, según el contrato tipo vigente desde 2025. Evaluación inicial, precios y seguimiento.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de contrato de formación y ficha de seguimiento del alumno para autoescuelas',
   },

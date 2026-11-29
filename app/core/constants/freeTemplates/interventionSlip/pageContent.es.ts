@@ -15,7 +15,7 @@ export const INTERVENTION_SLIP_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
   meta: {
     title: 'Parte de intervención: plantilla francesa gratis PDF y Excel',
     description:
-      'Parte de intervención: plantilla francesa gratis en PDF y Excel, con hoja de ruta. Piezas, mano de obra, horas y kilómetros calculados. Sin registro.',
+      'Parte de intervención: plantilla francesa gratis en PDF, Word y Excel, con hoja de ruta. Piezas, mano de obra, horas y kilómetros calculados. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de parte de intervención y hoja de ruta para técnicos de campo',
   },

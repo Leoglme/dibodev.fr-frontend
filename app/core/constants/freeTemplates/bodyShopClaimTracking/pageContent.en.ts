@@ -14,7 +14,7 @@ export const BODY_SHOP_CLAIM_TRACKING_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePa
   meta: {
     title: 'Body shop claim tracking sheet: free French template',
     description:
-      'Body shop claim tracking sheet: free French template in Excel and PDF, with a body shop quote. Reused parts, insurer’s share, photo survey. No sign-up.',
+      'Body shop claim tracking sheet: free French template in Excel, Word and PDF, with a body shop quote. Reused parts, insurer’s share, photo survey. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French claim tracking sheet and quote template for body shops',
   },

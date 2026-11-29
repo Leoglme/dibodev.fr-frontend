@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "points": [
     {
       "id": "S1",
@@ -1599,7 +1599,7 @@
           "origin": "rebuilt"
         },
         "googleImpressions": {
-          "value": 15081,
+          "value": 15374,
           "origin": "rebuilt"
         },
         "googleClicksExcludingSecurity": {
@@ -1607,7 +1607,7 @@
           "origin": "rebuilt"
         },
         "googleImpressionsExcludingSecurity": {
-          "value": 11578,
+          "value": 11860,
           "origin": "rebuilt"
         },
         "bingClicks": {
@@ -1718,6 +1718,22 @@
           "kind": "action",
           "title": "Relances à la presse programmées",
           "detail": "Cinq relances sur l’étude des mairies partent le 23 novembre, puis plus aucune."
+        },
+        {
+          "kind": "page",
+          "title": "Page « Points hebdo » du tableau de bord",
+          "detail": "L’historique des treize points, leurs chiffres, ce qui a été fait et les tests en cours."
+        },
+        {
+          "kind": "update",
+          "title": "Tous les articles sur la page du blog",
+          "detail": "La page n’en listait que 100 sur 102, et les blocs « À lire aussi » piochaient dans les mêmes 100.",
+          "url": "https://dibodev.fr/blog"
+        },
+        {
+          "kind": "action",
+          "title": "Trente-trois demandes d’indexation acceptées en trois jours",
+          "detail": "Surtout les versions anglaises et espagnoles des pages du 22 novembre."
         }
       ],
       "decisions": [
@@ -1837,6 +1853,282 @@
           "deadline": "2026-11-29",
           "deadlineLabel": "Jugé le 29 novembre",
           "stopRule": "Jugement reporté au 29 novembre ; rien n’est retouché tant que Google n’a pas fini sa mise à jour."
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "number": 14,
+      "date": "2026-11-29",
+      "weekStart": "2026-11-22",
+      "weekEnd": "2026-11-28",
+      "headline": "Tous les objectifs atteints, trois demandes sérieuses dont deux venues de ChatGPT",
+      "metrics": {
+        "googleClicks": {
+          "value": 177,
+          "origin": "rebuilt"
+        },
+        "googleImpressions": {
+          "value": 20655,
+          "origin": "rebuilt"
+        },
+        "googleClicksExcludingSecurity": {
+          "value": 123,
+          "origin": "rebuilt"
+        },
+        "googleImpressionsExcludingSecurity": {
+          "value": 17543,
+          "origin": "rebuilt"
+        },
+        "bingClicks": {
+          "value": 66,
+          "origin": "measured",
+          "note": "six jours relevés, du 22 au 27 novembre"
+        },
+        "bingImpressions": {
+          "value": 3750,
+          "origin": "measured",
+          "note": "six jours relevés, du 22 au 27 novembre"
+        },
+        "siteVisits": {
+          "value": 540,
+          "origin": "measured"
+        },
+        "aiVisits": {
+          "value": 47,
+          "origin": "measured"
+        },
+        "chatgptVisits": {
+          "value": 41,
+          "origin": "measured"
+        },
+        "copilotCitations": {
+          "value": 881,
+          "origin": "measured",
+          "note": "six jours relevés, du 22 au 27 novembre"
+        },
+        "templateDownloads": {
+          "value": 150,
+          "origin": "measured"
+        },
+        "contactRequests": {
+          "value": 3,
+          "origin": "measured"
+        }
+      },
+      "explanations": [
+        "Google a terminé sa mise à jour le 24 novembre : une part de la hausse (48 % d’impressions en plus hors sécurité) vient de là, pas de notre travail.",
+        "La vague Gmail passe de 133 à 1 978 impressions et de 3 à 28 clics en une semaine.",
+        "Les modèles gratuits portent Bing, les citations de Copilot et les téléchargements, qui doublent presque.",
+        "Trois demandes sérieuses, dont deux arrivées par ChatGPT : une sur une page de service, une sur un test par métier.",
+        "Les deux calculateurs font 544 impressions, aucun clic et un seul calcul.",
+        "Le recentrage des pages location et garage du 8 novembre n’a rien donné : positions inchangées ou moins bonnes."
+      ],
+      "doneItems": [
+        {
+          "kind": "action",
+          "title": "Test auprès des IA sur douze questions d’acheteur",
+          "detail": "Trois assistants, 36 réponses : Dibodev est nommé 4 fois et cité en source 11 fois, toujours sur un sujet qui a sa page de service."
+        },
+        {
+          "kind": "update",
+          "title": "Outil « Mise à jour Google » remis à jour",
+          "detail": "Fin du déploiement le 24 novembre, calendrier complété, annonce de la mise à jour de décembre.",
+          "url": "https://dibodev.fr/outils/mise-a-jour-google-mon-site-est-il-touche"
+        },
+        {
+          "kind": "update",
+          "title": "Article sur la mise à jour de Google corrigé",
+          "detail": "Il ne parle plus d’un déploiement en cours, dans les trois langues.",
+          "url": "https://dibodev.fr/blog/mise-a-jour-google-novembre-2026-site-touche-que-faire"
+        },
+        {
+          "kind": "update",
+          "title": "Le format Word dans les titres de 17 modèles",
+          "detail": "Seule la fin des titres et des descriptions change ; le nom du document reste en tête.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits"
+        },
+        {
+          "kind": "update",
+          "title": "Questions d’acheteurs dans le fichier lu par les IA",
+          "detail": "Onze questions avec une réponse courte, les prix déjà publics et le lien vers la bonne page.",
+          "url": "https://dibodev.fr/llms.txt"
+        },
+        {
+          "kind": "update",
+          "title": "Prix hors taxes précisé sur la page garage",
+          "detail": "Le prix d’un des logiciels comparés était affiché sans la mention « HT ».",
+          "url": "https://dibodev.fr/outils/logiciel-garage-automobile"
+        }
+      ],
+      "decisions": [
+        "Le référencement auprès des IA passe en premier : une page de service par question d’acheteur restée sans réponse.",
+        "Première page à écrire : reprendre un site ou une application quand le développeur n’est plus là, dès que Léo a validé les prix.",
+        "Le gel des pages est levé, alors que Google annonce une nouvelle mise à jour pour décembre.",
+        "Les articles « alternative à » sont en pause une semaine : 79 pages, 6 clics, aucune citation dans le test des IA.",
+        "Le démarchage des webmasters s’arrête sous cette forme : aucun intéressé sur seize contacts.",
+        "On ne recentre plus d’autres pages outil sur leurs recherches : le frein est la place, pas les mots."
+      ],
+      "followUps": [
+        "Décider le 2 décembre d’une nouvelle adresse pour le guide Orange, Free, SFR, toujours inconnu de Google.",
+        "Juger la question après téléchargement et relever les deux calculateurs le 6 décembre.",
+        "Relever l’effet des titres « Word » le 13 décembre.",
+        "Refaire le test des douze questions vers le 20 décembre, avec le test mensuel.",
+        "Mettre l’outil à jour le jour où Google lance sa mise à jour de décembre."
+      ],
+      "nextTargets": [
+        {
+          "label": "Impressions Google hors sécurité",
+          "goal": 18000,
+          "metric": "googleImpressionsExcludingSecurity"
+        },
+        {
+          "label": "Clics Google hors sécurité",
+          "goal": 130,
+          "metric": "googleClicksExcludingSecurity"
+        },
+        {
+          "label": "Impressions Google du site entier",
+          "goal": 21000,
+          "metric": "googleImpressions"
+        },
+        {
+          "label": "Clics Google du site entier",
+          "goal": 185,
+          "metric": "googleClicks"
+        },
+        {
+          "label": "Impressions Bing sur sept jours",
+          "goal": 4500,
+          "metric": "bingImpressions"
+        },
+        {
+          "label": "Clics Bing sur sept jours",
+          "goal": 80,
+          "metric": "bingClicks"
+        },
+        {
+          "label": "Citations Copilot",
+          "goal": 1000,
+          "metric": "copilotCitations"
+        },
+        {
+          "label": "Visites venues d’une IA",
+          "goal": 55,
+          "metric": "aiVisits"
+        },
+        {
+          "label": "Téléchargements de modèles",
+          "goal": 170,
+          "metric": "templateDownloads"
+        },
+        {
+          "label": "Demandes sérieuses",
+          "goal": 2,
+          "metric": "contactRequests"
+        }
+      ],
+      "experiments": [
+        {
+          "name": "Vague de contenu « Gmail, janvier 2027 »",
+          "deadline": "2026-12-03",
+          "deadlineLabel": "Jalon du 3 décembre",
+          "stopRule": "Jalon à atteindre le 3 décembre : 1 500 impressions, 40 clics et 15 tests lancés.",
+          "progress": [
+            {
+              "label": "Impressions",
+              "value": 2106,
+              "goal": 1500
+            },
+            {
+              "label": "Clics",
+              "value": 31,
+              "goal": 40
+            },
+            {
+              "label": "Tests lancés",
+              "value": 6,
+              "goal": 15
+            }
+          ]
+        },
+        {
+          "name": "Question posée après un téléchargement",
+          "deadline": "2026-12-06",
+          "deadlineLabel": "Jugé le 6 décembre",
+          "stopRule": "Retirée si moins de 5 % des visiteurs répondent au bout de deux semaines. Presque toutes les réponses disent « moins de 10 par mois », aucune ne mène au contact.",
+          "progress": [
+            {
+              "label": "Affichages",
+              "value": 104,
+              "goal": 60
+            },
+            {
+              "label": "Réponses",
+              "value": 15,
+              "goal": 8
+            },
+            {
+              "label": "Clics",
+              "value": 3,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Calculateur d’heures de travail",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 6 décembre, jugé le 20",
+          "stopRule": "Attendu le 6 décembre : 300 impressions et 20 calculs. Sous 500 impressions cumulées le 20 décembre, pas d’autre calculateur.",
+          "progress": [
+            {
+              "label": "Impressions",
+              "value": 197,
+              "goal": 300
+            },
+            {
+              "label": "Calculs",
+              "value": 0,
+              "goal": 20
+            }
+          ]
+        },
+        {
+          "name": "Calculateur de TVA",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 6 décembre, jugé le 20",
+          "stopRule": "Même règle que le calculateur d’heures ; les deux sont comparés.",
+          "progress": [
+            {
+              "label": "Impressions",
+              "value": 347,
+              "goal": 300
+            },
+            {
+              "label": "Calculs",
+              "value": 1,
+              "goal": 20
+            }
+          ]
+        },
+        {
+          "name": "Le format Word dans les titres de 17 modèles",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Jugé le 13 décembre",
+          "stopRule": "Ces 17 pages ont reçu 34 clics Google la semaine du 22 novembre. Attendu : au moins 40 par semaine. Retour aux anciens titres si elles passent sous 25."
+        },
+        {
+          "name": "Être nommé par les IA sur les questions d’acheteur",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Test refait vers le 20 décembre",
+          "stopRule": "Douze questions posées à trois assistants. Attendu : Dibodev nommé dans 8 réponses, et au moins une fois sur un sujet aujourd’hui sans réponse.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev",
+              "value": 4,
+              "goal": 8
+            }
+          ]
         }
       ]
     }

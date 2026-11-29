@@ -13,8 +13,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const CARPENTRY_CUTTING_LIST_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Fiche de débit menuiserie${NBSP}: modèle Excel gratuit (+ devis)`,
-    description: `Fiche de débit menuiserie${NBSP}: modèle Excel gratuit, avec devis avec métré, plan de coupe et PV de réception. Cotes et coût matière calculés. Sans inscription.`,
+    title: `Fiche de débit menuiserie${NBSP}: modèle gratuit Excel, Word, PDF`,
+    description: `Fiche de débit menuiserie${NBSP}: modèle Excel et Word gratuit, devis avec métré, plan de coupe et PV de réception. Cotes et coût matière calculés. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de fiche de débit, de devis avec métré, de plan de coupe et de PV de réception pour menuisier',
   },

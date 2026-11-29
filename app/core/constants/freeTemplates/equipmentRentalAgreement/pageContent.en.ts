@@ -18,7 +18,7 @@ export const EQUIPMENT_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplate
   meta: {
     title: 'Equipment rental agreement: free French PDF + Excel template',
     description:
-      'Equipment rental agreement: free French template in PDF and Excel, with a check-out and return condition report. Deposit, damage, late return. No sign-up.',
+      'Equipment rental agreement: free French template in PDF, Word and Excel, with a check-out and return condition report. Deposit, damage, late return. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French equipment rental agreement and check-out and return condition report template',
   },

@@ -9,7 +9,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
   meta: {
     title: 'Actualización de Google: ¿mi web está afectada? Test',
     description:
-      'Google despliega una actualización de su clasificación desde el 10 de noviembre de 2026. Exportación de Search Console o 5 preguntas: ¿tu web está afectada?',
+      'Google actualizó su clasificación del 10 al 24 de noviembre de 2026. Exportación de Search Console o 5 preguntas: ¿tu web está afectada?',
     inLanguage: 'es-ES',
     schemaAbout:
       'Actualización principal de Google de noviembre de 2026 (November 2026 core update) y su efecto en la visibilidad de una web',
@@ -29,11 +29,11 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
     reassurances: [
       'Gratis, sin registro',
       'Archivo leído en tu navegador',
-      'Fechas revisadas en Google el 16 de noviembre de 2026',
+      'Fechas revisadas en Google el 29 de noviembre de 2026',
     ],
-    briefTitle: 'En resumen, a 16 de noviembre de 2026',
+    briefTitle: 'En resumen, a 29 de noviembre de 2026',
     brief:
-      'El 10 de noviembre de 2026, Google lanzó una actualización general de su clasificación, la «November 2026 core update», cuyo despliegue puede tardar hasta dos semanas. No es una sanción: Google no apunta a ninguna web ni a ninguna página en concreto. Antes de tocar tu web, espera al final del despliegue, luego una semana, y compara con una semana anterior al inicio.',
+      'Del 10 al 24 de noviembre de 2026, Google desplegó una actualización general de su clasificación, la «November 2026 core update». No es una sanción: Google no apunta a ninguna web ni a ninguna página en concreto. El despliegue ha terminado: a partir del 1 de diciembre, compara una semana completa posterior con una semana anterior al 10 de noviembre. Google ya ha anunciado otra actualización general para diciembre de 2026, sin dar un día.',
     authorIntro: 'Herramienta creada por',
     authorBio:
       'desarrollador freelance cerca de Rennes, Francia. Creo y retomo webs y herramientas de gestión para pequeñas empresas.',
@@ -172,7 +172,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
       {
         contextLabel: 'Hasta 2 semanas',
         title: 'Un despliegue de varios días',
-        text: 'La actualización de noviembre de 2026 empezó el 10 de noviembre; Google anuncia un despliegue que puede tardar hasta dos semanas. Las de marzo y mayo de 2026 duraron 12 días cada una.',
+        text: 'La actualización de noviembre de 2026 duró 14 días, del 10 al 24 de noviembre. Las de marzo y mayo de 2026 habían durado 12 días cada una. Google ya ha anunciado otra para diciembre de 2026.',
         sourceName: 'Panel de estado de la Búsqueda de Google (Search Status Dashboard)',
         sourceUrl: GOOGLE_SEARCH_STATUS_DASHBOARD_URL,
       },
@@ -204,7 +204,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Calendario',
     title: 'Las actualizaciones de Google en 2026',
     intro:
-      'Las actualizaciones principales y antispam leídas en el panel oficial de estado de la Búsqueda de Google el 16 de noviembre de 2026. Fechas en hora del Pacífico.',
+      'Las actualizaciones principales y antispam leídas en el panel oficial de estado de la Búsqueda de Google el 29 de noviembre de 2026. Fechas en hora del Pacífico.',
     nameColumnLabel: 'Actualización',
     detailColumnLabel: 'Fechas',
     linkColumnLabel: 'Fuente',
@@ -294,7 +294,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Experiencia propia',
     title: 'Lo que he medido en mi propia web',
     emphasizedIntro: 'Entre el 27 de octubre y el 12 de noviembre de 2026,',
-    text: '23 páginas de dibodev.fr, en francés, inglés y español, perdieron todas sus impresiones de un día para otro, aunque seguían indexadas. Más de la mitad cayeron antes del 10 de noviembre: la actualización es el contexto probable, no una causa demostrada. Decidí no retocar ninguna de esas páginas antes del final del despliegue, y comparar una semana después.',
+    text: '23 páginas de dibodev.fr, en francés, inglés y español, perdieron todas sus impresiones de un día para otro, aunque seguían indexadas. Más de la mitad cayeron antes del 10 de noviembre: la actualización es el contexto probable, no una causa demostrada. Decidí no retocar ninguna de esas páginas antes del final del despliegue, el 24 de noviembre, y comparar una semana después. A 28 de noviembre, al menos cuatro de ellas habían vuelto por sí solas, sin ningún retoque.',
     footnote: '',
   },
   method: {
@@ -352,7 +352,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
       {
         question: '¿Cuánto dura una actualización de Google?',
         answer:
-          'Google suele anunciar un despliegue que puede tardar hasta dos semanas. En 2026, las actualizaciones principales de marzo y mayo duraron 12 días cada una, y la actualización antispam de septiembre 14 días. La de noviembre empezó el 10 de noviembre de 2026: su fecha de fin aparece en el panel de Google.',
+          'Google suele anunciar un despliegue que puede tardar hasta dos semanas. En 2026, las actualizaciones principales de marzo y mayo duraron 12 días cada una, y la actualización antispam de septiembre 14 días. La de noviembre de 2026 duró 14 días, del 10 al 24 de noviembre. Google ya ha anunciado otra para diciembre de 2026: su fecha de inicio aparecerá en su panel.',
       },
       {
         question: '¿Qué es una core update?',

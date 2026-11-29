@@ -13,7 +13,7 @@ export const CLEANING_SCHEDULE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageConte
   meta: {
     title: 'Cleaning visit schedule: free French Excel template',
     description:
-      'Cleaning visit schedule: free French template in Excel and PDF, with a quality inspection sheet. Hours per cleaner and conformity rate calculated. No sign-up.',
+      'Cleaning visit schedule: free French template in Excel, Word and PDF, with a quality inspection sheet. Hours per cleaner and conformity calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French visit schedule and quality inspection sheet template for cleaning companies',
   },

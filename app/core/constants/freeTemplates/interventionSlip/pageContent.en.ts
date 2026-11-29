@@ -12,9 +12,9 @@ import { HOME_REPAIR_QUOTE_RULES_SOURCE } from '~/core/constants/tools/officialS
 
 export const INTERVENTION_SLIP_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Intervention slip: free French template (PDF + Excel)',
+    title: 'Intervention slip: free French template (Word, Excel, PDF)',
     description:
-      'Intervention slip: free French template in PDF and Excel, with a daily round sheet. Parts, labour, hours and kilometres calculated. No sign-up.',
+      'Intervention slip: free French template in PDF, Word and Excel, with a daily round sheet. Parts, labour, hours and kilometres calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French intervention slip and daily round sheet template for field technicians',
   },

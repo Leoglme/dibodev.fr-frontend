@@ -13,7 +13,7 @@ export const BOILER_SERVICE_CERTIFICATE_TEMPLATE_CONTENT_EN: DibodevFreeTemplate
   meta: {
     title: 'Boiler service certificate: free French PDF + Excel template',
     description:
-      'Boiler service certificate for France: free template in PDF and Excel with every item of the 2009 order, the CO statement and a visit log. No sign-up.',
+      'Boiler service certificate for France: free template in PDF, Word and Excel with every item of the 2009 order, the CO statement and a visit log. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French boiler service certificate and visit log template',
   },

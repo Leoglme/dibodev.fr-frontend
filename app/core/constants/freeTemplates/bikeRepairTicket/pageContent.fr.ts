@@ -16,8 +16,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const BIKE_REPAIR_TICKET_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `Fiche de réparation vélo${NBSP}: modèle gratuit PDF et Excel`,
-    description: `Fiche de réparation vélo et bon de dépôt${NBSP}: modèle gratuit PDF et Excel. Devis, pièces et main-d’œuvre, accessoires laissés, suivi d’atelier. Sans inscription.`,
+    title: `Fiche de réparation vélo${NBSP}: modèle gratuit Word, Excel et PDF`,
+    description: `Fiche de réparation vélo et bon de dépôt${NBSP}: modèle gratuit PDF, Word, Excel. Devis, pièces, main-d’œuvre, accessoires laissés, suivi d’atelier. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de fiche de dépôt et de réparation pour atelier vélo',
   },

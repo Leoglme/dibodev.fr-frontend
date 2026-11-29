@@ -15,7 +15,7 @@ export const BODY_SHOP_CLAIM_TRACKING_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePa
   meta: {
     title: 'Seguimiento de siniestro de carrocería: plantilla gratis',
     description:
-      'Seguimiento de siniestro de carrocería: plantilla francesa gratis en Excel y PDF, con presupuesto. Piezas de reutilización, parte del seguro. Sin registro.',
+      'Seguimiento de siniestro de carrocería: plantilla francesa gratis en Excel, Word y PDF, con presupuesto. Piezas reutilizadas, parte del seguro. Sin registro.',
     inLanguage: 'es',
     schemaAbout: 'Plantilla francesa de hoja de seguimiento de siniestro y de presupuesto para carrocerías',
   },

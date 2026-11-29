@@ -12,9 +12,9 @@ import {
 
 export const PLUMBER_QUOTE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Plumber quote: free French template (Excel + PDF)',
+    title: 'Plumber quote: free French template (Word, Excel, PDF)',
     description:
-      'Plumber and heating quote: free French template in Excel and PDF, with an intervention slip. 5.5, 10 or 20% VAT, deposit, up-to-date wording. No sign-up.',
+      'Plumber and heating quote: free French template in Excel, Word and PDF, with an intervention slip. 5.5, 10 or 20% VAT, deposit, up-to-date wording. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French quote and intervention slip template for plumbers and heating engineers',
   },

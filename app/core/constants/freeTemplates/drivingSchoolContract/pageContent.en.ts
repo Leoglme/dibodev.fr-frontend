@@ -16,7 +16,7 @@ export const DRIVING_SCHOOL_CONTRACT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePag
   meta: {
     title: 'Driving school contract: free French template (PDF + Excel)',
     description:
-      'Driving school contract: free French template in PDF and Excel, based on the standard contract in force since 2025. Initial assessment, prices, student record.',
+      'Driving school contract: free French template in PDF, Word and Excel, per the standard contract in force since 2025. Initial assessment, prices, student record.',
     inLanguage: 'en',
     schemaAbout: 'French driving school training contract and student record template',
   },

@@ -13,7 +13,7 @@ import { NBSP } from '~/core/constants/typography'
 export const CLEANING_SCHEDULE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Planning de passages nettoyage${NBSP}: modèle Excel gratuit`,
-    description: `Planning de passages nettoyage${NBSP}: modèle gratuit en Excel et PDF, avec fiche de contrôle qualité. Heures et conformité calculées. Sans inscription.`,
+    description: `Planning de passages nettoyage${NBSP}: modèle gratuit en Excel, Word et PDF, avec fiche de contrôle qualité. Heures et conformité calculées. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de planning des passages et de fiche de contrôle qualité pour entreprise de nettoyage',
   },

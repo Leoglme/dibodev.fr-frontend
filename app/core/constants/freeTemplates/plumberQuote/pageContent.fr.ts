@@ -14,7 +14,7 @@ import { NBSP } from '~/core/constants/typography'
 export const PLUMBER_QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
     title: `Devis plombier chauffagiste${NBSP}: modèle gratuit Excel + PDF`,
-    description: `Devis plombier chauffagiste${NBSP}: modèle gratuit en Excel et PDF, avec bon d’intervention. TVA 5,5, 10 ou 20${NBSP}%, acompte, mentions à jour. Sans inscription.`,
+    description: `Devis plombier chauffagiste${NBSP}: modèle gratuit en Excel, Word et PDF, avec bon d’intervention. TVA 5,5, 10 ou 20${NBSP}%, acompte, mentions à jour. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de devis et de bon d’intervention pour plombier-chauffagiste',
   },

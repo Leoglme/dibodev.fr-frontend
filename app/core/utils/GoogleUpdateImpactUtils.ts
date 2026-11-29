@@ -65,18 +65,20 @@ const NUMBER_LOCALE_TAGS: Record<SupportedLocale, string> = { fr: 'fr-FR', en: '
 /** Compares the days since the start of a Google update with the same weekdays before, and lists the pages that moved. */
 export class GoogleUpdateImpactUtils {
   /**
-   * Writes a date in words for the page language (« 10 novembre 2026 »).
+   * Writes a date in words for the page language (« 10 novembre 2026 », « 1er décembre 2026 »).
    * @param {string} isoDate - The date (YYYY-MM-DD).
    * @param {SupportedLocale} locale - The page language.
    * @returns {string} The date in words.
    */
   static formatDate(isoDate: string, locale: SupportedLocale): string {
-    return new Intl.DateTimeFormat(NUMBER_LOCALE_TAGS[locale], {
+    const dateInWords: string = new Intl.DateTimeFormat(NUMBER_LOCALE_TAGS[locale], {
       day: 'numeric',
       month: 'long',
       year: 'numeric',
       timeZone: 'UTC',
     }).format(new Date(`${isoDate}T00:00:00Z`))
+
+    return locale === 'fr' ? dateInWords.replace(/^1 /, '1er ') : dateInWords
   }
 
   /**

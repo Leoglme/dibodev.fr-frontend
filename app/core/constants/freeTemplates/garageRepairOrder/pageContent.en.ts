@@ -9,9 +9,9 @@ import {
 
 export const GARAGE_REPAIR_ORDER_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
-    title: 'Garage repair order: free French template (PDF + Excel)',
+    title: 'Garage repair order: free French template (Word, Excel, PDF)',
     description:
-      'Garage repair order: free French template in PDF and Excel, with a quote. Mileage, reused parts, estimate incl. VAT, totals calculated. No sign-up.',
+      'Garage repair order: free French template in PDF, Word and Excel, with a quote. Mileage, reused parts, estimate incl. VAT, totals calculated. No sign-up.',
     inLanguage: 'en',
     schemaAbout: 'French repair order and quote template for auto repair shops',
   },

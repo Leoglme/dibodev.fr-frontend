@@ -14,8 +14,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   meta: {
-    title: `PV de réception de travaux${NBSP}: modèle gratuit PDF et Excel`,
-    description: `PV de réception de travaux${NBSP}: modèle gratuit en PDF et Excel, avec ou sans réserves, PV de levée des réserves, dates des garanties calculées. Sans inscription.`,
+    title: `PV de réception de travaux${NBSP}: modèle gratuit Word, Excel, PDF`,
+    description: `PV de réception de travaux${NBSP}: modèle gratuit PDF, Word et Excel, avec ou sans réserves, PV de levée des réserves, dates de garantie calculées. Sans inscription.`,
     inLanguage: 'fr-FR',
     schemaAbout: 'Modèle de procès-verbal de réception de travaux et de procès-verbal de levée des réserves',
   },
