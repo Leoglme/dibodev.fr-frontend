@@ -1982,6 +1982,23 @@
           "kind": "update",
           "title": "Réponse par e-mail d’abord dans les tests par métier",
           "detail": "Le formulaire ne promet plus un échange au téléphone ou en visio."
+        },
+        {
+          "kind": "page",
+          "title": "Page « Tarifs » : tous les prix au même endroit",
+          "detail": "Tous les prix déjà affichés sur le site, famille par famille, dans les trois langues. C’est la page qu’une IA peut citer quand on lui demande « combien ça coûte ».",
+          "url": "https://dibodev.fr/tarifs"
+        },
+        {
+          "kind": "page",
+          "title": "Quatre pages de service, une par question d’acheteur",
+          "detail": "Site WordPress piraté, relier deux logiciels, suivre les prix des concurrents, automatiser une tâche avec l’IA. Au test du 29 novembre, les sujets sans page n’étaient jamais cités.",
+          "url": "https://dibodev.fr/site-wordpress-pirate-nettoyage"
+        },
+        {
+          "kind": "action",
+          "title": "Mesure des pages lues par les robots des IA",
+          "detail": "Un relevé à la demande compte les pages du site que ChatGPT, Perplexity, Claude et Bing lisent, par robot et par jour. Du 16 au 29 novembre : 246 pages lues pour répondre à quelqu’un."
         }
       ],
       "decisions": [
@@ -2162,6 +2179,19 @@
           "deadline": "2026-12-13",
           "deadlineLabel": "Premier relevé le 6 décembre, jugé le 13",
           "stopRule": "Attendu la première semaine pleine : 500 impressions sur Bing, 300 sur Google et 25 téléchargements pour les cinq modèles."
+        },
+        {
+          "name": "Pages lues par les IA pour répondre à quelqu’un",
+          "deadline": "2026-12-06",
+          "deadlineLabel": "Relevé à chaque point",
+          "stopRule": "Relevé sur les journaux du serveur. Départ : 123 pages par semaine (16 au 29 novembre). Attendu le 6 décembre : 150 sur la semaine, et au moins trois des cinq nouvelles pages lues par ChatGPT.",
+          "progress": [
+            {
+              "label": "Pages lues par semaine",
+              "value": 123,
+              "goal": 150
+            }
+          ]
         }
       ]
     }
