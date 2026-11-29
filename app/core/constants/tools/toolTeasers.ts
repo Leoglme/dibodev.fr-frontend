@@ -768,7 +768,7 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'mail-ovh-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'mail-o2switch-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'mail-ionos-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
-  'mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'adresse-fournisseur-internet-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'gmail-fin-pop3-janvier-2026-ou-2027': GMAIL_SEND_AS_CHECK_TEASER,
   'gmail-devient-il-payant-en-2027': GMAIL_SEND_AS_CHECK_TEASER,
   'mail-infomaniak-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,

@@ -164,7 +164,7 @@ export const CONTACT_PROMPTS_BY_ARTICLE_SLUG: Record<string, DibodevContactPromp
   'mail-ovh-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
   'mail-o2switch-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
   'mail-ionos-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
-  'mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
+  'adresse-fournisseur-internet-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
   'gmail-fin-pop3-janvier-2026-ou-2027': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
   'gmail-devient-il-payant-en-2027': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,
   'mail-infomaniak-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_CONTACT_PROMPT,

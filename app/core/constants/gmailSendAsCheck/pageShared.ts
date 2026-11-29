@@ -63,7 +63,8 @@ export const GMAIL_SEND_AS_HOST_GUIDE_ARTICLES: DibodevGmailSendAsHostGuideArtic
 ]
 
 /** Blog guide shown for an address of an internet provider (Orange, Free, SFR, La Poste). */
-export const GMAIL_SEND_AS_CONSUMER_MAILBOX_GUIDE_SLUG: string = 'mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire'
+export const GMAIL_SEND_AS_CONSUMER_MAILBOX_GUIDE_SLUG: string =
+  'adresse-fournisseur-internet-gmail-janvier-2027-que-faire'
 
 /** Articles listed at the bottom of the page; the untranslated or unpublished ones are left out automatically. */
 export const GMAIL_SEND_AS_RELATED_ARTICLE_SLUGS: string[] = [

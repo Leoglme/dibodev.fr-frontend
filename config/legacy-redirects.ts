@@ -23,6 +23,13 @@ export const LEGACY_REDIRECTS: Readonly<Record<string, string>> = {
   '/project/freeads': '/projets',
   '/en/project/freeads': '/en/projects',
   '/es/project/freeads': '/es/proyectos',
+  // Gmail guide for internet provider addresses, renamed on 30 November 2026.
+  '/blog/mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire':
+    '/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire',
+  '/en/blog/mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire':
+    '/en/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire',
+  '/es/blog/mail-orange-free-sfr-sur-gmail-janvier-2027-que-faire':
+    '/es/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire',
   // Former "entertainment" sector, now "gaming".
   '/projets/secteur/divertissement': '/projets/secteur/gaming',
   '/en/projects/sector/entertainment': '/en/projects/sector/gaming',
