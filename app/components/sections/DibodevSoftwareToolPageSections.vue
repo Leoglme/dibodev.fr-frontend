@@ -95,6 +95,11 @@
           :trackingLocation="props.trackingLocation"
           tone="white"
         />
+        <DibodevToolTeaser
+          :teaser="SOFTWARE_INTEGRATION_SERVICE_TEASER"
+          :trackingLocation="props.trackingLocation"
+          tone="white"
+        />
         <DibodevToolTeaser :teaser="PUBLIC_AID_TEASER" :trackingLocation="props.trackingLocation" tone="white" />
         <DibodevToolTeaser :teaser="E_INVOICING_SCOPE_TEASER" :trackingLocation="props.trackingLocation" tone="white" />
       </div>
@@ -159,6 +164,7 @@ import { PERSON_ID, ORGANIZATION_ID } from '~/config/schema'
 import { StoryblokImageUtils } from '~/core/utils/StoryblokImageUtils'
 import DibodevToolTeaser from '~/components/data-displays/DibodevToolTeaser.vue'
 import { BUSINESS_SOFTWARE_PAGE_TEASER } from '~/core/constants/businessSoftwarePageTeaser'
+import { SOFTWARE_INTEGRATION_SERVICE_TEASER } from '~/core/constants/serviceTeasers'
 import { E_INVOICING_SCOPE_TEASER, PUBLIC_AID_TEASER } from '~/core/constants/tools/toolTeasers'
 
 const SITE_URL: string = 'https://dibodev.fr'

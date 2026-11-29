@@ -1,6 +1,8 @@
 import type { DibodevToolTeaserContent } from '~/core/types/DibodevToolTeaser'
 import { GMAIL_BUSINESS_EMAIL_SERVICE_TEASER } from '~/core/constants/gmailBusinessEmailService/pageShared'
+import { JOOMLA_UPDATE_SERVICE_TEASER } from '~/core/constants/joomlaUpdateService/pageShared'
 import { PHP_UPDATE_SERVICE_TEASER } from '~/core/constants/phpUpdateService/pageShared'
+import { AI_AUTOMATION_SERVICE_TEASER, HACKED_WORDPRESS_SERVICE_TEASER } from '~/core/constants/serviceTeasers'
 
 /** Teaser shown at the end of an article instead of the business software one, for articles on another subject. */
 export const ARTICLE_END_TEASERS_BY_SLUG: Record<string, DibodevToolTeaserContent> = {
@@ -23,4 +25,8 @@ export const ARTICLE_END_TEASERS_BY_SLUG: Record<string, DibodevToolTeaserConten
   'mail-hostinger-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
   'mail-lws-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
   'mail-gandi-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
+  'site-wordpress-pirate-verifications-a-faire-aujourd-hui': HACKED_WORDPRESS_SERVICE_TEASER,
+  'restaurer-site-wordpress-apres-piratage': HACKED_WORDPRESS_SERVICE_TEASER,
+  'mettre-a-jour-site-joomla-vers-joomla-6': JOOMLA_UPDATE_SERVICE_TEASER,
+  'ia-pour-pme-sur-mesure-agents-rag': AI_AUTOMATION_SERVICE_TEASER,
 }
