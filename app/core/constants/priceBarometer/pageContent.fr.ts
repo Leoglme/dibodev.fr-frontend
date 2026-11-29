@@ -59,6 +59,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevPriceBarometerPageContent =
       },
     },
     conditionTemplate: `{count} sources${NBSP}: du plancher le plus bas, {lowestFloor}${NBSP}€, au plafond le plus haut, {highestCeiling}${NBSP}€`,
+    pricingPageLinkLabel: 'Voir tous les tarifs de Dibodev',
     calloutEmphasizedIntro: `Pourquoi un tel écart${NBSP}:`,
     calloutText:
       'une agence parisienne de vingt personnes et un indépendant ne vendent pas le même périmètre ni la même structure. La Fabrique du Net, qui mesure des budgets réellement engagés, trouve une médiane de 50 000 € en Île-de-France contre 15 000 € dans le reste de la France.',

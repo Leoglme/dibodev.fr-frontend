@@ -60,6 +60,7 @@ export type DibodevPriceBarometerPageContent = {
     priceColumnLabel: string
     items: Record<DibodevPriceBarometerTier, { name: string; coverage: string }>
     conditionTemplate: string
+    pricingPageLinkLabel: string
     calloutEmphasizedIntro: string
     calloutText: string
     calloutFootnote: string

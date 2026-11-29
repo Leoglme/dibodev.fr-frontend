@@ -37,6 +37,10 @@
           <span>{{ page.tiers.websiteBarometerLinkLabel }}</span>
           <DibodevIcon name="ArrowRight" mode="stroke" :width="16" :height="16" aria-hidden="true" />
         </DibodevLink>
+        <DibodevLink :link="localePath('pricing')" class="text-[15px] leading-6 font-medium">
+          <span>{{ page.tiers.pricingPageLinkLabel }}</span>
+          <DibodevIcon name="ArrowRight" mode="stroke" :width="16" :height="16" aria-hidden="true" />
+        </DibodevLink>
       </DibodevCallout>
     </template>
   </DibodevPriceListSection>

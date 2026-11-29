@@ -64,6 +64,7 @@ export type DibodevWebsitePriceBarometerPageContent = {
     items: Record<DibodevWebsitePriceBarometerRowKey, { name: string; coverage: string }>
     conditionTemplate: string
     maintenanceConditionTemplate: string
+    pricingPageLinkLabel: string
     calloutEmphasizedIntro: string
     calloutText: string
     calloutFootnote: string

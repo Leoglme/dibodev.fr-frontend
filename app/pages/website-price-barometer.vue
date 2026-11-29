@@ -32,7 +32,12 @@
         :text="page.categories.calloutText"
         :footnote="page.categories.calloutFootnote"
         tone="white"
-      />
+      >
+        <DibodevLink :link="localePath('pricing')" class="text-[15px] leading-6 font-medium">
+          <span>{{ page.categories.pricingPageLinkLabel }}</span>
+          <DibodevIcon name="ArrowRight" mode="stroke" :width="16" :height="16" aria-hidden="true" />
+        </DibodevLink>
+      </DibodevCallout>
     </template>
   </DibodevPriceListSection>
   <DibodevSourcedFactsSection
@@ -135,6 +140,7 @@ import DibodevLandingSection from '~/components/sections/DibodevLandingSection.v
 import DibodevMethodSection from '~/components/sections/DibodevMethodSection.vue'
 import DibodevPriceListSection from '~/components/sections/DibodevPriceListSection.vue'
 import DibodevSourcedFactsSection from '~/components/sections/DibodevSourcedFactsSection.vue'
+import DibodevIcon from '~/components/ui/DibodevIcon.vue'
 import { buildDatasetSchemaJson } from '~/config/datasetSchema'
 import { useAllArticlesWithTranslations } from '~/composables/useArticlesWithTranslations'
 import { useBreadcrumbTrail } from '~/composables/useBreadcrumbTrail'

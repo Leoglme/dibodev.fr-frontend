@@ -1,11 +1,7 @@
+import type { DibodevPriceTableRow } from '~/core/types/DibodevPriceTable'
 import type { DibodevSectionTone } from '~/core/types/DibodevSectionTone'
 
-export type DibodevPricedProduct = {
-  name: string
-  coverage: string
-  price: string
-  priceCondition: string
-}
+export type DibodevPricedProduct = DibodevPriceTableRow
 
 export type DibodevPriceListSectionProps = {
   anchorId: string

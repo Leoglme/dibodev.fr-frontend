@@ -59,6 +59,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevPriceBarometerPageContent =
     },
     conditionTemplate:
       '{count} sources: from the lowest floor, €{lowestFloor}, to the highest ceiling, €{highestCeiling}',
+    pricingPageLinkLabel: 'See all Dibodev prices',
     calloutEmphasizedIntro: 'Why such a gap:',
     calloutText:
       'a twenty-person Paris agency and an independent developer do not sell the same scope nor the same structure. La Fabrique du Net, which measures budgets actually committed, finds a median of €50,000 in the Paris region against €15,000 in the rest of France.',

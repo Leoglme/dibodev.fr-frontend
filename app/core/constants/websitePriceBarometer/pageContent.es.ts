@@ -65,6 +65,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
     },
     conditionTemplate: '{count} fuentes: del suelo más bajo, {lowestFloor} €, al techo más alto, {highestCeiling} €',
     maintenanceConditionTemplate: '{count} fuentes: de {lowestFloor} a {highestCeiling} € al mes',
+    pricingPageLinkLabel: 'Ver todas las tarifas de Dibodev',
     calloutEmphasizedIntro: 'Con IVA, sin IVA o precios netos:',
     calloutText:
       'cada ficha repite lo que dice la fuente. Los freelances franceses exentos de IVA publican precios netos (IVA no aplicable, artículo 293 B del código fiscal francés), las agencias precios sin IVA a los que se añade un 20 %, los creadores de webs unas veces lo uno y otras lo otro. Las medianas mezclan los tres, como los presupuestos que recibirás.',

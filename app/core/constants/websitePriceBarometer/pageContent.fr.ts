@@ -65,6 +65,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
     },
     conditionTemplate: `{count} sources${NBSP}: du plancher le plus bas, {lowestFloor}${NBSP}€, au plafond le plus haut, {highestCeiling}${NBSP}€`,
     maintenanceConditionTemplate: `{count} sources${NBSP}: de {lowestFloor} à {highestCeiling}${NBSP}€ par mois`,
+    pricingPageLinkLabel: 'Voir tous les tarifs de Dibodev',
     calloutEmphasizedIntro: `HT, TTC ou prix nets${NBSP}:`,
     calloutText:
       'chaque fiche reprend la mention de la source. Les freelances en franchise de TVA affichent des prix nets (TVA non applicable, article 293 B du CGI), les agences des prix hors taxes auxquels s’ajoutent 20 % de TVA, les créateurs de sites tantôt l’un, tantôt l’autre. Les médianes mélangent les trois, comme les devis que vous recevrez.',

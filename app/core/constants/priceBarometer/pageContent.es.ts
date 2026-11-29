@@ -59,6 +59,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevPriceBarometerPageContent =
       },
     },
     conditionTemplate: '{count} fuentes: del suelo más bajo, {lowestFloor} €, al techo más alto, {highestCeiling} €',
+    pricingPageLinkLabel: 'Ver todas las tarifas de Dibodev',
     calloutEmphasizedIntro: 'Por qué tanta diferencia:',
     calloutText:
       'una agencia parisina de veinte personas y un independiente no venden el mismo alcance ni la misma estructura. La Fabrique du Net, que mide presupuestos realmente comprometidos, encuentra una mediana de 50.000 € en la región de París frente a 15.000 € en el resto de Francia.',

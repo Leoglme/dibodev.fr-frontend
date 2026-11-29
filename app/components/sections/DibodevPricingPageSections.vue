@@ -25,68 +25,23 @@
         <p class="text-muted text-center text-sm leading-6">{{ updatedOnLabel }}</p>
       </div>
 
-      <div v-for="family in priceFamilies" :id="family.anchorId" :key="family.anchorId" class="grid scroll-mt-24 gap-5">
+      <div
+        v-for="family in priceTableFamilies"
+        :id="family.anchorId"
+        :key="family.anchorId"
+        class="grid scroll-mt-24 gap-5"
+      >
         <div class="grid gap-2">
           <h3 class="text-xl leading-snug font-medium text-gray-100 sm:text-2xl">{{ family.title }}</h3>
           <p class="max-w-3xl text-[15px] leading-6 text-gray-200 sm:text-base sm:leading-7">{{ family.intro }}</p>
         </div>
 
-        <div class="hidden overflow-hidden rounded-2xl border border-gray-300 bg-white md:block">
-          <table class="w-full border-collapse text-left">
-            <thead>
-              <tr class="border-b border-gray-300">
-                <th scope="col" class="text-muted w-[26%] px-6 py-4 text-xs font-medium tracking-[0.08em] uppercase">
-                  {{ props.page.prices.nameColumnLabel }}
-                </th>
-                <th scope="col" class="text-muted px-6 py-4 text-xs font-medium tracking-[0.08em] uppercase">
-                  {{ props.page.prices.coverageColumnLabel }}
-                </th>
-                <th scope="col" class="text-muted w-[28%] px-6 py-4 text-xs font-medium tracking-[0.08em] uppercase">
-                  {{ props.page.prices.priceColumnLabel }}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="line in family.lines" :key="line.id" class="border-b border-gray-300 last:border-b-0">
-                <th scope="row" class="px-6 py-4 align-top text-[15px] font-medium text-gray-100">{{ line.name }}</th>
-                <td class="px-6 py-4 align-top">
-                  <span class="block text-sm leading-6 text-gray-200">{{ line.coverage }}</span>
-                  <NuxtLink
-                    :to="line.sourcePagePath"
-                    class="text-primary hover:text-primary-dark mt-1 inline-block text-sm leading-6 font-medium transition-colors"
-                  >
-                    {{ line.linkLabel }}
-                  </NuxtLink>
-                </td>
-                <td class="px-6 py-4 align-top">
-                  <span class="block text-[15px] font-medium text-gray-100 tabular-nums">{{ line.price }}</span>
-                  <span class="text-muted block text-sm leading-6">{{ line.priceCondition }}</span>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <ul class="grid gap-3 md:hidden">
-          <li
-            v-for="line in family.lines"
-            :key="`card-${line.id}`"
-            class="grid gap-1.5 rounded-2xl border border-gray-300 bg-white p-5"
-          >
-            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-              <span class="text-base font-medium text-gray-100">{{ line.name }}</span>
-              <span class="text-[15px] font-medium text-gray-100 tabular-nums">{{ line.price }}</span>
-            </div>
-            <p class="text-sm leading-6 text-gray-200">{{ line.coverage }}</p>
-            <p class="text-muted text-sm leading-6">{{ line.priceCondition }}</p>
-            <NuxtLink
-              :to="line.sourcePagePath"
-              class="text-primary hover:text-primary-dark tap-area w-fit text-sm leading-6 font-medium transition-colors"
-            >
-              {{ line.linkLabel }}
-            </NuxtLink>
-          </li>
-        </ul>
+        <DibodevPriceTable
+          :nameColumnLabel="props.page.prices.nameColumnLabel"
+          :coverageColumnLabel="props.page.prices.coverageColumnLabel"
+          :priceColumnLabel="props.page.prices.priceColumnLabel"
+          :rows="family.rows"
+        />
       </div>
 
       <DibodevCallout
@@ -153,19 +108,20 @@
 import type { ComputedRef, PropType } from 'vue'
 import type { SchemaServiceOfferDefinition } from '~/config/serviceSchema'
 import type { DibodevBreadcrumbItem } from '~/core/types/DibodevBreadcrumb'
+import type { DibodevPriceTableRow } from '~/core/types/DibodevPriceTable'
 import type { DibodevGuarantee } from '~/core/types/DibodevGuaranteesSection'
 import type {
   DibodevPricingFamily,
   DibodevPricingLine,
   DibodevPricingLineSource,
-  DibodevPricingLinkedFamily,
-  DibodevPricingLinkedLine,
   DibodevPricingMarketLandmark,
   DibodevPricingPageContent,
   DibodevPricingPageSectionsProps,
+  DibodevPricingTableFamily,
 } from '~/core/types/DibodevPricingPage'
 import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
 import DibodevMobileContactBar from '~/components/data-displays/DibodevMobileContactBar.vue'
+import DibodevPriceTable from '~/components/data-displays/DibodevPriceTable.vue'
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
 import DibodevFaqSection from '~/components/sections/DibodevFaqSection.vue'
 import DibodevGuaranteesSection from '~/components/sections/DibodevGuaranteesSection.vue'
@@ -213,14 +169,19 @@ const updatedOnLabel: string = QuizTextUtils.fillTemplate(props.page.prices.upda
   }),
 })
 
-/** The price families, each line with the localized path of the page that publishes its price. */
-const priceFamilies: DibodevPricingLinkedFamily[] = props.page.prices.families.map(
-  (family: DibodevPricingFamily): DibodevPricingLinkedFamily => ({
-    ...family,
-    lines: family.lines.map(
-      (line: DibodevPricingLine): DibodevPricingLinkedLine => ({
-        ...line,
-        sourcePagePath: localePath({ name: PRICING_PAGE_LINE_SOURCES[line.id].routeName }),
+/** The price families, each with its lines turned into table rows that link to the page publishing the price. */
+const priceTableFamilies: DibodevPricingTableFamily[] = props.page.prices.families.map(
+  (family: DibodevPricingFamily): DibodevPricingTableFamily => ({
+    anchorId: family.anchorId,
+    title: family.title,
+    intro: family.intro,
+    rows: family.lines.map(
+      (line: DibodevPricingLine): DibodevPriceTableRow => ({
+        name: line.name,
+        coverage: line.coverage,
+        price: line.price,
+        priceCondition: line.priceCondition,
+        link: { label: line.linkLabel, to: localePath({ name: PRICING_PAGE_LINE_SOURCES[line.id].routeName }) },
       }),
     ),
   }),

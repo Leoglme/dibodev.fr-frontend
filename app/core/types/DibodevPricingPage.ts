@@ -1,6 +1,7 @@
 import type { DibodevFaqQuestion } from '~/core/types/DibodevFaqSection'
 import type { DibodevGuarantee } from '~/core/types/DibodevGuaranteesSection'
 import type { DibodevMethodStep } from '~/core/types/DibodevMethodSection'
+import type { DibodevPriceTableRow } from '~/core/types/DibodevPriceTable'
 import type { DibodevSectionHeadingContent } from '~/core/types/DibodevSectionHeading'
 
 /** One published price of the site: the id ties the wording of each language to its source page and its amount. */
@@ -58,11 +59,6 @@ export type DibodevPricingLine = {
   linkLabel: string
 }
 
-/** A price line with the localized path of the page that publishes its price. */
-export type DibodevPricingLinkedLine = DibodevPricingLine & {
-  sourcePagePath: string
-}
-
 /**
  * A family of prices (website work, websites, software…) in one language.
  * @type {DibodevPricingFamily}
@@ -78,9 +74,9 @@ export type DibodevPricingFamily = {
   lines: DibodevPricingLine[]
 }
 
-/** A family of prices whose lines carry the path of their source page. */
-export type DibodevPricingLinkedFamily = Omit<DibodevPricingFamily, 'lines'> & {
-  lines: DibodevPricingLinkedLine[]
+/** A family of prices ready for the price table: its lines are rows that link to their source page. */
+export type DibodevPricingTableFamily = Omit<DibodevPricingFamily, 'lines'> & {
+  rows: DibodevPriceTableRow[]
 }
 
 /** One of the two price barometers of the site, quoted as a market landmark. */

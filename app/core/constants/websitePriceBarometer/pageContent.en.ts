@@ -66,6 +66,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
     conditionTemplate:
       '{count} sources: from the lowest floor, €{lowestFloor}, to the highest ceiling, €{highestCeiling}',
     maintenanceConditionTemplate: '{count} sources: from €{lowestFloor} to €{highestCeiling} per month',
+    pricingPageLinkLabel: 'See all Dibodev prices',
     calloutEmphasizedIntro: 'With or without VAT:',
     calloutText:
       'each card repeats what the source says. French freelancers under the VAT exemption display net prices (no VAT applicable, article 293 B of the French tax code), agencies display prices before 20 % VAT, website builders sometimes one, sometimes the other. The medians mix the three, like the quotes you will receive.',
