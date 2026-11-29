@@ -219,6 +219,11 @@
     "phpUpdate": "Actualización de PHP de tu web",
     "gmailBusinessEmail": "Correo profesional en Gmail",
     "projectTakeover": "Recuperar una web o una aplicación",
+    "hackedWordpress": "Limpieza de WordPress hackeado",
+    "softwareIntegration": "Conectar dos programas",
+    "priceMonitoring": "Seguimiento de precios de la competencia",
+    "aiAutomation": "Automatizar una tarea con IA",
+    "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
     "description": "Desarrollador independiente cerca de Rennes. Software de gestión, sitios web y automatizaciones con IA para pymes y autónomos.",
@@ -754,6 +759,21 @@
       },
       "projectTakeover": {
         "message": "Hola,\nel desarrollador de mi web (o de mi aplicación) ya no está disponible y busco a alguien que se haga cargo.\nEl enlace de mi web o de mi aplicación: \nQuién la hizo, y cuándo: \nLos accesos que conservo (nombre de dominio, hosting, administración, código): \nLo más urgente: "
+      },
+      "hackedWordpress": {
+        "message": "Hola,\nhan hackeado mi web WordPress (o eso temo) y busco a alguien que la limpie.\nEl enlace de mi web: \nLo que veo raro, y desde cuándo: \nMi hosting: \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "softwareIntegration": {
+        "message": "Hola,\ntengo dos programas que no se hablan y vuelvo a teclear los mismos datos de uno a otro.\nEl primer programa (nombre, para qué sirve): \nEl segundo programa: \nLo que vuelvo a teclear, y cuántas veces por semana: \nCuántas personas los usamos: "
+      },
+      "priceMonitoring": {
+        "message": "Hola,\nhoy apunto a mano los precios de mis productos y de los de mi competencia, y me gustaría una herramienta que lo haga.\nAlgunas páginas que sigo (o mi hoja de cálculo adjunta): \nNúmero aproximado de productos, distribuidores y países: \nLo que quiero ver (precios, promociones, disponibilidad, precio por 100 ml o por kilo…): \nCon qué frecuencia (cada día, cada semana): "
+      },
+      "aiAutomation": {
+        "message": "Hola,\nhay una tarea que siempre vuelve en mi empresa y me gustaría saber si la IA puede prepararla.\nLa tarea (qué llega, qué hacemos con ello): \nQuién la hace hoy, y con qué frecuencia: \nLos programas implicados (correo, facturación, CRM…): \nLo que una persona debe validar siempre: "
+      },
+      "pricing": {
+        "message": "Hola,\nhe visto tus tarifas y me gustaría un presupuesto.\nLo que necesito (web, software, automatización, intervención en una web existente): \nMi actividad y cuántas personas participan: \nLo que ya tengo (web, programas, archivos): \nMi plazo, si lo hay: "
       },
       "websiteRedesign": {
         "message": "Hola,\nmi web se ha quedado anticuada y me gustaría rehacerla.\nEl enlace de mi web actual: \nLo que me gustaría cambiar: "

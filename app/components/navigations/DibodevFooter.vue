@@ -233,6 +233,7 @@ const currentYear: number = new Date().getFullYear()
 
 const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLink[] => [
   { title: t('footer.home'), to: localePath('/') },
+  { title: t('footer.pricing'), to: localePath('pricing') },
   { title: t('footer.businessSoftware'), to: localePath('custom-business-software') },
   { title: t('footer.freelanceRennes'), to: localePath('freelance-web-developer-rennes') },
   { title: t('footer.aiAppTakeover'), to: localePath('ai-app-takeover') },
@@ -245,6 +246,10 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.phpUpdate'), to: localePath('php-update-service') },
   { title: t('footer.gmailBusinessEmail'), to: localePath('gmail-business-email-service') },
   { title: t('footer.projectTakeover'), to: localePath('project-takeover-service') },
+  { title: t('footer.hackedWordpress'), to: localePath('hacked-wordpress-service') },
+  { title: t('footer.softwareIntegration'), to: localePath('software-integration-service') },
+  { title: t('footer.priceMonitoring'), to: localePath('price-monitoring-service') },
+  { title: t('footer.aiAutomation'), to: localePath('ai-automation-service') },
   { title: t('footer.eInvoicingCheck'), to: localePath('tools-e-invoicing-software-check') },
   { title: t('footer.myProjects'), to: localePath('projects') },
   { title: t('footer.blog'), to: localePath('/blog') },

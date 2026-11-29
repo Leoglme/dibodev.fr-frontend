@@ -220,6 +220,11 @@
     "phpUpdate": "Mise à jour PHP de votre site",
     "gmailBusinessEmail": "Adresse mail pro dans Gmail",
     "projectTakeover": "Reprise de site ou d’application",
+    "hackedWordpress": "Nettoyage de site WordPress piraté",
+    "softwareIntegration": "Relier deux logiciels",
+    "priceMonitoring": "Suivi des prix concurrents",
+    "aiAutomation": "Automatiser une tâche avec l’IA",
+    "pricing": "Tarifs",
     "about": "À propos",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
     "franceNum": "Référencé Activateur France Num",
@@ -754,6 +759,21 @@
       },
       "projectTakeover": {
         "message": "Bonjour,\nle développeur de mon site (ou de mon application) n'est plus disponible et je cherche quelqu'un pour le reprendre.\nLe lien de mon site ou de mon application : \nQui l'a fait, et quand : \nLes accès que j'ai encore (nom de domaine, hébergement, administration, code) : \nCe qui presse le plus : "
+      },
+      "hackedWordpress": {
+        "message": "Bonjour,\nmon site WordPress a été piraté (ou je le crains) et je cherche quelqu'un pour le nettoyer.\nLe lien de mon site : \nCe que je vois d'anormal, et depuis quand : \nMon hébergeur : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "softwareIntegration": {
+        "message": "Bonjour,\nj'ai deux logiciels qui ne se parlent pas et je ressaisis les mêmes informations de l'un à l'autre.\nLe premier logiciel (nom, à quoi il sert) : \nLe second logiciel : \nCe que je ressaisis, et combien de fois par semaine : \nNous sommes combien à les utiliser : "
+      },
+      "priceMonitoring": {
+        "message": "Bonjour,\nje relève aujourd'hui à la main les prix de mes produits et de ceux de mes concurrents, et j'aimerais un outil qui le fasse.\nQuelques pages que je suis (ou mon tableur en pièce jointe) : \nNombre de produits, de revendeurs et de pays, à peu près : \nCe que je veux voir (prix, promotions, disponibilité, prix pour 100 ml ou au kilo…) : \nÀ quel rythme (chaque jour, chaque semaine) : "
+      },
+      "aiAutomation": {
+        "message": "Bonjour,\nune tâche revient sans cesse dans mon entreprise et j'aimerais savoir si l'IA peut la préparer.\nLa tâche (ce qui arrive, ce qu'on en fait) : \nQui la fait aujourd'hui, et à quelle fréquence : \nLes logiciels concernés (messagerie, facturation, CRM…) : \nCe qu'une personne doit toujours valider : "
+      },
+      "pricing": {
+        "message": "Bonjour,\nj'ai vu vos tarifs et j'aimerais un devis.\nCe dont j'ai besoin (site, logiciel, automatisation, intervention sur un site existant) : \nMon activité et le nombre de personnes concernées : \nCe que j'ai déjà (site, logiciels, fichiers) : \nMon échéance, s'il y en a une : "
       },
       "websiteRedesign": {
         "message": "Bonjour,\nmon site a vieilli et j'aimerais le refaire.\nLe lien de mon site actuel : \nCe que je voudrais changer : "

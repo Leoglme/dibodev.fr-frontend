@@ -219,6 +219,11 @@
     "phpUpdate": "PHP update for your site",
     "gmailBusinessEmail": "Business email address in Gmail",
     "projectTakeover": "Website or app takeover",
+    "hackedWordpress": "Hacked WordPress site clean-up",
+    "softwareIntegration": "Connect two software tools",
+    "priceMonitoring": "Competitor price tracking",
+    "aiAutomation": "Automate a task with AI",
+    "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
     "description": "Independent developer near Rennes. Management software, websites and AI-powered automations for small and medium businesses.",
@@ -754,6 +759,21 @@
       },
       "projectTakeover": {
         "message": "Hello,\nthe developer of my website (or my application) is no longer available and I am looking for someone to take it over.\nThe link to my website or application: \nWho built it, and when: \nThe access I still have (domain name, hosting, admin area, code): \nWhat is most urgent: "
+      },
+      "hackedWordpress": {
+        "message": "Hello,\nmy WordPress site has been hacked (or I fear it has) and I am looking for someone to clean it up.\nThe link to my site: \nWhat looks wrong, and since when: \nMy host: \nThe access I have (admin area, hosting, FTP): "
+      },
+      "softwareIntegration": {
+        "message": "Hello,\nI have two software tools that do not talk to each other and I retype the same information from one to the other.\nThe first tool (name, what it is for): \nThe second tool: \nWhat I retype, and how many times a week: \nHow many of us use them: "
+      },
+      "priceMonitoring": {
+        "message": "Hello,\nI currently track my products' and my competitors' prices by hand, and I would like a tool to do it.\nA few pages I follow (or my spreadsheet attached): \nRoughly how many products, resellers and countries: \nWhat I want to see (prices, promotions, availability, price per 100 ml or per kilo…): \nHow often (every day, every week): "
+      },
+      "aiAutomation": {
+        "message": "Hello,\na task keeps coming back in my business and I would like to know whether AI can prepare it.\nThe task (what comes in, what we do with it): \nWho does it today, and how often: \nThe software involved (email, invoicing, CRM…): \nWhat a person must always approve: "
+      },
+      "pricing": {
+        "message": "Hello,\nI have seen your prices and I would like a quote.\nWhat I need (website, software, automation, work on an existing site): \nMy business and how many people are involved: \nWhat I already have (website, software, files): \nMy deadline, if there is one: "
       },
       "websiteRedesign": {
         "message": "Hello,\nmy website looks dated and I would like to have it redesigned.\nMy current website link: \nWhat I would like to change: "

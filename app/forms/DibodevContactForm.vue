@@ -157,6 +157,7 @@ import { WEBSITE_REDESIGN_CONTACT_TOPIC } from '~/core/constants/websiteRedesign
 import { JOOMLA_UPDATE_CONTACT_TOPIC } from '~/core/constants/joomlaUpdateService/pageShared'
 import { JOOMLA_VERSION_CONTACT_TOPIC, JOOMLA_VERSION_VERDICTS } from '~/core/constants/joomlaVersionCheck/pageShared'
 import { PROJECT_TAKEOVER_CONTACT_TOPIC } from '~/core/constants/projectTakeoverService/pageShared'
+import { SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC } from '~/core/constants/serviceContactTopics'
 import {
   GOOGLE_UPDATE_CONTACT_TOPIC,
   GOOGLE_UPDATE_IMPACT_VERDICTS,
@@ -250,6 +251,9 @@ const isWebsiteRedesignVisit: boolean = String(route.query.topic ?? '') === WEBS
 const isJoomlaUpdateVisit: boolean = String(route.query.topic ?? '') === JOOMLA_UPDATE_CONTACT_TOPIC
 /** `?topic=project-takeover` comes from the website and application takeover service page. */
 const isProjectTakeoverVisit: boolean = String(route.query.topic ?? '') === PROJECT_TAKEOVER_CONTACT_TOPIC
+/** Message key of the service page the visitor comes from, when its `?topic=` has one. */
+const serviceContactMessageKey: string | undefined =
+  SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC[String(route.query.topic ?? '')]
 
 const projectType: Ref<ProjectTypeKey | null> = ref<ProjectTypeKey | null>(prefilledProjectType ?? DEFAULT_PROJECT_TYPE)
 const pagesRange: Ref<PagesRangeKey | null> = ref<PagesRangeKey | null>(null)
@@ -282,6 +286,9 @@ function buildPrefilledMessage(): string {
   }
   if (isProjectTakeoverVisit) {
     return t('contact.form.projectTakeover.message')
+  }
+  if (serviceContactMessageKey) {
+    return t(serviceContactMessageKey)
   }
   if (googleUpdatePrefill) {
     return googleUpdatePrefill.verdict
@@ -598,6 +605,7 @@ onMounted((): void => {
     isWebsiteRedesignVisit ||
     isJoomlaUpdateVisit ||
     isProjectTakeoverVisit ||
+    serviceContactMessageKey ||
     joomlaVersionPrefill ||
     googleUpdatePrefill
   ) {

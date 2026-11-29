@@ -63,7 +63,7 @@ export const WORDPRESS_HACK_SOURCES: Record<DibodevWordPressHackSourceKey, strin
 
 export const WORDPRESS_CLEANUP_SERVICE_TEASER: DibodevToolTeaserContent = {
   toolId: PHP_UPDATE_SERVICE_TEASER.toolId,
-  routeName: PHP_UPDATE_SERVICE_ROUTE_NAME,
+  routeName: 'hacked-wordpress-service',
   icon: 'Wrench',
   wording: {
     fr: {
