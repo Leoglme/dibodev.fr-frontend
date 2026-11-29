@@ -190,11 +190,7 @@ import { QuizTextUtils } from '~/core/utils/QuizTextUtils'
 const LANDING_SECTION_ID: string = 'landing'
 const PRICES_ANCHOR: string = `#${PRICING_PAGE_PRICES_ANCHOR_ID}`
 
-/**
- * Every section of the pricing page: the summary, the published prices by family with a link to the page each one
- * comes from, what is always included, how a quote goes, the two market barometers and the FAQ, with the meta tags,
- * the share image and the Service JSON-LD.
- */
+/** Every section of the pricing page, from the price list by family to the FAQ, with its meta tags and JSON-LD. */
 const props: DibodevPricingPageSectionsProps = defineProps({
   page: {
     type: Object as PropType<DibodevPricingPageContent>,
