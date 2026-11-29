@@ -218,6 +218,7 @@
     "eInvoicingCheck": "E-invoicing: is my software accredited?",
     "phpUpdate": "PHP update for your site",
     "gmailBusinessEmail": "Business email address in Gmail",
+    "projectTakeover": "Website or app takeover",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
     "description": "Independent developer near Rennes. Management software, websites and AI-powered automations for small and medium businesses.",
@@ -750,6 +751,9 @@
       },
       "joomlaUpdate": {
         "message": "Hello,\nI would like to have my Joomla website updated (to Joomla 6 and PHP 8.3).\nMy website link: \nMy Joomla version, if I know it: "
+      },
+      "projectTakeover": {
+        "message": "Hello,\nthe developer of my website (or my application) is no longer available and I am looking for someone to take it over.\nThe link to my website or application: \nWho built it, and when: \nThe access I still have (domain name, hosting, admin area, code): \nWhat is most urgent: "
       },
       "websiteRedesign": {
         "message": "Hello,\nmy website looks dated and I would like to have it redesigned.\nMy current website link: \nWhat I would like to change: "

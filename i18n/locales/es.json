@@ -218,6 +218,7 @@
     "eInvoicingCheck": "Factura electrónica: ¿mi software está homologado?",
     "phpUpdate": "Actualización de PHP de tu web",
     "gmailBusinessEmail": "Correo profesional en Gmail",
+    "projectTakeover": "Recuperar una web o una aplicación",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
     "description": "Desarrollador independiente cerca de Rennes. Software de gestión, sitios web y automatizaciones con IA para pymes y autónomos.",
@@ -750,6 +751,9 @@
       },
       "joomlaUpdate": {
         "message": "Hola,\nquiero que actualicen mi web Joomla (a Joomla 6 y PHP 8.3).\nEl enlace de mi web: \nMi versión de Joomla, si la conozco: "
+      },
+      "projectTakeover": {
+        "message": "Hola,\nel desarrollador de mi web (o de mi aplicación) ya no está disponible y busco a alguien que se haga cargo.\nEl enlace de mi web o de mi aplicación: \nQuién la hizo, y cuándo: \nLos accesos que conservo (nombre de dominio, hosting, administración, código): \nLo más urgente: "
       },
       "websiteRedesign": {
         "message": "Hola,\nmi web se ha quedado anticuada y me gustaría rehacerla.\nEl enlace de mi web actual: \nLo que me gustaría cambiar: "

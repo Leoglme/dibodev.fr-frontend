@@ -135,6 +135,31 @@ import {
   STAFF_REGISTER_TEMPLATE_XLSX_PATH,
 } from '~/core/constants/freeTemplates/staffRegister/pageShared'
 import {
+  INVOICE_TEMPLATE_PDF_PATH,
+  INVOICE_TEMPLATE_ROUTE_NAME,
+  INVOICE_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/invoiceTemplate/pageShared'
+import {
+  PAYMENT_REMINDER_LETTER_TEMPLATE_PDF_PATH,
+  PAYMENT_REMINDER_LETTER_TEMPLATE_ROUTE_NAME,
+  PAYMENT_REMINDER_LETTER_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/paymentReminderLetter/pageShared'
+import {
+  STOCK_ISSUE_SLIP_TEMPLATE_PDF_PATH,
+  STOCK_ISSUE_SLIP_TEMPLATE_ROUTE_NAME,
+  STOCK_ISSUE_SLIP_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/stockIssueSlip/pageShared'
+import {
+  JOB_DESCRIPTION_TEMPLATE_PDF_PATH,
+  JOB_DESCRIPTION_TEMPLATE_ROUTE_NAME,
+  JOB_DESCRIPTION_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/jobDescription/pageShared'
+import {
+  INFORMATION_FORM_TEMPLATE_PDF_PATH,
+  INFORMATION_FORM_TEMPLATE_ROUTE_NAME,
+  INFORMATION_FORM_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/informationForm/pageShared'
+import {
   AUTO_REPAIR_SHOP_SOFTWARE_TEASER,
   BIKE_SHOP_SOFTWARE_TEASER,
   BODY_SHOP_SOFTWARE_TEASER,
@@ -156,13 +181,13 @@ import {
 export const FREE_TEMPLATES_HUB_ROUTE_NAME: string = 'tools-free-templates'
 
 /** Day the hub last changed (templates added); the templates carry their own date. */
-export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-11-22'
+export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-11-29'
 
 /** `location` of the PostHog events sent from the hub and from every template page. */
 export const FREE_TEMPLATES_HUB_TRACKING_LOCATION: string = 'free_templates_hub'
 export const FREE_TEMPLATE_PAGE_TRACKING_LOCATION: string = 'free_template_page'
 
-/** The twenty-seven templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
+/** The thirty-two templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
 export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
   {
     key: 'plumber-quote',
@@ -379,5 +404,45 @@ export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
     xlsxPath: STAFF_REGISTER_TEMPLATE_XLSX_PATH,
     icon: 'ClipboardCheck',
     teaser: FIELD_SERVICE_SOFTWARE_TEASER,
+  },
+  {
+    key: 'invoice-template',
+    routeName: INVOICE_TEMPLATE_ROUTE_NAME,
+    pdfPath: INVOICE_TEMPLATE_PDF_PATH,
+    xlsxPath: INVOICE_TEMPLATE_XLSX_PATH,
+    icon: 'Euro',
+    teaser: E_INVOICING_SCOPE_TEASER,
+  },
+  {
+    key: 'payment-reminder-letter',
+    routeName: PAYMENT_REMINDER_LETTER_TEMPLATE_ROUTE_NAME,
+    pdfPath: PAYMENT_REMINDER_LETTER_TEMPLATE_PDF_PATH,
+    xlsxPath: PAYMENT_REMINDER_LETTER_TEMPLATE_XLSX_PATH,
+    icon: 'Clock',
+    teaser: E_INVOICING_SCOPE_TEASER,
+  },
+  {
+    key: 'stock-issue-slip',
+    routeName: STOCK_ISSUE_SLIP_TEMPLATE_ROUTE_NAME,
+    pdfPath: STOCK_ISSUE_SLIP_TEMPLATE_PDF_PATH,
+    xlsxPath: STOCK_ISSUE_SLIP_TEMPLATE_XLSX_PATH,
+    icon: 'Package',
+    teaser: INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
+  },
+  {
+    key: 'job-description',
+    routeName: JOB_DESCRIPTION_TEMPLATE_ROUTE_NAME,
+    pdfPath: JOB_DESCRIPTION_TEMPLATE_PDF_PATH,
+    xlsxPath: JOB_DESCRIPTION_TEMPLATE_XLSX_PATH,
+    icon: 'ClipboardCheck',
+    teaser: CLEANING_BUSINESS_SOFTWARE_TEASER,
+  },
+  {
+    key: 'information-form',
+    routeName: INFORMATION_FORM_TEMPLATE_ROUTE_NAME,
+    pdfPath: INFORMATION_FORM_TEMPLATE_PDF_PATH,
+    xlsxPath: INFORMATION_FORM_TEMPLATE_XLSX_PATH,
+    icon: 'FileSpreadsheet',
+    teaser: TRAINING_CENTER_SOFTWARE_TEASER,
   },
 ]

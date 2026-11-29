@@ -1979,22 +1979,22 @@
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité",
-          "goal": 18000,
+          "goal": 19000,
           "metric": "googleImpressionsExcludingSecurity"
         },
         {
           "label": "Clics Google hors sécurité",
-          "goal": 130,
+          "goal": 135,
           "metric": "googleClicksExcludingSecurity"
         },
         {
           "label": "Impressions Google du site entier",
-          "goal": 21000,
+          "goal": 22000,
           "metric": "googleImpressions"
         },
         {
           "label": "Clics Google du site entier",
-          "goal": 185,
+          "goal": 190,
           "metric": "googleClicks"
         },
         {
@@ -2016,6 +2016,10 @@
           "label": "Visites venues d’une IA",
           "goal": 55,
           "metric": "aiVisits"
+        },
+        {
+          "label": "Réponses d’IA qui nomment Dibodev, sur 36",
+          "goal": 6
         },
         {
           "label": "Téléchargements de modèles",
@@ -2119,14 +2123,14 @@
         },
         {
           "name": "Être nommé par les IA sur les questions d’acheteur",
-          "deadline": "2026-12-20",
-          "deadlineLabel": "Test refait vers le 20 décembre",
-          "stopRule": "Douze questions posées à trois assistants. Attendu : Dibodev nommé dans 8 réponses, et au moins une fois sur un sujet aujourd’hui sans réponse.",
+          "deadline": "2026-12-06",
+          "deadlineLabel": "Test refait à chaque point",
+          "stopRule": "Douze questions posées à trois assistants. Attendu le 6 décembre : Dibodev nommé dans 6 réponses, puis 8 le 20 décembre.",
           "progress": [
             {
               "label": "Réponses qui nomment Dibodev",
               "value": 4,
-              "goal": 8
+              "goal": 6
             }
           ]
         }

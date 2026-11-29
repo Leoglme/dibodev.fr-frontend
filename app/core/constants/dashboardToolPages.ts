@@ -166,6 +166,26 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
     label: 'Modèle registre du personnel',
     onlineSince: '2026-11-22',
   },
+  'tools-free-templates-invoice-template': {
+    label: 'Modèle de facture',
+    onlineSince: '2026-11-29',
+  },
+  'tools-free-templates-payment-reminder-letter': {
+    label: 'Modèle lettres de relance',
+    onlineSince: '2026-11-29',
+  },
+  'tools-free-templates-stock-issue-slip': {
+    label: 'Modèle bon de sortie',
+    onlineSince: '2026-11-29',
+  },
+  'tools-free-templates-job-description': {
+    label: 'Modèle fiche de poste',
+    onlineSince: '2026-11-29',
+  },
+  'tools-free-templates-information-form': {
+    label: 'Modèle fiche de renseignements',
+    onlineSince: '2026-11-29',
+  },
   'tools-work-hours-calculator': { label: 'Calcul des heures de travail', onlineSince: '2026-11-22' },
   'tools-vat-calculator': { label: 'Calcul de TVA, HT et TTC', onlineSince: '2026-11-22' },
   'trade-websites': { label: 'Sites internet par métier (hub)', onlineSince: '2026-11-02' },

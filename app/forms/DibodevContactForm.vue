@@ -156,6 +156,7 @@ import { GMAIL_SEND_AS_CONTACT_TOPIC, GMAIL_SEND_AS_VERDICTS } from '~/core/cons
 import { WEBSITE_REDESIGN_CONTACT_TOPIC } from '~/core/constants/websiteRedesignPrompt'
 import { JOOMLA_UPDATE_CONTACT_TOPIC } from '~/core/constants/joomlaUpdateService/pageShared'
 import { JOOMLA_VERSION_CONTACT_TOPIC, JOOMLA_VERSION_VERDICTS } from '~/core/constants/joomlaVersionCheck/pageShared'
+import { PROJECT_TAKEOVER_CONTACT_TOPIC } from '~/core/constants/projectTakeoverService/pageShared'
 import {
   GOOGLE_UPDATE_CONTACT_TOPIC,
   GOOGLE_UPDATE_IMPACT_VERDICTS,
@@ -247,6 +248,8 @@ const googleUpdatePrefill: DibodevSiteCheckContactPrefill<DibodevGoogleUpdateImp
 const isWebsiteRedesignVisit: boolean = String(route.query.topic ?? '') === WEBSITE_REDESIGN_CONTACT_TOPIC
 /** `?topic=joomla-update` comes from the Joomla update service page. */
 const isJoomlaUpdateVisit: boolean = String(route.query.topic ?? '') === JOOMLA_UPDATE_CONTACT_TOPIC
+/** `?topic=project-takeover` comes from the website and application takeover service page. */
+const isProjectTakeoverVisit: boolean = String(route.query.topic ?? '') === PROJECT_TAKEOVER_CONTACT_TOPIC
 
 const projectType: Ref<ProjectTypeKey | null> = ref<ProjectTypeKey | null>(prefilledProjectType ?? DEFAULT_PROJECT_TYPE)
 const pagesRange: Ref<PagesRangeKey | null> = ref<PagesRangeKey | null>(null)
@@ -276,6 +279,9 @@ function buildPrefilledMessage(): string {
   }
   if (isJoomlaUpdateVisit) {
     return t('contact.form.joomlaUpdate.message')
+  }
+  if (isProjectTakeoverVisit) {
+    return t('contact.form.projectTakeover.message')
   }
   if (googleUpdatePrefill) {
     return googleUpdatePrefill.verdict
@@ -591,6 +597,7 @@ onMounted((): void => {
     aiReadabilityPrefill ||
     isWebsiteRedesignVisit ||
     isJoomlaUpdateVisit ||
+    isProjectTakeoverVisit ||
     joomlaVersionPrefill ||
     googleUpdatePrefill
   ) {

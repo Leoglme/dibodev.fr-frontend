@@ -5,25 +5,25 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Plantillas francesas gratis por oficio: presupuestos y más',
     description:
-      '27 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
+      '32 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
     inLanguage: 'es',
   },
   breadcrumbLabel: 'Plantillas gratuitas',
   shareImage: {
-    titleLines: ['27 plantillas francesas', 'gratis por oficio'],
+    titleLines: ['32 plantillas francesas', 'gratis por oficio'],
     highlight: 'gratis',
     subtitle:
       'Presupuestos, partes de intervención, plannings, hojas de firmas: PDF para imprimir y Excel para adaptar',
     badge: 'Sin registro ni e-mail',
     icon: 'download',
-    alt: '27 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
+    alt: '32 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
   },
   hero: {
     titlePart1: 'Plantillas ',
     titleHighlight1: 'francesas gratis',
     titlePart2: ' para tu oficio, en PDF y en Excel',
     description:
-      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: veintisiete plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
+      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: treinta y dos plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
     cta: 'Elegir una plantilla',
     templatesCountLabel: 'plantillas por oficio',
     formatsValue: '2',
@@ -255,6 +255,46 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
         title: 'Registro de personal',
         description:
           'Registro de empleados con las menciones del Código de Trabajo francés, parte de becarios y servicio cívico, plantilla presente calculada.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'invoice-template',
+        tradeLabel: 'Facturación',
+        title: 'Modelo de factura + factura de anticipo',
+        description:
+          'Factura con todas las menciones obligatorias en Francia, varios tipos de IVA, factura de anticipo y registro numerado que avisa de los huecos.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'payment-reminder-letter',
+        tradeLabel: 'Cobros',
+        title: 'Cartas de reclamación + seguimiento de cobros',
+        description:
+          'Recordatorio cortés, reclamación firme y requerimiento de pago, con un seguimiento de facturas impagadas que calcula los retrasos.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'stock-issue-slip',
+        tradeLabel: 'Stock y material',
+        title: 'Vale de salida de almacén y de material',
+        description:
+          'Vale de salida de almacén y de material con devolución, diario de salidas y stock restante calculado.',
+        formats: 'PDF 2 páginas · Word · Excel 4 hojas',
+      },
+      {
+        key: 'job-description',
+        tradeLabel: 'Empleadores',
+        title: 'Descripción de puesto + perfil',
+        description:
+          'Descripción y perfil del puesto en francés, con una tabla de competencias que calcula las diferencias.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'information-form',
+        tradeLabel: 'Empleadores y recepción',
+        title: 'Ficha de datos',
+        description:
+          'Ficha del empleado nuevo y ficha de cliente, socio o alumno en francés, con los documentos pendientes en Excel.',
         formats: 'PDF 2 páginas · Word · Excel 3 hojas',
       },
     ],

@@ -219,6 +219,7 @@
     "eInvoicingCheck": "Facture électronique : mon logiciel est-il agréé ?",
     "phpUpdate": "Mise à jour PHP de votre site",
     "gmailBusinessEmail": "Adresse mail pro dans Gmail",
+    "projectTakeover": "Reprise de site ou d’application",
     "about": "À propos",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
     "franceNum": "Référencé Activateur France Num",
@@ -750,6 +751,9 @@
       },
       "joomlaUpdate": {
         "message": "Bonjour,\nje souhaite faire mettre à jour mon site Joomla (vers Joomla 6 et PHP 8.3).\nLe lien de mon site : \nMa version de Joomla, si je la connais : "
+      },
+      "projectTakeover": {
+        "message": "Bonjour,\nle développeur de mon site (ou de mon application) n'est plus disponible et je cherche quelqu'un pour le reprendre.\nLe lien de mon site ou de mon application : \nQui l'a fait, et quand : \nLes accès que j'ai encore (nom de domaine, hébergement, administration, code) : \nCe qui presse le plus : "
       },
       "websiteRedesign": {
         "message": "Bonjour,\nmon site a vieilli et j'aimerais le refaire.\nLe lien de mon site actuel : \nCe que je voudrais changer : "

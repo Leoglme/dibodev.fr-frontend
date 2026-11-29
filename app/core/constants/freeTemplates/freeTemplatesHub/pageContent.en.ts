@@ -4,24 +4,24 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Free French templates by trade: quotes, slips, schedules',
     description:
-      '27 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
+      '32 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
     inLanguage: 'en',
   },
   breadcrumbLabel: 'Free templates',
   shareImage: {
-    titleLines: ['27 free French', 'templates by trade'],
+    titleLines: ['32 free French', 'templates by trade'],
     highlight: 'free',
     subtitle: 'Quotes, intervention slips, schedules, attendance sheets: PDF to print and Excel to adapt',
     badge: 'No sign-up, no email',
     icon: 'download',
-    alt: '27 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
+    alt: '32 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
   },
   hero: {
     titlePart1: 'Free ',
     titleHighlight1: 'French templates',
     titlePart2: ' for your trade, as PDF and Excel',
     description:
-      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: twenty-seven templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
+      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: thirty-two templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
     cta: 'Choose a template',
     templatesCountLabel: 'templates by trade',
     formatsValue: '2',
@@ -255,6 +255,45 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
         title: 'Staff register',
         description:
           'Employee register with the entries required by the French Labour Code, part for trainees and civic service, headcount calculated.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'invoice-template',
+        tradeLabel: 'Invoicing',
+        title: 'Invoice template + deposit invoice',
+        description:
+          'Invoice with every entry required in France, several VAT rates, a deposit invoice and a numbered register that flags gaps.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'payment-reminder-letter',
+        tradeLabel: 'Payments received',
+        title: 'Reminder letters + payment tracking',
+        description:
+          'Polite reminder, firm reminder and formal notice, with an unpaid invoice tracker that works out the delays and the next step.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'stock-issue-slip',
+        tradeLabel: 'Stock and equipment',
+        title: 'Stock issue slip + equipment sign-out',
+        description:
+          'French stock issue slip and equipment sign-out slip with return, issue log and remaining stock calculated.',
+        formats: 'PDF 2 pages · Word · Excel 4 sheets',
+      },
+      {
+        key: 'job-description',
+        tradeLabel: 'Employers',
+        title: 'Job description + job profile',
+        description: 'French job description and job profile to fill in, with a skills grid that calculates the gaps.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'information-form',
+        tradeLabel: 'Employers and reception',
+        title: 'Information form',
+        description:
+          'New employee form and client, member or pupil form in French, with missing documents tracked in Excel.',
         formats: 'PDF 2 pages · Word · Excel 3 sheets',
       },
     ],
