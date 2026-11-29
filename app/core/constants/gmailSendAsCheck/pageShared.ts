@@ -58,6 +58,8 @@ export const GMAIL_SEND_AS_HOST_GUIDE_ARTICLES: DibodevGmailSendAsHostGuideArtic
   { mailHost: 'ionos', slug: 'mail-ionos-sur-gmail-janvier-2027-que-faire' },
   { mailHost: 'infomaniak', slug: 'mail-infomaniak-sur-gmail-janvier-2027-que-faire' },
   { mailHost: 'hostinger', slug: 'mail-hostinger-sur-gmail-janvier-2027-que-faire' },
+  { mailHost: 'lws', slug: 'mail-lws-sur-gmail-janvier-2027-que-faire' },
+  { mailHost: 'gandi', slug: 'mail-gandi-sur-gmail-janvier-2027-que-faire' },
 ]
 
 /** Blog guide shown for an address of an internet provider (Orange, Free, SFR, La Poste). */

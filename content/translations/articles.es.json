@@ -68964,5 +68964,2539 @@
         }
       ]
     }
+  },
+  "blog/mail-lws-sur-gmail-janvier-2027-que-faire": {
+    "title": "LWS en Gmail: lo que termina en enero de 2027 y qué hacer",
+    "excerpt": "¿Tu dirección de LWS se lee en Gmail? Lo que deja de funcionar en enero de 2027, las dos redirecciones de LWS, el webmail Roundcube, los ajustes IMAP y SMTP, y Workspace.",
+    "metaTitle": "LWS en Gmail: cambios en enero de 2027",
+    "metaDescription": "LWS en Gmail: qué deja de funcionar a partir de enero de 2027, las dos redirecciones de LWS, el webmail, los puertos IMAP y SMTP, y Google Workspace.",
+    "tags": [
+      "correo lws en gmail",
+      "lws gmail",
+      "redirección correo lws",
+      "lws smtp imap",
+      "webmail lws",
+      "google workspace lws",
+      "enviar como"
+    ],
+    "content": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En resumen.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " A partir de enero de 2027, según Google, un Gmail gratuito ya no podrá recuperar los correos de una dirección alojada en LWS («Consultar el correo de otras cuentas») ni enviar con ella («Enviar como»). Para seguir recibiendo en Gmail, LWS ofrece dos redirecciones gratuitas, que no conservan los correos de la misma manera. Para enviar con la dirección de LWS, quedan el webmail de LWS, un programa de correo, la aplicación Gmail del teléfono o Google Workspace, a 6,80 € (IVA no incluido) por mes y por buzón con un compromiso de un año, según la página de precios de Google leída el 29 de noviembre de 2026.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Soy Léo Guillaume, desarrollador freelance cerca de Rennes. Mi dirección contact@dibodev.fr está en o2switch, no en LWS, pero la leo en un Gmail gratuito con recuperación y «Enviar como»: el mismo plazo para mí. El 19 de noviembre de 2026 probé el paso a Google Workspace en una cuenta de prueba. Los menús de LWS provienen de su ayuda en línea, leída el 29 de noviembre de 2026, no de mi prueba.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "LWS en Gmail: ¿qué deja de funcionar en enero de 2027?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La ",
+              "type": "text"
+            },
+            {
+              "text": "página de ayuda de Google sobre las cuentas de correo de terceros",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/mail/answer/17101213?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", releída el 29 de noviembre de 2026, anuncia tres supresiones a partir de enero de 2027 para las cuentas personales de Gmail. «Enviar como»: Gmail ya no enviará correos en nombre de una dirección de otro proveedor. «Consultar el correo de otras cuentas»: es la recuperación por POP, el protocolo con el que Gmail va a buscar los correos de otro buzón. Gmailify también se detiene. Google no da ningún día concreto, y su fecha ya se ha movido una vez: lo cuento en ",
+              "type": "text"
+            },
+            {
+              "text": "Gmail fin de POP3: ¿enero de 2026 o 2027?",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/gmail-fin-pop3-janvier-2026-ou-2027",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Una dirección de LWS es una dirección con tu nombre de dominio (lo que sigue al @) cuyo buzón está en LWS. LWS ha avisado a sus clientes: su tutorial ",
+              "type": "text"
+            },
+            {
+              "text": "«Fin de Gmailify et de la récupération POP sur Gmail»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://tutoriels.lws.fr/e-mail/fin-gmailify-pop-gmail",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", en francés y con fecha del 2 de octubre de 2026, cita las mismas tres funciones y el mismo plazo. Otra página de LWS, la ayuda ",
+              "type": "text"
+            },
+            {
+              "text": "«Comment recevoir les emails de son adresse LWS dans Gmail?»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/736",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 15 de julio de 2026, todavía explica cómo añadir la dirección en «Enviar como». Este ajuste funciona hoy, pero Google lo suprime a partir de enero de 2027: no construyas nada sobre él.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según Google, la redirección configurada en LWS, la aplicación Gmail del teléfono y los correos ya llegados a Gmail no cambian. Puedes ",
+              "type": "text"
+            },
+            {
+              "text": "probar si tu dirección está afectada",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " con la herramienta gratuita de dibodev.fr.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Cómo verificar en un minuto en Gmail si mi dirección de LWS está afectada?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En Gmail en el ordenador, haz clic en la rueda dentada, luego en ",
+              "type": "text"
+            },
+            {
+              "text": "«Ver todos los ajustes»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", luego en la pestaña ",
+              "type": "text"
+            },
+            {
+              "text": "«Cuentas e importación»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " (a veces ",
+              "type": "text"
+            },
+            {
+              "text": "«Cuentas»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": "). Si tu dirección de LWS está en la línea ",
+              "type": "text"
+            },
+            {
+              "text": "«Enviar como»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " el envío desde Gmail se detiene. Si está en la línea ",
+              "type": "text"
+            },
+            {
+              "text": "«Consultar el correo de otras cuentas»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " la recepción por recuperación se detiene. Si no está en ninguna de las dos líneas y sus correos llegan igualmente, es una redirección configurada en LWS, que continúa.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Redirección del correo de LWS a Gmail: ¿cuál crear para seguir recibiendo después de enero de 2027?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según Google, tu proveedor siempre puede transferir tus mensajes a Gmail. En el ",
+              "type": "text"
+            },
+            {
+              "text": "LWS Panel",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", el espacio de cliente que gestiona las fórmulas de nombre de dominio, el alojamiento compartido y el servicio Mail Pro, hay dos maneras de hacerlo, comparadas en la ayuda ",
+              "type": "text"
+            },
+            {
+              "text": "«Quelle redirection email choisir?»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/75",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 15 de julio de 2026. En un alojamiento cPanel de LWS, la interfaz es distinta: la ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS sobre cPanel",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/676",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " indica que hay que hacer clic en el icono ",
+              "type": "text"
+            },
+            {
+              "text": "«Redirecteurs»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", y luego en ",
+              "type": "text"
+            },
+            {
+              "text": "«Ajouter un redirecteur»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "La redirección simple del LWS Panel: ni buzón ni copia",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS sobre la redirección simple",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/7907",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 6 de noviembre de 2026, da el camino. En la gestión del dominio, abre la sección ",
+              "type": "text"
+            },
+            {
+              "text": "«Adresses emails»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", luego ",
+              "type": "text"
+            },
+            {
+              "text": "«E-mails»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". En la tarjeta «Mail Standard», haz clic en ",
+              "type": "text"
+            },
+            {
+              "text": "«+ Créer une adresse mail»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " y elige ",
+              "type": "text"
+            },
+            {
+              "text": "Redirection e-mail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " en «Type de choix». Escribe el principio de la dirección en «Adresse E-mail», tu dirección de Gmail en «Rediriger les mails vers», y haz clic en ",
+              "type": "text"
+            },
+            {
+              "text": "«Créer»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Esta redirección simple no es un buzón. Según LWS, no se conserva ninguna copia, el webmail no se abre con esta dirección y no se puede añadir a un buzón que ya existe. No elimines un buzón de verdad para sustituirlo por una redirección simple: LWS advierte que sus mensajes pueden perderse.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "La redirección de un buzón existente: un filtro en Roundcube",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Si Gmail recupera hoy tu dirección de LWS, es un buzón de verdad, y la redirección se crea en Roundcube, el webmail de LWS. La ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS sobre la redirección con Roundcube",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/968",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 12 de junio de 2026, da los pasos: ",
+              "type": "text"
+            },
+            {
+              "text": "Paramètres",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " en el menú de la izquierda, ",
+              "type": "text"
+            },
+            {
+              "text": "Filtres",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "Créer",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", un nombre, el alcance ",
+              "type": "text"
+            },
+            {
+              "text": "tous les messages",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", y luego la acción. ",
+              "type": "text"
+            },
+            {
+              "text": "Envoyer une copie à",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " deja el correo en el buzón de LWS y envía un duplicado a Gmail. ",
+              "type": "text"
+            },
+            {
+              "text": "Rediriger le courrier vers",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " lo transmite sin conservar nada. Termina con ",
+              "type": "text"
+            },
+            {
+              "text": "Enregistrer",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". Te aconsejo ",
+              "type": "text"
+            },
+            {
+              "text": "Envoyer une copie à",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " porque responderás con la dirección profesional desde el buzón de LWS.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "La trampa: Gmail acepta peor la redirección por filtro",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según la tabla comparativa de LWS, la redirección simple mantiene válidos el SPF y el DKIM, dos controles que prueban que un correo es auténtico. Para la redirección por filtro del webmail, la misma tabla responde que no en cuanto el servicio que recibe verifica la dirección del remitente, y cita Outlook, Gmail y Yahoo. La redirección que conserva una copia es, por tanto, también la que Gmail tiene más probabilidades de clasificar como spam o de rechazar.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "El primer día, escríbete desde dos o tres direcciones distintas y mira la carpeta ",
+              "type": "text"
+            },
+            {
+              "text": "Spam",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " de Gmail; Google da sus ",
+              "type": "text"
+            },
+            {
+              "text": "consejos para la transferencia a Gmail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/mail/answer/175365?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". Otra línea de la misma tabla: un buzón de LWS puede suspenderse tras 90 días sin conexión. Así que abre el webmail de vez en cuando.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Webmail de LWS, SMTP, IMAP: ¿cómo enviar con tu dirección de LWS sin «Enviar como»?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La redirección solo resuelve la recepción: si respondes desde Gmail, tu cliente ve tu dirección @gmail.com. Para responder con la dirección de LWS hace falta un buzón de verdad: LWS escribe que una redirección simple no tiene acceso al envío. Después, tres caminos gratuitos, y Google Workspace.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "El webmail Roundcube de LWS",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según la ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS sobre el acceso al webmail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/1069",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", el webmail se abre en la dirección mail.tudominio.es, donde tudominio.es es tu nombre de dominio, o desde el LWS Panel: sección ",
+              "type": "text"
+            },
+            {
+              "text": "«Adresses emails»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", luego ",
+              "type": "text"
+            },
+            {
+              "text": "«Webmail»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". Es gratis, a cambio de una segunda pestaña.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Un programa de correo: Thunderbird, Outlook, Apple Mail",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS sobre los ajustes IMAP, POP y SMTP",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/1283",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 12 de marzo de 2026, muestra dónde leerlos: sección ",
+              "type": "text"
+            },
+            {
+              "text": "«Adresses emails»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", icono ",
+              "type": "text"
+            },
+            {
+              "text": "«Emails»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", botón ",
+              "type": "text"
+            },
+            {
+              "text": "«Action»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " en la línea de la dirección, y luego ",
+              "type": "text"
+            },
+            {
+              "text": "«Paramètres de configuration»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". LWS recomienda el IMAP (el protocolo que deja los correos en el servidor) en el puerto ",
+              "type": "text"
+            },
+            {
+              "text": "993",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", y para el envío el SMTP (el servidor que hace salir los correos) en el puerto ",
+              "type": "text"
+            },
+            {
+              "text": "465",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", ambos en ",
+              "type": "text"
+            },
+            {
+              "text": "SSL/TLS",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". El nombre de usuario es la dirección completa. Copia los valores de tu espacio de cliente, no los de un sitio de terceros, el mío incluido.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Configurar tu correo de LWS en la aplicación Gmail (Android, iPhone)",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según Google, la aplicación Gmail del teléfono sigue aceptando una dirección de otro proveedor, añadida como una cuenta aparte: no es «Enviar como». La ",
+              "type": "text"
+            },
+            {
+              "text": "página de LWS para Android",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/73",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 10 de marzo de 2026, recorre las pantallas: ",
+              "type": "text"
+            },
+            {
+              "text": "Ajouter un compte",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "Autre",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", la dirección, ",
+              "type": "text"
+            },
+            {
+              "text": "IMAP",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", la contraseña, y luego mail.tudominio.es como servidor entrante y saliente.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Pasar a Google Workspace con un dominio en LWS: ¿dónde cambiar los MX y el SPF?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google Workspace es el Gmail profesional de Google: la dirección con tu nombre de dominio se convierte en un verdadero buzón de Gmail. He contado mi prueba en ",
+              "type": "text"
+            },
+            {
+              "text": "pasar de Gmail gratuito a Google Workspace",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/passer-gmail-gratuit-google-workspace-adresse-professionnelle",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Todo ocurre en la zona DNS, el directorio que dice dónde encontrar tu sitio y tus correos. LWS tiene una página para ello, ",
+              "type": "text"
+            },
+            {
+              "text": "«Comment configurer un domaine sur Google Workspace»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://aide.lws.fr/a/1164",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", actualizada el 12 de febrero de 2025. El camino: en el espacio de cliente, ",
+              "type": "text"
+            },
+            {
+              "text": "«Domaines et hébergements»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "«Gérer»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " junto al dominio, y luego ",
+              "type": "text"
+            },
+            {
+              "text": "«Zone DNS»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". El código de validación de Google se añade ahí como zona de tipo ",
+              "type": "text"
+            },
+            {
+              "text": "TXT",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", con el signo ",
+              "type": "text"
+            },
+            {
+              "text": "@",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " como nombre.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Los registros MX dicen qué servidor recibe tus correos. LWS hace modificar el MX existente con el lápiz que tiene a su derecha: prioridad ",
+              "type": "text"
+            },
+            {
+              "text": "1",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", servidor ",
+              "type": "text"
+            },
+            {
+              "text": "SMTP.GOOGLE.COM.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " con el punto final, y luego ",
+              "type": "text"
+            },
+            {
+              "text": "«Sauvegarder»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". Google me pidió el mismo valor en mi dominio de prueba.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "El SPF es una línea de texto que lista los servidores autorizados a enviar para tu dominio. El de LWS es `v=spf1 include:_spf.lws.fr -all`, según su ",
+              "type": "text"
+            },
+            {
+              "text": "tutorial sobre SPF, DKIM y DMARC",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://tutoriels.lws.fr/e-mail/configurer-spf-dkim-dmarc",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " del 21 de septiembre de 2025. La página de Google Workspace de LWS lo hace sustituir por `v=spf1 include:_spf.google.com -all`. Hazlo solo si ya nada envía por LWS: según la ",
+              "type": "text"
+            },
+            {
+              "text": "página «Configurar SPF» de Google",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/a/answer/33786?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", el SPF debe incluir todos los servidores que envían para el dominio, formularios de contacto incluidos. Si no, conserva una sola línea que reúna los dos, como en el tutorial de LWS: `v=spf1 include:_spf.lws.fr include:_spf.google.com -all`. No he probado esta línea en LWS. En mi prueba, el primer correo fue a spam mientras faltaba el SPF de Google.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LWS anuncia hasta 24 horas de espera. Antes de tocar los MX, crea en Google Workspace todas las direcciones ya utilizadas con el dominio: Google advierte que, si no, sus correos se pierden. No prometo nada sobre la vuelta atrás: las páginas de ayuda de Google se contradicen sobre qué pasa con los datos tras una cancelación.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Qué solución elegir para tu dirección de LWS?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Recibes mucho y respondes poco: el filtro de Roundcube con ",
+              "type": "text"
+            },
+            {
+              "text": "Envoyer une copie à",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", y el webmail para responder. Tu dirección solo sirve para recibir: la redirección simple. Trabajas en un solo ordenador: Thunderbird u Outlook. Respondes sobre todo desde el teléfono: la aplicación Gmail con el buzón de LWS en IMAP. Todo esto es gratis. Quieres mantener Gmail como hoy, en todas partes: Google Workspace, desde 6,80 € (IVA no incluido) por mes y por buzón con compromiso de un año hasta 8,10 € (IVA no incluido) sin compromiso, prueba de 14 días, precios de Google leídos el 29 de noviembre de 2026.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Antes de elegir, puedes ",
+              "type": "text"
+            },
+            {
+              "text": "probar si tu dirección está afectada",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", y después, hecho el ajuste, ",
+              "type": "text"
+            },
+            {
+              "text": "verificar si tus correos llegan a la carpeta de spam",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/mes-mails-arrivent-en-spam",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". Si Gmail ya ha dejado de enviar, la guía ",
+              "type": "text"
+            },
+            {
+              "text": "Gmail ya no envía con mi dirección profesional",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " parte del síntoma.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Preguntas frecuentes sobre LWS y Gmail",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Se puede seguir añadiendo un correo de LWS en Gmail en 2026?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En el navegador, ya no para la recepción: según Google, la recuperación POP ya no acepta nuevos usuarios desde finales del primer trimestre de 2026, y la ayuda de LWS confirma que el botón «Añadir una cuenta de correo» ha desaparecido. En la aplicación Gmail del teléfono, añadir un buzón de LWS en IMAP sigue siendo posible.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿La redirección de LWS a Gmail conserva una copia de los correos en LWS?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según LWS, la redirección simple del LWS Panel no conserva ninguna copia. El filtro del webmail Roundcube conserva una con la acción «Envoyer une copie à», y ninguna con «Rediriger le courrier vers».",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Cuáles son los servidores IMAP y SMTP de LWS?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según la ayuda de LWS, el servidor suele ser mail seguido de tu nombre de dominio, con el IMAP en el puerto 993 y el SMTP en el puerto 465, en SSL/TLS. Los valores de tu buzón se leen en el LWS Panel, en «Paramètres de configuration».",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Cuál es la dirección del webmail de LWS?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Roundcube, el webmail de LWS, se abre en la dirección mail seguida de tu nombre de dominio, por ejemplo mail.tu-empresa.es. Se accede con la dirección completa y la contraseña del buzón, no con las del espacio de cliente.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Se pueden enviar correos con una dirección de redirección de LWS?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "No, según LWS: una dirección de redirección simple no tiene ni bandeja de entrada ni acceso al servidor de envío. Hace falta un buzón de verdad.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Quién puede configurar mi dirección de LWS por mí?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Si el LWS Panel no te dice nada, puedo encargarme a distancia. También puedes ",
+              "type": "text"
+            },
+            {
+              "text": "hacer configurar tu dirección profesional en Gmail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/adresse-mail-professionnelle-gmail",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". El diagnóstico es gratuito, respondo en menos de 24 horas, y si el ajuste gratuito te basta, te lo digo.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "blok",
+          "attrs": {
+            "id": "b06c3899-1e09-442c-bd85-9e3fb4ff6f65",
+            "body": [
+              {
+                "_uid": "i-e839298d-39ff-4cb5-bc64-b50848517d98",
+                "link": {
+                  "id": "",
+                  "url": "/contact",
+                  "linktype": "url",
+                  "fieldtype": "multilink",
+                  "cached_url": "/contact"
+                },
+                "label": "Escribirme sobre mi dirección de correo",
+                "style": "primary",
+                "component": "cta_button"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "blog/mail-gandi-sur-gmail-janvier-2027-que-faire": {
+    "title": "Gandi en Gmail: lo que termina en enero de 2027 y qué hacer",
+    "excerpt": "Dirección de Gandi leída en Gmail: lo que deja de funcionar en enero de 2027, la redirección y su trampa, los webmails Roundcube y SOGo, los servidores IMAP y SMTP, y Workspace.",
+    "metaTitle": "Gandi en Gmail: cambios en enero de 2027",
+    "metaDescription": "Gandi en Gmail: qué deja de funcionar a partir de enero de 2027, la redirección de Gandimail y su trampa, los webmails, IMAP, SMTP y Google Workspace.",
+    "tags": [
+      "correo gandi en gmail",
+      "gandi gmail",
+      "redirección correo gandi",
+      "gandi smtp imap",
+      "webmail gandi",
+      "google workspace gandi",
+      "enviar como"
+    ],
+    "content": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En resumen.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " A partir de enero de 2027, según Google, un Gmail gratuito ya no recuperará una dirección alojada en Gandi («Consultar el correo de otras cuentas») ni enviará con ella («Enviar como»). Esto afecta a los buzones Gandimail, el servicio de correo de Gandi. Para seguir recibiendo esos correos en Gmail, una dirección de redirección se crea gratis en la cuenta de Gandi, pero el buzón de Gandi deja entonces de recibir si se olvida un ajuste. Para enviar con la dirección de Gandi, quedan los dos webmails de Gandi, un programa de correo, la aplicación Gmail del teléfono o Google Workspace. Google Workspace cuesta 6,80 € (IVA no incluido) por mes y por buzón con un año de compromiso, según la página de precios de Google leída el 29 de noviembre de 2026.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Quién escribe: Léo Guillaume, desarrollador freelance cerca de Rennes. No tengo buzón en Gandi: mi dirección contact@dibodev.fr está en o2switch, y la leo en un Gmail gratuito, con recuperación y «Enviar como». El mismo montaje, el mismo plazo. El 19 de noviembre de 2026 hice el paso a Google Workspace en una cuenta de prueba. Los menús de Gandi citados aquí son los de su documentación en francés, leída el 29 de noviembre de 2026; no los he visto en una cuenta.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Gandi en Gmail: ¿qué deja de funcionar en enero de 2027?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google lo escribe en su ",
+              "type": "text"
+            },
+            {
+              "text": "página de ayuda sobre las cuentas de correo de terceros",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/mail/answer/17101213?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", releída el 29 de noviembre de 2026. A partir de enero de 2027, una cuenta personal de Gmail pierde tres funciones. La primera es «Enviar como»: se acabó el envío en nombre de la dirección de Gandi desde Gmail. La segunda es «Consultar el correo de otras cuentas», la recuperación por POP (el protocolo que usa Gmail para ir a buscar los correos de otro buzón). La tercera es Gmailify.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google no cita a Gandi, pero escribe que «solo se ven afectadas las cuentas de correo de terceros distintas a Google». Google no da un día, solo el mes, y este calendario ya se ha aplazado una vez: consulta ",
+              "type": "text"
+            },
+            {
+              "text": "Gmail fin de POP3: ¿enero de 2026 o 2027?",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/gmail-fin-pop3-janvier-2026-ou-2027",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Por parte de Gandi, el 29 de noviembre de 2026 no encontré ninguna página de su documentación sobre este fin. Su ",
+              "type": "text"
+            },
+            {
+              "text": "FAQ sobre el correo",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/gandimail/faq/questions_generales.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " todavía responde que sí a la pregunta «¿Puedo recibir mis correos de Gandimail en Gmail?» y remite a la página de Google «Añadir otra cuenta de correo en tu ordenador», es decir, a la recuperación que deja de funcionar.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La redirección configurada en Gandi, la aplicación Gmail del teléfono y los correos ya llegados a Gmail no se ven afectados, según Google. Puedes ",
+              "type": "text"
+            },
+            {
+              "text": "probar si tu dirección está afectada",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " con la herramienta gratuita de dibodev.fr.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Cómo verificar en un minuto en Gmail si mi dirección de Gandi está afectada?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En Gmail, en un ordenador: la rueda dentada, ",
+              "type": "text"
+            },
+            {
+              "text": "«Ver todos los ajustes»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", pestaña ",
+              "type": "text"
+            },
+            {
+              "text": "«Cuentas e importación»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " (o ",
+              "type": "text"
+            },
+            {
+              "text": "«Cuentas»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " según la cuenta). Busca tu dirección de Gandi en dos líneas. En la línea ",
+              "type": "text"
+            },
+            {
+              "text": "«Enviar como»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", significa que el envío desde Gmail se detiene. En la línea ",
+              "type": "text"
+            },
+            {
+              "text": "«Consultar el correo de otras cuentas»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", significa que la recepción por recuperación se detiene. Si no está en ninguna de las dos líneas y sus correos llegan, ya está redirigida desde Gandi, y esa redirección continúa.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Redirección del correo de Gandi a Gmail: ¿cómo recibir tus correos después de enero de 2027?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google confirma que un proveedor siempre puede transferir tus mensajes a Gmail. En Gandi, la ",
+              "type": "text"
+            },
+            {
+              "text": "página sobre las redirecciones y los alias",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/gandimail/redirections_et_alias/index.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " explica cómo hacerlo.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Gandi pone una condición: el dominio debe usar sus servidores MX. Los registros MX dicen qué servidor recibe los correos de un dominio; los de Gandi son spool.mail.gandi.net con prioridad 10 y fb.mail.gandi.net con prioridad 50. Después, en tu cuenta de Gandi: ",
+              "type": "text"
+            },
+            {
+              "text": "«NOM DE DOMAINE»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " en el menú de la izquierda, el dominio, ",
+              "type": "text"
+            },
+            {
+              "text": "«boîtes & redirections Mail»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "«Adresse(s) de redirection»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", y luego ",
+              "type": "text"
+            },
+            {
+              "text": "«Créez une adresse de redirection»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " si todavía no hay ninguna, o ",
+              "type": "text"
+            },
+            {
+              "text": "«Créer»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". Escribe el principio de la dirección (Gandi añade el @ y el dominio), luego tu dirección de Gmail como destino, y haz clic en ",
+              "type": "text"
+            },
+            {
+              "text": "«Créer»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "La trampa propia de Gandi: el buzón del mismo nombre deja de recibir",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En Gandi, la redirección pasa antes que el buzón. Si contact@tu-empresa.es es a la vez un buzón de Gandi y una dirección de redirección a Gmail, los correos salen hacia Gmail y ya no entran en el buzón de Gandi. Gandi da la solución en su FAQ: añadir la propia dirección a la lista de destinatarios de la redirección. La redirección de contact@tu-empresa.es tiene entonces dos destinos, tu dirección de Gmail y contact@tu-empresa.es.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hazlo si piensas responder desde el webmail. Gandi advierte que este doble destino puede aumentar el riesgo de ser visto como spam.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Redirección de Gandi y spam en Gmail: lo que escribe Gandi",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La página de Gandi tiene un párrafo reservado a Gmail: Gmail filtra con más severidad los correos que vienen de una redirección, hasta el punto de que esta puede parecer averiada cuando Gmail ha descartado el mensaje. Gandi pide verificar que su SPF está en su sitio. El SPF es una línea de texto que lista los servidores autorizados a enviar para tu dominio; el de Gandi es `v=spf1 include:_mailcust.gandi.net ?all`, según su ",
+              "type": "text"
+            },
+            {
+              "text": "página sobre el anti-spoofing",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/gandimail/operations_courantes/activer_outils_antispoofing.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". Si eso no basta, Gandi remite a los ",
+              "type": "text"
+            },
+            {
+              "text": "consejos de Google para la transferencia a Gmail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/mail/answer/175365?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "El primer día, escríbete desde otra dirección y abre la carpeta ",
+              "type": "text"
+            },
+            {
+              "text": "Spam",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " de Gmail.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Cómo enviar con tu dirección de Gandi sin «Enviar como»?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Una redirección hace llegar los correos, nada más: responder desde Gmail muestra tu dirección @gmail.com. Y Gandi escribe que una redirección no se configura en un programa de correo: para enviar hace falta un buzón de Gandi de verdad, con su contraseña. Con él, cuatro caminos.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Webmail de Gandi: Roundcube o SOGo",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Gandi ofrece dos webmails, según su ",
+              "type": "text"
+            },
+            {
+              "text": "página «Où trouver le webmail Gandi»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/gandimail/webmail/index.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " (dónde encontrar el webmail de Gandi): Roundcube, en la dirección webmail.gandi.net/roundcube, y SOGo, en la dirección webmail.gandi.net/sogo. En los dos, el nombre de usuario es la dirección completa y la contraseña es la del buzón.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Gandi IMAP y SMTP: un programa de correo",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "La ",
+              "type": "text"
+            },
+            {
+              "text": "página de Gandi sobre la configuración del correo",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/gandimail/configuration_messagerie/index.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " da un solo nombre de servidor, mail.gandi.net, para recibir y para enviar. En IMAP (el protocolo que deja los correos en el servidor), el puerto es 993 en SSL. En SMTP (el servidor que hace salir los correos), el puerto es 465 en SSL o 587 en STARTTLS, con autenticación. El nombre de usuario es la dirección completa: Gandi señala que olvidar el nombre de dominio es el error más frecuente.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Configurar tu correo de Gandi en la aplicación Gmail (Android, iPhone)",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google mantiene la posibilidad de añadir una cuenta de otro proveedor en la aplicación Gmail del teléfono, en IMAP: es una cuenta aparte, no «Enviar como». No he encontrado ninguna página de Gandi sobre la aplicación Gmail: los ajustes que hay que introducir son los del párrafo anterior, mail.gandi.net tanto de entrada como de salida.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "Google Workspace",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Con Google Workspace, el Gmail profesional de Google, la dirección con tu nombre de dominio se convierte en un buzón de Gmail de pleno derecho. Cuento mi prueba en ",
+              "type": "text"
+            },
+            {
+              "text": "pasar de Gmail gratuito a Google Workspace",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/passer-gmail-gratuit-google-workspace-adresse-professionnelle",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Pasar a Google Workspace con un dominio en Gandi: ¿dónde cambiar los MX y el SPF?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Todo ocurre en la zona DNS, la lista de ajustes de tu nombre de dominio. La ",
+              "type": "text"
+            },
+            {
+              "text": "página de Gandi sobre los registros DNS",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://docs.gandi.net/fr/noms_domaine/operations_courantes/enregistrements_dns.html",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " da el camino: ",
+              "type": "text"
+            },
+            {
+              "text": "«NOM DE DOMAINE»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", el dominio, pestaña ",
+              "type": "text"
+            },
+            {
+              "text": "«Enregistrements DNS»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ". El icono del lápiz a la derecha de una línea la modifica, el icono de la papelera la borra, el botón ",
+              "type": "text"
+            },
+            {
+              "text": "«Ajouter»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " crea una. Antes de tocar nada, haz clic en ",
+              "type": "text"
+            },
+            {
+              "text": "«Prendre un instantané de la zone»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " porque, con los servidores LiveDNS de Gandi, ",
+              "type": "text"
+            },
+            {
+              "text": "«Restaurer un instantané»",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " permite volver atrás en caso de error.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En mi dominio de prueba, Google me pidió un solo MX, smtp.google.com con prioridad 1, en lugar de los antiguos. En Gandi, termina el valor con un punto (smtp.google.com.): Gandi avisa de que sin ese punto final el registro no funciona. Una vez cambiados los MX, las direcciones de redirección de Gandi ya no sirven, porque los correos ya no pasan por sus servidores.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Para el SPF, Gandi recuerda que un dominio solo puede tener uno y que un servicio nuevo se añade a la línea existente. El de Google es `v=spf1 include:_spf.google.com ~all`. Si algo sigue enviando por Gandimail, una sola línea puede reunir los dos: `v=spf1 include:_spf.google.com include:_mailcust.gandi.net ~all`. No he probado esta línea en Gandi. En mi prueba, el primer correo llegó a spam mientras faltaba el SPF de Google. Si tu sitio envía correos desde otro alojamiento, también debe figurar: según la ",
+              "type": "text"
+            },
+            {
+              "text": "página «Configurar SPF» de Google",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://support.google.com/a/answer/33786?hl=fr",
+                    "target": "_blank",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ", el SPF incluye todos los servidores que envían para el dominio.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según Gandi, un registro nuevo es visible en unos minutos y un registro modificado en tres horas de media. Antes del cambio, crea en Google Workspace todas las direcciones que existen en el dominio: Google advierte que, si no, sus correos se pierden. La vuelta atrás no la he verificado: las páginas de ayuda de Google se contradicen sobre qué pasa con los datos tras una cancelación.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Qué solución elegir para tu dirección de Gandi?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sobre todo lees y respondes poco: la redirección a Gmail, con el buzón de Gandi como segundo destino, y un webmail para responder. Trabajas siempre en el mismo ordenador: un programa de correo configurado con mail.gandi.net. Tu teléfono es tu oficina: la aplicación Gmail con el buzón de Gandi en IMAP. Estas tres soluciones no cuestan nada más.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Quieres que nada cambie en tus costumbres: Google Workspace, entre 6,80 € (IVA no incluido) por mes y por buzón con compromiso de un año y 8,10 € (IVA no incluido) sin compromiso, tras 14 días de prueba, precios de Google leídos el 29 de noviembre de 2026.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Empieza por ",
+              "type": "text"
+            },
+            {
+              "text": "probar si tu dirección está afectada",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". Después del cambio, acuérdate de ",
+              "type": "text"
+            },
+            {
+              "text": "verificar si tus correos llegan a la carpeta de spam",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/outils/mes-mails-arrivent-en-spam",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". Si el envío ya está bloqueado, lee mejor ",
+              "type": "text"
+            },
+            {
+              "text": "Gmail ya no envía con mi dirección profesional",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/blog/gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Preguntas frecuentes sobre Gandi y Gmail",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Se puede seguir configurando un correo de Gandi en Gmail en 2026?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "En Gmail en el navegador, ya no para la recepción: según Google, la recuperación POP ya no acepta nuevos usuarios desde finales del primer trimestre de 2026. En la aplicación Gmail del teléfono, añadir un buzón de Gandi en IMAP sigue siendo posible.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿La redirección de Gandi a Gmail seguirá funcionando después de enero de 2027?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sí, según Google: la transferencia automática configurada en el proveedor no se ve afectada. La redirección de Gandi sirve para recibir, no para enviar.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Por qué mi buzón de Gandi está vacío desde que creé una redirección?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Porque Gandi procesa la redirección antes que el buzón del mismo nombre. Para recibir en Gmail y en el buzón de Gandi, Gandi indica añadir la dirección del buzón a los destinatarios de la redirección.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Cuáles son los servidores IMAP y SMTP de Gandi?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Según la documentación de Gandi, el servidor es mail.gandi.net tanto para la recepción como para el envío: IMAP en el puerto 993 en SSL, SMTP en el puerto 465 en SSL o 587 en STARTTLS. El nombre de usuario es la dirección completa.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "text": "¿Cuál es la dirección del webmail de Gandi?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Gandi tiene dos webmails: Roundcube en la dirección webmail.gandi.net/roundcube y SOGo en la dirección webmail.gandi.net/sogo. Se accede con la dirección de correo completa y la contraseña del buzón, no con la cuenta de Gandi.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "¿Quién puede configurar mi dirección de Gandi por mí?",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Si las pestañas de la cuenta de Gandi te echan para atrás, puedo hacerlo a distancia. También puedes ",
+              "type": "text"
+            },
+            {
+              "text": "hacer configurar tu dirección profesional en Gmail",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/adresse-mail-professionnelle-gmail",
+                    "target": "_self",
+                    "linktype": "url"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ". El diagnóstico es gratuito, respondo en menos de 24 horas, y si el ajuste gratuito te basta, te lo digo.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "blok",
+          "attrs": {
+            "id": "657efcc7-5046-4e0c-88f9-792cae3c0b33",
+            "body": [
+              {
+                "_uid": "i-2ceabd53-1344-480e-8b82-d9bac50980bf",
+                "link": {
+                  "id": "",
+                  "url": "/contact",
+                  "linktype": "url",
+                  "fieldtype": "multilink",
+                  "cached_url": "/contact"
+                },
+                "label": "Escribirme sobre mi dirección de correo",
+                "style": "primary",
+                "component": "cta_button"
+              }
+            ]
+          }
+        }
+      ]
+    }
   }
 }

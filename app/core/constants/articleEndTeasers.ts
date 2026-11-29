@@ -21,4 +21,6 @@ export const ARTICLE_END_TEASERS_BY_SLUG: Record<string, DibodevToolTeaserConten
   'gmail-devient-il-payant-en-2027': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
   'mail-infomaniak-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
   'mail-hostinger-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
+  'mail-lws-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
+  'mail-gandi-sur-gmail-janvier-2027-que-faire': GMAIL_BUSINESS_EMAIL_SERVICE_TEASER,
 }

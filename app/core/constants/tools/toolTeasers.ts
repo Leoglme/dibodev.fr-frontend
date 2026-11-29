@@ -773,6 +773,8 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'gmail-devient-il-payant-en-2027': GMAIL_SEND_AS_CHECK_TEASER,
   'mail-infomaniak-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'mail-hostinger-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'mail-lws-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'mail-gandi-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'site-web-artisans-attirer-clients-locaux': PHP_VULNERABILITY_CHECK_TEASER,
   'site-web-commerce-proximite-2026': PHP_VULNERABILITY_CHECK_TEASER,
   'site-wordpress-pirate-verifications-a-faire-aujourd-hui': WORDPRESS_HACK_CHECK_TEASER,

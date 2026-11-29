@@ -1959,11 +1959,34 @@
           "title": "Prix hors taxes précisé sur la page garage",
           "detail": "Le prix d’un des logiciels comparés était affiché sans la mention « HT ».",
           "url": "https://dibodev.fr/outils/logiciel-garage-automobile"
+        },
+        {
+          "kind": "page",
+          "title": "Page de service « Votre développeur ne répond plus ? »",
+          "detail": "Reprise d’un site ou d’une application écrits par quelqu’un d’autre : premier avis gratuit, puis devis par options.",
+          "url": "https://dibodev.fr/reprise-site-internet-application"
+        },
+        {
+          "kind": "page",
+          "title": "Modèles gratuits, série 5 : cinq documents",
+          "detail": "Modèle de facture, lettres de relance avec suivi des règlements, bon de sortie, fiche de poste et fiche de renseignements.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-facture"
+        },
+        {
+          "kind": "article",
+          "title": "Deux guides Gmail de plus : LWS et Gandi",
+          "detail": "Ce qui s’arrête en janvier 2027 pour ces deux hébergeurs, et où créer le transfert, dans les trois langues.",
+          "url": "https://dibodev.fr/blog/mail-lws-sur-gmail-janvier-2027-que-faire"
+        },
+        {
+          "kind": "update",
+          "title": "Réponse par e-mail d’abord dans les tests par métier",
+          "detail": "Le formulaire ne promet plus un échange au téléphone ou en visio."
         }
       ],
       "decisions": [
         "Le référencement auprès des IA passe en premier : une page de service par question d’acheteur restée sans réponse.",
-        "Première page à écrire : reprendre un site ou une application quand le développeur n’est plus là, dès que Léo a validé les prix.",
+        "La première page de service est en ligne : reprendre un site ou une application quand le développeur n’est plus là. Les suivantes : relier deux logiciels, suivi des prix, site piraté.",
         "Le gel des pages est levé, alors que Google annonce une nouvelle mise à jour pour décembre.",
         "Les articles « alternative à » sont en pause une semaine : 79 pages, 6 clics, aucune citation dans le test des IA.",
         "Le démarchage des webmasters s’arrête sous cette forme : aucun intéressé sur seize contacts.",
@@ -2133,6 +2156,12 @@
               "goal": 6
             }
           ]
+        },
+        {
+          "name": "Modèles gratuits, série 5",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Premier relevé le 6 décembre, jugé le 13",
+          "stopRule": "Attendu la première semaine pleine : 500 impressions sur Bing, 300 sur Google et 25 téléchargements pour les cinq modèles."
         }
       ]
     }
