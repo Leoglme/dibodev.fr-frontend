@@ -17,28 +17,26 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            BOTS='ChatGPT-User|OAI-SearchBot|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-User|Claude-SearchBot|bingbot|Google-Extended|MistralAI-User|DuckAssistBot|meta-externalagent'
-            # One line per page request of a bot: day, bot, status, path. Assets, API calls and query strings are left out.
-            sudo sh -c 'zcat -f /var/log/nginx/*access*.log* 2>/dev/null' \
-              | grep -aE "$BOTS" \
-              | awk -v bots="$BOTS" '{
+            BOTS='ChatGPT-User|OAI-SearchBot|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-User|Claude-SearchBot|bingbot|MistralAI-User|DuckAssistBot'
+            DAYS=$(for n in $(seq 0 13); do date -d "-$n day" +%d/%b/%Y; done | tr '\n' '|' | sed 's/|$//')
+            # One line per page of dibodev.fr answered 200 to a bot over the last 14 days: day, bot, path. The logs mix every site of the server and scanners that borrow a bot name, so only the page shapes of dibodev.fr are kept, and the home page is left out.
+            sudo sh -c 'zcat -f /var/log/nginx/*access*.log* 2>/dev/null'               | grep -aE "\[($DAYS):"               | grep -aE "$BOTS"               | awk -v bots="$BOTS" '{
                   path = $7; sub(/\?.*/, "", path)
-                  if (path ~ /^\/(_nuxt|_ipx|__og-image__|api|images|fonts|modeles\/|data\/)/ || path ~ /\.(js|css|json|png|jpe?g|webp|svg|ico|woff2?|xml|map)$/ || path == "/robots.txt") next
+                  if ($9 != 200) next
+                  if (path != "/llms.txt" && path !~ /^\/((en|es)\/)?(blog\/[a-z0-9-]+|outils(\/[a-z0-9\/-]+)?|tools(\/[a-z0-9\/-]+)?|herramientas(\/[a-z0-9\/-]+)?|project\/[a-z0-9-]+|projets(\/[a-z0-9\/-]+)?|[a-z0-9]+(-[a-z0-9]+)+)$/) next
                   if (match($0, bots)) bot = substr($0, RSTART, RLENGTH); else next
-                  day = substr($4, 2, 6)
-                  print day "\t" bot "\t" $9 "\t" path
+                  print substr($4, 2, 6) "\t" bot "\t" path
                 }' > /tmp/ai-crawler-lines.tsv
-            echo "--- Page requests per bot (all logs kept on the server)"
+            echo "--- Pages of dibodev.fr read per bot, last 14 days"
             cut -f2 /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn
-            echo "--- Page requests per day and per bot (ChatGPT-User, Perplexity-User and Claude-User read a page to answer someone)"
-            awk -F'\t' '$2 ~ /User/ { print $1 " " $2 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -k2,2 -k3,3 | tail -n 60
-            echo "--- Top 60 pages read to answer someone (ChatGPT-User, Perplexity-User, Claude-User, MistralAI-User)"
-            awk -F'\t' '$2 ~ /User/ { print $2 " " $3 " " $4 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 60
-            echo "--- Top 40 pages read by the AI search indexes (OAI-SearchBot, PerplexityBot, Claude-SearchBot)"
-            awk -F'\t' '$2 ~ /SearchBot|PerplexityBot/ { print $2 " " $3 " " $4 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 40
-            echo "--- Service pages: requests per bot"
-            grep -E '/(mise-a-jour-php-site-logiciel|mise-a-jour-site-joomla|adresse-mail-professionnelle-gmail|reprendre-application-lovable-bolt|reprise-site-internet-application|developpeur-web-freelance-rennes|application-metier-sur-mesure-rennes|prix-logiciel-sur-mesure|prix-site-internet|site-wordpress-pirate-nettoyage|relier-deux-logiciels|suivi-prix-concurrents|automatisation-ia-petite-entreprise|tarifs|llms.txt)$' /tmp/ai-crawler-lines.tsv \
-              | awk -F'\t' '{ print $4 " " $2 }' | sort | uniq -c | sort -k2,2 -k1,1rn
-            echo "--- Requests refused or failed (status 4xx or 5xx) per bot"
-            awk -F'\t' '$3 ~ /^[45]/ { print $2 " " $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 20
+            echo "--- Pages read to answer someone, per day (ChatGPT-User, Perplexity-User, Claude-User, MistralAI-User)"
+            awk -F'\t' '$2 ~ /User/ { print $1 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c
+            echo "--- Top 50 pages read to answer someone"
+            awk -F'\t' '$2 ~ /User/ { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 50
+            echo "--- Same, per bot (top 30)"
+            awk -F'\t' '$2 ~ /User/ { print $2 " " $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 30
+            echo "--- Top 30 pages read by the AI search indexes (OAI-SearchBot, PerplexityBot, Claude-SearchBot)"
+            awk -F'\t' '$2 ~ /SearchBot|PerplexityBot/ { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 30
+            echo "--- Service and price pages: requests per bot"
+            grep -E '/(mise-a-jour-php-site-logiciel|mise-a-jour-site-joomla|adresse-mail-professionnelle-gmail|reprendre-application-lovable-bolt|reprise-site-internet-application|developpeur-web-freelance-rennes|application-metier-sur-mesure-rennes|prix-logiciel-sur-mesure|prix-site-internet|site-wordpress-pirate-nettoyage|relier-deux-logiciels|suivi-prix-concurrents|automatisation-ia-petite-entreprise|tarifs|llms\.txt)$' /tmp/ai-crawler-lines.tsv               | awk -F'\t' '{ print $3 " " $2 }' | sort | uniq -c | sort -k2,2 -k1,1rn
             rm -f /tmp/ai-crawler-lines.tsv
