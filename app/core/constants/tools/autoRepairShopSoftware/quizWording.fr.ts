@@ -162,7 +162,7 @@ export const AUTO_REPAIR_QUIZ_WORDING_FR: DibodevTradeQuizWording = {
     priceExamples: [
       { label: 'Gest’Garage', value: `19${NBSP}€/mois` },
       { label: 'TDV', value: `19,90 à 79${NBSP}€ TTC/mois` },
-      { label: 'AutoProGestion', value: `29 ou 59${NBSP}€/mois` },
+      { label: 'AutoProGestion', value: `29 ou 59${NBSP}€ HT/mois` },
       { label: 'Kwixéo', value: `22 à 89${NBSP}€ HT/mois` },
     ],
     footnote: `Kwixéo coûte 18,33 à 74,17${NBSP}€ HT par mois payé à l’année. EBP MéCa et GAD Garage sont sur devis.`,
