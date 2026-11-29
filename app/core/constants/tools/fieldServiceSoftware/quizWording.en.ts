@@ -176,7 +176,7 @@ export const FIELD_SERVICE_QUIZ_WORDING_EN: DibodevTradeQuizWording = {
     ctaLabel: 'Ask for free advice',
     leadFormTitle: 'Free advice to choose your software',
     leadFormIntro:
-      'I reply within 24 hours to talk it through, by phone or video call. Your test answers are attached to your message.',
+      'I reply within 24 hours, by email first, or by phone if you prefer. Your test answers are attached to your message.',
     leadBudget: 'Off-the-shelf software, €15 to €79 per month',
   },
   project: {

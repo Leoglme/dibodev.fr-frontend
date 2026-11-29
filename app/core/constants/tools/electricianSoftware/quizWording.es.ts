@@ -185,7 +185,7 @@ export const ELECTRICIAN_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
     ctaLabel: 'Pedir una opinión gratuita',
     leadFormTitle: 'Una opinión gratuita para elegir tu programa',
     leadFormIntro:
-      'Te respondo en 24 horas para hablarlo, por teléfono o videollamada. Tus respuestas al test se adjuntan a tu mensaje.',
+      'Te respondo en 24 horas, primero por e-mail, o por teléfono si lo prefieres. Tus respuestas al test se adjuntan a tu mensaje.',
     leadBudget: `Programa del mercado, 15 a 129${NBSP}€ sin IVA al mes`,
   },
   project: {

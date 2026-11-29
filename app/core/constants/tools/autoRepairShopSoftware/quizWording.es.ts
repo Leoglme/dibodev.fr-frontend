@@ -172,7 +172,7 @@ export const AUTO_REPAIR_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
     disclaimer: 'Precios públicos consultados el 29 de septiembre de 2026.',
     ctaLabel: 'Pedir consejo gratis',
     leadFormTitle: 'Un consejo gratuito para elegir tu software',
-    leadFormIntro: `Te respondo en 24${NBSP}h para hablarlo, por teléfono o videollamada. Tus respuestas al test se adjuntan a tu mensaje.`,
+    leadFormIntro: `Te respondo en 24${NBSP}h, primero por e-mail, o por teléfono si lo prefieres. Tus respuestas al test se adjuntan a tu mensaje.`,
     leadBudget: `Software del mercado, 19 a 90${NBSP}€ al mes`,
   },
   project: {

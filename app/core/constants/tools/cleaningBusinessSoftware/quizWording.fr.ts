@@ -186,7 +186,7 @@ export const CLEANING_BUSINESS_QUIZ_WORDING_FR: DibodevTradeQuizWording = {
     disclaimer: 'Prix publics relevés le 15 novembre 2026.',
     ctaLabel: 'Demander un avis gratuit',
     leadFormTitle: 'Un avis gratuit pour choisir votre logiciel',
-    leadFormIntro: `Je vous réponds sous 24${NBSP}h pour en parler, au téléphone ou en visio. Vos réponses au test sont jointes à votre message.`,
+    leadFormIntro: `Je vous réponds sous 24${NBSP}h, par e-mail d’abord, ou par téléphone si vous préférez. Vos réponses au test sont jointes à votre message.`,
     leadBudget: `Logiciel du marché, 29 à 399${NBSP}€ HT par mois`,
   },
   project: {

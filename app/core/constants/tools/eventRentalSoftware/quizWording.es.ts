@@ -170,7 +170,7 @@ export const EVENT_RENTAL_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
       'Precios públicos consultados el 29 de septiembre de 2026, salvo Current RMS, Booqable y Unipresta, comprobados de nuevo el 8 de noviembre de 2026.',
     ctaLabel: 'Pedir consejo gratis',
     leadFormTitle: 'Un consejo gratuito para elegir tu software',
-    leadFormIntro: `Te respondo en 24${NBSP}h para hablarlo, por teléfono o videollamada. Tus respuestas al test se adjuntan a tu mensaje.`,
+    leadFormIntro: `Te respondo en 24${NBSP}h, primero por e-mail, o por teléfono si lo prefieres. Tus respuestas al test se adjuntan a tu mensaje.`,
     leadBudget: `Software del mercado, gratis a 150${NBSP}€ al mes`,
   },
   project: {

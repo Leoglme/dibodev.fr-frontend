@@ -171,7 +171,7 @@ export const DRIVING_SCHOOL_QUIZ_WORDING_ES: DibodevDrivingSchoolQuizWording = {
     disclaimer: 'Precios públicos sin IVA, consultados a finales de septiembre de 2026.',
     ctaLabel: 'Pedir consejo gratis',
     leadFormTitle: 'Un consejo gratuito para elegir tu programa',
-    leadFormIntro: `Te respondo en 24${NBSP}h para hablarlo, por teléfono o videollamada. Tus respuestas al test se adjuntan a tu mensaje.`,
+    leadFormIntro: `Te respondo en 24${NBSP}h, primero por e-mail, o por teléfono si lo prefieres. Tus respuestas al test se adjuntan a tu mensaje.`,
     leadBudget: `Programa del mercado, gratis a 249${NBSP}€ sin IVA al mes`,
   },
   project: {
