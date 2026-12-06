@@ -2309,6 +2309,12 @@
           "title": "Nouveau test : quel logiciel de pointage et de planning pour votre équipe ?",
           "detail": "Les modèles les plus téléchargés sont des documents du personnel, qui proposaient un test sans rapport. La fiche de pointage, le planning de la semaine, la demande de congé et la note de service mènent maintenant à ce test.",
           "url": "https://dibodev.fr/outils/logiciel-pointage-planning"
+        },
+        {
+          "kind": "update",
+          "title": "L’entreprise et ses prix nommés sur les 17 pages de test par métier",
+          "detail": "Ce sont les pages que les assistants IA lisent le plus pour répondre, et celles d’où viennent les demandes. Sous le nom de l’auteur, une phrase dit maintenant ce que Dibodev développe et à quels prix, dans les trois langues.",
+          "url": "https://dibodev.fr/outils/logiciel-garage-automobile"
         }
       ],
       "decisions": [

@@ -8,6 +8,7 @@
     :reassurances="props.page.hero.reassurances"
     :authorIntro="props.page.hero.authorIntro"
     :authorBio="props.page.hero.authorBio"
+    :authorServiceOffer="t('toolPage.customSoftwareOffer')"
     :updatedAt="props.page.hero.updatedAt"
   >
     <template #tool>

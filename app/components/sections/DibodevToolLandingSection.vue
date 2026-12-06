@@ -76,6 +76,12 @@
                 >{{ props.authorBio }}</span
               >
             </p>
+            <p
+              v-if="props.authorServiceOffer"
+              class="col-span-2 mt-3 text-base leading-7 text-gray-200 lg:col-auto lg:mt-0 lg:text-[15px] lg:leading-6"
+            >
+              {{ props.authorServiceOffer }}
+            </p>
             <p class="text-muted col-start-2 row-start-2 self-start text-sm lg:col-start-auto lg:row-start-auto">
               {{ t('toolPage.updatedOn') }} <time :datetime="props.updatedAt">{{ updatedAtLabel }}</time>
             </p>
@@ -148,6 +154,10 @@ const props: DibodevToolLandingSectionProps = defineProps({
     required: true,
   },
   authorBio: {
+    type: String as PropType<string>,
+    default: '',
+  },
+  authorServiceOffer: {
     type: String as PropType<string>,
     default: '',
   },

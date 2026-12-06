@@ -2013,7 +2013,8 @@
   },
   "toolPage": {
     "updatedOn": "Actualizado el",
-    "aboutTitle": "Sobre este test"
+    "aboutTitle": "Sobre este test",
+    "customSoftwareOffer": "Con mi empresa, Dibodev, desarrollo lo que los programas del mercado no hacen: un complemento conectado a tu programa (2500 a 7000 €, una sola vez) o una herramienta a medida (5000 a 25 000 €, más 100 a 300 € al mes de mantenimiento). El primer consejo es gratuito."
   },
   "sourcedFacts": {
     "source": "Fuente: {name}"
