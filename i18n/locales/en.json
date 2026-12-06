@@ -223,6 +223,10 @@
     "softwareIntegration": "Connect two software tools",
     "priceMonitoring": "Competitor price tracking",
     "aiAutomation": "Automate a task with AI",
+    "aiAgent": "AI agent or chatbot for your customers",
+    "businessDashboard": "Custom business dashboard",
+    "mobileApp": "Mobile app for your business",
+    "siteMaintenance": "Website or app maintenance",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
@@ -773,6 +777,18 @@
       },
       "aiAutomation": {
         "message": "Hello,\na task keeps coming back in my business and I would like to know whether AI can prepare it.\nThe task (what comes in, what we do with it): \nWho does it today, and how often: \nThe software involved (email, invoicing, CRM…): \nWhat a person must always approve: "
+      },
+      "aiAgent": {
+        "message": "Hello,\nI am looking for an AI assistant that answers my customers (or my team).\nWhere the questions come in (website, email, WhatsApp): \nThe questions that come up most: \nWhat the assistant should be able to do (answer, book an appointment, track an order): \nThe software I use: "
+      },
+      "businessDashboard": {
+        "message": "Hello,\nevery week someone copies figures from several software tools by hand to see them together, and I would like a dashboard that does it on its own.\nMy software (till or invoicing, accounting, payroll, scheduling…): \nThe figures I want to follow (revenue, margin, hours, cash…): \nNumber of sites or activities: \nHow many of us will look at it: "
+      },
+      "mobileApp": {
+        "message": "Hello,\nI would like a mobile app for my business.\nWho will use it (my team, my customers) and what for: \nWhat it needs (photos, scanning, notifications, working offline): \nOn what (iPhone, Android, desktop, web): \nThe software or website it must connect to, if any: "
+      },
+      "siteMaintenance": {
+        "message": "Hello,\nI am looking for someone to maintain my website (or my application) every month.\nThe link to my website or application: \nWhat it is built with, if you know (WordPress, Joomla, custom…): \nIts last update, roughly: \nWhat I expect from the maintenance: "
       },
       "pricing": {
         "message": "Hello,\nI have seen your prices and I would like a quote.\nWhat I need (website, software, automation, work on an existing site): \nMy business and how many people are involved: \nWhat I already have (website, software, files): \nMy deadline, if there is one: "

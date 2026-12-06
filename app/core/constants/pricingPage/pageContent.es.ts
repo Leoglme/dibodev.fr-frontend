@@ -154,7 +154,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             coverage: 'Una app iOS y Android para tus equipos sobre el terreno o para tus clientes.',
             price: `Desde 3.500${NBSP}€`,
             priceCondition: 'A precio cerrado, en un presupuesto gratuito.',
-            linkLabel: 'La oferta de webs y aplicaciones',
+            linkLabel: 'La oferta de aplicación móvil',
           },
           {
             id: 'businessSoftware',
@@ -247,7 +247,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
               'Alojamiento, copias de seguridad, actualizaciones y correcciones. Las mejoras más importantes se presupuestan aparte.',
             price: `De 100 a 300${NBSP}€ al mes`,
             priceCondition: 'Según lo que haya que seguir.',
-            linkLabel: 'La oferta de webs y aplicaciones',
+            linkLabel: 'La oferta de mantenimiento',
           },
           {
             id: 'monthlyFollowUp',

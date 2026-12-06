@@ -57,7 +57,7 @@ export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPric
   // i18n/locales/fr.json (home.pricing.offers.website)
   customWebsite: { routeName: 'freelance-web-developer-rennes', priceInEuros: 1500, isStartingPrice: true },
   // i18n/locales/fr.json (home.services.items.mobile.price)
-  mobileApp: { routeName: 'freelance-web-developer-rennes', priceInEuros: 3500, isStartingPrice: true },
+  mobileApp: { routeName: 'mobile-app-service', priceInEuros: 3500, isStartingPrice: true },
   // i18n/locales/fr.json (home.pricing.offers.software)
   businessSoftware: { routeName: 'custom-business-software', priceInEuros: 5000, isStartingPrice: true },
   // app/core/constants/softwareIntegrationService/pageContent.fr.ts (same range as the trade tests)
@@ -71,7 +71,7 @@ export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPric
   aiAppSecurity: { routeName: 'ai-app-takeover', priceInEuros: 900, isStartingPrice: true },
   aiAppTakeover: { routeName: 'ai-app-takeover', priceInEuros: 2500, isStartingPrice: true },
   // i18n/locales/fr.json (home.pricing.offers.maintenance)
-  customMaintenance: { routeName: 'freelance-web-developer-rennes', priceInEuros: 100, isStartingPrice: true },
+  customMaintenance: { routeName: 'maintenance-service', priceInEuros: 100, isStartingPrice: true },
   // app/core/constants/phpUpdateService/pageContent.fr.ts (offers.notes)
   monthlyFollowUp: { routeName: 'php-update-service', priceInEuros: 100, isStartingPrice: false },
 }

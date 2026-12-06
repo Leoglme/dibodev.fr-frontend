@@ -155,7 +155,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             coverage: 'An iOS and Android app for your field teams or your customers.',
             price: 'From €3,500',
             priceCondition: 'Fixed price, written in a free quote.',
-            linkLabel: 'The websites and applications offer',
+            linkLabel: 'The mobile app offer',
           },
           {
             id: 'businessSoftware',
@@ -247,7 +247,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             coverage: 'Hosting, backups, updates and fixes. Larger improvements are quoted separately.',
             price: '€100 to €300 per month',
             priceCondition: 'Depending on what there is to follow.',
-            linkLabel: 'The websites and applications offer',
+            linkLabel: 'The maintenance offer',
           },
           {
             id: 'monthlyFollowUp',

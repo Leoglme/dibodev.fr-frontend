@@ -81,3 +81,57 @@ export const AI_AUTOMATION_SERVICE_TEASER: DibodevToolTeaserContent = {
     },
   },
 }
+
+/** Teaser of the AI agent and chatbot service, shown under the articles about custom AI agents. */
+export const AI_AGENT_SERVICE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'ai-agent-service',
+  routeName: 'ai-agent-service',
+  icon: 'MessageCircle',
+  wording: {
+    fr: {
+      emphasizedIntro: `Un assistant IA qui répond à vos clients${NBSP}?`,
+      text: `Je crée des agents IA et des chatbots sur mesure pour les petites entreprises (site, e-mail, WhatsApp)${NBSP}: l’assistant répond à ce qu’il sait et passe la main à une personne quand il ne sait pas. Premier avis gratuit sous 48${NBSP}h, à partir de 2${NBSP}500${NBSP}€.`,
+      linkLabel: 'Voir l’offre agent IA et chatbot',
+      listLabel: 'Agent IA ou chatbot pour vos clients',
+    },
+    en: {
+      emphasizedIntro: 'An AI assistant that answers your customers?',
+      text: 'I build custom AI agents and chatbots for small businesses (website, email, WhatsApp): the assistant answers what it knows and hands over to a person when it does not. Free first opinion within 48 hours, from €2,500.',
+      linkLabel: 'See the AI agent and chatbot offer',
+      listLabel: 'AI agent or chatbot for your customers',
+    },
+    es: {
+      emphasizedIntro: '¿Un asistente de IA que responda a tus clientes?',
+      text: `Creo agentes de IA y chatbots a medida para pequeñas empresas (web, correo, WhatsApp): el asistente responde a lo que sabe y pasa la conversación a una persona cuando no sabe. Primera opinión gratuita en 48${NBSP}h, desde 2500${NBSP}€.`,
+      linkLabel: 'Ver la oferta de agente IA y chatbot',
+      listLabel: 'Agente IA o chatbot para tus clientes',
+    },
+  },
+}
+
+/** Teaser of the mobile app service, shown under the articles about building a mobile app. */
+export const MOBILE_APP_SERVICE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'mobile-app-service',
+  routeName: 'mobile-app-service',
+  icon: 'Phone',
+  wording: {
+    fr: {
+      emphasizedIntro: `Une application mobile pour votre entreprise${NBSP}?`,
+      text: `Je vous dis d’abord si une application web suffit. Sinon, je développe la même application pour iPhone, Android et le web à partir d’une seule base de code. Premier avis gratuit sous 48${NBSP}h, à partir de 3${NBSP}500${NBSP}€.`,
+      linkLabel: 'Voir l’offre application mobile',
+      listLabel: 'Application mobile pour votre entreprise',
+    },
+    en: {
+      emphasizedIntro: 'A mobile app for your business?',
+      text: 'I first tell you whether a web app is enough. If not, I build the same app for iPhone, Android and the web from a single codebase. Free first opinion within 48 hours, from €3,500.',
+      linkLabel: 'See the mobile app offer',
+      listLabel: 'Mobile app for your business',
+    },
+    es: {
+      emphasizedIntro: '¿Una aplicación móvil para tu empresa?',
+      text: `Primero te digo si basta con una aplicación web. Si no, desarrollo la misma aplicación para iPhone, Android y la web a partir de una sola base de código. Primera opinión gratuita en 48${NBSP}h, desde 3500${NBSP}€.`,
+      linkLabel: 'Ver la oferta de aplicación móvil',
+      listLabel: 'Aplicación móvil para tu empresa',
+    },
+  },
+}

@@ -2,6 +2,10 @@ import { HACKED_WORDPRESS_SERVICE_CONTACT_TOPIC } from '~/core/constants/hackedW
 import { SOFTWARE_INTEGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/softwareIntegrationService/pageShared'
 import { PRICE_MONITORING_SERVICE_CONTACT_TOPIC } from '~/core/constants/priceMonitoringService/pageShared'
 import { AI_AUTOMATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/aiAutomationService/pageShared'
+import { AI_AGENT_SERVICE_CONTACT_TOPIC } from '~/core/constants/aiAgentService/pageShared'
+import { BUSINESS_DASHBOARD_SERVICE_CONTACT_TOPIC } from '~/core/constants/businessDashboardService/pageShared'
+import { MOBILE_APP_SERVICE_CONTACT_TOPIC } from '~/core/constants/mobileAppService/pageShared'
+import { MAINTENANCE_SERVICE_CONTACT_TOPIC } from '~/core/constants/maintenanceService/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
 /** Translation key of the prefilled contact message, for each `?topic=` sent by a service page. */
@@ -10,5 +14,9 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [SOFTWARE_INTEGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.softwareIntegration.message',
   [PRICE_MONITORING_SERVICE_CONTACT_TOPIC]: 'contact.form.priceMonitoring.message',
   [AI_AUTOMATION_SERVICE_CONTACT_TOPIC]: 'contact.form.aiAutomation.message',
+  [AI_AGENT_SERVICE_CONTACT_TOPIC]: 'contact.form.aiAgent.message',
+  [BUSINESS_DASHBOARD_SERVICE_CONTACT_TOPIC]: 'contact.form.businessDashboard.message',
+  [MOBILE_APP_SERVICE_CONTACT_TOPIC]: 'contact.form.mobileApp.message',
+  [MAINTENANCE_SERVICE_CONTACT_TOPIC]: 'contact.form.siteMaintenance.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

@@ -223,6 +223,10 @@
     "softwareIntegration": "Conectar dos programas",
     "priceMonitoring": "Seguimiento de precios de la competencia",
     "aiAutomation": "Automatizar una tarea con IA",
+    "aiAgent": "Agente IA o chatbot para tus clientes",
+    "businessDashboard": "Cuadro de mando a medida",
+    "mobileApp": "Aplicación móvil para tu empresa",
+    "siteMaintenance": "Mantenimiento de web o aplicación",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
@@ -773,6 +777,18 @@
       },
       "aiAutomation": {
         "message": "Hola,\nhay una tarea que siempre vuelve en mi empresa y me gustaría saber si la IA puede prepararla.\nLa tarea (qué llega, qué hacemos con ello): \nQuién la hace hoy, y con qué frecuencia: \nLos programas implicados (correo, facturación, CRM…): \nLo que una persona debe validar siempre: "
+      },
+      "aiAgent": {
+        "message": "Hola,\nbusco un asistente de IA que responda a mis clientes (o a mi equipo).\nPor dónde llegan las preguntas (web, correo, WhatsApp): \nLas preguntas más frecuentes: \nLo que debe poder hacer el asistente (responder, reservar una cita, seguir un pedido): \nLos programas que uso: "
+      },
+      "businessDashboard": {
+        "message": "Hola,\ncada semana alguien copia a mano las cifras de varios programas para verlas juntas, y me gustaría un cuadro de mando que lo haga solo.\nMis programas (caja o facturación, contabilidad, nóminas, agenda…): \nLas cifras que quiero seguir (ventas, margen, horas, tesorería…): \nNúmero de establecimientos o actividades: \nCuántos lo vamos a consultar: "
+      },
+      "mobileApp": {
+        "message": "Hola,\nquiero una aplicación móvil para mi empresa.\nQuién la usará (mi equipo, mis clientes) y para qué: \nLo que necesita (fotos, escaneo, notificaciones, trabajo sin conexión): \nEn qué (iPhone, Android, ordenador, web): \nEl programa o la web con la que debe conectarse, si hay uno: "
+      },
+      "siteMaintenance": {
+        "message": "Hola,\nbusco a alguien que se ocupe del mantenimiento de mi web (o de mi aplicación) cada mes.\nEl enlace de mi web o de mi aplicación: \nCon qué está hecha, si lo sabes (WordPress, Joomla, a medida…): \nSu última actualización, más o menos: \nLo que espero del mantenimiento: "
       },
       "pricing": {
         "message": "Hola,\nhe visto tus tarifas y me gustaría un presupuesto.\nLo que necesito (web, software, automatización, intervención en una web existente): \nMi actividad y cuántas personas participan: \nLo que ya tengo (web, programas, archivos): \nMi plazo, si lo hay: "

@@ -2315,6 +2315,18 @@
           "title": "L’entreprise et ses prix nommés sur les 17 pages de test par métier",
           "detail": "Ce sont les pages que les assistants IA lisent le plus pour répondre, et celles d’où viennent les demandes. Sous le nom de l’auteur, une phrase dit maintenant ce que Dibodev développe et à quels prix, dans les trois langues.",
           "url": "https://dibodev.fr/outils/logiciel-garage-automobile"
+        },
+        {
+          "kind": "page",
+          "title": "Quatre pages de service pour quatre questions d’acheteur : agent IA ou chatbot, tableau de bord sur mesure, application mobile, maintenance",
+          "detail": "Chaque question d’acheteur qui a sa page finit nommée par un assistant IA en une semaine. Ces quatre questions n’en avaient pas : elles en ont une, dans les trois langues, avec les prix déjà publics.",
+          "url": "https://dibodev.fr/agent-ia-chatbot-entreprise"
+        },
+        {
+          "kind": "article",
+          "title": "Article « Mode IA de Google : comment l’afficher, l’activer ou le retrouver »",
+          "detail": "La recherche « mode ia » est passée de 0 à 300 affichages par semaine, sur un article qui répondait à une autre question. Celui-ci répond à la vraie : où cliquer, et quoi vérifier quand le bouton a disparu.",
+          "url": "https://dibodev.fr/blog/mode-ia-google-comment-afficher-activer-desactiver"
         }
       ],
       "decisions": [

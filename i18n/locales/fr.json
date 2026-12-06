@@ -224,6 +224,10 @@
     "softwareIntegration": "Relier deux logiciels",
     "priceMonitoring": "Suivi des prix concurrents",
     "aiAutomation": "Automatiser une tâche avec l’IA",
+    "aiAgent": "Agent IA ou chatbot pour vos clients",
+    "businessDashboard": "Tableau de bord sur mesure",
+    "mobileApp": "Application mobile pour votre entreprise",
+    "siteMaintenance": "Maintenance de site ou d’application",
     "pricing": "Tarifs",
     "about": "À propos",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
@@ -773,6 +777,18 @@
       },
       "aiAutomation": {
         "message": "Bonjour,\nune tâche revient sans cesse dans mon entreprise et j'aimerais savoir si l'IA peut la préparer.\nLa tâche (ce qui arrive, ce qu'on en fait) : \nQui la fait aujourd'hui, et à quelle fréquence : \nLes logiciels concernés (messagerie, facturation, CRM…) : \nCe qu'une personne doit toujours valider : "
+      },
+      "aiAgent": {
+        "message": "Bonjour,\nje cherche un assistant IA qui réponde à mes clients (ou à mon équipe).\nOù arrivent les questions (site, e-mail, WhatsApp) : \nLes questions qui reviennent le plus : \nCe que l'assistant doit pouvoir faire (répondre, prendre un rendez-vous, suivre une commande) : \nLes logiciels que j'utilise : "
+      },
+      "businessDashboard": {
+        "message": "Bonjour,\nchaque semaine, quelqu'un recopie à la main les chiffres de plusieurs logiciels pour les voir ensemble, et j'aimerais un tableau de bord qui le fasse tout seul.\nMes logiciels (caisse ou facturation, comptabilité, paie, planning…) : \nLes chiffres que je veux suivre (chiffre d'affaires, marge, heures, trésorerie…) : \nNombre d'établissements ou d'activités : \nNous sommes combien à le consulter : "
+      },
+      "mobileApp": {
+        "message": "Bonjour,\nje voudrais une application mobile pour mon entreprise.\nQui l'utilisera (mon équipe, mes clients) et pour quoi faire : \nCe dont elle a besoin (photos, scan, notifications, travail sans réseau) : \nSur quoi (iPhone, Android, ordinateur, web) : \nLe logiciel ou le site qu'elle doit rejoindre, s'il y en a un : "
+      },
+      "siteMaintenance": {
+        "message": "Bonjour,\nje cherche quelqu'un pour assurer la maintenance de mon site (ou de mon application) chaque mois.\nLe lien de mon site ou de mon application : \nAvec quoi il est fait, si vous le savez (WordPress, Joomla, sur mesure…) : \nSa dernière mise à jour, à peu près : \nCe que j'attends de la maintenance : "
       },
       "pricing": {
         "message": "Bonjour,\nj'ai vu vos tarifs et j'aimerais un devis.\nCe dont j'ai besoin (site, logiciel, automatisation, intervention sur un site existant) : \nMon activité et le nombre de personnes concernées : \nCe que j'ai déjà (site, logiciels, fichiers) : \nMon échéance, s'il y en a une : "

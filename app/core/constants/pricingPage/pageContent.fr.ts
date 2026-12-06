@@ -152,7 +152,7 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
             coverage: 'Une application iOS et Android pour vos équipes sur le terrain ou pour vos clients.',
             price: `À partir de 3${NBSP}500${NBSP}€`,
             priceCondition: 'Au forfait, chiffré dans un devis gratuit.',
-            linkLabel: 'L’offre sites et applications',
+            linkLabel: 'L’offre application mobile',
           },
           {
             id: 'businessSoftware',
@@ -240,7 +240,7 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
               'Hébergement, sauvegardes, mises à jour et corrections. Les évolutions plus importantes sont chiffrées à part.',
             price: `De 100 à 300${NBSP}€ par mois`,
             priceCondition: 'Selon ce qu’il y a à suivre.',
-            linkLabel: 'L’offre sites et applications',
+            linkLabel: 'L’offre maintenance',
           },
           {
             id: 'monthlyFollowUp',
