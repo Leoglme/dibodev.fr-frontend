@@ -248,6 +248,6 @@ export const TIME_CLOCK_SHEET_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageConten
     description:
       'When timesheets come back late, get retyped one by one into payroll and overtime is recalculated by hand at the end of every month, a tool that links clocking, scheduling and payroll gives you hours back. Describe your organisation to me: I reply within 24 hours, and if off-the-shelf software is enough, I tell you so.',
     button: 'Discuss my project',
-    toolPageLinkLabel: 'Compare cleaning business software',
+    toolPageLinkLabel: 'Compare time tracking and scheduling software',
   },
 }

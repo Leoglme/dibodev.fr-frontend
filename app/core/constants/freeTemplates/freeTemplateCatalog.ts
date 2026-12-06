@@ -160,6 +160,26 @@ import {
   INFORMATION_FORM_TEMPLATE_XLSX_PATH,
 } from '~/core/constants/freeTemplates/informationForm/pageShared'
 import {
+  LEAVE_REQUEST_TEMPLATE_PDF_PATH,
+  LEAVE_REQUEST_TEMPLATE_ROUTE_NAME,
+  LEAVE_REQUEST_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/leaveRequest/pageShared'
+import {
+  MISSION_ORDER_TEMPLATE_PDF_PATH,
+  MISSION_ORDER_TEMPLATE_ROUTE_NAME,
+  MISSION_ORDER_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/missionOrder/pageShared'
+import {
+  PROFORMA_INVOICE_TEMPLATE_PDF_PATH,
+  PROFORMA_INVOICE_TEMPLATE_ROUTE_NAME,
+  PROFORMA_INVOICE_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/proformaInvoice/pageShared'
+import {
+  INTERNAL_MEMO_TEMPLATE_PDF_PATH,
+  INTERNAL_MEMO_TEMPLATE_ROUTE_NAME,
+  INTERNAL_MEMO_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/internalMemo/pageShared'
+import {
   AUTO_REPAIR_SHOP_SOFTWARE_TEASER,
   BIKE_SHOP_SOFTWARE_TEASER,
   BODY_SHOP_SOFTWARE_TEASER,
@@ -176,19 +196,20 @@ import {
   LEISURE_BOOKING_SOFTWARE_TEASER,
   PERSONAL_TRAINER_SOFTWARE_TEASER,
   PLUMBING_HEATING_SOFTWARE_TEASER,
+  TIME_TRACKING_SOFTWARE_TEASER,
   TRAINING_CENTER_SOFTWARE_TEASER,
 } from '~/core/constants/tools/toolTeasers'
 
 export const FREE_TEMPLATES_HUB_ROUTE_NAME: string = 'tools-free-templates'
 
 /** Day the hub last changed (templates added); the templates carry their own date. */
-export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-11-29'
+export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-12-06'
 
 /** `location` of the PostHog events sent from the hub and from every template page. */
 export const FREE_TEMPLATES_HUB_TRACKING_LOCATION: string = 'free_templates_hub'
 export const FREE_TEMPLATE_PAGE_TRACKING_LOCATION: string = 'free_template_page'
 
-/** The thirty-two templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
+/** The thirty-six templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
 export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
   {
     key: 'plumber-quote',
@@ -348,7 +369,7 @@ export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
     pdfPath: TIME_CLOCK_SHEET_TEMPLATE_PDF_PATH,
     xlsxPath: TIME_CLOCK_SHEET_TEMPLATE_XLSX_PATH,
     icon: 'Clock',
-    teaser: CLEANING_BUSINESS_SOFTWARE_TEASER,
+    teaser: TIME_TRACKING_SOFTWARE_TEASER,
   },
   {
     key: 'attendance-list',
@@ -388,7 +409,7 @@ export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
     pdfPath: WEEKLY_SCHEDULE_TEMPLATE_PDF_PATH,
     xlsxPath: WEEKLY_SCHEDULE_TEMPLATE_XLSX_PATH,
     icon: 'CalendarCheck',
-    teaser: CLEANING_BUSINESS_SOFTWARE_TEASER,
+    teaser: TIME_TRACKING_SOFTWARE_TEASER,
   },
   {
     key: 'payment-receipt',
@@ -445,5 +466,37 @@ export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
     xlsxPath: INFORMATION_FORM_TEMPLATE_XLSX_PATH,
     icon: 'FileSpreadsheet',
     teaser: TRAINING_CENTER_SOFTWARE_TEASER,
+  },
+  {
+    key: 'leave-request',
+    routeName: LEAVE_REQUEST_TEMPLATE_ROUTE_NAME,
+    pdfPath: LEAVE_REQUEST_TEMPLATE_PDF_PATH,
+    xlsxPath: LEAVE_REQUEST_TEMPLATE_XLSX_PATH,
+    icon: 'CalendarCheck',
+    teaser: TIME_TRACKING_SOFTWARE_TEASER,
+  },
+  {
+    key: 'mission-order',
+    routeName: MISSION_ORDER_TEMPLATE_ROUTE_NAME,
+    pdfPath: MISSION_ORDER_TEMPLATE_PDF_PATH,
+    xlsxPath: MISSION_ORDER_TEMPLATE_XLSX_PATH,
+    icon: 'MapPin',
+    teaser: FIELD_SERVICE_SOFTWARE_TEASER,
+  },
+  {
+    key: 'proforma-invoice',
+    routeName: PROFORMA_INVOICE_TEMPLATE_ROUTE_NAME,
+    pdfPath: PROFORMA_INVOICE_TEMPLATE_PDF_PATH,
+    xlsxPath: PROFORMA_INVOICE_TEMPLATE_XLSX_PATH,
+    icon: 'Euro',
+    teaser: E_INVOICING_SCOPE_TEASER,
+  },
+  {
+    key: 'internal-memo',
+    routeName: INTERNAL_MEMO_TEMPLATE_ROUTE_NAME,
+    pdfPath: INTERNAL_MEMO_TEMPLATE_PDF_PATH,
+    xlsxPath: INTERNAL_MEMO_TEMPLATE_XLSX_PATH,
+    icon: 'Bell',
+    teaser: TIME_TRACKING_SOFTWARE_TEASER,
   },
 ]

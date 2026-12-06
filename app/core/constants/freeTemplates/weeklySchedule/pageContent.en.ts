@@ -246,6 +246,6 @@ export const WEEKLY_SCHEDULE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent
     description:
       'When the schedule is copied out every Monday, each change goes out by text message one by one and nobody knows which version is the right one, a tool that holds the schedule, tells the team and keeps the history gives you hours back. Describe your organisation to me: I reply within 24 hours, and if off-the-shelf software is enough, I tell you so.',
     button: 'Discuss my project',
-    toolPageLinkLabel: 'Compare cleaning business software',
+    toolPageLinkLabel: 'Compare time tracking and scheduling software',
   },
 }

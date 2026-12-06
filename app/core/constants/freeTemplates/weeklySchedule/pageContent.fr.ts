@@ -230,6 +230,6 @@ export const WEEKLY_SCHEDULE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent
     title: `Quand Excel ne suffit plus${NBSP}?`,
     description: `Quand le planning se recopie chaque lundi, que chaque changement part par SMS un par un et que personne ne sait plus quelle version est la bonne, un outil qui tient le planning, prévient l’équipe et garde l’historique vous rend des heures. Décrivez-moi votre organisation${NBSP}: je vous réponds sous 24${NBSP}h, et si un logiciel du marché suffit, je vous le dis.`,
     button: 'Discuter de mon projet',
-    toolPageLinkLabel: 'Comparer les logiciels pour entreprises de nettoyage',
+    toolPageLinkLabel: 'Comparer les logiciels de pointage et de planning',
   },
 }

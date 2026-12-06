@@ -235,6 +235,6 @@ export const TIME_CLOCK_SHEET_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConten
     title: `Quand Excel ne suffit plus${NBSP}?`,
     description: `Quand les fiches de pointage reviennent en retard, se ressaisissent une à une dans la paie et que les heures sup se recalculent à la main chaque fin de mois, un outil qui relie le pointage, le planning et la paie vous rend des heures. Décrivez-moi votre organisation${NBSP}: je vous réponds sous 24${NBSP}h, et si un logiciel du marché suffit, je vous le dis.`,
     button: 'Discuter de mon projet',
-    toolPageLinkLabel: 'Comparer les logiciels pour entreprises de nettoyage',
+    toolPageLinkLabel: 'Comparer les logiciels de pointage et de planning',
   },
 }

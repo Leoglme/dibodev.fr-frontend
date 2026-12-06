@@ -2297,13 +2297,26 @@
           "kind": "update",
           "title": "La page « Tarifs » comptée dans le relevé des robots des IA",
           "detail": "Le filtre du relevé ignorait les adresses d’un seul mot : la page des prix n’était jamais comptée."
+        },
+        {
+          "kind": "page",
+          "title": "Série 6 de modèles gratuits : demande de congé, ordre de mission, facture pro forma, note de service",
+          "detail": "Quatre documents très cherchés sur Bing, chacun en PDF, Word et Excel, avec le test qui leur correspond proposé après le téléchargement.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits"
+        },
+        {
+          "kind": "page",
+          "title": "Nouveau test : quel logiciel de pointage et de planning pour votre équipe ?",
+          "detail": "Les modèles les plus téléchargés sont des documents du personnel, qui proposaient un test sans rapport. La fiche de pointage, le planning de la semaine, la demande de congé et la note de service mènent maintenant à ce test.",
+          "url": "https://dibodev.fr/outils/logiciel-pointage-planning"
         }
       ],
       "decisions": [
         "Chaque page de service dit qui fait le travail dès sa première phrase et répond à la question de l’acheteur dans sa description : c’est ce qui sépare les pages nommées des pages seulement citées.",
         "La question après téléchargement reste, mais le test du métier est montré à tout le monde sans attendre de réponse.",
         "Les articles « alternative à » restent en pause : 79 pages, 9 clics, aucune citation au test des IA.",
-        "Pas de nouvelle série de modèles cette semaine : ils portent Bing et Copilot, pas les demandes. La priorité va aux pages métier avec test."
+        "Une série 6 de modèles part quand même le soir du point : depuis que chaque téléchargement propose un test, les modèles amènent aussi des demandes, plus seulement des impressions.",
+        "Les objectifs de la semaine sont relevés le soir même : les premiers ne faisaient que reprendre le rythme de la fin de semaine, sans croissance."
       ],
       "followUps": [
         "Refaire le test des douze questions le 13 décembre, puis le 20.",
@@ -2315,64 +2328,64 @@
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité",
-          "goal": 26000,
+          "goal": 33000,
           "metric": "googleImpressionsExcludingSecurity"
         },
         {
           "label": "Clics Google hors sécurité",
-          "goal": 185,
+          "goal": 240,
           "metric": "googleClicksExcludingSecurity"
         },
         {
           "label": "Impressions Google du site entier",
-          "goal": 29000,
+          "goal": 36000,
           "metric": "googleImpressions"
         },
         {
           "label": "Clics Google du site entier",
-          "goal": 205,
+          "goal": 260,
           "metric": "googleClicks"
         },
         {
           "label": "Impressions Bing sur sept jours",
-          "goal": 8000,
+          "goal": 11000,
           "metric": "bingImpressions"
         },
         {
           "label": "Clics Bing sur sept jours",
-          "goal": 160,
+          "goal": 220,
           "metric": "bingClicks"
         },
         {
           "label": "Citations Copilot",
-          "goal": 4500,
+          "goal": 6500,
           "metric": "copilotCitations"
         },
         {
           "label": "Visites venues d’une IA",
-          "goal": 75,
+          "goal": 95,
           "metric": "aiVisits"
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 11
+          "goal": 12
         },
         {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 130
+          "goal": 150
         },
         {
           "label": "Téléchargements de modèles",
-          "goal": 290,
+          "goal": 350,
           "metric": "templateDownloads"
         },
         {
-          "label": "Tests par métier lancés",
-          "goal": 25
+          "label": "Tests lancés",
+          "goal": 30
         },
         {
           "label": "Demandes sérieuses",
-          "goal": 2,
+          "goal": 3,
           "metric": "contactRequests"
         }
       ],
@@ -2381,7 +2394,7 @@
           "name": "Être nommé par les IA sur les questions d’acheteur",
           "deadline": "2026-12-13",
           "deadlineLabel": "Test refait à chaque point",
-          "stopRule": "Douze questions posées à trois assistants. Attendu le 13 décembre : Dibodev nommé dans 11 réponses, dont une au moins sur PHP, Joomla ou Gmail ; 12 le 20 décembre.",
+          "stopRule": "Douze questions posées à trois assistants. Attendu le 13 décembre : Dibodev nommé dans 12 réponses, dont une au moins sur PHP, Joomla ou Gmail ; 14 le 20 décembre.",
           "progress": [
             {
               "label": "Réponses qui nomment Dibodev",
@@ -2394,17 +2407,53 @@
           "name": "Le test du métier montré dès le téléchargement d’un modèle",
           "deadline": "2026-12-20",
           "deadlineLabel": "Premier relevé le 13 décembre, jugé le 20",
-          "stopRule": "Attendu : 12 clics par semaine sur le test proposé après un téléchargement et 25 tests lancés. Sous 5 clics deux semaines de suite, on revoit le texte de l’encart.",
+          "stopRule": "Attendu : 15 clics par semaine sur le test proposé après un téléchargement et 30 tests lancés. Sous 5 clics deux semaines de suite, on revoit le texte de l’encart.",
           "progress": [
             {
               "label": "Clics sur le test, par semaine",
               "value": 2,
-              "goal": 12
+              "goal": 15
             },
             {
               "label": "Tests lancés, par semaine",
               "value": 19,
+              "goal": 30
+            }
+          ]
+        },
+        {
+          "name": "Modèles gratuits, série 6",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 13 décembre, jugée le 20",
+          "stopRule": "Attendu la première semaine pleine : 800 impressions Bing, 300 impressions Google et 25 téléchargements pour les quatre modèles.",
+          "progress": [
+            {
+              "label": "Impressions Bing",
+              "value": 0,
+              "goal": 800
+            },
+            {
+              "label": "Téléchargements",
+              "value": 0,
               "goal": 25
+            }
+          ]
+        },
+        {
+          "name": "Test « pointage et planning » proposé après les modèles du personnel",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 13 décembre, jugé le 20",
+          "stopRule": "Attendu : 200 impressions Google la première semaine pleine et 8 tests lancés depuis un téléchargement de la fiche de pointage, du planning, de la demande de congé ou de la note de service.",
+          "progress": [
+            {
+              "label": "Impressions Google",
+              "value": 0,
+              "goal": 200
+            },
+            {
+              "label": "Tests lancés depuis un modèle",
+              "value": 0,
+              "goal": 8
             }
           ]
         },

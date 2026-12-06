@@ -5,25 +5,25 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Plantillas francesas gratis por oficio: presupuestos y más',
     description:
-      '32 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
+      '36 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
     inLanguage: 'es',
   },
   breadcrumbLabel: 'Plantillas gratuitas',
   shareImage: {
-    titleLines: ['32 plantillas francesas', 'gratis por oficio'],
+    titleLines: ['36 plantillas francesas', 'gratis por oficio'],
     highlight: 'gratis',
     subtitle:
       'Presupuestos, partes de intervención, plannings, hojas de firmas: PDF para imprimir y Excel para adaptar',
     badge: 'Sin registro ni e-mail',
     icon: 'download',
-    alt: '32 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
+    alt: '36 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
   },
   hero: {
     titlePart1: 'Plantillas ',
     titleHighlight1: 'francesas gratis',
     titlePart2: ' para tu oficio, en PDF y en Excel',
     description:
-      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: treinta y dos plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
+      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: treinta y seis plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
     cta: 'Elegir una plantilla',
     templatesCountLabel: 'plantillas por oficio',
     formatsValue: '2',
@@ -295,6 +295,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
         title: 'Ficha de datos',
         description:
           'Ficha del empleado nuevo y ficha de cliente, socio o alumno en francés, con los documentos pendientes en Excel.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'leave-request',
+        tradeLabel: 'Vacaciones y ausencias',
+        title: 'Solicitud de vacaciones + calendario de vacaciones',
+        description:
+          'Solicitud de vacaciones o de ausencia en francés con la respuesta del empleador, cartas de permiso sin sueldo, calendario del equipo y saldos en Excel.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'mission-order',
+        tradeLabel: 'Desplazamientos',
+        title: 'Orden de misión + informe de fin de misión',
+        description:
+          'Orden de misión puntual o permanente en francés para un empleado de viaje, informe de fin de misión, registro de costes previstos y reales.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'proforma-invoice',
+        tradeLabel: 'Facturación',
+        title: 'Factura proforma + versión de exportación',
+        description:
+          'Proforma en francés con IVA por tipo y anticipo, versión de exportación (Incoterm, origen, peso), registro de proformas con la factura que siguió.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'internal-memo',
+        tradeLabel: 'Empleadores',
+        title: 'Comunicado interno + 3 ejemplos',
+        description:
+          'Nota de servicio o de información en francés para rellenar, tres ejemplos redactados (cierre, horarios, seguridad), registro de notas y acuse de lectura firmado.',
         formats: 'PDF 2 páginas · Word · Excel 3 hojas',
       },
     ],

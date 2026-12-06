@@ -4,24 +4,24 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Free French templates by trade: quotes, slips, schedules',
     description:
-      '32 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
+      '36 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
     inLanguage: 'en',
   },
   breadcrumbLabel: 'Free templates',
   shareImage: {
-    titleLines: ['32 free French', 'templates by trade'],
+    titleLines: ['36 free French', 'templates by trade'],
     highlight: 'free',
     subtitle: 'Quotes, intervention slips, schedules, attendance sheets: PDF to print and Excel to adapt',
     badge: 'No sign-up, no email',
     icon: 'download',
-    alt: '32 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
+    alt: '36 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
   },
   hero: {
     titlePart1: 'Free ',
     titleHighlight1: 'French templates',
     titlePart2: ' for your trade, as PDF and Excel',
     description:
-      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: thirty-two templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
+      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: thirty-six templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
     cta: 'Choose a template',
     templatesCountLabel: 'templates by trade',
     formatsValue: '2',
@@ -294,6 +294,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
         title: 'Information form',
         description:
           'New employee form and client, member or pupil form in French, with missing documents tracked in Excel.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'leave-request',
+        tradeLabel: 'Leave and absences',
+        title: 'Leave request + leave planner',
+        description:
+          'Leave or absence request in French with the employer’s answer, unpaid leave letters, team leave planner and balances calculated in Excel.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'mission-order',
+        tradeLabel: 'Business travel',
+        title: 'Mission order + end-of-mission report',
+        description:
+          'One-off or standing mission order in French for an employee on a business trip, end-of-mission report, register of planned and actual costs.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'proforma-invoice',
+        tradeLabel: 'Invoicing',
+        title: 'Pro forma invoice + export version',
+        description:
+          'Pro forma in French with VAT per rate and deposit, export version (Incoterm, origin, weight), register of pro formas and the invoices that followed.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'internal-memo',
+        tradeLabel: 'Employers',
+        title: 'Internal memo + 3 examples',
+        description:
+          'Internal memo or notice in French to fill in, three written examples (closure, working hours, safety), register of memos and signed acknowledgement.',
         formats: 'PDF 2 pages · Word · Excel 3 sheets',
       },
     ],

@@ -4,23 +4,23 @@ import { NBSP } from '~/core/constants/typography'
 export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = {
   meta: {
     title: `Modèles gratuits par métier${NBSP}: devis, bons, plannings`,
-    description: `32 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
+    description: `36 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
     inLanguage: 'fr-FR',
   },
   breadcrumbLabel: 'Modèles gratuits',
   shareImage: {
-    titleLines: ['32 modèles gratuits', 'pour votre métier'],
+    titleLines: ['36 modèles gratuits', 'pour votre métier'],
     highlight: 'gratuits',
     subtitle: 'Devis, bons d’intervention, plannings, feuilles d’émargement : PDF à imprimer et Excel à adapter',
     badge: 'Sans inscription ni e-mail',
     icon: 'download',
-    alt: `32 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
+    alt: `36 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
   },
   hero: {
     titlePart1: 'Des modèles ',
     titleHighlight1: 'gratuits',
     titlePart2: ' pour votre métier, en PDF et en Excel',
-    description: `Devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception, bon d’intervention${NBSP}: trente-deux modèles préparés pour les métiers des tests de ce site et pour les documents de tous les jours d’une petite entreprise, avec les mentions que la règle impose. Le PDF s’imprime, l’Excel calcule les totaux. Aucun formulaire, aucune adresse e-mail à laisser.`,
+    description: `Devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception, bon d’intervention${NBSP}: trente-six modèles préparés pour les métiers des tests de ce site et pour les documents de tous les jours d’une petite entreprise, avec les mentions que la règle impose. Le PDF s’imprime, l’Excel calcule les totaux. Aucun formulaire, aucune adresse e-mail à laisser.`,
     cta: 'Choisir un modèle',
     templatesCountLabel: 'modèles par métier',
     formatsValue: '2',
@@ -292,6 +292,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = 
         title: 'Fiche de renseignements',
         description:
           'Fiche du salarié à l’embauche et fiche client, adhérent ou élève, avec le suivi des pièces manquantes dans l’Excel.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'leave-request',
+        tradeLabel: 'Congés et absences',
+        title: 'Demande de congé + planning des congés',
+        description:
+          'Demande de congé ou d’absence avec la réponse de l’employeur, lettres de congé sans solde, planning des congés et soldes calculés dans l’Excel.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'mission-order',
+        tradeLabel: 'Déplacements',
+        title: 'Ordre de mission + état de fin de mission',
+        description:
+          'Ordre de mission ponctuel ou permanent pour un salarié en déplacement, état de fin de mission, registre qui calcule l’écart entre coût prévu et réel.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'proforma-invoice',
+        tradeLabel: 'Facturation',
+        title: 'Facture pro forma + version export',
+        description:
+          'Pro forma avec TVA par taux et acompte, version pour l’export (Incoterm, origine, poids), registre des pro forma avec la facture qui a suivi.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'internal-memo',
+        tradeLabel: 'Employeurs',
+        title: 'Note de service + 3 exemples',
+        description:
+          'Note de service ou d’information à remplir, trois exemples rédigés (fermeture, horaires, sécurité), registre des notes et prise de connaissance signée.',
         formats: 'PDF 2 pages · Word · Excel 3 feuilles',
       },
     ],

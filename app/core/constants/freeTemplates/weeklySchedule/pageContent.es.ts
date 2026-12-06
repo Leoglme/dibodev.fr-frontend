@@ -251,6 +251,6 @@ export const WEEKLY_SCHEDULE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent
     description:
       'Cuando el planning se copia cada lunes, cada cambio sale por SMS uno a uno y nadie sabe ya qué versión es la buena, una herramienta que lleva el planning, avisa al equipo y guarda el historial te devuelve horas. Cuéntame tu organización: te respondo en 24 horas, y si basta con un programa del mercado, te lo digo.',
     button: 'Hablar de mi proyecto',
-    toolPageLinkLabel: 'Comparar los programas para empresas de limpieza',
+    toolPageLinkLabel: 'Comparar los programas de control horario y planificación',
   },
 }

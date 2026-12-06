@@ -512,6 +512,37 @@ export const CONSTRUCTION_COMPANY_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+export const TIME_TRACKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'time-tracking-software',
+  routeName: 'tools-time-tracking-software',
+  icon: 'Clock',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous gérez les horaires d’une équipe${NBSP}?`,
+      text: 'En 6 questions, le test vous dit quel logiciel de planning et de pointage choisir pour vos horaires, vos heures et vos congés, avec les prix 2026 des logiciels du marché et un modèle gratuit de fiche de pointage.',
+      linkLabel: `Faire le test${NBSP}: quel logiciel de planning et de pointage${NBSP}?`,
+      listLabel: `Quel logiciel de planning et de pointage${NBSP}?`,
+      hubDescription: `Plannings, heures pointées, congés et heures supplémentaires${NBSP}: le logiciel qui convient à votre équipe, au bureau, en boutique ou sur chantier, et son prix.`,
+    },
+    en: {
+      emphasizedIntro: 'Do you manage a team’s working hours in France?',
+      text: 'In 6 questions, the test tells you which scheduling and time tracking software to choose for your rotas, hours and leave, with the 2026 prices of the software on the French market.',
+      linkLabel: 'Take the test: which scheduling and time tracking software?',
+      listLabel: 'Which scheduling and time tracking software?',
+      hubDescription:
+        'Rotas, clocked hours, leave and overtime: the software that fits your team, in the office, in a shop or on site, and its price.',
+    },
+    es: {
+      emphasizedIntro: '¿Gestionas los horarios de un equipo en Francia?',
+      text: 'En 6 preguntas, el test te dice qué programa de planificación y control horario elegir para tus turnos, tus horas y tus vacaciones, con los precios 2026 de los programas del mercado francés.',
+      linkLabel: 'Hacer el test: ¿qué software de planificación y control horario?',
+      listLabel: '¿Qué software de planificación y control horario?',
+      hubDescription:
+        'Turnos, horas fichadas, vacaciones y horas extra: el programa que encaja con tu equipo, en la oficina, en tienda o en obra, y su precio.',
+    },
+  },
+}
+
 const AI_APP_CHECK_TEASER: DibodevToolTeaserContent = {
   toolId: AI_APP_CHECK_QUIZ_ID,
   routeName: 'ai-app-takeover',
@@ -813,7 +844,7 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'restaurer-site-wordpress-apres-piratage': WORDPRESS_HACK_CHECK_TEASER,
   'mettre-a-jour-site-joomla-vers-joomla-6': JOOMLA_VERSION_CHECK_TEASER,
   'facture-electronique-artisan-ce-qui-change': E_INVOICING_CHECK_TEASER,
-  'logiciel-gestion-des-temps-feuilles-heures-excel': CLEANING_BUSINESS_SOFTWARE_TEASER,
+  'logiciel-gestion-des-temps-feuilles-heures-excel': TIME_TRACKING_SOFTWARE_TEASER,
   'meilleur-logiciel-garage-automobile-comparatif-2026': BODY_SHOP_SOFTWARE_TEASER,
   'alternative-gad-garage-logiciel-garage': BODY_SHOP_SOFTWARE_TEASER,
   'alternative-gestgarage-logiciel-garage': BODY_SHOP_SOFTWARE_TEASER,
@@ -853,6 +884,7 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
 
 export const TOOL_TEASERS_BY_PROJECT_SLUG: Record<string, DibodevToolTeaserContent> = {
   'driving-school': DRIVING_SCHOOL_SOFTWARE_TEASER,
+  'gestion-temps': TIME_TRACKING_SOFTWARE_TEASER,
   stockpme: INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
   izidoor: LEISURE_BOOKING_SOFTWARE_TEASER,
 }
@@ -909,6 +941,7 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   TRAINING_CENTER_SOFTWARE_TEASER,
   LEISURE_BOOKING_SOFTWARE_TEASER,
   CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
+  TIME_TRACKING_SOFTWARE_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,
   PHP_VULNERABILITY_CHECK_TEASER,

@@ -247,6 +247,6 @@ export const TIME_CLOCK_SHEET_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConten
     title: '¿Cuándo Excel ya no basta?',
     description: `Cuando las hojas de fichaje vuelven tarde, se pasan una a una a la nómina y las horas extra se recalculan a mano cada final de mes, una herramienta que conecta el fichaje, la planificación y la nómina te devuelve horas. Descríbeme tu organización: te respondo en 24${NBSP}h, y si un programa del mercado basta, te lo digo.`,
     button: 'Hablar de mi proyecto',
-    toolPageLinkLabel: 'Comparar los programas para empresas de limpieza',
+    toolPageLinkLabel: 'Comparar los programas de control horario y planificación',
   },
 }

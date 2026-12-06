@@ -31,6 +31,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-body-shop-software': { label: 'Logiciel carrosserie', onlineSince: '2026-11-01' },
   'tools-inventory-management-software': { label: 'Logiciel de gestion de stock', onlineSince: '2026-11-01' },
   'tools-construction-company-software': { label: 'Logiciel entreprise du bâtiment', onlineSince: '2026-12-06' },
+  'tools-time-tracking-software': { label: 'Logiciel de pointage et de planning', onlineSince: '2026-12-06' },
   'tools-email-deliverability-check': { label: 'E-mails en spam : SPF, DKIM, DMARC', onlineSince: '2026-11-01' },
   'tools-website-health-check': { label: 'Tester mon site : 8 vérifications', onlineSince: '2026-11-02' },
   'tools-gdpr-cookie-check': { label: 'Site conforme RGPD : test des cookies', onlineSince: '2026-11-09' },
@@ -186,6 +187,22 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-free-templates-information-form': {
     label: 'Modèle fiche de renseignements',
     onlineSince: '2026-11-29',
+  },
+  'tools-free-templates-leave-request': {
+    label: 'Modèle demande de congé',
+    onlineSince: '2026-12-06',
+  },
+  'tools-free-templates-mission-order': {
+    label: 'Modèle ordre de mission',
+    onlineSince: '2026-12-06',
+  },
+  'tools-free-templates-proforma-invoice': {
+    label: 'Modèle facture pro forma',
+    onlineSince: '2026-12-06',
+  },
+  'tools-free-templates-internal-memo': {
+    label: 'Modèle note de service',
+    onlineSince: '2026-12-06',
   },
   'tools-work-hours-calculator': { label: 'Calcul des heures de travail', onlineSince: '2026-11-22' },
   'tools-vat-calculator': { label: 'Calcul de TVA, HT et TTC', onlineSince: '2026-11-22' },
