@@ -71510,7 +71510,7 @@
       "activar modo ia google",
       "modo ia no aparece",
       "desactivar modo ia google",
-      "funciones ia google",
+      "vistas creadas con ia google",
       "modo ia en chrome"
     ],
     "content": {
@@ -71520,7 +71520,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "En resumen: en ordenador, el Modo IA se abre en la dirección google.com/ai, o escribiendo una pregunta en google.com y luego seleccionando « Modo IA ». En teléfono, está en la pantalla de inicio de la app Google y en Chrome, a la izquierda de la barra de dirección. Si no aparece, ve a google.com/ai: la página de ayuda de Google lista Francia y el francés entre los países y los idiomas donde está disponible.",
+              "text": "En resumen: en ordenador, el Modo IA se abre en la dirección google.com/ai, o escribiendo una pregunta en google.com y luego seleccionando «Modo IA». En teléfono, está en la pantalla de inicio de la app Google y en Chrome, a la izquierda de la barra de direcciones. Si no aparece, ve a google.com/ai: la página de ayuda de Google lista Francia y el francés entre los países y los idiomas donde está disponible.",
               "type": "text"
             }
           ]
@@ -71529,7 +71529,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Estás buscando el « Modo IA » de Google, o ha desaparecido de tu pantalla. Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y veo pasar muchas búsquedas de este tipo. Aquí tienes la respuesta, basada únicamente en las páginas de ayuda oficiales de Google leídas el 6 de diciembre de 2026, con los botones nombrados como Google los nombra.",
+              "text": "Estás buscando el «Modo IA» de Google, o ha desaparecido de tu pantalla. Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y veo pasar muchas búsquedas de este tipo. Aquí tienes la respuesta, basada únicamente en las páginas de ayuda oficiales de Google leídas el 6 de diciembre de 2026, con los botones nombrados como Google los nombra.",
               "type": "text"
             }
           ]
@@ -71559,14 +71559,14 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "1. Escribe google.com/ai en la barra de dirección.",
+              "text": "1. Escribe google.com/ai en la barra de direcciones.",
               "type": "text"
             },
             {
               "type": "hard_break"
             },
             {
-              "text": "2. O ve a www.google.com, escribe una pregunta en la barra de búsqueda y luego haz clic en « Modo IA ».",
+              "text": "2. O ve a www.google.com, escribe una pregunta en la barra de búsqueda y luego haz clic en «Modo IA».",
               "type": "text"
             }
           ]
@@ -71575,7 +71575,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "No hay nada que instalar. Luego escribes tu pregunta en la barra « Haz una pregunta », al final de la pantalla.",
+              "text": "No hay nada que instalar. Luego escribes tu pregunta en la barra «Pregunta lo que quieras», al final de la pantalla.",
               "type": "text"
             }
           ]
@@ -71584,7 +71584,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "En Chrome, Google añade un acceso directo: el botón « Modo IA » a la derecha de la barra de dirección, o a la derecha del campo de búsqueda de una nueva pestaña.",
+              "text": "En Chrome, Google añade un acceso directo: el botón «Modo IA» a la derecha de la barra de direcciones, o a la derecha del campo de búsqueda de una nueva pestaña.",
               "type": "text"
             }
           ]
@@ -71621,7 +71621,7 @@
               "type": "hard_break"
             },
             {
-              "text": "2. Pulsa en « Modo IA » en la pantalla de inicio.",
+              "text": "2. Pulsa en «Modo IA» en la pantalla de inicio.",
               "type": "text"
             }
           ]
@@ -71646,14 +71646,14 @@
               "type": "hard_break"
             },
             {
-              "text": "2. Pulsa en « Modo IA » a la izquierda del campo de búsqueda, o debajo del campo de búsqueda. Este segundo botón te lleva a google.com/aimode.",
+              "text": "2. Pulsa en «Modo IA» a la izquierda del campo de búsqueda, o debajo del campo de búsqueda. Este segundo botón te lleva a google.com/aimode.",
               "type": "text"
             },
             {
               "type": "hard_break"
             },
             {
-              "text": "3. Desde cualquier página, también puedes pulsar en « Modo IA » a la izquierda de la barra de dirección.",
+              "text": "3. Desde cualquier página, también puedes pulsar en «Modo IA» a la izquierda de la barra de direcciones.",
               "type": "text"
             }
           ]
@@ -71662,7 +71662,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Último camino: cuando aparece un Avance de IA en la parte superior de tus resultados, pulsa en « Ver más » al final del avance y luego haz tu siguiente pregunta en la barra « Haz una pregunta ». Google aclara que continúas entonces en Modo IA, sin perder el hilo de tu búsqueda inicial.",
+              "text": "Último camino: cuando aparece una vista creada con IA en la parte superior de tus resultados, pulsa en «Mostrar más» al final de la vista y luego haz tu siguiente pregunta en la barra «Pregunta lo que quieras». Google aclara que continúas entonces en Modo IA, sin perder el hilo de tu búsqueda inicial.",
               "type": "text"
             }
           ]
@@ -71749,7 +71749,7 @@
               ]
             },
             {
-              "text": " Google indica que el Modo IA en Chrome « no está disponible para todos los usuarios » ni en todos los dispositivos por el momento, y que se implementa gradualmente fuera de los Estados Unidos. El botón puede faltar en Chrome aunque google.com/ai funcione. En computadora, también existe una opción, « Siempre mostrar el Modo IA », en el menú del clic derecho sobre la barra de dirección: si está desmarcada, el botón queda oculto.",
+              "text": " Google indica que el Modo IA en Chrome «no está disponible para todos los usuarios» ni en todos los dispositivos por el momento, y que se implementa gradualmente fuera de los Estados Unidos. El botón puede faltar en Chrome aunque google.com/ai funcione. En ordenador, también existe una opción, «Mostrar siempre el Modo IA», en el menú del clic derecho sobre la barra de direcciones: si está desmarcada, el botón queda oculto.",
               "type": "text"
             }
           ]
@@ -71841,7 +71841,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Los Avances de IA no se pueden desactivar.",
+              "text": "Las Vistas creadas con IA no se pueden desactivar.",
               "type": "text",
               "marks": [
                 {
@@ -71850,7 +71850,7 @@
               ]
             },
             {
-              "text": " Google lo escribe así: son una funcionalidad básica de la búsqueda, y no puede desactivarlos. En su lugar, propone el filtro « Web », que se elige después de realizar una búsqueda: muestra solo enlaces de texto, sin Avance de IA.",
+              "text": " Google lo escribe así: son una funcionalidad básica de la búsqueda, y no puedes desactivarlas. En su lugar, propone el filtro «Web», que se elige después de realizar una búsqueda: muestra solo enlaces de texto, sin Vistas creadas con IA.",
               "type": "text"
             }
           ]
@@ -71868,7 +71868,7 @@
               ]
             },
             {
-              "text": ", puedes ocultar el botón: haz clic derecho en la barra de direcciones, luego desmarca « Siempre mostrar el Modo IA ».",
+              "text": ", puedes ocultar el botón: haz clic derecho en la barra de direcciones, luego desmarca «Mostrar siempre el Modo IA».",
               "type": "text"
             }
           ]
@@ -71886,7 +71886,7 @@
               ]
             },
             {
-              "text": ", el espacio de prueba de Google, puedes desactivar el « Modo IA » de Labs: nueva pestaña, « Search Labs », « Gestionar ». Ten en cuenta que esto solo aplica a quienes han activado esta versión de prueba, reservada para mayores de 18 años. No es un interruptor del Modo IA en sí.",
+              "text": ", el espacio de prueba de Google, puedes desactivar el «Modo IA» de Labs: nueva pestaña, «Search Labs», «Gestionar». Ten en cuenta que esto solo aplica a quienes han activado esta versión de prueba, reservada para mayores de 18 años. No es un interruptor del Modo IA en sí.",
               "type": "text"
             }
           ]
@@ -71898,7 +71898,7 @@
           },
           "content": [
             {
-              "text": "Modo IA, Apercus IA, Gemini: no es lo mismo",
+              "text": "Modo IA, Vistas creadas con IA, Gemini: no es lo mismo",
               "type": "text"
             }
           ]
@@ -71907,7 +71907,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "El Aperçu IA",
+              "text": "Una vista creada con IA",
               "type": "text",
               "marks": [
                 {
@@ -71999,7 +71999,7 @@
               "type": "text"
             },
             {
-              "text": "la prueba gratuita « ¿Mi sitio es legible para ChatGPT y otras IA? »",
+              "text": "la prueba gratuita «¿Mi sitio es legible para ChatGPT y otras IA?»",
               "type": "text",
               "marks": [
                 {
@@ -72046,7 +72046,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "No hay nada que activar ni instalar. Ve a google.com/ai, o haz una pregunta en google.com y luego haz clic en « Modo IA ». En el teléfono, presiona « Modo IA » en la pantalla de inicio de la app Google.",
+              "text": "No hay nada que activar ni instalar. Ve a google.com/ai, o haz una pregunta en google.com y luego haz clic en «Modo IA». En el teléfono, presiona «Modo IA» en la pantalla de inicio de la app Google.",
               "type": "text"
             }
           ]
@@ -72067,7 +72067,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Prueba primero google.com/ai, que no depende de ningún botón. En Chrome, Google indica que el Modo IA aún no está disponible para todos y que el botón puede estar oculto por la opción « Siempre mostrar el Modo IA ». Google también menciona que está modificando actualmente los ajustes de la Búsqueda.",
+              "text": "Prueba primero google.com/ai, que no depende de ningún botón. En Chrome, Google indica que el Modo IA aún no está disponible para todos y que el botón puede estar oculto por la opción «Mostrar siempre el Modo IA». Google también menciona que está modificando actualmente los ajustes de la Búsqueda.",
               "type": "text"
             }
           ]
@@ -72109,7 +72109,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Google no describe ninguna configuración para eliminarlo de la búsqueda. Puedes simplemente no abrirlo, elegir el filtro « Web » para obtener solo enlaces, y, en Chrome en computadora, desmarcar « Siempre mostrar el Modo IA ».",
+              "text": "Google no describe ninguna configuración para eliminarlo de la búsqueda. Puedes simplemente no abrirlo, elegir el filtro «Web» para obtener solo enlaces, y, en Chrome en ordenador, desmarcar «Mostrar siempre el Modo IA».",
               "type": "text"
             }
           ]
@@ -72139,7 +72139,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Obtener respuestas optimizadas por IA con el Modo IA en la búsqueda de Google",
+              "text": "Recibir respuestas basadas en IA con el Modo IA en la Búsqueda de Google",
               "type": "text",
               "marks": [
                 {
@@ -72158,7 +72158,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Encontrar información más rápido y fácilmente gracias a los Avances de IA en la búsqueda de Google",
+              "text": "Buscar información de forma más fácil y rápida con Vistas creadas con IA en la Búsqueda de Google",
               "type": "text",
               "marks": [
                 {
@@ -72191,7 +72191,7 @@
               ]
             },
             {
-              "text": " (versiones para computadora, Android e iPhone)",
+              "text": " (versiones para ordenador, Android e iPhone)",
               "type": "text"
             }
           ]

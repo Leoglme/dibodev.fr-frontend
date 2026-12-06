@@ -71498,17 +71498,17 @@
     }
   },
   "blog/mode-ia-google-comment-afficher-activer-desactiver": {
-    "title": "Google AI Mode: How to Display, Activate, or Retrieve It",
+    "title": "Google AI Mode: How to Find It, Turn It On or Get It Back",
     "excerpt": "Where to click to open Google’s AI Mode on desktop and mobile, what to check if it’s missing, and what Google says about disabling it.",
-    "metaTitle": "Google AI Mode: Display, Activate, Retrieve",
+    "metaTitle": "Google AI Mode: How to Find It and Turn It On",
     "metaDescription": "To access Google AI Mode: visit google.com/ai or type a question on google.com, then click ‘AI Mode’. On mobile: use the Google app.",
     "tags": [
       "google ai mode",
-      "display google ai mode",
-      "activate google ai mode",
+      "find google ai mode",
+      "turn on google ai mode",
       "google ai mode missing",
       "disable google ai mode",
-      "google ai previews",
+      "google ai overviews",
       "ai mode in chrome"
     ],
     "content": {
@@ -71518,7 +71518,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "In short: on a computer, the AI Mode is available at google.com/ai, or by typing a question on google.com and then selecting « AI Mode ». On a phone, it is found on the Google app’s home screen, and in Chrome to the left of the address bar. If it doesn’t appear, go to google.com/ai: Google’s help page lists France and French among the countries and languages where it is available.",
+              "text": "In short: on a computer, AI Mode is available at google.com/ai, or by typing a question on google.com and then selecting “AI Mode”. On a phone, it is found on the Google app’s home screen, and in Chrome to the left of the address bar. If it doesn’t appear, go to google.com/ai: Google’s help page lists France and French among the countries and languages where it is available.",
               "type": "text"
             }
           ]
@@ -71527,7 +71527,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "You’re looking for Google’s « AI Mode », or it has disappeared from your screen. I’m Léo Guillaume, a freelance developer near Rennes, and I see many searches of this kind. Here’s the answer, drawn solely from Google’s official help pages as read on December 6, 2026, with buttons named as Google names them.",
+              "text": "You’re looking for Google’s “AI Mode”, or it has disappeared from your screen. I’m Léo Guillaume, a freelance developer near Rennes, and I see many searches of this kind. Here’s the answer, drawn solely from Google’s official help pages as read on December 6, 2026, with buttons named as Google names them.",
               "type": "text"
             }
           ]
@@ -71564,7 +71564,7 @@
               "type": "hard_break"
             },
             {
-              "text": "2. Or go to www.google.com, enter a question in the search bar, then click on « AI Mode ».",
+              "text": "2. Or go to www.google.com, enter a question in the search bar, then click on “AI Mode”.",
               "type": "text"
             }
           ]
@@ -71573,7 +71573,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "There’s nothing to install. Then, type your question in the « Ask a question » bar at the bottom of the screen.",
+              "text": "There’s nothing to install. Then, type your question in the “Ask anything” bar at the bottom of the screen.",
               "type": "text"
             }
           ]
@@ -71582,7 +71582,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "In Chrome, Google adds a shortcut: the « AI Mode » button to the right of the address bar, or to the right of the search field in a new tab.",
+              "text": "In Chrome, Google adds a shortcut: the “AI Mode” button to the right of the address bar, or to the right of the search field in a new tab.",
               "type": "text"
             }
           ]
@@ -71619,7 +71619,7 @@
               "type": "hard_break"
             },
             {
-              "text": "2. Tap « AI Mode » on the home screen.",
+              "text": "2. Tap “AI Mode” on the home screen.",
               "type": "text"
             }
           ]
@@ -71644,14 +71644,14 @@
               "type": "hard_break"
             },
             {
-              "text": "2. Tap « AI Mode » to the left of the search field, or below the search field. This second button takes you to google.com/aimode.",
+              "text": "2. Tap “AI Mode” to the left of the search field, or below the search field. This second button takes you to google.com/aimode.",
               "type": "text"
             },
             {
               "type": "hard_break"
             },
             {
-              "text": "3. From any page, you can also tap « AI Mode » to the left of the address bar.",
+              "text": "3. From any page, you can also tap “AI Mode” to the left of the address bar.",
               "type": "text"
             }
           ]
@@ -71660,7 +71660,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Last path: when an AI Preview appears at the top of your results, tap « Show more » at the bottom of the preview, then ask your next question in the « Ask a question » bar. Google notes that you continue in AI Mode without losing the thread of your initial search.",
+              "text": "Last path: when an AI Overview appears at the top of your results, tap “Show more” at the bottom of the overview, then ask your next question in the “Ask anything” bar. Google notes that you continue in AI Mode without losing the thread of your initial search.",
               "type": "text"
             }
           ]
@@ -71747,7 +71747,7 @@
               ]
             },
             {
-              "text": " Google states that AI Mode in Chrome is « not available to all users » or on all devices at the moment, and that it is being rolled out gradually outside the United States. The button may therefore be missing in Chrome even though google.com/ai works. On a computer, there is also an option, « Always Show AI Mode, » in the right-click menu on the address bar: if it is unchecked, the button is hidden.",
+              "text": " Google states that AI Mode in Chrome is “not available to everyone or on every device at this time”, and that it is being rolled out gradually outside the United States. The button may therefore be missing in Chrome even though google.com/ai works. On a computer, there is also an option, “Always show AI Mode,” in the right-click menu on the address bar: if it is unchecked, the button is hidden.",
               "type": "text"
             }
           ]
@@ -71839,7 +71839,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "AI Snapshots cannot be disabled.",
+              "text": "AI Overviews cannot be disabled.",
               "type": "text",
               "marks": [
                 {
@@ -71848,7 +71848,7 @@
               ]
             },
             {
-              "text": " Google states this explicitly: they are a core feature of search, and you cannot turn them off. Instead, it offers the « Web » filter, which can be selected after launching a search: it displays only text links, without AI Snapshots.",
+              "text": " Google states this explicitly: they are a core feature of search, and you cannot turn them off. Instead, it offers the “Web” filter, which can be selected after launching a search: it displays only text links, without AI Overviews.",
               "type": "text"
             }
           ]
@@ -71866,7 +71866,7 @@
               ]
             },
             {
-              "text": ", you can hide the button: right-click on the address bar, then uncheck « Always Show AI Mode ».",
+              "text": ", you can hide the button: right-click on the address bar, then uncheck “Always show AI Mode”.",
               "type": "text"
             }
           ]
@@ -71884,7 +71884,7 @@
               ]
             },
             {
-              "text": ", Google’s testing space, you can disable Labs’ « AI Mode »: new tab, « Search Labs », « Manage ». Note that this only applies to those who have enabled this beta version, reserved for users aged 18 and up. This is not a toggle for AI Mode itself.",
+              "text": ", Google’s testing space, you can disable Labs’ “AI Mode”: new tab, “Search Labs”, “Manage”. Note that this only applies to those who have enabled this beta version, reserved for users aged 18 and up. This is not a toggle for AI Mode itself.",
               "type": "text"
             }
           ]
@@ -71896,7 +71896,7 @@
           },
           "content": [
             {
-              "text": "AI Mode, AI Snapshots, Gemini: these are not the same thing",
+              "text": "AI Mode, AI Overviews, Gemini: these are not the same thing",
               "type": "text"
             }
           ]
@@ -71905,7 +71905,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "AI Snapshots",
+              "text": "AI Overviews",
               "type": "text",
               "marks": [
                 {
@@ -71914,7 +71914,7 @@
               ]
             },
             {
-              "text": " is an AI-generated summary with links that appears automatically in search results when Google deems it useful. ",
+              "text": " are AI-generated summaries with links that appear automatically in search results when Google deems them useful. ",
               "type": "text"
             },
             {
@@ -71997,7 +71997,7 @@
               "type": "text"
             },
             {
-              "text": "the free test « Is My Site Readable by ChatGPT and Other AIs? »",
+              "text": "the free test “Is My Site Readable by ChatGPT and Other AIs?”",
               "type": "text",
               "marks": [
                 {
@@ -72044,7 +72044,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "There’s nothing to activate or install. Go to google.com/ai, or type a question on google.com and then click on « AI Mode ». On mobile, tap « AI Mode » on the Google app’s home screen.",
+              "text": "There’s nothing to activate or install. Go to google.com/ai, or type a question on google.com and then click on “AI Mode”. On mobile, tap “AI Mode” on the Google app’s home screen.",
               "type": "text"
             }
           ]
@@ -72065,7 +72065,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "First, try google.com/ai, which doesn’t rely on any buttons. In Chrome, Google notes that AI Mode isn’t yet available to everyone, and the button may be hidden by the « Always Show AI Mode » setting. Google also mentions that it’s currently adjusting Search settings.",
+              "text": "First, try google.com/ai, which doesn’t rely on any buttons. In Chrome, Google notes that AI Mode isn’t yet available to everyone, and the button may be hidden by the “Always show AI Mode” setting. Google also mentions that it’s currently adjusting Search settings.",
               "type": "text"
             }
           ]
@@ -72107,7 +72107,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Google doesn’t describe a setting to remove it from search. You can simply avoid opening it, choose the « Web » filter to see only links, and, in Chrome on desktop, uncheck « Always Show AI Mode ».",
+              "text": "Google doesn’t describe a setting to remove it from search. You can simply avoid opening it, choose the “Web” filter to see only links, and, in Chrome on desktop, uncheck “Always show AI Mode”.",
               "type": "text"
             }
           ]
@@ -72137,7 +72137,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Get AI-optimized answers with AI Mode in Google Search",
+              "text": "Get AI-powered responses with AI Mode in Google Search",
               "type": "text",
               "marks": [
                 {
@@ -72156,7 +72156,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Find information faster and easier with AI Snapshots in Google Search",
+              "text": "Find information in faster & easier ways with AI Overviews in Google Search",
               "type": "text",
               "marks": [
                 {
