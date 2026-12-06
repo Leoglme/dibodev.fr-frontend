@@ -481,6 +481,37 @@ export const LEISURE_BOOKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+export const CONSTRUCTION_COMPANY_SOFTWARE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'construction-company-software',
+  routeName: 'tools-construction-company-software',
+  icon: 'Hammer',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous dirigez une entreprise du bâtiment${NBSP}?`,
+      text: 'En 6 questions, le test vous dit quel logiciel choisir pour vos devis, vos achats, vos situations de travaux et le suivi de vos chantiers, avec les prix 2026 des logiciels du bâtiment et un modèle gratuit de PV de réception.',
+      linkLabel: `Faire le test${NBSP}: quel logiciel pour mon entreprise du bâtiment${NBSP}?`,
+      listLabel: `Quel logiciel pour mon entreprise du bâtiment${NBSP}?`,
+      hubDescription: `Devis, achats, situations de travaux, heures et marge par chantier${NBSP}: le logiciel qui convient à votre entreprise de maçonnerie, de rénovation ou de second œuvre, et son prix.`,
+    },
+    en: {
+      emphasizedIntro: 'Running a construction company in France?',
+      text: 'In 6 questions, the test tells you which software to choose for your quotes, purchases, progress invoices and job tracking, with the 2026 prices of the construction software on the French market.',
+      linkLabel: 'Take the test: which software for my construction company?',
+      listLabel: 'Which software for my construction company?',
+      hubDescription:
+        'Quotes, purchases, progress invoices, hours and margin per job: the software that fits your masonry, renovation or finishing company, and its price.',
+    },
+    es: {
+      emphasizedIntro: '¿Diriges una empresa de construcción en Francia?',
+      text: 'En 6 preguntas, el test te dice qué programa elegir para tus presupuestos, tus compras, tus certificaciones de obra y el seguimiento de tus obras, con los precios 2026 de los programas de construcción del mercado francés.',
+      linkLabel: 'Hacer el test: ¿qué software para mi empresa de construcción?',
+      listLabel: '¿Qué software para mi empresa de construcción?',
+      hubDescription:
+        'Presupuestos, compras, certificaciones de obra, horas y margen por obra: el programa que encaja con tu empresa de albañilería, reformas o acabados, y su precio.',
+    },
+  },
+}
+
 const AI_APP_CHECK_TEASER: DibodevToolTeaserContent = {
   toolId: AI_APP_CHECK_QUIZ_ID,
   routeName: 'ai-app-takeover',
@@ -804,7 +835,11 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'chauffagiste-contrats-entretien-outil-sur-mesure': PLUMBING_HEATING_SOFTWARE_TEASER,
   'logiciel-gestion-interventions-techniciens-hors-ligne': FIELD_SERVICE_SOFTWARE_TEASER,
   'electricien-outil-sur-mesure-devis-interventions-factures': ELECTRICIAN_SOFTWARE_TEASER,
-  'artisan-btp-gerer-ses-chantiers-sans-excel-avec-un-outil-dedie': ELECTRICIAN_SOFTWARE_TEASER,
+  'artisan-btp-gerer-ses-chantiers-sans-excel-avec-un-outil-dedie': CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
+  'alternative-obat-logiciel-devis-batiment': CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
+  'alternative-tolteck-logiciel-devis-artisan': ELECTRICIAN_SOFTWARE_TEASER,
+  'alternative-batappli-logiciel-batiment': CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
+  'alternative-batigest-logiciel-batiment': CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
   'coach-sportif-limiter-les-annulations-avec-un-outil-de-reservation-en-ligne': PERSONAL_TRAINER_SOFTWARE_TEASER,
   'logiciel-reservation-en-ligne-sur-mesure-loisirs': LEISURE_BOOKING_SOFTWARE_TEASER,
   'pass-commerce-artisanat-rennes-site-internet': PUBLIC_AID_SIMULATOR_TEASER,
@@ -873,6 +908,7 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   CARPENTRY_SOFTWARE_TEASER,
   TRAINING_CENTER_SOFTWARE_TEASER,
   LEISURE_BOOKING_SOFTWARE_TEASER,
+  CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,
   PHP_VULNERABILITY_CHECK_TEASER,

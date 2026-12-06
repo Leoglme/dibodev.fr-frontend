@@ -4,7 +4,7 @@ export const PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Actualización de PHP de tu web o software: intervención en 24 h',
     description:
-      'Actualizo PHP y tu web WordPress, PrestaShop o software de gestión a distancia, tras una copia de seguridad. Diagnóstico gratuito, desde 190 €, respuesta en 24 h.',
+      '¿Quién puede actualizar PHP en tu web WordPress o PrestaShop? Léo Guillaume, desarrollador freelance: a distancia, desde 190 €. Diagnóstico gratuito en 24 h.',
     serviceName: 'Actualización de PHP de webs, tiendas y software de gestión',
   },
   breadcrumbLabel: 'Actualización de PHP',
@@ -20,7 +20,7 @@ export const PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     titleHighlight1: 'intervención a distancia',
     titlePart2: ' en 24 h',
     description:
-      'Tu hosting dice «no se requiere ninguna acción», tu proveedor no responde, o tu web sigue en PHP 8.1 o anterior y no tiene ningún parche que recibir. Me ocupo a distancia: diagnóstico gratuito en 24 h, copia de seguridad, prueba en una copia, actualización, informe escrito. Los precios se anuncian de antemano.',
+      'Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y trabajo a distancia en toda Francia. Actualizo PHP cuando tu hosting dice «no se requiere ninguna acción», tu proveedor no responde o tu web sigue en PHP 8.1 o anterior: diagnóstico gratuito en 24 h, copia de seguridad, prueba en una copia, informe escrito, precios anunciados de antemano.',
     ctaText: 'Enviar el enlace de mi web',
     secondaryCtaText: 'Ver los precios',
     reassurances: ['Respuesta en 24 h', 'Copia de seguridad primero', 'Precios fijos, anunciados de antemano'],

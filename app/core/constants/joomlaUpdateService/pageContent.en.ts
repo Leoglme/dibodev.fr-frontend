@@ -4,7 +4,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Joomla 6 and PHP 8.3 Update for Your Website: From €190',
     description:
-      'I move your Joomla 3, 4 or 5 website to Joomla 6 and PHP 8.3, remotely, with the same design and working forms. Free diagnosis within 24 hours, from €190.',
+      'Who can move your Joomla 3, 4 or 5 website to Joomla 6? Léo Guillaume, freelance developer: remotely, same design. Free diagnosis within 24 hours, from €190.',
     serviceName: 'Joomla website updates to Joomla 6 and PHP 8.3',
   },
   breadcrumbLabel: 'Joomla update',
@@ -20,7 +20,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     titleHighlight1: 'with the same design',
     titlePart2: '',
     description:
-      'Joomla 3 and 4 no longer receive fixes, Joomla 5 ends in October 2027 and PHP 8.2 on 31 December 2026. I update your website remotely: backup, test on a copy, Joomla 6 and PHP 8.3, then a written report. Your website keeps its design, its content and its forms.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I work remotely anywhere in France. I move your website to Joomla 6 and PHP 8.3 with the same design, content and forms: backup, test on a copy, written report. Joomla 3 and 4 no longer receive fixes and PHP 8.2 ends on 31 December 2026.',
     ctaText: 'Send my website link',
     secondaryCtaText: 'See the prices',
     reassurances: ['Free diagnosis within 24 h', 'Same design', 'Price announced before any work'],

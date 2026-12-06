@@ -238,7 +238,7 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePag
       {
         question: 'And when jobs and reservations pile up?',
         answer:
-          'An Excel template is enough for a few handovers a month. Beyond that, you have to find the right photo, warn the right subcontractor and chase at the right date, job after job: that is where software that keeps each reservation with its photo, its company and its deadline saves time. If you run a joinery business, the test on the tool page tells you which software to choose, reservations after fitting included.',
+          'An Excel template is enough for a few handovers a month. Beyond that, you have to find the right photo, warn the right subcontractor and chase at the right date, job after job: that is where software that keeps each reservation with its photo, its company and its deadline saves time. If you run a construction company, the test on the tool page tells you which software to choose, reservation tracking included.',
       },
     ],
   },
@@ -247,6 +247,6 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePag
     description:
       'When reservations get written in a notebook, sent as photos by text message and chased from memory, job after job, a tool that keeps them with their photo, their company and their deadline gives you hours back. Describe your jobs to me: I reply within 24 hours, and if off-the-shelf software is enough, I tell you so.',
     button: 'Discuss my project',
-    toolPageLinkLabel: 'Compare joinery software',
+    toolPageLinkLabel: 'Compare construction software',
   },
 }

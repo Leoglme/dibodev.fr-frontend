@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const AI_AUTOMATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: '¿Quién puede automatizar una tarea con IA en mi empresa?',
-    description: `Respuestas, correos, facturas, presupuestos, recordatorios: automatizo una tarea repetitiva con IA. Primera opinión gratis en 48${NBSP}h, desde 2.500${NBSP}€.`,
+    description: `¿Quién puede automatizar una tarea repetitiva con IA? Léo Guillaume, desarrollador freelance: correos, facturas. Opinión gratis en 48${NBSP}h, desde 2.500${NBSP}€.`,
     serviceName: 'Automatización de una tarea repetitiva con IA para pymes y autónomos',
   },
   breadcrumbLabel: 'Automatización con IA',

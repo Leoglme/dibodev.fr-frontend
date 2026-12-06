@@ -4,7 +4,7 @@ export const PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'PHP Update for Your Website or Software: Done Within 24 h',
     description:
-      'I update PHP and your WordPress, PrestaShop site or business software remotely, after a backup. Free diagnosis, from €190, reply within 24 hours.',
+      'Who can update PHP on your WordPress or PrestaShop site? Léo Guillaume, freelance developer: remotely, from €190. Free diagnosis within 24 hours.',
     serviceName: 'PHP update for websites, online stores and business software',
   },
   breadcrumbLabel: 'PHP update',
@@ -20,7 +20,7 @@ export const PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     titleHighlight1: 'remote work',
     titlePart2: ' within 24 h',
     description:
-      'Your host says “no action required”, your provider does not answer, or your site is still on PHP 8.1 or older with no fix to receive. I handle it remotely: free diagnosis within 24 hours, backup, test on a copy, update, written report. Prices are announced up front.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I work remotely anywhere in France. I update PHP when your host says “no action required”, your provider does not answer, or your site is still on PHP 8.1 or older: free diagnosis within 24 hours, backup, test on a copy, written report, prices announced up front.',
     ctaText: 'Send my website link',
     secondaryCtaText: 'See the prices',
     reassurances: ['Reply within 24 h', 'Backup first', 'Fixed prices, announced up front'],

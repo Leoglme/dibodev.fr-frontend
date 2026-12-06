@@ -5,7 +5,7 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
   meta: {
     title: 'My WordPress site was hacked: who can clean it up?',
     description:
-      'Hacked WordPress site? I clean it remotely: copy, clean-up, passwords, updates, written report. Free first opinion within 48 hours, then a quote.',
+      'Who can clean up your hacked WordPress site? Léo Guillaume, freelance developer: copy, clean-up, passwords, updates. Free first opinion within 48 hours.',
     serviceName: 'Clean-up and securing of hacked WordPress sites',
   },
   breadcrumbLabel: 'Hacked WordPress site clean-up',

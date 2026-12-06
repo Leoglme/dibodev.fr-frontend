@@ -60,13 +60,12 @@
       >
         {{ wording.contactButtonLabel }}
       </DibodevButton>
-      <DibodevToolTeaser
-        v-if="selectedVolume === 'medium' || selectedVolume === 'high'"
-        :teaser="props.teaser"
-        :trackingLocation="FREE_TEMPLATE_DOWNLOAD_FOLLOW_UP_TRACKING_LOCATION"
-        tone="tint"
-      />
     </div>
+    <DibodevToolTeaser
+      :teaser="props.teaser"
+      :trackingLocation="FREE_TEMPLATE_DOWNLOAD_FOLLOW_UP_TRACKING_LOCATION"
+      tone="white"
+    />
   </div>
 </template>
 
@@ -96,7 +95,7 @@ import { TRACKING_EVENTS } from '~/core/constants/trackingEvents'
 const SELECTED_VOLUME_CLASSES: string = 'border-primary bg-primary text-white'
 const UNSELECTED_VOLUME_CLASSES: string = 'border-gray-400 bg-white text-gray-100 hover:border-primary'
 
-/** Question asked once a template file has been downloaded: the monthly volume answered decides the next step offered. */
+/** Shown once a template file has been downloaded: a question on the monthly volume, whose answer decides the advice, and the trade test, offered whether the visitor answers or not. */
 const props: DibodevFreeTemplateDownloadFollowUpProps = defineProps({
   teaser: {
     type: Object as PropType<DibodevToolTeaserContent>,

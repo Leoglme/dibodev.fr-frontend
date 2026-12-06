@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const HACKED_WORDPRESS_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Mon site WordPress a été piraté${NBSP}: qui peut le nettoyer${NBSP}?`,
-    description: `Site WordPress piraté${NBSP}? Je le nettoie à distance${NBSP}: copie, nettoyage, mots de passe, mises à jour, compte rendu écrit. Premier avis gratuit sous 48${NBSP}h.`,
+    description: `Qui peut nettoyer votre site WordPress piraté${NBSP}? Léo Guillaume, freelance${NBSP}: copie, nettoyage, mots de passe, mises à jour. Premier avis gratuit sous 48${NBSP}h.`,
     serviceName: 'Nettoyage et remise en sécurité de sites WordPress piratés',
   },
   breadcrumbLabel: 'Nettoyage de site WordPress piraté',

@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const HACKED_WORDPRESS_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Han hackeado mi WordPress: ¿quién puede limpiarlo?',
-    description: `¿Web WordPress hackeada? La limpio a distancia: copia, limpieza, contraseñas, actualizaciones, informe escrito. Primera opinión gratis en 48${NBSP}h.`,
+    description: `¿Quién puede limpiar tu web WordPress hackeada? Léo Guillaume, desarrollador freelance: copia, limpieza, contraseñas, actualizaciones. Opinión gratis en 48${NBSP}h.`,
     serviceName: 'Limpieza y puesta en seguridad de webs WordPress hackeadas',
   },
   breadcrumbLabel: 'Limpieza de WordPress hackeado',

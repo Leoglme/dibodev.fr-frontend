@@ -227,7 +227,7 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePag
       },
       {
         question: `Et quand les chantiers et les réserves se multiplient${NBSP}?`,
-        answer: `Un modèle Excel suffit pour quelques réceptions par mois. Au-delà, il faut retrouver la bonne photo, prévenir le bon sous-traitant et relancer à la bonne date, chantier après chantier${NBSP}: c’est là qu’un logiciel qui garde chaque réserve avec sa photo, son entreprise et son échéance fait gagner du temps. Si vous êtes menuisier ou agenceur, le test de la page outil vous dit quel logiciel choisir, réserves après la pose comprises.`,
+        answer: `Un modèle Excel suffit pour quelques réceptions par mois. Au-delà, il faut retrouver la bonne photo, prévenir le bon sous-traitant et relancer à la bonne date, chantier après chantier${NBSP}: c’est là qu’un logiciel qui garde chaque réserve avec sa photo, son entreprise et son échéance fait gagner du temps. Si vous dirigez une entreprise du bâtiment, le test de la page outil vous dit quel logiciel choisir, suivi des réserves compris.`,
       },
     ],
   },
@@ -235,6 +235,6 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePag
     title: `Quand Excel ne suffit plus${NBSP}?`,
     description: `Quand les réserves se notent sur un carnet, partent en photo par SMS et se relancent de mémoire, chantier après chantier, un outil qui les garde avec leur photo, leur entreprise et leur échéance vous rend des heures. Décrivez-moi vos chantiers${NBSP}: je vous réponds sous 24${NBSP}h, et si un logiciel du marché suffit, je vous le dis.`,
     button: 'Discuter de mon projet',
-    toolPageLinkLabel: 'Comparer les logiciels pour menuisiers',
+    toolPageLinkLabel: 'Comparer les logiciels du bâtiment',
   },
 }

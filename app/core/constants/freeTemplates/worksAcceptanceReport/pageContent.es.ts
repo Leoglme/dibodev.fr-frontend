@@ -239,7 +239,7 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePag
       {
         question: '¿Y cuando las obras y las reservas se multiplican?',
         answer:
-          'Una plantilla Excel basta para unas cuantas recepciones al mes. Más allá, hay que encontrar la foto buena, avisar al subcontratista correcto y reclamar en la fecha justa, obra tras obra: ahí es donde un programa que guarda cada reserva con su foto, su empresa y su plazo ahorra tiempo. Si tienes una carpintería, el test de la página de la herramienta te dice qué programa elegir, reservas después de la instalación incluidas.',
+          'Una plantilla Excel basta para unas cuantas recepciones al mes. Más allá, hay que encontrar la foto buena, avisar al subcontratista correcto y reclamar en la fecha justa, obra tras obra: ahí es donde un programa que guarda cada reserva con su foto, su empresa y su plazo ahorra tiempo. Si diriges una empresa de construcción, el test de la página de la herramienta te dice qué programa elegir, seguimiento de las reservas incluido.',
       },
     ],
   },
@@ -247,6 +247,6 @@ export const WORKS_ACCEPTANCE_REPORT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePag
     title: '¿Cuándo Excel ya no basta?',
     description: `Cuando las reservas se apuntan en una libreta, se mandan en foto por SMS y se reclaman de memoria, obra tras obra, una herramienta que las guarda con su foto, su empresa y su plazo te devuelve horas. Descríbeme tus obras: te respondo en 24${NBSP}h, y si un programa del mercado basta, te lo digo.`,
     button: 'Hablar de mi proyecto',
-    toolPageLinkLabel: 'Comparar los programas para carpinterías',
+    toolPageLinkLabel: 'Comparar los programas de construcción',
   },
 }

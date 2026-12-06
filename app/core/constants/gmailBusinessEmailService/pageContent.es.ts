@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: `Correo profesional en Gmail: ajuste a distancia desde 90${NBSP}€`,
-    description: `Gmail gratuito elimina «Enviar como» en enero de 2027. Configuro tu dirección profesional a distancia: diagnóstico gratuito, desde 90${NBSP}€.`,
+    description: `Desde enero de 2027, Gmail gratuito ya no enviará con tu dirección profesional: ¿quién puede ayudarte? Léo Guillaume, desarrollador freelance, desde 90${NBSP}€.`,
     serviceName: 'Configuración de la dirección de correo profesional en Gmail y paso a Google Workspace',
   },
   breadcrumbLabel: 'Dirección de correo profesional en Gmail',
@@ -20,7 +20,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     titlePart1: 'Tu dirección de correo profesional en Gmail después de enero de 2027: ',
     titleHighlight1: 'hago los ajustes',
     titlePart2: ' a distancia',
-    description: `A partir de enero de 2027, según Google, una cuenta de Gmail gratuita ya no podrá enviar con una dirección alojada en otro proveedor («Enviar como») ni recoger los correos de esa dirección («Consultar el correo de otras cuentas»). Si lees tu dirección profesional en Gmail, hay un ajuste que hacer antes. Me ocupo a distancia: diagnóstico gratuito en 24${NBSP}h, y luego o bien un reenvío a tu Gmail, o bien el paso de tu Gmail a Google Workspace, con las pruebas de envío y de recepción. El precio se anuncia antes de empezar.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y trabajo a distancia en toda Francia. Me ocupo del ajuste que hay que hacer si lees tu dirección profesional en Gmail: a partir de enero de 2027, según Google, una cuenta de Gmail gratuita ya no podrá enviar con una dirección alojada en otro proveedor («Enviar como») ni recoger los correos de esa dirección («Consultar el correo de otras cuentas»). Diagnóstico gratuito en 24${NBSP}h, y luego o bien un reenvío a tu Gmail, o bien el paso de tu Gmail a Google Workspace, con las pruebas de envío y de recepción. El precio se anuncia antes de empezar.`,
     ctaText: 'Enviar mi dirección',
     secondaryCtaText: 'Ver los precios',
     reassurances: [`Respuesta en 24${NBSP}h`, 'Ningún correo perdido', 'Precio anunciado antes de empezar'],

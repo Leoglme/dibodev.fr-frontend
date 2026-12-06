@@ -4,8 +4,7 @@ import { NBSP } from '~/core/constants/typography'
 export const JOOMLA_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Mise à jour Joomla 6 et PHP 8.3 de votre site : dès 190 €',
-    description:
-      'Je passe votre site Joomla 3, 4 ou 5 à Joomla 6 et PHP 8.3, à distance, présentation et formulaires identiques. Diagnostic gratuit sous 24 h, dès 190 €.',
+    description: `Qui peut passer votre site Joomla 3, 4 ou 5 à Joomla 6${NBSP}? Léo Guillaume, freelance${NBSP}: à distance, même présentation. Diagnostic gratuit sous 24${NBSP}h, dès 190${NBSP}€.`,
     serviceName: 'Mise à jour de sites Joomla vers Joomla 6 et PHP 8.3',
   },
   breadcrumbLabel: 'Mise à jour Joomla',
@@ -20,7 +19,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     titlePart1: `Mise à jour Joomla${NBSP}: votre site passe à Joomla 6 et PHP 8.3, `,
     titleHighlight1: 'sans changer d’apparence',
     titlePart2: '',
-    description: `Joomla 3 et 4 ne reçoivent plus de correctifs, Joomla 5 s’arrête en octobre 2027 et PHP 8.2 le 31 décembre 2026. Je mets votre site à jour à distance${NBSP}: sauvegarde, test sur une copie, Joomla 6 et PHP 8.3, puis compte rendu écrit. Votre site garde sa présentation, ses contenus et ses formulaires.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je travaille à distance partout en France. Je passe votre site à Joomla 6 et PHP 8.3 sans changer sa présentation, ses contenus ni ses formulaires${NBSP}: sauvegarde, test sur une copie, compte rendu écrit. Joomla 3 et 4 n’ont plus de correctifs et PHP 8.2 s’arrête le 31 décembre 2026.`,
     ctaText: 'Envoyer le lien de mon site',
     secondaryCtaText: 'Voir les prix',
     reassurances: [`Diagnostic gratuit sous 24${NBSP}h`, 'Présentation identique', 'Prix annoncé avant de commencer'],

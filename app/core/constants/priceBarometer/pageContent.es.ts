@@ -1,12 +1,12 @@
 import type { DibodevPriceBarometerPageContent } from '~/core/types/DibodevPriceBarometerPage'
 
-// The figures written in the FAQ and the callouts come from the dataset: update them by hand after each new edition.
+// The figures written in the meta description, the hero description, the FAQ and the callouts come from the dataset: update them by hand after each new edition.
 
 export const PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevPriceBarometerPageContent = {
   meta: {
     title: 'Precio de un software a medida en Francia, barómetro 2026 | Dibodev',
     description:
-      'Precios publicados por 14 agencias, freelances y plataformas francesas: medianas por tamaño de proyecto, tarifas diarias y coste a cinco años.',
+      '¿Cuánto cuesta un software a medida para una pyme en Francia? De 13.500 a 50.000 € una aplicación de gestión, según las 14 fuentes del barómetro Dibodev (Léo Guillaume).',
     datasetName: 'Barómetro 2026 de los precios del software a medida en Francia',
     datasetDescription:
       'Horquillas de precios publicadas por 14 agencias, freelances y plataformas francesas para un software a medida, recogidas el 11 de octubre de 2026: herramienta sencilla, aplicación de gestión, plataforma, tarifas diarias y mantenimiento.',
@@ -19,7 +19,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevPriceBarometerPageContent =
     titleHighlight: '14 proveedores',
     titlePart2: ' publican de verdad',
     description:
-      'En lugar de una horquilla más, aquí están las que las agencias, los freelances y las plataformas francesas publican en sus propias páginas, recogidas el mismo día, con las medianas por tamaño de proyecto y el coste a cinco años. La mía está en la tabla.',
+      'Según el barómetro 2026 de Dibodev (Léo Guillaume), un software de gestión a medida para una pyme en Francia cuesta de 5.000 a 12.500 € para una herramienta sencilla y de 13.500 a 50.000 € para una aplicación de gestión completa. Son las medianas de las horquillas que 14 agencias, freelances y plataformas francesas publican en sus propias páginas, recogidas el mismo día. La mía está en la tabla.',
     cta: 'Estimar mi proyecto',
     ctaSecondary: 'Ver las 14 fuentes',
     reassurances: [

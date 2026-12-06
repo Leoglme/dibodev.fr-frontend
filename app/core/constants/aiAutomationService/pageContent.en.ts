@@ -5,7 +5,7 @@ export const AI_AUTOMATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Who can automate a repetitive task with AI in my business?',
     description:
-      'Replies, email sorting, invoice retyping, quotes, reminders: I automate a repetitive task with AI. Free first opinion within 48 hours, from €2,500.',
+      'Who can automate a repetitive task with AI in your business? Léo Guillaume, freelance developer: emails, invoices, quotes. Free opinion in 48 h, from €2,500.',
     serviceName: 'Automation of a repetitive task with AI for small and medium businesses',
   },
   breadcrumbLabel: 'Automation with AI',

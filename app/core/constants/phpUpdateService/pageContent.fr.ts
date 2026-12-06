@@ -4,8 +4,7 @@ import { NBSP } from '~/core/constants/typography'
 export const PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Mise à jour PHP de votre site ou logiciel : intervention 24 h',
-    description:
-      'Je mets à jour PHP et votre site WordPress, PrestaShop ou logiciel métier à distance, après sauvegarde. Diagnostic gratuit, dès 190 €, réponse sous 24 h.',
+    description: `Qui peut mettre à jour PHP sur votre site WordPress ou PrestaShop${NBSP}? Léo Guillaume, freelance${NBSP}: à distance, dès 190${NBSP}€. Diagnostic gratuit sous 24${NBSP}h.`,
     serviceName: 'Mise à jour PHP de sites, boutiques et logiciels métier',
   },
   breadcrumbLabel: 'Mise à jour PHP',
@@ -20,7 +19,7 @@ export const PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     titlePart1: 'Mise à jour PHP de votre site, boutique ou logiciel : ',
     titleHighlight1: 'intervention à distance',
     titlePart2: ' sous 24 h',
-    description: `Votre hébergeur dit « aucune action requise », votre prestataire ne répond pas, ou votre site est resté en PHP 8.1 ou plus ancien et n’a aucun correctif à recevoir. Je m’en occupe à distance${NBSP}: diagnostic gratuit sous 24${NBSP}h, sauvegarde, test sur une copie, mise à jour, compte rendu écrit. Les prix sont annoncés d’avance.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je travaille à distance partout en France. Je mets à jour PHP quand votre hébergeur dit « aucune action requise », que votre prestataire ne répond pas ou que votre site est resté en PHP 8.1 ou plus ancien${NBSP}: diagnostic gratuit sous 24${NBSP}h, sauvegarde, test sur une copie, compte rendu écrit, prix annoncés d’avance.`,
     ctaText: 'Envoyer le lien de mon site',
     secondaryCtaText: 'Voir les prix',
     reassurances: ['Réponse sous 24 h', 'Sauvegarde avant tout', 'Prix fixes, annoncés d’avance'],

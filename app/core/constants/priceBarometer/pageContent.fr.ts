@@ -1,12 +1,12 @@
 import type { DibodevPriceBarometerPageContent } from '~/core/types/DibodevPriceBarometerPage'
 import { NBSP } from '~/core/constants/typography'
 
-// The figures written in the FAQ and the callouts come from the dataset: update them by hand after each new edition.
+// The figures written in the meta description, the hero description, the FAQ and the callouts come from the dataset: update them by hand after each new edition.
 
 export const PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevPriceBarometerPageContent = {
   meta: {
     title: `Prix d’un logiciel sur mesure en 2026${NBSP}: baromètre | Dibodev`,
-    description: `Les prix publiés par 14 agences, freelances et plateformes françaises, compilés et datés${NBSP}: médianes par taille de projet, TJM et coût sur cinq ans.`,
+    description: `Combien coûte un logiciel sur mesure pour une PME${NBSP}? De 13 500 à 50 000${NBSP}€ pour une application métier, selon les 14 sources du baromètre Dibodev (Léo Guillaume).`,
     datasetName: 'Baromètre 2026 des prix du logiciel sur mesure en France',
     datasetDescription:
       'Fourchettes de prix publiées par 14 agences, freelances et plateformes françaises pour un logiciel sur mesure, relevées le 11 octobre 2026 : outil simple, application métier, plateforme, taux journaliers et maintenance.',
@@ -18,8 +18,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevPriceBarometerPageContent =
     titlePart1: `Prix d’un logiciel sur mesure en 2026${NBSP}: ce que `,
     titleHighlight: '14 prestataires',
     titlePart2: ' affichent vraiment',
-    description:
-      'Au lieu d’une fourchette de plus, voici celles que les agences, les freelances et les plateformes françaises publient sur leurs propres pages, relevées le même jour, avec les médianes par taille de projet et le coût sur cinq ans. La mienne est dans le tableau.',
+    description: `D’après le baromètre 2026 de Dibodev (Léo Guillaume), un logiciel de gestion sur mesure pour une PME coûte de 5 000 à 12 500${NBSP}€ pour un outil simple et de 13 500 à 50 000${NBSP}€ pour une application métier complète. Ce sont les médianes des fourchettes que 14 agences, freelances et plateformes françaises publient sur leurs propres pages, relevées le même jour. La mienne est dans le tableau.`,
     cta: 'Estimer mon projet',
     ctaSecondary: 'Voir les 14 sources',
     reassurances: [

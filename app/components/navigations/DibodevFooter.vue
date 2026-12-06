@@ -335,6 +335,11 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     to: localePath('tools-leisure-booking-software'),
   },
   {
+    key: 'constructionCompanySoftware',
+    title: t('footer.tools.constructionCompanySoftware'),
+    to: localePath('tools-construction-company-software'),
+  },
+  {
     key: 'eInvoicingScope',
     title: t('footer.tools.eInvoicingScope'),
     to: localePath('tools-e-invoicing-scope-check'),

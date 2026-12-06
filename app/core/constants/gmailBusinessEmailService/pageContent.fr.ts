@@ -4,7 +4,7 @@ import { NBSP } from '~/core/constants/typography'
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Adresse pro sur Gmail${NBSP}: configuration à distance dès 90${NBSP}€`,
-    description: `Gmail gratuit arrête «${NBSP}Envoyer en tant que${NBSP}» en janvier 2027. Je configure votre adresse professionnelle à distance${NBSP}: diagnostic gratuit, à partir de 90${NBSP}€.`,
+    description: `Dès janvier 2027, Gmail gratuit n’enverra plus avec votre adresse professionnelle${NBSP}: qui peut vous aider${NBSP}? Léo Guillaume, freelance${NBSP}: réglage à distance, dès 90${NBSP}€.`,
     serviceName: 'Réglage de l’adresse mail professionnelle dans Gmail et passage à Google Workspace',
   },
   breadcrumbLabel: 'Adresse mail professionnelle dans Gmail',
@@ -19,7 +19,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     titlePart1: `Votre adresse mail professionnelle dans Gmail après janvier 2027${NBSP}: `,
     titleHighlight1: 'je fais les réglages',
     titlePart2: ' à distance',
-    description: `À partir de janvier 2027, d’après Google, un Gmail gratuit ne pourra plus envoyer avec une adresse hébergée ailleurs («${NBSP}Envoyer en tant que${NBSP}») ni aller chercher ses mails («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Si vous lisez votre adresse professionnelle dans Gmail, il y a un réglage à faire avant. Je m’en occupe à distance${NBSP}: diagnostic gratuit sous 24${NBSP}h, puis soit un transfert vers votre Gmail, soit le passage de votre Gmail en Google Workspace, avec les essais d’envoi et de réception. Le prix est annoncé avant de commencer.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je travaille à distance partout en France. Je m’occupe du réglage à faire si vous lisez votre adresse professionnelle dans Gmail${NBSP}: à partir de janvier 2027, d’après Google, un Gmail gratuit ne pourra plus envoyer avec une adresse hébergée ailleurs («${NBSP}Envoyer en tant que${NBSP}») ni aller chercher ses mails («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Diagnostic gratuit sous 24${NBSP}h, puis soit un transfert vers votre Gmail, soit le passage de votre Gmail en Google Workspace, avec les essais d’envoi et de réception. Le prix est annoncé avant de commencer.`,
     ctaText: 'Envoyer mon adresse',
     secondaryCtaText: 'Voir les prix',
     reassurances: ['Réponse sous 24 h', 'Aucun mail perdu', 'Prix annoncé avant de commencer'],

@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Recuperar una web o aplicación sin su desarrollador',
-    description: `¿Tu desarrollador ya no responde? Me hago cargo de tu web o tu aplicación a distancia: accesos, copia de seguridad, revisión. Primera opinión gratis en 48${NBSP}h.`,
+    description: `Tu desarrollador ya no responde: ¿quién puede recuperar tu web o tu aplicación? Léo Guillaume, desarrollador freelance, a distancia. Opinión gratis en 48${NBSP}h.`,
     serviceName: 'Recuperación de webs y aplicaciones escritas por otro desarrollador',
   },
   breadcrumbLabel: 'Recuperar una web o una aplicación',

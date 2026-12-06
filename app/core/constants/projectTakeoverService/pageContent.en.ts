@@ -5,7 +5,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
   meta: {
     title: 'Take over a website or app when your developer is gone',
     description:
-      'Your developer no longer answers? I take over your website or app remotely: access, backup, review of what is there. Free first opinion within 48 hours.',
+      'Your developer no longer answers: who can take over your website or app? Léo Guillaume, freelance developer, remotely. Free first opinion within 48 hours.',
     serviceName: 'Takeover of websites and applications written by another developer',
   },
   breadcrumbLabel: 'Website or app takeover',

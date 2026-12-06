@@ -30,6 +30,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-leisure-booking-software': { label: 'Logiciel réservation activités de loisirs', onlineSince: '2026-11-01' },
   'tools-body-shop-software': { label: 'Logiciel carrosserie', onlineSince: '2026-11-01' },
   'tools-inventory-management-software': { label: 'Logiciel de gestion de stock', onlineSince: '2026-11-01' },
+  'tools-construction-company-software': { label: 'Logiciel entreprise du bâtiment', onlineSince: '2026-12-06' },
   'tools-email-deliverability-check': { label: 'E-mails en spam : SPF, DKIM, DMARC', onlineSince: '2026-11-01' },
   'tools-website-health-check': { label: 'Tester mon site : 8 vérifications', onlineSince: '2026-11-02' },
   'tools-gdpr-cookie-check': { label: 'Site conforme RGPD : test des cookies', onlineSince: '2026-11-09' },

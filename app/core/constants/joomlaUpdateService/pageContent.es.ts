@@ -4,7 +4,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Actualización a Joomla 6 y PHP 8.3 de tu web: desde 190 €',
     description:
-      'Paso tu web Joomla 3, 4 o 5 a Joomla 6 y PHP 8.3, a distancia, con el mismo diseño y los mismos formularios. Diagnóstico gratuito en 24 h, desde 190 €.',
+      '¿Quién puede pasar tu Joomla 3, 4 o 5 a Joomla 6? Léo Guillaume, desarrollador freelance: a distancia, mismo diseño. Diagnóstico gratis en 24 h, desde 190 €.',
     serviceName: 'Actualización de webs Joomla a Joomla 6 y PHP 8.3',
   },
   breadcrumbLabel: 'Actualización de Joomla',
@@ -20,7 +20,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     titleHighlight1: 'sin cambiar de aspecto',
     titlePart2: '',
     description:
-      'Joomla 3 y 4 ya no reciben correcciones, Joomla 5 termina en octubre de 2027 y PHP 8.2 el 31 de diciembre de 2026. Actualizo tu web a distancia: copia de seguridad, prueba en una copia, Joomla 6 y PHP 8.3, y después un informe escrito. Tu web conserva su diseño, sus contenidos y sus formularios.',
+      'Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y trabajo a distancia en toda Francia. Paso tu web a Joomla 6 y PHP 8.3 sin cambiar su diseño, sus contenidos ni sus formularios: copia de seguridad, prueba en una copia, informe escrito. Joomla 3 y 4 ya no reciben correcciones y PHP 8.2 termina el 31 de diciembre de 2026.',
     ctaText: 'Enviar el enlace de mi web',
     secondaryCtaText: 'Ver los precios',
     reassurances: ['Diagnóstico gratuito en 24 h', 'Mismo diseño', 'Precio anunciado antes de empezar'],

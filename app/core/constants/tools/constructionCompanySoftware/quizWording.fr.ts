@@ -1,0 +1,267 @@
+import type { DibodevTradeQuizWording } from '~/core/types/DibodevTradeSoftwareQuiz'
+import { NBSP } from '~/core/constants/typography'
+
+export const CONSTRUCTION_COMPANY_QUIZ_WORDING_FR: DibodevTradeQuizWording = {
+  numberLocale: 'fr-FR',
+  quizName: `Quel logiciel pour votre entreprise du bâtiment${NBSP}?`,
+  questions: [
+    {
+      id: 'team',
+      title: `Combien êtes-vous, chantiers et bureau compris${NBSP}?`,
+      helpText: 'Compagnons, chefs de chantier, bureau et vous compris.',
+      leadMessageLabel: 'Équipe',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '1', unit: 'personne', icon: null },
+        { id: '2-4', label: '2 à 4', unit: 'personnes', icon: null },
+        { id: '5-10', label: '5 à 10', unit: 'personnes', icon: null },
+        { id: '10+', label: '+ de 10', unit: 'personnes', icon: null },
+      ],
+    },
+    {
+      id: 'sites',
+      title: `Combien de dépôts ou d’agences${NBSP}?`,
+      helpText: 'Chaque adresse d’où partent vos équipes, sans compter vos chantiers.',
+      leadMessageLabel: 'Dépôts et agences',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '1', unit: 'adresse', icon: null },
+        { id: '2-3', label: '2 ou 3', unit: 'adresses', icon: null },
+        { id: '4+', label: '4 et +', unit: 'adresses', icon: null },
+      ],
+    },
+    {
+      id: 'scope',
+      title: `Que faites-vous${NBSP}?`,
+      helpText: '',
+      leadMessageLabel: 'Activités',
+      display: 'cards',
+      selection: 'multiple',
+      maxSelected: null,
+      options: [
+        { id: 'masonry', label: 'Maçonnerie et gros œuvre', unit: '', icon: 'Hammer' },
+        { id: 'renovation', label: 'Rénovation tous corps d’état', unit: '', icon: 'Wrench' },
+        {
+          id: 'finishing',
+          label: `Second œuvre${NBSP}: plâtrerie, peinture, carrelage, sols`,
+          unit: '',
+          icon: 'Palette',
+        },
+        {
+          id: 'contracts',
+          label: 'Marchés avec situations de travaux, en direct ou en sous-traitance',
+          unit: '',
+          icon: 'ClipboardCheck',
+        },
+      ],
+    },
+    {
+      id: 'pains',
+      title: `Qu’est-ce qui vous prend le plus de temps${NBSP}?`,
+      helpText: '',
+      leadMessageLabel: 'Ce qui prend du temps',
+      display: 'list',
+      selection: 'multiple',
+      maxSelected: 3,
+      options: [
+        { id: 'quotes', label: 'Faire les devis et chiffrer les ouvrages', unit: '', icon: null },
+        { id: 'purchases', label: 'Suivre les achats et les prix des fournisseurs', unit: '', icon: null },
+        { id: 'planning', label: 'Caler les équipes et les chantiers', unit: '', icon: null },
+        { id: 'siteTracking', label: 'Suivre l’avancement et les heures de chaque chantier', unit: '', icon: null },
+        {
+          id: 'progressInvoices',
+          label: 'Établir les situations de travaux et suivre les retenues de garantie',
+          unit: '',
+          icon: null,
+        },
+        { id: 'jobCosting', label: 'Savoir si un chantier a rapporté', unit: '', icon: null },
+        { id: 'payments', label: 'Facturer les acomptes et relancer les impayés', unit: '', icon: null },
+        { id: 'snags', label: 'Suivre les réserves après la réception', unit: '', icon: null },
+      ],
+    },
+    {
+      id: 'current',
+      title: `Utilisez-vous déjà un logiciel de gestion${NBSP}?`,
+      helpText: '',
+      leadMessageLabel: 'Logiciel actuel',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        {
+          id: 'none',
+          label: 'Non, des devis sur Excel ou Word et un carnet de chantier',
+          unit: '',
+          icon: 'FileSpreadsheet',
+        },
+        {
+          id: 'unfit',
+          label: 'Oui, mais il colle mal à nos chantiers, ou nos outils ne se parlent pas',
+          unit: '',
+          icon: 'AlertCircle',
+        },
+        { id: 'fit', label: 'Oui, et il nous convient', unit: '', icon: 'CheckCircle' },
+      ],
+    },
+    {
+      id: 'priority',
+      title: `Qu’est-ce qui compte le plus pour vous${NBSP}?`,
+      helpText: '',
+      leadMessageLabel: 'Priorité',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'budget', label: 'Démarrer vite, avec un petit budget', unit: '', icon: 'Zap' },
+        { id: 'simple', label: 'Un outil simple, au bureau comme sur le chantier', unit: '', icon: 'Smile' },
+        {
+          id: 'rules',
+          label: 'Un outil qui relie nos devis, nos achats, nos heures et nos situations',
+          unit: '',
+          icon: 'SlidersHorizontal',
+        },
+        {
+          id: 'ownership',
+          label: 'Ne plus dépendre d’un abonnement et garder nos données',
+          unit: '',
+          icon: 'KeyRound',
+        },
+      ],
+    },
+  ],
+  conjunction: 'et',
+  priceRangeTemplate: `{min} à {max}${NBSP}€`,
+  weeksRangeTemplate: '{min} à {max} semaines',
+  recapTeamWords: {
+    '1': 'une seule personne',
+    '2-4': '2 à 4 personnes',
+    '5-10': '5 à 10 personnes',
+    '10+': 'plus de 10 personnes',
+  },
+  recapSitesWords: {
+    '1': 'un seul dépôt',
+    '2-3': '2 ou 3 dépôts ou agences',
+    '4+': 'au moins 4 dépôts ou agences',
+  },
+  recapScopeWords: {
+    masonry: 'maçonnerie et gros œuvre',
+    renovation: 'rénovation',
+    finishing: 'second œuvre',
+    contracts: 'marchés avec situations de travaux',
+  },
+  recapScopeTemplate: '{items}',
+  complementPainWords: {
+    quotes: 'les devis',
+    purchases: 'les achats et les prix des fournisseurs',
+    planning: 'le planning des équipes',
+    siteTracking: 'le suivi des chantiers et des heures',
+    progressInvoices: 'les situations de travaux',
+    jobCosting: 'la marge par chantier',
+    payments: 'les factures et les relances',
+    snags: 'les réserves après la réception',
+  },
+  features: {
+    quotes:
+      'Des devis en quelques clics, avec vos ouvrages et vos déboursés, la TVA par ligne avec la mention du client, la gestion des déchets et l’attestation décennale jointe',
+    purchases:
+      'Les prix de vos fournisseurs repris dans vos ouvrages, et chaque commande rattachée à son chantier jusqu’à la facture d’achat',
+    planning: 'Le planning des équipes et des chantiers, visible par chacun sur son téléphone',
+    siteTracking: 'L’avancement de chaque chantier et les heures de chacun, saisis sur le téléphone, avec les photos',
+    progressInvoices:
+      'Les situations de travaux tirées du devis, lot par lot, avec le cumul, la retenue de garantie et les acomptes déjà versés',
+    jobCosting: `La marge de chaque chantier${NBSP}: les achats, les heures et la sous-traitance, comparés au devis`,
+    payments:
+      'Les factures d’acompte et de solde tirées du devis, avec relance des impayés et prêtes pour la facture électronique',
+    snags:
+      'Le procès-verbal de réception signé sur place, les réserves suivies jusqu’à leur levée et la date de départ des garanties',
+    materials:
+      'Les quantités de matériaux tirées du devis (béton, blocs, aciers), commandées et livrées chantier par chantier, avec la location de matériel',
+    subcontractors:
+      'Vos sous-traitants lot par lot, avec leurs devis, leurs factures en autoliquidation de TVA et leur avancement',
+    measurements:
+      'Le métré saisi sur le chantier, pièce par pièce (murs, sols, plafonds), qui remplit directement le devis',
+    retention:
+      'Les retenues de garantie de chaque marché avec leur date de libération, un an après la réception, les avenants et le décompte général définitif',
+    multiSite:
+      'Le planning, le matériel et les commandes de chaque dépôt ou agence, et les équipes prêtées de l’un à l’autre',
+  },
+  checks: {
+    primary: `Le devis accepté devient-il commandes, planning, situations de travaux puis facture, sans rien ressaisir${NBSP}?`,
+    quotes: `La bibliothèque d’ouvrages couvre-t-elle votre métier, et vos propres prix et temps de pose s’y enregistrent-ils${NBSP}?`,
+    purchases: `Les tarifs de vos fournisseurs s’importent-ils, et chaque achat se rattache-t-il à un chantier${NBSP}?`,
+    planning: `Voit-on sur le même planning les équipes, les chantiers et le matériel${NBSP}?`,
+    siteTracking: `Les heures se saisissent-elles par chantier depuis un téléphone, même sans réseau${NBSP}?`,
+    progressInvoices: `Gère-t-il les situations de travaux, la retenue de garantie et le compte prorata, et dans quelle offre${NBSP}?`,
+    jobCosting: `Peut-on comparer, chantier par chantier, le devis aux achats et aux heures réellement passées${NBSP}?`,
+    payments: `Gère-t-il les acomptes, la relance des impayés et la facture électronique (Factur-X)${NBSP}?`,
+    snags: `Peut-on faire signer le PV de réception sur place et suivre la levée des réserves${NBSP}?`,
+    materials: `Peut-on tirer du devis les quantités à commander, et suivre les livraisons et les locations de matériel par chantier${NBSP}?`,
+    subcontractors: `Gère-t-il les sous-traitants lot par lot, avec leurs factures en autoliquidation de TVA${NBSP}?`,
+    measurements: `Peut-on saisir le métré pièce par pièce sur téléphone ou tablette, et le retrouver dans le devis${NBSP}?`,
+    retention: `Suit-il les retenues de garantie jusqu’à leur libération, les avenants et le décompte général définitif${NBSP}?`,
+    export: `Pouvez-vous exporter vos données (clients, ouvrages, chantiers, factures) si vous changez de logiciel${NBSP}?`,
+  },
+  market: {
+    eyebrow: 'Budget à prévoir',
+    priceRange: `Gratuit à 199${NBSP}€`,
+    priceSuffix: 'par mois hors taxes, selon l’éditeur et l’offre',
+    priceExamples: [
+      { label: 'Tolteck', value: `25${NBSP}€ HT/mois` },
+      { label: 'Costructor', value: `gratuit à 60${NBSP}€ HT/mois` },
+      { label: 'Batappli', value: `39 ou 79${NBSP}€ HT/mois` },
+      { label: 'Obat', value: `39 à 129${NBSP}€ HT/mois` },
+    ],
+    footnote: `Mediabat affiche 37 à 67${NBSP}€ par mois (HT ou TTC non précisé), Sage Batigest Connect 36,08 à 122,25${NBSP}€ HT et hemea Club Pro 59 à 199${NBSP}€ HT. Les utilisateurs en plus se paient souvent à part. EBP Bâtiment ELITE est sur devis.`,
+    footnoteLink: { label: 'Voir tous les prix', href: '#logiciels' },
+    adviceTitle: 'À vérifier avant de choisir',
+    disclaimer: 'Prix publics relevés le 6 décembre 2026.',
+    ctaLabel: 'Demander un avis gratuit',
+    leadFormTitle: 'Un avis gratuit pour choisir votre logiciel',
+    leadFormIntro: `Je vous réponds sous 24${NBSP}h, par e-mail d’abord, ou par téléphone si vous préférez. Vos réponses au test sont jointes à votre message.`,
+    leadBudget: `Logiciel du marché, gratuit à 199${NBSP}€ HT par mois`,
+  },
+  project: {
+    eyebrow: 'Ordre de prix, au forfait',
+    durationLabel: 'Délai',
+    maintenanceLabel: 'Maintenance',
+    maintenanceValue: `100 à 300${NBSP}€/mois`,
+    complementFootnote: 'Payé une seule fois, en plus de votre abonnement actuel.',
+    customFootnote: `Payé une seule fois${NBSP}: l’outil et son code vous appartiennent.`,
+    adviceTitle: 'À prévoir en priorité',
+    disclaimer: 'Résultat indicatif. Le prix définitif est fixé dans le devis.',
+    ctaLabel: 'Recevoir mon estimation',
+    leadFormTitle: 'Recevoir mon estimation détaillée',
+    leadFormIntro: `Je vous réponds sous 24${NBSP}h avec de premières pistes et un budget plus précis. Vos réponses au test sont jointes à votre message.`,
+    leadBudgetTemplate: '{range} ({kind})',
+    complementKind: 'complément sur mesure',
+    customKind: 'outil sur mesure',
+  },
+  results: {
+    custom: {
+      title: 'Un outil sur mesure pour votre entreprise du bâtiment',
+      explanation:
+        'À votre taille, avec vos ouvrages, vos achats et vos équipes réparties sur plusieurs chantiers, les logiciels du marché vous font jongler entre le logiciel de devis, le tableur des heures et le classeur des situations. Un outil conçu pour vous relie le devis, les achats, les heures, les situations de travaux et la marge de chaque chantier, et il vous appartient. Votre comptabilité et les tarifs de vos fournisseurs restent en place, reliés à l’outil.',
+    },
+    complement: {
+      title: 'Gardez votre logiciel, ajoutez un complément sur mesure',
+      explanation:
+        'Votre logiciel fait le travail de base, inutile d’en changer. Un petit outil branché dessus peut régler ce qui vous prend encore du temps{pains}.',
+      painsTemplate: `${NBSP}: {list}`,
+    },
+    solo: {
+      title: 'Un logiciel du marché vous suffit',
+      explanation: `Seul, un logiciel de devis du bâtiment à moins de 40${NBSP}€ HT par mois couvre l’essentiel${NBSP}: devis, bibliothèque d’ouvrages, acomptes, situations et factures. Un outil sur mesure ne serait pas rentable.`,
+      keepCurrentSentence: ' Si le vôtre vous convient, gardez-le.',
+    },
+    market: {
+      title: 'Un logiciel du marché vous suffit pour l’instant',
+      explanation: `À votre taille, les logiciels du bâtiment couvrent l’essentiel${NBSP}: devis, situations de travaux, achats, planning et suivi de chantier. Regardez dans quelle offre se trouvent le suivi de chantier et les achats${NBSP}: ils sont rarement dans la première. Un outil sur mesure vous coûterait plus qu’il ne vous ferait gagner aujourd’hui.`,
+      unfitSentence:
+        ' Si le vôtre ne vous convient pas, comparez-en deux ou trois avec les points ci-dessous avant d’en changer.',
+    },
+  },
+}

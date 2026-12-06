@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const PROJECT_TAKEOVER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Reprise de site internet ou d’application par un freelance',
-    description: `Votre développeur ne répond plus${NBSP}? Je reprends votre site ou votre application à distance${NBSP}: accès, sauvegarde, état des lieux. Premier avis gratuit sous 48${NBSP}h.`,
+    description: `Votre développeur ne répond plus${NBSP}: qui peut reprendre votre site ou votre application${NBSP}? Léo Guillaume, freelance, à distance. Premier avis gratuit sous 48${NBSP}h.`,
     serviceName: 'Reprise de sites internet et d’applications écrits par un autre développeur',
   },
   breadcrumbLabel: 'Reprise de site ou d’application',

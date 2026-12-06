@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "points": [
     {
       "id": "S1",
@@ -1869,7 +1869,7 @@
           "origin": "rebuilt"
         },
         "googleImpressions": {
-          "value": 20655,
+          "value": 20683,
           "origin": "rebuilt"
         },
         "googleClicksExcludingSecurity": {
@@ -1877,7 +1877,7 @@
           "origin": "rebuilt"
         },
         "googleImpressionsExcludingSecurity": {
-          "value": 17543,
+          "value": 17566,
           "origin": "rebuilt"
         },
         "bingClicks": {
@@ -2192,6 +2192,304 @@
               "goal": 150
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "number": 15,
+      "date": "2026-12-06",
+      "weekStart": "2026-11-29",
+      "weekEnd": "2026-12-05",
+      "headline": "Nommé par les IA dans 9 réponses sur 36, Bing double, une demande arrive par Google sur un test",
+      "metrics": {
+        "googleClicks": {
+          "value": 196,
+          "origin": "rebuilt"
+        },
+        "googleImpressions": {
+          "value": 28022,
+          "origin": "rebuilt"
+        },
+        "googleClicksExcludingSecurity": {
+          "value": 178,
+          "origin": "rebuilt"
+        },
+        "googleImpressionsExcludingSecurity": {
+          "value": 25169,
+          "origin": "rebuilt"
+        },
+        "bingClicks": {
+          "value": 135,
+          "origin": "measured",
+          "note": "six jours relevés, du 29 novembre au 4 décembre"
+        },
+        "bingImpressions": {
+          "value": 6700,
+          "origin": "measured",
+          "note": "six jours relevés, du 29 novembre au 4 décembre"
+        },
+        "siteVisits": {
+          "value": 589,
+          "origin": "measured"
+        },
+        "aiVisits": {
+          "value": 68,
+          "origin": "measured"
+        },
+        "chatgptVisits": {
+          "value": 65,
+          "origin": "measured"
+        },
+        "copilotCitations": {
+          "value": 4070,
+          "origin": "measured",
+          "note": "six jours relevés, du 29 novembre au 4 décembre"
+        },
+        "templateDownloads": {
+          "value": 264,
+          "origin": "measured"
+        },
+        "contactRequests": {
+          "value": 2,
+          "origin": "measured"
+        }
+      },
+      "explanations": [
+        "Tous les objectifs sont atteints sauf un : les IA ont lu 112 pages du site pour répondre à quelqu’un, pour 150 attendues.",
+        "Les pages de service du 29 novembre paient déjà : site WordPress piraté, relier deux logiciels et suivi des prix étaient à zéro, ils sont nommés une semaine plus tard.",
+        "Bing double (6 700 impressions, 135 clics en six jours) et Copilot passe de 881 à 4 070 citations : ce sont les modèles gratuits, la série 5 en tête.",
+        "Les modèles gratuits gagnent aussi sur Google : 3 061 impressions et 69 clics, contre 1 863 et 41.",
+        "Une demande arrive par Google sur un test par métier : c’est la quatrième venue d’un test en trois semaines, les trois premières venaient de ChatGPT.",
+        "La question posée après un téléchargement ne reçoit plus que 6 % de réponses et n’amène personne au test.",
+        "Les deux calculateurs n’ont servi à personne cette semaine."
+      ],
+      "doneItems": [
+        {
+          "kind": "action",
+          "title": "Test auprès des IA refait sur les douze questions d’acheteur",
+          "detail": "Trois assistants, 36 réponses : Dibodev est nommé 9 fois (4 la semaine d’avant) et cité en source 15 fois. Trois des cinq sujets restés à zéro sont nommés une semaine après la mise en ligne de leur page de service."
+        },
+        {
+          "kind": "update",
+          "title": "Le nom et une réponse citable sur chaque page de service",
+          "detail": "Les pages nommées par les IA disent dès la première phrase qui fait le travail et répondent à la question de l’acheteur dans leur description. Les pages plus anciennes (PHP, Joomla 6, adresse professionnelle sur Gmail) ont maintenant les deux, dans les trois langues.",
+          "url": "https://dibodev.fr/mise-a-jour-php-site-logiciel"
+        },
+        {
+          "kind": "update",
+          "title": "Le test du métier proposé dès le téléchargement d’un modèle",
+          "detail": "Il n’apparaissait qu’après une réponse à la question posée ; presque personne ne le voyait (2 clics pour 191 affichages). Il est maintenant montré à chaque téléchargement.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits"
+        },
+        {
+          "kind": "page",
+          "title": "Nouvelle page métier avec son test : logiciel pour entreprise du bâtiment",
+          "detail": "Comparatif des logiciels du marché avec leurs prix publics et test en quelques questions. Les tests par métier ont donné quatre demandes en trois semaines.",
+          "url": "https://dibodev.fr/outils/logiciel-batiment"
+        },
+        {
+          "kind": "action",
+          "title": "Neuf demandes d’indexation à Google",
+          "detail": "Versions anglaises et espagnoles des pages de service et des modèles de la série 5 encore inconnues de Google."
+        },
+        {
+          "kind": "update",
+          "title": "La page « Tarifs » comptée dans le relevé des robots des IA",
+          "detail": "Le filtre du relevé ignorait les adresses d’un seul mot : la page des prix n’était jamais comptée."
+        }
+      ],
+      "decisions": [
+        "Chaque page de service dit qui fait le travail dès sa première phrase et répond à la question de l’acheteur dans sa description : c’est ce qui sépare les pages nommées des pages seulement citées.",
+        "La question après téléchargement reste, mais le test du métier est montré à tout le monde sans attendre de réponse.",
+        "Les articles « alternative à » restent en pause : 79 pages, 9 clics, aucune citation au test des IA.",
+        "Pas de nouvelle série de modèles cette semaine : ils portent Bing et Copilot, pas les demandes. La priorité va aux pages métier avec test."
+      ],
+      "followUps": [
+        "Refaire le test des douze questions le 13 décembre, puis le 20.",
+        "Relever l’effet des titres « Word » et juger la série 5 de modèles le 13 décembre.",
+        "Regarder le 13 décembre si Google a tranché pour le modèle de facture et les lettres de relance, vus comme des pages en double.",
+        "Juger les deux calculateurs et le test métier après téléchargement le 20 décembre.",
+        "Mettre l’outil à jour le jour où Google lance sa mise à jour de décembre."
+      ],
+      "nextTargets": [
+        {
+          "label": "Impressions Google hors sécurité",
+          "goal": 26000,
+          "metric": "googleImpressionsExcludingSecurity"
+        },
+        {
+          "label": "Clics Google hors sécurité",
+          "goal": 185,
+          "metric": "googleClicksExcludingSecurity"
+        },
+        {
+          "label": "Impressions Google du site entier",
+          "goal": 29000,
+          "metric": "googleImpressions"
+        },
+        {
+          "label": "Clics Google du site entier",
+          "goal": 205,
+          "metric": "googleClicks"
+        },
+        {
+          "label": "Impressions Bing sur sept jours",
+          "goal": 8000,
+          "metric": "bingImpressions"
+        },
+        {
+          "label": "Clics Bing sur sept jours",
+          "goal": 160,
+          "metric": "bingClicks"
+        },
+        {
+          "label": "Citations Copilot",
+          "goal": 4500,
+          "metric": "copilotCitations"
+        },
+        {
+          "label": "Visites venues d’une IA",
+          "goal": 75,
+          "metric": "aiVisits"
+        },
+        {
+          "label": "Réponses d’IA qui nomment Dibodev, sur 36",
+          "goal": 11
+        },
+        {
+          "label": "Pages lues par les IA pour répondre",
+          "goal": 130
+        },
+        {
+          "label": "Téléchargements de modèles",
+          "goal": 290,
+          "metric": "templateDownloads"
+        },
+        {
+          "label": "Tests par métier lancés",
+          "goal": 25
+        },
+        {
+          "label": "Demandes sérieuses",
+          "goal": 2,
+          "metric": "contactRequests"
+        }
+      ],
+      "experiments": [
+        {
+          "name": "Être nommé par les IA sur les questions d’acheteur",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Test refait à chaque point",
+          "stopRule": "Douze questions posées à trois assistants. Attendu le 13 décembre : Dibodev nommé dans 11 réponses, dont une au moins sur PHP, Joomla ou Gmail ; 12 le 20 décembre.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev",
+              "value": 9,
+              "goal": 6
+            }
+          ]
+        },
+        {
+          "name": "Le test du métier montré dès le téléchargement d’un modèle",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 13 décembre, jugé le 20",
+          "stopRule": "Attendu : 12 clics par semaine sur le test proposé après un téléchargement et 25 tests lancés. Sous 5 clics deux semaines de suite, on revoit le texte de l’encart.",
+          "progress": [
+            {
+              "label": "Clics sur le test, par semaine",
+              "value": 2,
+              "goal": 12
+            },
+            {
+              "label": "Tests lancés, par semaine",
+              "value": 19,
+              "goal": 25
+            }
+          ]
+        },
+        {
+          "name": "Question posée après un téléchargement",
+          "deadline": "2026-12-06",
+          "deadlineLabel": "Jugée le 6 décembre",
+          "stopRule": "Le taux de réponse tombe à 6 % et aucune réponse ne mène au contact : elle reste, mais c’est ce qu’elle propose qui change (test ci-dessus).",
+          "progress": [
+            {
+              "label": "Affichages",
+              "value": 191,
+              "goal": 60
+            },
+            {
+              "label": "Réponses",
+              "value": 11,
+              "goal": 8
+            },
+            {
+              "label": "Clics",
+              "value": 2,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Modèles gratuits, série 5",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Jugée le 13 décembre",
+          "stopRule": "Attendu la première semaine pleine : 500 impressions Bing, 300 impressions Google et 25 téléchargements. Deux modèles sur cinq n’ont aucun téléchargement.",
+          "progress": [
+            {
+              "label": "Impressions Bing",
+              "value": 1300,
+              "goal": 500
+            },
+            {
+              "label": "Téléchargements",
+              "value": 48,
+              "goal": 25
+            }
+          ]
+        },
+        {
+          "name": "Calculateur d’heures de travail",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Jugé le 20 décembre",
+          "stopRule": "Sous 500 impressions cumulées le 20 décembre, pas d’autre calculateur. Aucun calcul fait depuis la mise en ligne.",
+          "progress": [
+            {
+              "label": "Impressions de la semaine",
+              "value": 160,
+              "goal": 300
+            },
+            {
+              "label": "Calculs",
+              "value": 0,
+              "goal": 20
+            }
+          ]
+        },
+        {
+          "name": "Calculateur de TVA",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Jugé le 20 décembre",
+          "stopRule": "Même règle que le calculateur d’heures ; les deux sont comparés.",
+          "progress": [
+            {
+              "label": "Impressions de la semaine",
+              "value": 106,
+              "goal": 300
+            },
+            {
+              "label": "Calculs",
+              "value": 0,
+              "goal": 20
+            }
+          ]
+        },
+        {
+          "name": "Le format Word dans les titres de 17 modèles",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Jugé le 13 décembre",
+          "stopRule": "Ces 17 pages ont reçu 34 clics Google la semaine du 22 novembre. Attendu : au moins 40 par semaine. Retour aux anciens titres si elles passent sous 25."
         }
       ]
     }

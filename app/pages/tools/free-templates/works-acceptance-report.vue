@@ -1,7 +1,7 @@
 <template>
   <DibodevFreeTemplatePageSections
     :page="page"
-    :teaser="CARPENTRY_SOFTWARE_TEASER"
+    :teaser="CONSTRUCTION_COMPANY_SOFTWARE_TEASER"
     :trackingLocation="FREE_TEMPLATE_PAGE_TRACKING_LOCATION"
   />
 </template>
@@ -13,7 +13,7 @@ import type { DibodevFreeTemplatePageContent } from '~/core/types/DibodevFreeTem
 import DibodevFreeTemplatePageSections from '~/components/sections/DibodevFreeTemplatePageSections.vue'
 import { FREE_TEMPLATE_PAGE_TRACKING_LOCATION } from '~/core/constants/freeTemplates/freeTemplateCatalog'
 import { WORKS_ACCEPTANCE_REPORT_TEMPLATE_PAGES } from '~/core/constants/freeTemplates/worksAcceptanceReportPage'
-import { CARPENTRY_SOFTWARE_TEASER } from '~/core/constants/tools/toolTeasers'
+import { CONSTRUCTION_COMPANY_SOFTWARE_TEASER } from '~/core/constants/tools/toolTeasers'
 
 definePageMeta({
   i18n: {

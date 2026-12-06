@@ -5,7 +5,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
   meta: {
     title: 'Business email address in Gmail: remote set-up from €90',
     description:
-      'Free Gmail stops “Send mail as” in January 2027. I set up your business address remotely: free diagnosis, from €90.',
+      'From January 2027, free Gmail will no longer send with your business address: who can help? Léo Guillaume, freelance developer: remote set-up, from €90.',
     serviceName: 'Business email address set-up in Gmail and move to Google Workspace',
   },
   breadcrumbLabel: 'Business email address in Gmail',
@@ -21,7 +21,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     titleHighlight1: 'I do the set-up',
     titlePart2: ' remotely',
     description:
-      'From January 2027, according to Google, a free Gmail account will no longer be able to send with an address hosted elsewhere (“Send mail as”) or to fetch its mail (“Check mail from other accounts”). If you read your business address in Gmail, there is a setting to change before then. I handle it remotely: free diagnosis within 24 hours, then either forwarding to your Gmail or moving your Gmail to Google Workspace, with sending and receiving tests. The price is announced before starting.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I work remotely anywhere in France. I handle the setting to change if you read your business address in Gmail: from January 2027, according to Google, a free Gmail account will no longer be able to send with an address hosted elsewhere (“Send mail as”) or to fetch its mail (“Check mail from other accounts”). Free diagnosis within 24 hours, then either forwarding to your Gmail or moving your Gmail to Google Workspace, with sending and receiving tests. The price is announced before starting.',
     ctaText: 'Send my address',
     secondaryCtaText: 'See the prices',
     reassurances: ['Reply within 24 h', 'No email lost', 'Price announced before starting'],

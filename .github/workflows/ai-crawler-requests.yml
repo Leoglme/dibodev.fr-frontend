@@ -23,7 +23,7 @@ jobs:
             sudo sh -c 'zcat -f /var/log/nginx/*access*.log* 2>/dev/null'               | grep -aE "\[($DAYS):"               | grep -aE "$BOTS"               | awk -v bots="$BOTS" '{
                   path = $7; sub(/\?.*/, "", path)
                   if ($9 != 200) next
-                  if (path != "/llms.txt" && path !~ /^\/((en|es)\/)?(blog\/[a-z0-9-]+|outils(\/[a-z0-9\/-]+)?|tools(\/[a-z0-9\/-]+)?|herramientas(\/[a-z0-9\/-]+)?|project\/[a-z0-9-]+|projets(\/[a-z0-9\/-]+)?|[a-z0-9]+(-[a-z0-9]+)+)$/) next
+                  if (path != "/llms.txt" && path !~ /^\/((en|es)\/)?(blog\/[a-z0-9-]+|outils(\/[a-z0-9\/-]+)?|tools(\/[a-z0-9\/-]+)?|herramientas(\/[a-z0-9\/-]+)?|project\/[a-z0-9-]+|projets(\/[a-z0-9\/-]+)?|tarifs|pricing|tarifas|contact|[a-z0-9]+(-[a-z0-9]+)+)$/) next
                   if (match($0, bots)) bot = substr($0, RSTART, RLENGTH); else next
                   print substr($4, 2, 6) "\t" bot "\t" path
                 }' > /tmp/ai-crawler-lines.tsv

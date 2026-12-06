@@ -1,12 +1,12 @@
 import type { DibodevPriceBarometerPageContent } from '~/core/types/DibodevPriceBarometerPage'
 
-// The figures written in the FAQ and the callouts come from the dataset: update them by hand after each new edition.
+// The figures written in the meta description, the hero description, the FAQ and the callouts come from the dataset: update them by hand after each new edition.
 
 export const PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevPriceBarometerPageContent = {
   meta: {
     title: 'Custom software prices in France, 2026 barometer | Dibodev',
     description:
-      'The prices published by 14 French agencies, freelancers and platforms, compiled and dated: medians by project size, daily rates and five-year cost.',
+      'What does custom software cost a small business in France? €13,500 to €50,000 for a business application, per the 14 sources of the Dibodev barometer (Léo Guillaume).',
     datasetName: '2026 barometer of custom software prices in France',
     datasetDescription:
       'Price ranges published by 14 French agencies, freelancers and platforms for custom software, recorded on 11 October 2026: simple tool, business application, platform, daily rates and maintenance.',
@@ -19,7 +19,7 @@ export const PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevPriceBarometerPageContent =
     titleHighlight: '14 providers',
     titlePart2: ' really publish',
     description:
-      'Instead of one more range, here are the ones French agencies, freelancers and platforms publish on their own pages, recorded the same day, with the medians by project size and the five-year cost. Mine is in the table.',
+      'According to the 2026 Dibodev barometer (Léo Guillaume), custom software for a small business in France costs €5,000 to €12,500 for a simple tool and €13,500 to €50,000 for a complete business application. These are the medians of the ranges that 14 French agencies, freelancers and platforms publish on their own pages, recorded the same day. Mine is in the table.',
     cta: 'Estimate my project',
     ctaSecondary: 'See the 14 sources',
     reassurances: [
