@@ -217,7 +217,7 @@ export const TIME_TRACKING_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -288,7 +288,7 @@ export const TIME_TRACKING_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un programa de control horario y planificación en Francia?',
-        answer: `Depende de cómo cuente el editor. Al mes: Shiftbase tiene una oferta gratuita hasta 15 empleados, y luego 30 o 75${NBSP}€ al mes con 6 o 12 empleados incluidos, y Skello muestra 59 a 129${NBSP}€ al mes. Por establecimiento: Combo, 68 o 89${NBSP}€ al mes. Por empleado y por mes: Planday 2,99 o 4,99${NBSP}€, Eurécia 4,20${NBSP}€ sin IVA por el portal RR. HH. y 11,20${NBSP}€ sin IVA con los tiempos y la planificación, Kelio 3,05 a 11,60${NBSP}€ sin IVA para 50 empleados, Lucca 3,00${NBSP}€ sin IVA por las hojas de tiempo en las empresas de más de 100 empleados (tarifas consultadas el 6 de diciembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Depende de cómo cuente el editor. Al mes: Shiftbase tiene una oferta gratuita hasta 15 empleados, y luego 30 o 75${NBSP}€ al mes con 6 o 12 empleados incluidos, y Skello muestra 59 a 129${NBSP}€ al mes. Por establecimiento: Combo, 68 o 89${NBSP}€ al mes. Por empleado y por mes: Planday 2,99 o 4,99${NBSP}€, Eurécia 4,20${NBSP}€ sin IVA por el portal RR. HH. y 11,20${NBSP}€ sin IVA con los tiempos y la planificación, Kelio 3,05 a 11,60${NBSP}€ sin IVA para 50 empleados, Lucca 3,00${NBSP}€ sin IVA por las hojas de tiempo en las empresas de más de 100 empleados (tarifas consultadas el 6 de diciembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Hace falta un programa de turnos, de fichaje o los dos?',

@@ -199,7 +199,7 @@ export const LANDSCAPING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: '€15 to €99.90 excl. VAT per month, depending on modules and users' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -269,7 +269,7 @@ export const LANDSCAPING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does landscaping software cost in France?',
         answer:
-          'Robbin costs €19 or €49 excl. VAT per month (€15 or €39 when paid yearly), Extrabat Paysage €49 to €99 excl. VAT per user per month, Paysagio €34.90 to €99.90 excl. VAT per month depending on the account (free accounts for workers), Tomas €24.50 or €49.50 excl. VAT per month, €24 to €45 per month per user (€19 to €35 paid yearly, Premium €59 to €64 yearly only) and Batappli €39 or €79 excl. VAT per month; JardiSoft and Vertuoza are on quote (prices checked on 26 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Robbin costs €19 or €49 excl. VAT per month (€15 or €39 when paid yearly), Extrabat Paysage €49 to €99 excl. VAT per user per month, Paysagio €34.90 to €99.90 excl. VAT per month depending on the account (free accounts for workers), Tomas €24.50 or €49.50 excl. VAT per month, €24 to €45 per month per user (€19 to €35 paid yearly, Premium €59 to €64 yearly only) and Batappli €39 or €79 excl. VAT per month; JardiSoft and Vertuoza are on quote (prices checked on 26 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Which quoting and invoicing software for a landscaper in France?',

@@ -188,7 +188,7 @@ export const ELECTRICIAN_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: '€15 to €129 excl. VAT per month, depending on modules and users' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -258,7 +258,7 @@ export const ELECTRICIAN_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does electrician software cost in France?',
         answer:
-          'Tolteck costs €25 excl. VAT per month (€19 when paid yearly), Obat €49 to €129 excl. VAT per month (€39 to €109 yearly, less for a micro-entreprise), Batappli €39 or €79 excl. VAT per month, €24 to €45 per month per user (€19 to €35 paid yearly, Premium €59 to €64 yearly only) and Kizeo Forms €15 to €37 excl. VAT per user per month (prices checked on 19 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Tolteck costs €25 excl. VAT per month (€19 when paid yearly), Obat €49 to €129 excl. VAT per month (€39 to €109 yearly, less for a micro-entreprise), Batappli €39 or €79 excl. VAT per month, €24 to €45 per month per user (€19 to €35 paid yearly, Premium €59 to €64 yearly only) and Kizeo Forms €15 to €37 excl. VAT per user per month (prices checked on 19 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Which quoting and invoicing software for an electrician in France?',

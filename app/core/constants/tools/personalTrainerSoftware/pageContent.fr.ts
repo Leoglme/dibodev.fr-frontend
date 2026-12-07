@@ -189,7 +189,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = 
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -259,7 +259,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = 
     questions: [
       {
         question: `Combien coûte un logiciel pour coach sportif${NBSP}?`,
-        answer: `Harbiz coûte 19 à 199${NBSP}€ par mois (14 à 149${NBSP}€ HT à l’année) selon le nombre de clients, Hexfit 19 à 250${NBSP}$ par mois, Eversports Manager 36 à 169${NBSP}€ HT par mois selon le nombre de réservations, Trafft est gratuit jusqu’à 100 rendez-vous par mois et Virtuagym est sur demande (tarifs relevés le 19 octobre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Harbiz coûte 19 à 199${NBSP}€ par mois (14 à 149${NBSP}€ HT à l’année) selon le nombre de clients, Hexfit 19 à 250${NBSP}$ par mois, Eversports Manager 36 à 169${NBSP}€ HT par mois selon le nombre de réservations, Trafft est gratuit jusqu’à 100 rendez-vous par mois et Virtuagym est sur demande (tarifs relevés le 19 octobre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel logiciel pour un coach sportif indépendant${NBSP}?`,

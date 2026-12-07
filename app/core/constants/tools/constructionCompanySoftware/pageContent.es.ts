@@ -223,7 +223,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_ES: DibodevSoftwareToolPageConten
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -294,7 +294,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_ES: DibodevSoftwareToolPageConten
     questions: [
       {
         question: '¿Cuánto cuesta un programa de construcción en Francia?',
-        answer: `De 0 a 199${NBSP}€ sin IVA al mes según el editor y la oferta. Costructor tiene una oferta Starter gratuita, y luego 15, 30 o 60${NBSP}€ sin IVA al mes. Tolteck cuesta 25${NBSP}€ sin IVA al mes (19${NBSP}€ pagando el año), Batappli 39 o 79${NBSP}€ sin IVA, Obat 49 a 129${NBSP}€ sin IVA (39 a 109${NBSP}€ pagando el año), Sage Batigest Connect 36,08 a 122,25${NBSP}€ sin IVA, hemea Club Pro 59 a 199${NBSP}€ sin IVA. Mediabat muestra 37 a 67${NBSP}€ al mes, sin precisar si lleva IVA, y Extrabat cobra por usuario: 49, 69 o 99${NBSP}€ sin IVA al mes. EBP Bâtiment ELITE va bajo presupuesto (tarifas consultadas el 6 de diciembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `De 0 a 199${NBSP}€ sin IVA al mes según el editor y la oferta. Costructor tiene una oferta Starter gratuita, y luego 15, 30 o 60${NBSP}€ sin IVA al mes. Tolteck cuesta 25${NBSP}€ sin IVA al mes (19${NBSP}€ pagando el año), Batappli 39 o 79${NBSP}€ sin IVA, Obat 49 a 129${NBSP}€ sin IVA (39 a 109${NBSP}€ pagando el año), Sage Batigest Connect 36,08 a 122,25${NBSP}€ sin IVA, hemea Club Pro 59 a 199${NBSP}€ sin IVA. Mediabat muestra 37 a 67${NBSP}€ al mes, sin precisar si lleva IVA, y Extrabat cobra por usuario: 49, 69 o 99${NBSP}€ sin IVA al mes. EBP Bâtiment ELITE va bajo presupuesto (tarifas consultadas el 6 de diciembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Qué programa de presupuestos para un albañil o una empresa de reformas?',

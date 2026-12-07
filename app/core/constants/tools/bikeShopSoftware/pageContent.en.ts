@@ -182,7 +182,7 @@ export const BIKE_SHOP_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: '€9 to €150 per month, depending on modules and shops' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -252,7 +252,7 @@ export const BIKE_SHOP_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does bike workshop software cost in France?',
         answer:
-          'Epsylon costs €9 per month for one shop (€45 and €89 for several), Atelier Vélo+ €199 or €359 per year, CycleSoftware €70 excl. VAT per month plus its modules, and Shifter €69 to €148 excl. VAT per month. MCA Bike is on quote (prices checked on 29 September 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Epsylon costs €9 per month for one shop (€45 and €89 for several), Atelier Vélo+ €199 or €359 per year, CycleSoftware €70 excl. VAT per month plus its modules, and Shifter €69 to €148 excl. VAT per month. MCA Bike is on quote (prices checked on 29 September 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Is there free bike workshop software?',

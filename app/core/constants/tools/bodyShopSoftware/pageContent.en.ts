@@ -221,7 +221,7 @@ export const BODY_SHOP_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
             text: '€18 to €499 per month for the workshop software; estimating tool and Darva extra, on quote',
           },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -291,7 +291,7 @@ export const BODY_SHOP_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does body shop software cost in France?',
         answer:
-          'For the workshop software: Gest’Garage €19 incl. VAT per month, TDV Agent €19.90 to €79 incl. VAT, AutoProGestion €29 or €59 excl. VAT, Kwixéo €22 to €89 excl. VAT per month (€18.33 to €74.17 in the first year paid yearly), WinMotor Next €68 excl. VAT for one user (€44 per user from two), ProGarage €99 to €499 excl. VAT. Dealer management systems with a body shop module (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) and estimating tools (Sidexa, GT Estimate, DAT, Lacour, Atelio) are on quote, and Darva access is subscribed separately (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'For the workshop software: Gest’Garage €19 incl. VAT per month, TDV Agent €19.90 to €79 incl. VAT, AutoProGestion €29 or €59 excl. VAT, Kwixéo €22 to €89 excl. VAT per month (€18.33 to €74.17 in the first year paid yearly), WinMotor Next €68 excl. VAT for one user (€44 per user from two), ProGarage €99 to €499 excl. VAT. Dealer management systems with a body shop module (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) and estimating tools (Sidexa, GT Estimate, DAT, Lacour, Atelio) are on quote, and Darva access is subscribed separately (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Do I need an estimating tool (Sidexa, GT Estimate, DAT) on top of the workshop software?',

@@ -207,7 +207,7 @@ export const BODY_SHOP_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -280,7 +280,7 @@ export const BODY_SHOP_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel de carrosserie${NBSP}?`,
-        answer: `Pour le logiciel d’atelier${NBSP}: Gest’Garage 19${NBSP}€ TTC par mois, TDV Agent 19,90 à 79${NBSP}€ TTC, AutoProGestion 29 ou 59${NBSP}€ HT, Kwixéo 22 à 89${NBSP}€ HT au mois (18,33 à 74,17${NBSP}€ la première année payée à l’année), WinMotor Next 68${NBSP}€ HT pour un utilisateur (44${NBSP}€ par utilisateur à partir de deux), ProGarage 99 à 499${NBSP}€ HT. Les DMS avec module carrosserie (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) et les chiffreurs (Sidexa, GT Estimate, DAT, Lacour, Atelio) sont sur devis, et l’accès à Darva se souscrit à part (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Pour le logiciel d’atelier${NBSP}: Gest’Garage 19${NBSP}€ TTC par mois, TDV Agent 19,90 à 79${NBSP}€ TTC, AutoProGestion 29 ou 59${NBSP}€ HT, Kwixéo 22 à 89${NBSP}€ HT au mois (18,33 à 74,17${NBSP}€ la première année payée à l’année), WinMotor Next 68${NBSP}€ HT pour un utilisateur (44${NBSP}€ par utilisateur à partir de deux), ProGarage 99 à 499${NBSP}€ HT. Les DMS avec module carrosserie (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) et les chiffreurs (Sidexa, GT Estimate, DAT, Lacour, Atelio) sont sur devis, et l’accès à Darva se souscrit à part (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Faut-il un chiffreur (Sidexa, GT Estimate, DAT) en plus du logiciel d’atelier${NBSP}?`,

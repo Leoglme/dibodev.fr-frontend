@@ -181,7 +181,7 @@ export const EVENT_RENTAL_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: 'Free to €150 per month, depending on users and modules' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -251,7 +251,7 @@ export const EVENT_RENTAL_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does equipment rental software cost in France?',
         answer:
-          'Unipresta has a free version then plans from €19 to €319 excl. VAT per month, LoKisi costs from €29 per month, Rentman €39 per month plus modules per user, Current RMS €73 per month for the first user then €52 per extra user, and Booqable €29 to €149 per month when paid yearly. Sphinx Manager, Locasyst, Codial and CLE are on quote (prices checked on 29 September 2026, except Current RMS, Booqable and Unipresta, rechecked on 8 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Unipresta has a free version then plans from €19 to €319 excl. VAT per month, LoKisi costs from €29 per month, Rentman €39 per month plus modules per user, Current RMS €73 per month for the first user then €52 per extra user, and Booqable €29 to €149 per month when paid yearly. Sphinx Manager, Locasyst, Codial and CLE are on quote (prices checked on 29 September 2026, except Current RMS, Booqable and Unipresta, rechecked on 8 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Is there free equipment rental software?',

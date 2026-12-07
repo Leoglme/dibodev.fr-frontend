@@ -219,7 +219,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -295,7 +295,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un programa para centros de formación en Francia?',
-        answer: `Digiforma empieza en 49${NBSP}€ sin IVA al mes con compromiso anual (59${NBSP}€ sin él) para 200 alumnos al año, Dendreo en 225${NBSP}€ sin IVA al mes más una puesta en marcha desde 1490${NBSP}€ sin IVA, hop3team en 39${NBSP}€ sin IVA al mes pagando el año (49${NBSP}€ sin compromiso), Qualiobee en 49${NBSP}€ sin IVA al mes para 100 alumnos al año y SmartOF en 75${NBSP}€ sin IVA al mes. Solo para las firmas de asistencia, Edusign cuesta 29${NBSP}€ al mes pagando el año (con o sin IVA no precisado). Los precios suben con los alumnos, las horas-alumno, los usuarios o las firmas (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Digiforma empieza en 49${NBSP}€ sin IVA al mes con compromiso anual (59${NBSP}€ sin él) para 200 alumnos al año, Dendreo en 225${NBSP}€ sin IVA al mes más una puesta en marcha desde 1490${NBSP}€ sin IVA, hop3team en 39${NBSP}€ sin IVA al mes pagando el año (49${NBSP}€ sin compromiso), Qualiobee en 49${NBSP}€ sin IVA al mes para 100 alumnos al año y SmartOF en 75${NBSP}€ sin IVA al mes. Solo para las firmas de asistencia, Edusign cuesta 29${NBSP}€ al mes pagando el año (con o sin IVA no precisado). Los precios suben con los alumnos, las horas-alumno, los usuarios o las firmas (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Cuál es el programa de gestión de formación más usado?',

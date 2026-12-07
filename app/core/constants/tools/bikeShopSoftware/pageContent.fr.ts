@@ -179,7 +179,7 @@ export const BIKE_SHOP_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -249,7 +249,7 @@ export const BIKE_SHOP_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel pour atelier vélo${NBSP}?`,
-        answer: `Epsylon coûte 9${NBSP}€ par mois pour un magasin (45 et 89${NBSP}€ pour plusieurs), Atelier Vélo+ 199 ou 359${NBSP}€ par an, CycleSoftware 70${NBSP}€ HT par mois plus ses modules, et Shifter 69 à 148${NBSP}€ HT par mois. MCA Bike est sur devis (tarifs relevés le 29 septembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Epsylon coûte 9${NBSP}€ par mois pour un magasin (45 et 89${NBSP}€ pour plusieurs), Atelier Vélo+ 199 ou 359${NBSP}€ par an, CycleSoftware 70${NBSP}€ HT par mois plus ses modules, et Shifter 69 à 148${NBSP}€ HT par mois. MCA Bike est sur devis (tarifs relevés le 29 septembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Existe-t-il un logiciel d’atelier vélo gratuit${NBSP}?`,

@@ -217,7 +217,7 @@ export const LEISURE_BOOKING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: '€0 to €249 per month, often plus a commission on each online booking' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -287,7 +287,7 @@ export const LEISURE_BOOKING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does leisure activity booking software cost in France?',
         answer:
-          'Bookeo costs €29.95 to €89.95 per month with no commission, Booky €49 to €149 excl. VAT per month, Activiteez from €19 excl. VAT per month plus 2% online, Yoplanning €19 to €59 per month plus 2.5% (or €0 plus 5%), Regiondo €59 or €99 per month plus a commission it does not show, Tourbiz €0 to €249 excl. VAT per month plus 0.8% to 0.99% and MyEscapeBoard €30 excl. VAT per room; Guidap, Qweekle, OuiRésa and FareHarbor are on quote (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance, with no commission on your sales.',
+          'Bookeo costs €29.95 to €89.95 per month with no commission, Booky €49 to €149 excl. VAT per month, Activiteez from €19 excl. VAT per month plus 2% online, Yoplanning €19 to €59 per month plus 2.5% (or €0 plus 5%), Regiondo €59 or €99 per month plus a commission it does not show, Tourbiz €0 to €249 excl. VAT per month plus 0.8% to 0.99% and MyEscapeBoard €30 excl. VAT per room; Guidap, Qweekle, OuiRésa and FareHarbor are on quote (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance, with no commission on your sales.',
       },
       {
         question: 'Subscription or commission: which costs less?',

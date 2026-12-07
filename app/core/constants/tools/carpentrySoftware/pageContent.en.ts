@@ -218,7 +218,7 @@ export const CARPENTRY_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
             text: '€14 to €129 per month depending on the publisher; CAD such as Aléker adds a €3,590 excl. VAT licence',
           },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -289,7 +289,7 @@ export const CARPENTRY_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does joinery software cost in France?',
         answer:
-          'For quotes and invoices, count €25 excl. VAT per month with Tolteck (€19 paid yearly), €49 to €129 excl. VAT with Obat (€39 to €109 paid yearly), €39 or €79 excl. VAT with Batappli and €36.08 to €122.25 excl. VAT for Sage Batigest Connect. Joinery specialists show €75 excl. VAT per month for ProDevis START and €19 to €49 per month at Anodos (€14 to €36 paid yearly, excl. or incl. VAT not stated). The Aléker CAD costs a €3,590 excl. VAT licence plus €79 to €169 excl. VAT per month, and MaxCut is free in its Community version (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'For quotes and invoices, count €25 excl. VAT per month with Tolteck (€19 paid yearly), €49 to €129 excl. VAT with Obat (€39 to €109 paid yearly), €39 or €79 excl. VAT with Batappli and €36.08 to €122.25 excl. VAT for Sage Batigest Connect. Joinery specialists show €75 excl. VAT per month for ProDevis START and €19 to €49 per month at Anodos (€14 to €36 paid yearly, excl. or incl. VAT not stated). The Aléker CAD costs a €3,590 excl. VAT licence plus €79 to €169 excl. VAT per month, and MaxCut is free in its Community version (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Which quoting software for a joinery business?',

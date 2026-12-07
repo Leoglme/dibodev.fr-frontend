@@ -221,7 +221,7 @@ export const TIME_TRACKING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
             text: 'Free to €129 per month, or €2.99 to €11.60 per employee per month, depending on the publisher and the plan',
           },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -291,7 +291,7 @@ export const TIME_TRACKING_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does time tracking and scheduling software cost in France?',
         answer:
-          'It depends on how the publisher counts. Per month: Shiftbase has a free plan up to 15 employees, then €30 or €75 per month with 6 or 12 employees included, and Skello shows €59 to €129 per month. Per location: Combo, €68 or €89 per month. Per employee per month: Planday €2.99 or €4.99, Eurécia €4.20 excl. VAT for the HR portal and €11.20 excl. VAT with time and scheduling, Kelio €3.05 to €11.60 excl. VAT for 50 employees, Lucca €3.00 excl. VAT for timesheets above 100 employees (prices checked on 6 December 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'It depends on how the publisher counts. Per month: Shiftbase has a free plan up to 15 employees, then €30 or €75 per month with 6 or 12 employees included, and Skello shows €59 to €129 per month. Per location: Combo, €68 or €89 per month. Per employee per month: Planday €2.99 or €4.99, Eurécia €4.20 excl. VAT for the HR portal and €11.20 excl. VAT with time and scheduling, Kelio €3.05 to €11.60 excl. VAT for 50 employees, Lucca €3.00 excl. VAT for timesheets above 100 employees (prices checked on 6 December 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Do you need scheduling software, time tracking software, or both?',

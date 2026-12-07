@@ -210,7 +210,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent =
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -281,7 +281,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent =
     questions: [
       {
         question: '¿Cuánto cuesta un programa para empresas de limpieza en Francia?',
-        answer: `PROPRET cuesta 29,99 a 99,99${NBSP}€ sin IVA al mes (todos los módulos), PROGESTI 59 a 399${NBSP}€ sin IVA al mes según el número de usuarios, CleanPlus 29${NBSP}€ sin IVA al mes más 3,40 a 4,40${NBSP}€ por operario, MyClic Propreté 169${NBSP}€ sin IVA al mes para 3 colaboradores, Experhygia desde 30${NBSP}€ sin IVA al mes y Organilog 19 a 64${NBSP}€ por usuario al mes. Penbase MOZAIK Clean, Teleric, Progiclean y 2BePragma van bajo presupuesto (tarifas consultadas el 15 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `PROPRET cuesta 29,99 a 99,99${NBSP}€ sin IVA al mes (todos los módulos), PROGESTI 59 a 399${NBSP}€ sin IVA al mes según el número de usuarios, CleanPlus 29${NBSP}€ sin IVA al mes más 3,40 a 4,40${NBSP}€ por operario, MyClic Propreté 169${NBSP}€ sin IVA al mes para 3 colaboradores, Experhygia desde 30${NBSP}€ sin IVA al mes y Organilog 19 a 64${NBSP}€ por usuario al mes. Penbase MOZAIK Clean, Teleric, Progiclean y 2BePragma van bajo presupuesto (tarifas consultadas el 15 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Programa de limpieza o programa de «propreté»: es lo mismo?',

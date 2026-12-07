@@ -210,7 +210,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_FR: DibodevSoftwareToolPageConten
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -279,7 +279,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_FR: DibodevSoftwareToolPageConten
     questions: [
       {
         question: `Combien coûte un logiciel de bâtiment${NBSP}?`,
-        answer: `De 0 à 199${NBSP}€ HT par mois selon l’éditeur et l’offre. Costructor a une offre Starter gratuite, puis 15, 30 ou 60${NBSP}€ HT par mois. Tolteck coûte 25${NBSP}€ HT par mois (19${NBSP}€ à l’année), Batappli 39 ou 79${NBSP}€ HT, Obat 49 à 129${NBSP}€ HT (39 à 109${NBSP}€ à l’année), Sage Batigest Connect 36,08 à 122,25${NBSP}€ HT, hemea Club Pro 59 à 199${NBSP}€ HT. Mediabat affiche 37 à 67${NBSP}€ par mois, sans préciser HT ou TTC, et Extrabat facture par utilisateur${NBSP}: 49, 69 ou 99${NBSP}€ HT par mois. EBP Bâtiment ELITE est sur devis (tarifs relevés le 6 décembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `De 0 à 199${NBSP}€ HT par mois selon l’éditeur et l’offre. Costructor a une offre Starter gratuite, puis 15, 30 ou 60${NBSP}€ HT par mois. Tolteck coûte 25${NBSP}€ HT par mois (19${NBSP}€ à l’année), Batappli 39 ou 79${NBSP}€ HT, Obat 49 à 129${NBSP}€ HT (39 à 109${NBSP}€ à l’année), Sage Batigest Connect 36,08 à 122,25${NBSP}€ HT, hemea Club Pro 59 à 199${NBSP}€ HT. Mediabat affiche 37 à 67${NBSP}€ par mois, sans préciser HT ou TTC, et Extrabat facture par utilisateur${NBSP}: 49, 69 ou 99${NBSP}€ HT par mois. EBP Bâtiment ELITE est sur devis (tarifs relevés le 6 décembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel logiciel de devis pour un maçon ou une entreprise de rénovation${NBSP}?`,

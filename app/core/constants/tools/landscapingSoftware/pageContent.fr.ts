@@ -188,7 +188,7 @@ export const LANDSCAPING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -258,7 +258,7 @@ export const LANDSCAPING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel pour paysagiste${NBSP}?`,
-        answer: `Robbin coûte 19 ou 49${NBSP}€ HT par mois (15 ou 39${NBSP}€ payé à l’année), Extrabat Paysage 49 à 99${NBSP}€ HT par utilisateur et par mois, Paysagio 34,90 à 99,90${NBSP}€ HT par mois selon le compte (comptes ouvriers gratuits), Tomas 24,50 ou 49,50${NBSP}€ HT par mois, 24 à 45${NBSP}€ par mois et par utilisateur (19 à 35${NBSP}€ payé à l’année, Premium 59 à 64${NBSP}€ à l’année seulement) et Batappli 39 ou 79${NBSP}€ HT par mois${NBSP}; JardiSoft et Vertuoza sont sur devis (tarifs relevés le 26 octobre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Robbin coûte 19 ou 49${NBSP}€ HT par mois (15 ou 39${NBSP}€ payé à l’année), Extrabat Paysage 49 à 99${NBSP}€ HT par utilisateur et par mois, Paysagio 34,90 à 99,90${NBSP}€ HT par mois selon le compte (comptes ouvriers gratuits), Tomas 24,50 ou 49,50${NBSP}€ HT par mois, 24 à 45${NBSP}€ par mois et par utilisateur (19 à 35${NBSP}€ payé à l’année, Premium 59 à 64${NBSP}€ à l’année seulement) et Batappli 39 ou 79${NBSP}€ HT par mois${NBSP}; JardiSoft et Vertuoza sont sur devis (tarifs relevés le 26 octobre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel logiciel de devis et de facturation pour un paysagiste${NBSP}?`,

@@ -226,7 +226,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_EN: DibodevSoftwareToolPageConten
             text: 'Free to €199 excl. VAT per month depending on the publisher and the plan; €10 to €20 per month per extra user with four publishers',
           },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -296,7 +296,7 @@ export const CONSTRUCTION_COMPANY_PAGE_CONTENT_EN: DibodevSoftwareToolPageConten
       {
         question: 'How much does construction software cost in France?',
         answer:
-          'From €0 to €199 excl. VAT per month depending on the publisher and the plan. Costructor has a free Starter plan, then €15, €30 or €60 excl. VAT per month. Tolteck costs €25 excl. VAT per month (€19 paid yearly), Batappli €39 or €79 excl. VAT, Obat €49 to €129 excl. VAT (€39 to €109 paid yearly), Sage Batigest Connect €36.08 to €122.25 excl. VAT, hemea Club Pro €59 to €199 excl. VAT. Mediabat shows €37 to €67 per month, without stating whether VAT is included, and Extrabat charges per user: €49, €69 or €99 excl. VAT per month. EBP Bâtiment ELITE is on quote (prices checked on 6 December 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'From €0 to €199 excl. VAT per month depending on the publisher and the plan. Costructor has a free Starter plan, then €15, €30 or €60 excl. VAT per month. Tolteck costs €25 excl. VAT per month (€19 paid yearly), Batappli €39 or €79 excl. VAT, Obat €49 to €129 excl. VAT (€39 to €109 paid yearly), Sage Batigest Connect €36.08 to €122.25 excl. VAT, hemea Club Pro €59 to €199 excl. VAT. Mediabat shows €37 to €67 per month, without stating whether VAT is included, and Extrabat charges per user: €49, €69 or €99 excl. VAT per month. EBP Bâtiment ELITE is on quote (prices checked on 6 December 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Which quoting software for a builder or a renovation company?',

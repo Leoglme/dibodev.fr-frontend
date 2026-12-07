@@ -187,7 +187,7 @@ export const EVENT_RENTAL_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -257,7 +257,7 @@ export const EVENT_RENTAL_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un software de alquiler de material en Francia?',
-        answer: `Unipresta tiene una versión gratuita y luego planes de 19 a 319${NBSP}€ + IVA al mes, LoKisi cuesta desde 29${NBSP}€ al mes, Rentman 39${NBSP}€ al mes más módulos por usuario, Current RMS 73${NBSP}€ al mes para el primer usuario y luego 52${NBSP}€ por usuario adicional, y Booqable de 29 a 149${NBSP}€ al mes pagando al año. Sphinx Manager, Locasyst, Codial y CLE funcionan con presupuesto (tarifas consultadas el 29 de septiembre de 2026, salvo Current RMS, Booqable y Unipresta, comprobadas de nuevo el 8 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego de 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Unipresta tiene una versión gratuita y luego planes de 19 a 319${NBSP}€ + IVA al mes, LoKisi cuesta desde 29${NBSP}€ al mes, Rentman 39${NBSP}€ al mes más módulos por usuario, Current RMS 73${NBSP}€ al mes para el primer usuario y luego 52${NBSP}€ por usuario adicional, y Booqable de 29 a 149${NBSP}€ al mes pagando al año. Sphinx Manager, Locasyst, Codial y CLE funcionan con presupuesto (tarifas consultadas el 29 de septiembre de 2026, salvo Current RMS, Booqable y Unipresta, comprobadas de nuevo el 8 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego de 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Existe un software de alquiler de material gratuito?',

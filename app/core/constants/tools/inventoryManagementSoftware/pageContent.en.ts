@@ -227,7 +227,7 @@ export const INVENTORY_MANAGEMENT_PAGE_CONTENT_EN: DibodevSoftwareToolPageConten
         cells: [
           { state: 'yes', text: '€0 to €257 per month billed yearly, most often per user' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -297,7 +297,7 @@ export const INVENTORY_MANAGEMENT_PAGE_CONTENT_EN: DibodevSoftwareToolPageConten
       {
         question: 'How much does inventory management software cost for a small team in France?',
         answer:
-          'The price comes down to the number of people who handle stock. For 5 people: Monstock Essential €14.90 plus 4 × €9.90, i.e. €54.50 excl. VAT per month prepaid; Stockpit Smart 5 × €39, i.e. €195 excl. VAT per month; Zoho Inventory Standard €29 per month plus 3 extra users at €7.50; DoliCloud Basic 5 × €14, i.e. €70 excl. VAT; Erplain €59 plus 4 × €14, i.e. €115 excl. VAT; Odoo with the Inventory app alone, €0 (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000 most of the time, up to €25,000 with several warehouses and specific flows, then €100 to €300 per month for maintenance.',
+          'The price comes down to the number of people who handle stock. For 5 people: Monstock Essential €14.90 plus 4 × €9.90, i.e. €54.50 excl. VAT per month prepaid; Stockpit Smart 5 × €39, i.e. €195 excl. VAT per month; Zoho Inventory Standard €29 per month plus 3 extra users at €7.50; DoliCloud Basic 5 × €14, i.e. €70 excl. VAT; Erplain €59 plus 4 × €14, i.e. €115 excl. VAT; Odoo with the Inventory app alone, €0 (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Is there free inventory management software?',

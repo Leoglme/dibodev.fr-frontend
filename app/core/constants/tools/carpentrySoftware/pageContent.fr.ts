@@ -206,7 +206,7 @@ export const CARPENTRY_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -275,7 +275,7 @@ export const CARPENTRY_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel de menuiserie${NBSP}?`,
-        answer: `Pour les devis et les factures, comptez 25${NBSP}€ HT par mois chez Tolteck (19${NBSP}€ à l’année), 49 à 129${NBSP}€ HT chez Obat (39 à 109${NBSP}€ à l’année), 39 ou 79${NBSP}€ HT chez Batappli et 36,08 à 122,25${NBSP}€ HT pour Sage Batigest Connect. Les spécialistes de la menuiserie affichent 75${NBSP}€ HT par mois pour ProDevis START et 19 à 49${NBSP}€ par mois chez Anodos (14 à 36${NBSP}€ à l’année, HT ou TTC non précisé). La CAO Aléker demande 3${NBSP}590${NBSP}€ HT de licence plus 79 à 169${NBSP}€ HT par mois, et MaxCut est gratuit en version Community (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Pour les devis et les factures, comptez 25${NBSP}€ HT par mois chez Tolteck (19${NBSP}€ à l’année), 49 à 129${NBSP}€ HT chez Obat (39 à 109${NBSP}€ à l’année), 39 ou 79${NBSP}€ HT chez Batappli et 36,08 à 122,25${NBSP}€ HT pour Sage Batigest Connect. Les spécialistes de la menuiserie affichent 75${NBSP}€ HT par mois pour ProDevis START et 19 à 49${NBSP}€ par mois chez Anodos (14 à 36${NBSP}€ à l’année, HT ou TTC non précisé). La CAO Aléker demande 3${NBSP}590${NBSP}€ HT de licence plus 79 à 169${NBSP}€ HT par mois, et MaxCut est gratuit en version Community (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel logiciel de devis pour une menuiserie${NBSP}?`,

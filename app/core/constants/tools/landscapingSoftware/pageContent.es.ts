@@ -200,7 +200,7 @@ export const LANDSCAPING_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -271,7 +271,7 @@ export const LANDSCAPING_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un programa para paisajistas en Francia?',
-        answer: `Robbin cuesta 19 o 49${NBSP}€ sin IVA al mes (15 o 39${NBSP}€ pagando el año), Extrabat Paysage 49 a 99${NBSP}€ sin IVA por usuario al mes, Paysagio 34,90 a 99,90${NBSP}€ sin IVA al mes según la cuenta (cuentas de operarios gratuitas), Tomas 24,50 o 49,50${NBSP}€ sin IVA al mes, 24 a 45${NBSP}€ al mes por usuario (19 a 35${NBSP}€ pagando el año, Premium 59 a 64${NBSP}€ solo al año) y Batappli 39 o 79${NBSP}€ sin IVA al mes; JardiSoft y Vertuoza funcionan con presupuesto (tarifas consultadas el 26 de octubre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Robbin cuesta 19 o 49${NBSP}€ sin IVA al mes (15 o 39${NBSP}€ pagando el año), Extrabat Paysage 49 a 99${NBSP}€ sin IVA por usuario al mes, Paysagio 34,90 a 99,90${NBSP}€ sin IVA al mes según la cuenta (cuentas de operarios gratuitas), Tomas 24,50 o 49,50${NBSP}€ sin IVA al mes, 24 a 45${NBSP}€ al mes por usuario (19 a 35${NBSP}€ pagando el año, Premium 59 a 64${NBSP}€ solo al año) y Batappli 39 o 79${NBSP}€ sin IVA al mes; JardiSoft y Vertuoza funcionan con presupuesto (tarifas consultadas el 26 de octubre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Qué programa de presupuestos y facturación para un paisajista en Francia?',

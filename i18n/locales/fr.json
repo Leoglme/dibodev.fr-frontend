@@ -2030,7 +2030,7 @@
   "toolPage": {
     "updatedOn": "Mis à jour le",
     "aboutTitle": "À propos du test",
-    "customSoftwareOffer": "Avec mon entreprise, Dibodev, je développe ce que les logiciels du marché ne font pas : un complément relié à votre logiciel (2 500 à 7 000 €, une seule fois) ou un outil sur mesure (5 000 à 25 000 €, plus 100 à 300 € par mois de maintenance). Le premier avis est gratuit."
+    "customSoftwareOffer": "Avec mon entreprise, Dibodev, je développe ce que les logiciels du marché ne font pas : un complément relié à votre logiciel (2 500 à 7 000 €, une seule fois) ou un outil sur mesure (5 000 à 15 000 €, plus 100 à 300 € par mois de maintenance). Le premier avis est gratuit."
   },
   "sourcedFacts": {
     "source": "Source : {name}"

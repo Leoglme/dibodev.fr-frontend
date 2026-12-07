@@ -201,7 +201,7 @@ export const TIME_TRACKING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -270,7 +270,7 @@ export const TIME_TRACKING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel de pointage et de planning${NBSP}?`,
-        answer: `Tout dépend de la façon dont l’éditeur compte. Au mois${NBSP}: Shiftbase a une offre gratuite jusqu’à 15 salariés, puis 30 ou 75${NBSP}€ par mois avec 6 ou 12 salariés inclus, et Skello affiche 59 à 129${NBSP}€ par mois. Par établissement${NBSP}: Combo, 68 ou 89${NBSP}€ par mois. Par salarié et par mois${NBSP}: Planday 2,99 ou 4,99${NBSP}€, Eurécia 4,20${NBSP}€ HT pour le portail RH et 11,20${NBSP}€ HT avec le temps et le planning, Kelio 3,05 à 11,60${NBSP}€ HT pour 50 salariés, Lucca 3,00${NBSP}€ HT pour les feuilles de temps au-delà de 100 collaborateurs (tarifs relevés le 6 décembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Tout dépend de la façon dont l’éditeur compte. Au mois${NBSP}: Shiftbase a une offre gratuite jusqu’à 15 salariés, puis 30 ou 75${NBSP}€ par mois avec 6 ou 12 salariés inclus, et Skello affiche 59 à 129${NBSP}€ par mois. Par établissement${NBSP}: Combo, 68 ou 89${NBSP}€ par mois. Par salarié et par mois${NBSP}: Planday 2,99 ou 4,99${NBSP}€, Eurécia 4,20${NBSP}€ HT pour le portail RH et 11,20${NBSP}€ HT avec le temps et le planning, Kelio 3,05 à 11,60${NBSP}€ HT pour 50 salariés, Lucca 3,00${NBSP}€ HT pour les feuilles de temps au-delà de 100 collaborateurs (tarifs relevés le 6 décembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Faut-il un logiciel de planning, de pointage, ou les deux${NBSP}?`,

@@ -220,7 +220,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
         cells: [
           { state: 'yes', text: 'Entry plans from €39 to €225 excl. VAT per month, then by volume' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -296,7 +296,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'How much does training organisation software cost in France?',
         answer:
-          'Digiforma starts at €49 excl. VAT per month with a yearly commitment (€59 without) for 200 learners a year, Dendreo at €225 excl. VAT per month plus a set-up fee from €1,490 excl. VAT, hop3team at €39 excl. VAT per month paid yearly (€49 with no commitment), Qualiobee at €49 excl. VAT per month for 100 learners a year and SmartOF at €75 excl. VAT per month. For attendance only, Edusign costs €29 per month paid yearly (excl. or incl. VAT not specified). Prices rise with learners, trainee hours, users or signatures (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Digiforma starts at €49 excl. VAT per month with a yearly commitment (€59 without) for 200 learners a year, Dendreo at €225 excl. VAT per month plus a set-up fee from €1,490 excl. VAT, hop3team at €39 excl. VAT per month paid yearly (€49 with no commitment), Qualiobee at €49 excl. VAT per month for 100 learners a year and SmartOF at €75 excl. VAT per month. For attendance only, Edusign costs €29 per month paid yearly (excl. or incl. VAT not specified). Prices rise with learners, trainee hours, users or signatures (prices checked on 1 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'What is the most widely used training management software?',

@@ -197,7 +197,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent =
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -267,7 +267,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent =
     questions: [
       {
         question: `Combien coûte un logiciel pour entreprise de nettoyage${NBSP}?`,
-        answer: `PROPRET coûte 29,99 à 99,99${NBSP}€ HT par mois (tous les modules), PROGESTI 59 à 399${NBSP}€ HT par mois selon le nombre d’utilisateurs, CleanPlus 29${NBSP}€ HT par mois plus 3,40 à 4,40${NBSP}€ par agent, MyClic Propreté 169${NBSP}€ HT par mois pour 3 collaborateurs, Experhygia à partir de 30${NBSP}€ HT par mois et Organilog 19 à 64${NBSP}€ par utilisateur et par mois. Penbase MOZAIK Clean, Teleric, Progiclean et 2BePragma sont sur devis (tarifs relevés le 15 novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `PROPRET coûte 29,99 à 99,99${NBSP}€ HT par mois (tous les modules), PROGESTI 59 à 399${NBSP}€ HT par mois selon le nombre d’utilisateurs, CleanPlus 29${NBSP}€ HT par mois plus 3,40 à 4,40${NBSP}€ par agent, MyClic Propreté 169${NBSP}€ HT par mois pour 3 collaborateurs, Experhygia à partir de 30${NBSP}€ HT par mois et Organilog 19 à 64${NBSP}€ par utilisateur et par mois. Penbase MOZAIK Clean, Teleric, Progiclean et 2BePragma sont sur devis (tarifs relevés le 15 novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Logiciel de nettoyage ou logiciel de propreté${NBSP}: est-ce la même chose${NBSP}?`,

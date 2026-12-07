@@ -220,7 +220,7 @@ export const BODY_SHOP_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -294,7 +294,7 @@ export const BODY_SHOP_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un programa de carrocería en Francia?',
-        answer: `Por el programa de taller: Gest’Garage 19${NBSP}€ con IVA al mes, TDV Agent 19,90 a 79${NBSP}€ con IVA, AutoProGestion 29 o 59${NBSP}€ sin IVA, Kwixéo 22 a 89${NBSP}€ sin IVA al mes (18,33 a 74,17${NBSP}€ el primer año pagando el año), WinMotor Next 68${NBSP}€ sin IVA para un usuario (44${NBSP}€ por usuario a partir de dos), ProGarage 99 a 499${NBSP}€ sin IVA. Los DMS con módulo de carrocería (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) y los valoradores (Sidexa, GT Estimate, DAT, Lacour, Atelio) van bajo presupuesto, y el acceso a Darva se contrata aparte (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Por el programa de taller: Gest’Garage 19${NBSP}€ con IVA al mes, TDV Agent 19,90 a 79${NBSP}€ con IVA, AutoProGestion 29 o 59${NBSP}€ sin IVA, Kwixéo 22 a 89${NBSP}€ sin IVA al mes (18,33 a 74,17${NBSP}€ el primer año pagando el año), WinMotor Next 68${NBSP}€ sin IVA para un usuario (44${NBSP}€ por usuario a partir de dos), ProGarage 99 a 499${NBSP}€ sin IVA. Los DMS con módulo de carrocería (EBP MéCa PRO, Fiducial, Repair Soft, Cilea, 3Dsoft) y los valoradores (Sidexa, GT Estimate, DAT, Lacour, Atelio) van bajo presupuesto, y el acceso a Darva se contrata aparte (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Hace falta un valorador (Sidexa, GT Estimate, DAT) además del programa de taller?',

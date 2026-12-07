@@ -190,7 +190,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = 
         cells: [
           { state: 'yes', text: '€14 to €199 per month, depending on clients or bookings' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -260,7 +260,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = 
       {
         question: 'How much does personal trainer software cost in France?',
         answer:
-          'Harbiz costs €19 to €199 per month (€14 to €149 excl. VAT yearly) depending on the number of clients, Hexfit $19 to $250 per month, Eversports Manager €36 to €169 excl. VAT per month depending on bookings, Trafft is free up to 100 appointments a month and Virtuagym is on request (prices checked on 19 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'Harbiz costs €19 to €199 per month (€14 to €149 excl. VAT yearly) depending on the number of clients, Hexfit $19 to $250 per month, Eversports Manager €36 to €169 excl. VAT per month depending on bookings, Trafft is free up to 100 appointments a month and Virtuagym is on request (prices checked on 19 October 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Which software for an independent personal trainer?',

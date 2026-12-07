@@ -206,7 +206,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent =
         cells: [
           { state: 'yes', text: '€29 to €399 excl. VAT per month, depending on users or cleaners' },
           { state: 'partial', text: 'Your subscription, plus €2,500 to €7,000 paid once' },
-          { state: 'partial', text: '€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance' },
+          { state: 'partial', text: '€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance' },
         ],
       },
       {
@@ -279,7 +279,7 @@ export const CLEANING_BUSINESS_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent =
       {
         question: 'How much does cleaning business software cost in France?',
         answer:
-          'PROPRET costs €29.99 to €99.99 excl. VAT per month (all modules), PROGESTI €59 to €399 excl. VAT per month depending on the number of users, CleanPlus €29 excl. VAT per month plus €3.40 to €4.40 per cleaner, MyClic Propreté €169 excl. VAT per month for 3 staff, Experhygia from €30 excl. VAT per month and Organilog €19 to €64 per user per month. Penbase MOZAIK Clean, Teleric, Progiclean and 2BePragma are on quote (prices checked on 15 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €25,000, then €100 to €300 per month for maintenance.',
+          'PROPRET costs €29.99 to €99.99 excl. VAT per month (all modules), PROGESTI €59 to €399 excl. VAT per month depending on the number of users, CleanPlus €29 excl. VAT per month plus €3.40 to €4.40 per cleaner, MyClic Propreté €169 excl. VAT per month for 3 staff, Experhygia from €30 excl. VAT per month and Organilog €19 to €64 per user per month. Penbase MOZAIK Clean, Teleric, Progiclean and 2BePragma are on quote (prices checked on 15 November 2026). A custom extension costs €2,500 to €7,000 paid once, a complete tool €5,000 to €15,000, then €100 to €300 per month for maintenance.',
       },
       {
         question: 'Cleaning software or janitorial software: is it the same thing?',

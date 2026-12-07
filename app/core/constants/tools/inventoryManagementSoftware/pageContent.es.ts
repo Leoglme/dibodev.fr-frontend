@@ -222,7 +222,7 @@ export const INVENTORY_MANAGEMENT_PAGE_CONTENT_ES: DibodevSoftwareToolPageConten
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -293,7 +293,7 @@ export const INVENTORY_MANAGEMENT_PAGE_CONTENT_ES: DibodevSoftwareToolPageConten
     questions: [
       {
         question: '¿Cuánto cuesta un programa de gestión de stock para un equipo pequeño en Francia?',
-        answer: `El precio se juega en el número de personas que tocan el stock. Para 5 personas: Monstock Essential 14,90 más 4 × 9,90, es decir 54,50${NBSP}€ sin IVA al mes en prepago; Stockpit Smart 5 × 39, es decir 195${NBSP}€ sin IVA al mes; Zoho Inventory Standard 29${NBSP}€ al mes más 3 usuarios adicionales a 7,50${NBSP}€; DoliCloud Basic 5 × 14, es decir 70${NBSP}€ sin IVA; Erplain 59${NBSP}€ más 4 × 14, es decir 115${NBSP}€ sin IVA; Odoo con la sola aplicación Inventario, 0${NBSP}€ (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€ en la mayoría de los casos, hasta 25${NBSP}000${NBSP}€ con varios almacenes y flujos particulares, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `El precio se juega en el número de personas que tocan el stock. Para 5 personas: Monstock Essential 14,90 más 4 × 9,90, es decir 54,50${NBSP}€ sin IVA al mes en prepago; Stockpit Smart 5 × 39, es decir 195${NBSP}€ sin IVA al mes; Zoho Inventory Standard 29${NBSP}€ al mes más 3 usuarios adicionales a 7,50${NBSP}€; DoliCloud Basic 5 × 14, es decir 70${NBSP}€ sin IVA; Erplain 59${NBSP}€ más 4 × 14, es decir 115${NBSP}€ sin IVA; Odoo con la sola aplicación Inventario, 0${NBSP}€ (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Existe un programa de gestión de stock gratuito?',

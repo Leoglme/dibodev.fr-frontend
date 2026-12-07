@@ -2030,7 +2030,7 @@
   "toolPage": {
     "updatedOn": "Updated on",
     "aboutTitle": "About this test",
-    "customSoftwareOffer": "With my company, Dibodev, I build what off-the-shelf software does not do: an extension connected to your software (€2,500 to €7,000, paid once) or a custom tool (€5,000 to €25,000 paid once, plus €100 to €300 per month for maintenance). Initial advice is free."
+    "customSoftwareOffer": "With my company, Dibodev, I build what off-the-shelf software does not do: an extension connected to your software (€2,500 to €7,000, paid once) or a custom tool (€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance). Initial advice is free."
   },
   "sourcedFacts": {
     "source": "Source: {name}"

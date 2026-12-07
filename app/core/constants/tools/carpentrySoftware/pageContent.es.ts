@@ -219,7 +219,7 @@ export const CARPENTRY_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Tu suscripción, más 2500 a 7000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5000 a 25${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5000 a 15${NBSP}000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -290,7 +290,7 @@ export const CARPENTRY_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: '¿Cuánto cuesta un programa de carpintería en Francia?',
-        answer: `Para presupuestos y facturas, cuenta con 25${NBSP}€ sin IVA al mes en Tolteck (19${NBSP}€ pagando el año), 49 a 129${NBSP}€ sin IVA en Obat (39 a 109${NBSP}€ pagando el año), 39 o 79${NBSP}€ sin IVA en Batappli y 36,08 a 122,25${NBSP}€ sin IVA en Sage Batigest Connect. Los especialistas de la carpintería muestran 75${NBSP}€ sin IVA al mes para ProDevis START y 19 a 49${NBSP}€ al mes en Anodos (14 a 36${NBSP}€ pagando el año, sin precisar si con o sin IVA). El CAD Aléker cuesta una licencia de 3590${NBSP}€ sin IVA más 79 a 169${NBSP}€ sin IVA al mes, y MaxCut es gratis en su versión Community (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 25${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Para presupuestos y facturas, cuenta con 25${NBSP}€ sin IVA al mes en Tolteck (19${NBSP}€ pagando el año), 49 a 129${NBSP}€ sin IVA en Obat (39 a 109${NBSP}€ pagando el año), 39 o 79${NBSP}€ sin IVA en Batappli y 36,08 a 122,25${NBSP}€ sin IVA en Sage Batigest Connect. Los especialistas de la carpintería muestran 75${NBSP}€ sin IVA al mes para ProDevis START y 19 a 49${NBSP}€ al mes en Anodos (14 a 36${NBSP}€ pagando el año, sin precisar si con o sin IVA). El CAD Aléker cuesta una licencia de 3590${NBSP}€ sin IVA más 79 a 169${NBSP}€ sin IVA al mes, y MaxCut es gratis en su versión Community (tarifas consultadas el 1 de noviembre de 2026). Un complemento a medida cuesta de 2500 a 7000${NBSP}€ una sola vez, una herramienta completa de 5000 a 15${NBSP}000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Qué programa de presupuestos para una carpintería?',

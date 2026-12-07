@@ -200,7 +200,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -275,7 +275,7 @@ export const TRAINING_CENTER_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel pour organisme de formation${NBSP}?`,
-        answer: `Digiforma démarre à 49${NBSP}€ HT par mois avec engagement annuel (59${NBSP}€ sans) pour 200 apprenants par an, Dendreo à 225${NBSP}€ HT par mois plus une mise en service dès 1${NBSP}490${NBSP}€ HT, hop3team à 39${NBSP}€ HT par mois à l’année (49${NBSP}€ sans engagement), Qualiobee à 49${NBSP}€ HT par mois pour 100 apprenants par an et SmartOF à 75${NBSP}€ HT par mois. Pour l’émargement seul, Edusign coûte 29${NBSP}€ par mois à l’année (HT ou TTC non précisé). Les prix montent avec les apprenants, les heures-stagiaires, les utilisateurs ou les signatures (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
+        answer: `Digiforma démarre à 49${NBSP}€ HT par mois avec engagement annuel (59${NBSP}€ sans) pour 200 apprenants par an, Dendreo à 225${NBSP}€ HT par mois plus une mise en service dès 1${NBSP}490${NBSP}€ HT, hop3team à 39${NBSP}€ HT par mois à l’année (49${NBSP}€ sans engagement), Qualiobee à 49${NBSP}€ HT par mois pour 100 apprenants par an et SmartOF à 75${NBSP}€ HT par mois. Pour l’émargement seul, Edusign coûte 29${NBSP}€ par mois à l’année (HT ou TTC non précisé). Les prix montent avec les apprenants, les heures-stagiaires, les utilisateurs ou les signatures (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance.`,
       },
       {
         question: `Quel est le logiciel de gestion de formation le plus utilisé${NBSP}?`,

@@ -194,7 +194,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = 
           { state: 'partial', text: `Tu suscripción, más 2.500 a 7.000${NBSP}€ una sola vez` },
           {
             state: 'partial',
-            text: `5.000 a 25.000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
+            text: `5.000 a 15.000${NBSP}€ una sola vez, más 100 a 300${NBSP}€ al mes de mantenimiento`,
           },
         ],
       },
@@ -264,7 +264,7 @@ export const PERSONAL_TRAINER_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = 
     questions: [
       {
         question: '¿Cuánto cuesta un programa para entrenadores personales en Francia?',
-        answer: `Harbiz cuesta 19 a 199${NBSP}€ al mes (14 a 149${NBSP}€ sin IVA pagando el año) según el número de clientes, Hexfit 19 a 250${NBSP}$ al mes, Eversports Manager 36 a 169${NBSP}€ sin IVA al mes según las reservas, Trafft es gratis hasta 100 citas al mes y Virtuagym va bajo petición (tarifas consultadas el 19 de octubre de 2026). Un complemento a medida cuesta de 2.500 a 7.000${NBSP}€ una sola vez, una herramienta completa de 5.000 a 25.000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
+        answer: `Harbiz cuesta 19 a 199${NBSP}€ al mes (14 a 149${NBSP}€ sin IVA pagando el año) según el número de clientes, Hexfit 19 a 250${NBSP}$ al mes, Eversports Manager 36 a 169${NBSP}€ sin IVA al mes según las reservas, Trafft es gratis hasta 100 citas al mes y Virtuagym va bajo petición (tarifas consultadas el 19 de octubre de 2026). Un complemento a medida cuesta de 2.500 a 7.000${NBSP}€ una sola vez, una herramienta completa de 5.000 a 15.000${NBSP}€, y luego 100 a 300${NBSP}€ al mes de mantenimiento.`,
       },
       {
         question: '¿Qué programa para un entrenador personal autónomo?',

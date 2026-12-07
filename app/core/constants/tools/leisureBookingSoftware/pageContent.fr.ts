@@ -201,7 +201,7 @@ export const LEISURE_BOOKING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
           { state: 'partial', text: `Votre abonnement, plus 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois` },
           {
             state: 'partial',
-            text: `5${NBSP}000 à 25${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
+            text: `5${NBSP}000 à 15${NBSP}000${NBSP}€ une seule fois, plus 100 à 300${NBSP}€ par mois de maintenance`,
           },
         ],
       },
@@ -273,7 +273,7 @@ export const LEISURE_BOOKING_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
     questions: [
       {
         question: `Combien coûte un logiciel de réservation pour activités de loisirs${NBSP}?`,
-        answer: `Bookeo coûte 29,95 à 89,95${NBSP}€ par mois sans commission, Booky 49 à 149${NBSP}€ HT par mois, Activiteez dès 19${NBSP}€ HT par mois plus 2${NBSP}% en ligne, Yoplanning 19 à 59${NBSP}€ par mois plus 2,5${NBSP}% (ou 0${NBSP}€ plus 5${NBSP}%), Regiondo 59 ou 99${NBSP}€ par mois plus une commission non affichée, Tourbiz 0 à 249${NBSP}€ HT par mois plus 0,8 à 0,99${NBSP}% et MyEscapeBoard 30${NBSP}€ HT par salle${NBSP}; Guidap, Qweekle, OuiRésa et FareHarbor sont sur devis (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 25${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance, sans commission sur vos ventes.`,
+        answer: `Bookeo coûte 29,95 à 89,95${NBSP}€ par mois sans commission, Booky 49 à 149${NBSP}€ HT par mois, Activiteez dès 19${NBSP}€ HT par mois plus 2${NBSP}% en ligne, Yoplanning 19 à 59${NBSP}€ par mois plus 2,5${NBSP}% (ou 0${NBSP}€ plus 5${NBSP}%), Regiondo 59 ou 99${NBSP}€ par mois plus une commission non affichée, Tourbiz 0 à 249${NBSP}€ HT par mois plus 0,8 à 0,99${NBSP}% et MyEscapeBoard 30${NBSP}€ HT par salle${NBSP}; Guidap, Qweekle, OuiRésa et FareHarbor sont sur devis (tarifs relevés le 1er novembre 2026). Un complément sur mesure coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€ une seule fois, un outil complet de 5${NBSP}000 à 15${NBSP}000${NBSP}€, puis 100 à 300${NBSP}€ par mois de maintenance, sans commission sur vos ventes.`,
       },
       {
         question: `Abonnement ou commission${NBSP}: lequel coûte le moins${NBSP}?`,
