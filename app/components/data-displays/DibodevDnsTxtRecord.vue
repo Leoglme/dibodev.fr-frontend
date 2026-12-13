@@ -11,9 +11,10 @@
       </dd>
       <dt class="text-white/85">{{ props.valueLabel }}</dt>
     </dl>
-    <code class="rounded-xl bg-white/10 px-4 py-3 font-mono text-[15px] leading-6 wrap-anywhere">{{
-      props.recordValue
-    }}</code>
+    <code
+      class="rounded-xl bg-white/10 px-3 py-3 font-mono text-[13px] leading-6 wrap-anywhere sm:px-4 sm:text-[15px]"
+      >{{ props.recordValue }}</code
+    >
     <slot />
     <button
       type="button"
