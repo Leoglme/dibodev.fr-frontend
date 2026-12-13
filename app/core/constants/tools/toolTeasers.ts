@@ -512,6 +512,37 @@ export const CONSTRUCTION_COMPANY_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+export const RESTAURANT_SOFTWARE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'restaurant-software',
+  routeName: 'tools-restaurant-software',
+  icon: 'Utensils',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous tenez un restaurant${NBSP}?`,
+      text: 'En 6 questions, le test vous dit quels logiciels choisir pour la caisse, le planning de l’équipe, les achats et les stocks et les réservations, avec les prix 2026 des logiciels de restaurant et un modèle gratuit de relevé de températures.',
+      linkLabel: `Faire le test${NBSP}: quel logiciel pour mon restaurant${NBSP}?`,
+      listLabel: `Quel logiciel pour mon restaurant${NBSP}?`,
+      hubDescription: `Caisse, planning de l’équipe, achats et stocks, réservations${NBSP}: les logiciels qui conviennent à votre restaurant, à votre vente à emporter ou à votre cuisine centrale, et leur prix.`,
+    },
+    en: {
+      emphasizedIntro: 'Running a restaurant in France?',
+      text: 'In 6 questions, the test tells you which software to choose for the till, staff scheduling, purchasing and stock, and bookings, with the 2026 prices of the restaurant software on the French market.',
+      linkLabel: 'Take the test: which software for my restaurant?',
+      listLabel: 'Which software for my restaurant?',
+      hubDescription:
+        'Till, staff scheduling, purchasing and stock, bookings: the software that fits your restaurant, takeaway or central kitchen, and its price.',
+    },
+    es: {
+      emphasizedIntro: '¿Llevas un restaurante en Francia?',
+      text: 'En 6 preguntas, el test te dice qué programas elegir para la caja, la planificación del equipo, las compras y el stock y las reservas, con los precios 2026 de los programas para restaurantes del mercado francés.',
+      linkLabel: 'Hacer el test: ¿qué software para mi restaurante?',
+      listLabel: '¿Qué software para mi restaurante?',
+      hubDescription:
+        'Caja, planificación del equipo, compras y stock, reservas: los programas que encajan con tu restaurante, tu local de comida para llevar o tu cocina central, y su precio.',
+    },
+  },
+}
+
 export const TIME_TRACKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   toolId: 'time-tracking-software',
   routeName: 'tools-time-tracking-software',
@@ -818,6 +849,7 @@ const COLD_CALLING_CHECK_TEASER: DibodevToolTeaserContent = {
 export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserContent> = {
   'artisan-tpe-rennes-site-web-outil-metier-sur-mesure': COLD_CALLING_CHECK_TEASER,
   'site-web-sur-mesure-menuiserie-2026': CARPENTRY_SOFTWARE_TEASER,
+  'optimiser-site-web-restaurant-reservations-directes': RESTAURANT_SOFTWARE_TEASER,
   'faille-php-octobre-2026-site-boutique-logiciel-que-faire': PHP_VULNERABILITY_CHECK_TEASER,
   'changer-version-php-ovh-faille-octobre-2026': PHP_VULNERABILITY_CHECK_TEASER,
   'changer-version-php-o2switch-faille-octobre-2026': PHP_VULNERABILITY_CHECK_TEASER,
@@ -941,6 +973,7 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   TRAINING_CENTER_SOFTWARE_TEASER,
   LEISURE_BOOKING_SOFTWARE_TEASER,
   CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
+  RESTAURANT_SOFTWARE_TEASER,
   TIME_TRACKING_SOFTWARE_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,

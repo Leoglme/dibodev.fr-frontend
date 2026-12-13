@@ -16,7 +16,13 @@
         :wording="page.checker"
         :trackingLocation="TRACKING_LOCATION"
       />
-      <DibodevWebsiteRedesignPrompt :trackingLocation="`${TRACKING_LOCATION}_redesign`" tone="white" class="mt-6" />
+      <DibodevToolTeaser
+        :teaser="WEBSITE_REPAIR_SERVICE_TEASER"
+        :trackingLocation="`${TRACKING_LOCATION}_service`"
+        tone="white"
+        class="mt-6"
+      />
+      <DibodevWebsiteRedesignPrompt :trackingLocation="`${TRACKING_LOCATION}_redesign`" tone="white" class="mt-4" />
       <DibodevToolTeaser
         :teaser="LEGAL_NOTICE_GENERATOR_TEASER"
         :trackingLocation="`${TRACKING_LOCATION}_hero`"
@@ -102,6 +108,7 @@ import {
   WEBSITE_HEALTH_CHECKER_ANCHOR_ID,
 } from '~/core/constants/websiteHealthCheck/pageShared'
 import { LEGAL_NOTICE_GENERATOR_TEASER } from '~/core/constants/legalNotice/pageShared'
+import { WEBSITE_REPAIR_SERVICE_TEASER } from '~/core/constants/serviceTeasers'
 import { WEBSITE_HEALTH_CHECK_PAGES } from '~/core/constants/websiteHealthCheckPage'
 import { ArticleSelectionUtils } from '~/core/utils/ArticleSelectionUtils'
 

@@ -254,6 +254,8 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.businessDashboard'), to: localePath('business-dashboard-service') },
   { title: t('footer.mobileApp'), to: localePath('mobile-app-service') },
   { title: t('footer.siteMaintenance'), to: localePath('maintenance-service') },
+  { title: t('footer.websiteRepair'), to: localePath('website-repair-service') },
+  { title: t('footer.emailSpamFix'), to: localePath('email-deliverability-service') },
   { title: t('footer.eInvoicingCheck'), to: localePath('tools-e-invoicing-software-check') },
   { title: t('footer.myProjects'), to: localePath('projects') },
   { title: t('footer.blog'), to: localePath('/blog') },
@@ -342,6 +344,11 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     key: 'constructionCompanySoftware',
     title: t('footer.tools.constructionCompanySoftware'),
     to: localePath('tools-construction-company-software'),
+  },
+  {
+    key: 'restaurantSoftware',
+    title: t('footer.tools.restaurantSoftware'),
+    to: localePath('tools-restaurant-software'),
   },
   {
     key: 'timeTrackingSoftware',

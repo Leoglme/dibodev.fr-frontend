@@ -264,11 +264,6 @@ export const EMAIL_DELIVERABILITY_CHECK_PAGE_ES: DibodevEmailDeliverabilityCheck
       invalidDomain: 'Hacer la pregunta',
     },
   },
-  offer: {
-    emphasizedIntro: '¿Prefieres que me ocupe yo?',
-    text: 'Configuración de SPF, DKIM y DMARC en tu zona DNS (OVH, o2switch, IONOS, Gandi, Infomaniak…), fusión de un SPF existente, activación de DKIM en cada servicio de envío, correos de prueba e informe por escrito. Diagnóstico gratuito, configuración con presupuesto, respuesta en 24 h.',
-    linkLabel: 'Pedir un presupuesto',
-  },
   mobileContactBar: {
     text: '¿Tus correos acaban en spam?',
     buttonLabel: 'Enviar mi dominio',

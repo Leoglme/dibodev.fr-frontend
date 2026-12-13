@@ -93,11 +93,6 @@ export type DibodevEmailDeliverabilityCheckPageContent = {
     authorBio: string
   }
   checker: DibodevEmailDeliverabilityCheckerWording
-  offer: {
-    emphasizedIntro: string
-    text: string
-    linkLabel: string
-  }
   mobileContactBar: {
     text: string
     buttonLabel: string

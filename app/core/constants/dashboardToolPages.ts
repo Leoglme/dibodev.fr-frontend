@@ -32,6 +32,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-inventory-management-software': { label: 'Logiciel de gestion de stock', onlineSince: '2026-11-01' },
   'tools-construction-company-software': { label: 'Logiciel entreprise du bâtiment', onlineSince: '2026-12-06' },
   'tools-time-tracking-software': { label: 'Logiciel de pointage et de planning', onlineSince: '2026-12-06' },
+  'tools-restaurant-software': { label: 'Logiciel restaurant', onlineSince: '2026-12-13' },
   'tools-email-deliverability-check': { label: 'E-mails en spam : SPF, DKIM, DMARC', onlineSince: '2026-11-01' },
   'tools-website-health-check': { label: 'Tester mon site : 8 vérifications', onlineSince: '2026-11-02' },
   'tools-gdpr-cookie-check': { label: 'Site conforme RGPD : test des cookies', onlineSince: '2026-11-09' },

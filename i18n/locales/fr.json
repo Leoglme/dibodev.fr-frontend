@@ -228,6 +228,8 @@
     "businessDashboard": "Tableau de bord sur mesure",
     "mobileApp": "Application mobile pour votre entreprise",
     "siteMaintenance": "Maintenance de site ou d’application",
+    "websiteRepair": "Dépannage de site en panne",
+    "emailSpamFix": "Mails en spam : SPF, DKIM, DMARC",
     "pricing": "Tarifs",
     "about": "À propos",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
@@ -253,6 +255,7 @@
       "trainingCenterSoftware": "Logiciel pour organisme de formation",
       "leisureBookingSoftware": "Logiciel de réservation pour les loisirs",
       "constructionCompanySoftware": "Logiciel pour entreprise du bâtiment",
+      "restaurantSoftware": "Logiciel pour restaurant",
       "timeTrackingSoftware": "Logiciel de pointage et de planning",
       "bodyShopSoftware": "Logiciel pour carrosserie",
       "inventoryManagementSoftware": "Logiciel de gestion de stock",
@@ -789,6 +792,12 @@
       },
       "siteMaintenance": {
         "message": "Bonjour,\nje cherche quelqu'un pour assurer la maintenance de mon site (ou de mon application) chaque mois.\nLe lien de mon site ou de mon application : \nAvec quoi il est fait, si vous le savez (WordPress, Joomla, sur mesure…) : \nSa dernière mise à jour, à peu près : \nCe que j'attends de la maintenance : "
+      },
+      "websiteRepair": {
+        "message": "Bonjour,\nmon site ne s'affiche plus (ou plus correctement) et je cherche quelqu'un pour le réparer.\nLe lien de mon site : \nCe que je vois (erreur critique, page blanche, erreur 500…) et depuis quand : \nCe qui a changé juste avant (mise à jour, version de PHP, hébergeur) : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "emailSpamFix": {
+        "message": "Bonjour,\nmes mails professionnels arrivent en spam chez mes clients (ou ne sont plus reçus) et je cherche quelqu'un pour régler SPF, DKIM et DMARC.\nMon nom de domaine : \nCe qui envoie des mails en mon nom (boîte mail, logiciel de factures, newsletter, formulaire du site) : \nLe message d'erreur reçu, s'il y en a un : \nMon hébergeur, si je le connais : "
       },
       "pricing": {
         "message": "Bonjour,\nj'ai vu vos tarifs et j'aimerais un devis.\nCe dont j'ai besoin (site, logiciel, automatisation, intervention sur un site existant) : \nMon activité et le nombre de personnes concernées : \nCe que j'ai déjà (site, logiciels, fichiers) : \nMon échéance, s'il y en a une : "

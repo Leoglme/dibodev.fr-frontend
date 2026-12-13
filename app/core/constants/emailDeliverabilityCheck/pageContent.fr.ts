@@ -206,11 +206,6 @@ export const EMAIL_DELIVERABILITY_CHECK_PAGE_FR: DibodevEmailDeliverabilityCheck
       invalidDomain: 'Poser la question',
     },
   },
-  offer: {
-    emphasizedIntro: `Vous préférez que je m’en occupe${NBSP}?`,
-    text: `Mise en place de SPF, DKIM et DMARC dans votre zone DNS (OVH, o2switch, IONOS, Gandi, Infomaniak…), fusion d’un SPF existant, activation DKIM chez chaque logiciel d’envoi, mails de test et compte rendu écrit. Diagnostic gratuit, configuration sur devis, réponse sous 24${NBSP}h.`,
-    linkLabel: 'Demander un devis',
-  },
   mobileContactBar: {
     text: `Vos mails partent en spam${NBSP}?`,
     buttonLabel: 'Envoyer mon domaine',

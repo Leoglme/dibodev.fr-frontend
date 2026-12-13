@@ -227,6 +227,8 @@
     "businessDashboard": "Cuadro de mando a medida",
     "mobileApp": "Aplicación móvil para tu empresa",
     "siteMaintenance": "Mantenimiento de web o aplicación",
+    "websiteRepair": "Reparación de web caída",
+    "emailSpamFix": "Correos en spam: SPF, DKIM, DMARC",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
@@ -253,6 +255,7 @@
       "trainingCenterSoftware": "Software para centros de formación",
       "leisureBookingSoftware": "Software de reservas para actividades de ocio",
       "constructionCompanySoftware": "Software para empresas de construcción",
+      "restaurantSoftware": "Software para restaurantes",
       "timeTrackingSoftware": "Software de control horario y planificación",
       "bodyShopSoftware": "Software para taller de carrocería",
       "inventoryManagementSoftware": "Software de gestión de stock",
@@ -789,6 +792,12 @@
       },
       "siteMaintenance": {
         "message": "Hola,\nbusco a alguien que se ocupe del mantenimiento de mi web (o de mi aplicación) cada mes.\nEl enlace de mi web o de mi aplicación: \nCon qué está hecha, si lo sabes (WordPress, Joomla, a medida…): \nSu última actualización, más o menos: \nLo que espero del mantenimiento: "
+      },
+      "websiteRepair": {
+        "message": "Hola,\nmi web ya no se muestra (o no se muestra bien) y busco a alguien que la repare.\nEl enlace de mi web: \nLo que veo (error crítico, página en blanco, error 500…) y desde cuándo: \nLo que cambió justo antes (actualización, versión de PHP, hosting): \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "emailSpamFix": {
+        "message": "Hola,\nmis correos profesionales llegan al spam de mis clientes (o ya no llegan) y busco a alguien que configure SPF, DKIM y DMARC.\nMi dominio: \nLo que envía correos en mi nombre (buzón, programa de facturas, newsletter, formulario de la web): \nEl mensaje de error recibido, si lo hay: \nMi hosting, si lo sé: "
       },
       "pricing": {
         "message": "Hola,\nhe visto tus tarifas y me gustaría un presupuesto.\nLo que necesito (web, software, automatización, intervención en una web existente): \nMi actividad y cuántas personas participan: \nLo que ya tengo (web, programas, archivos): \nMi plazo, si lo hay: "

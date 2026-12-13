@@ -227,6 +227,8 @@
     "businessDashboard": "Custom business dashboard",
     "mobileApp": "Mobile app for your business",
     "siteMaintenance": "Website or app maintenance",
+    "websiteRepair": "Broken website repair",
+    "emailSpamFix": "Emails in spam: SPF, DKIM, DMARC",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
@@ -253,6 +255,7 @@
       "trainingCenterSoftware": "Training centre software",
       "leisureBookingSoftware": "Leisure activity booking software",
       "constructionCompanySoftware": "Construction company software",
+      "restaurantSoftware": "Restaurant software",
       "timeTrackingSoftware": "Time tracking and scheduling software",
       "bodyShopSoftware": "Auto body shop software",
       "inventoryManagementSoftware": "Inventory management software",
@@ -789,6 +792,12 @@
       },
       "siteMaintenance": {
         "message": "Hello,\nI am looking for someone to maintain my website (or my application) every month.\nThe link to my website or application: \nWhat it is built with, if you know (WordPress, Joomla, custom…): \nIts last update, roughly: \nWhat I expect from the maintenance: "
+      },
+      "websiteRepair": {
+        "message": "Hello,\nmy website no longer loads (or no longer loads properly) and I am looking for someone to repair it.\nThe link to my website: \nWhat I see (critical error, blank page, 500 error…) and since when: \nWhat changed just before (update, PHP version, host): \nThe access I have (admin, hosting, FTP): "
+      },
+      "emailSpamFix": {
+        "message": "Hello,\nmy business emails land in my customers' spam (or are no longer received) and I am looking for someone to set up SPF, DKIM and DMARC.\nMy domain name: \nWhat sends emails in my name (mailbox, invoicing software, newsletter, website form): \nThe error message I received, if any: \nMy host, if I know it: "
       },
       "pricing": {
         "message": "Hello,\nI have seen your prices and I would like a quote.\nWhat I need (website, software, automation, work on an existing site): \nMy business and how many people are involved: \nWhat I already have (website, software, files): \nMy deadline, if there is one: "

@@ -16,13 +16,9 @@
         :wording="page.checker"
         :trackingLocation="TRACKING_LOCATION"
       />
-      <DibodevContactPrompt
-        icon="Mail"
-        :emphasizedIntro="page.offer.emphasizedIntro"
-        :text="page.offer.text"
-        :linkLabel="page.offer.linkLabel"
-        :to="prefilledContactRoute"
-        :trackingLocation="`${TRACKING_LOCATION}_offer`"
+      <DibodevToolTeaser
+        :teaser="EMAIL_DELIVERABILITY_SERVICE_TEASER"
+        :trackingLocation="`${TRACKING_LOCATION}_service`"
         tone="white"
         class="mt-6"
       />
@@ -126,7 +122,6 @@ import type { DibodevEmailDeliverabilityCheckPageContent } from '~/core/types/Di
 import { computed } from 'vue'
 import BlogRelatedArticles from '~/components/blog/BlogRelatedArticles.vue'
 import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
-import DibodevContactPrompt from '~/components/data-displays/DibodevContactPrompt.vue'
 import DibodevMobileContactBar from '~/components/data-displays/DibodevMobileContactBar.vue'
 import DibodevToolTeaser from '~/components/data-displays/DibodevToolTeaser.vue'
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
@@ -148,6 +143,7 @@ import {
 } from '~/core/constants/emailDeliverabilityCheck/pageShared'
 import { EMAIL_DELIVERABILITY_CHECK_PAGES } from '~/core/constants/emailDeliverabilityCheckPage'
 import { GMAIL_SEND_AS_CHECK_TEASER } from '~/core/constants/gmailSendAsCheck/pageShared'
+import { EMAIL_DELIVERABILITY_SERVICE_TEASER } from '~/core/constants/serviceTeasers'
 import { ArticleSelectionUtils } from '~/core/utils/ArticleSelectionUtils'
 import { SiteCheckContactUtils } from '~/core/utils/SiteCheckContactUtils'
 

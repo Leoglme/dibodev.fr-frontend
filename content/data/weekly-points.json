@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "points": [
     {
       "id": "S1",
@@ -2204,19 +2204,19 @@
       "headline": "Nommé par les IA dans 9 réponses sur 36, Bing double, une demande arrive par Google sur un test",
       "metrics": {
         "googleClicks": {
-          "value": 196,
+          "value": 197,
           "origin": "rebuilt"
         },
         "googleImpressions": {
-          "value": 28022,
+          "value": 28058,
           "origin": "rebuilt"
         },
         "googleClicksExcludingSecurity": {
-          "value": 178,
+          "value": 179,
           "origin": "rebuilt"
         },
         "googleImpressionsExcludingSecurity": {
-          "value": 25169,
+          "value": 25201,
           "origin": "rebuilt"
         },
         "bingClicks": {
@@ -2557,6 +2557,331 @@
           "deadline": "2026-12-13",
           "deadlineLabel": "Jugé le 13 décembre",
           "stopRule": "Ces 17 pages ont reçu 34 clics Google la semaine du 22 novembre. Attendu : au moins 40 par semaine. Retour aux anciens titres si elles passent sous 25."
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "number": 16,
+      "date": "2026-12-13",
+      "weekStart": "2026-12-06",
+      "weekEnd": "2026-12-12",
+      "headline": "Google bondit grâce à un article lu par des particuliers ; côté acheteurs la semaine recule, sans demande sérieuse",
+      "metrics": {
+        "googleClicks": {
+          "value": 247,
+          "origin": "rebuilt"
+        },
+        "googleImpressions": {
+          "value": 38299,
+          "origin": "rebuilt",
+          "note": "38 273 relevées le jour même"
+        },
+        "googleClicksExcludingSecurity": {
+          "value": 224,
+          "origin": "rebuilt"
+        },
+        "googleImpressionsExcludingSecurity": {
+          "value": 35970,
+          "origin": "rebuilt",
+          "note": "35 944 relevées le jour même"
+        },
+        "bingClicks": {
+          "value": 144,
+          "origin": "measured",
+          "note": "six jours relevés, du 6 au 11 décembre"
+        },
+        "bingImpressions": {
+          "value": 9900,
+          "origin": "measured",
+          "note": "six jours relevés, du 6 au 11 décembre"
+        },
+        "siteVisits": {
+          "value": 580,
+          "origin": "measured"
+        },
+        "aiVisits": {
+          "value": 41,
+          "origin": "measured"
+        },
+        "chatgptVisits": {
+          "value": 37,
+          "origin": "measured"
+        },
+        "copilotCitations": {
+          "value": 3447,
+          "origin": "measured",
+          "note": "six jours relevés, du 6 au 11 décembre"
+        },
+        "templateDownloads": {
+          "value": 247,
+          "origin": "measured"
+        },
+        "contactRequests": {
+          "value": 1,
+          "origin": "measured",
+          "note": "un formulaire envoyé par une personne qui essayait un test, sans projet : aucune demande sérieuse"
+        }
+      },
+      "explanations": [
+        "Impressions Google : 38 273 pour 36 000 attendues, objectif atteint. Clics : 247 pour 260, objectif manqué de peu.",
+        "Le bond vient surtout d’un article : « Mode IA de Google : comment l’afficher » fait 6 643 impressions à lui seul, auprès de particuliers. Sans les articles sur le Mode IA, le site passe de 24 486 à 26 896 impressions hors sécurité, soit 10 % de mieux.",
+        "Côté acheteurs, la semaine est moins bonne : 41 visites venues d’une IA (68 la semaine d’avant), 6 tests lancés (19) et aucune demande sérieuse (2).",
+        "ChatGPT nomme Dibodev sur 10 des 16 questions posées, souvent avec les prix des pages de service. Copilot et le Mode IA de Google ne le nomment que sur la question « freelance à Rennes ».",
+        "Le test est fait depuis la région de Rennes, et ChatGPT répond selon le lieu : la même question posée « depuis Lyon » ne nomme plus Dibodev. Le test surestime donc la portée hors de Bretagne.",
+        "Bing continue de monter : 9 900 impressions et 144 clics en six jours (6 700 et 135). La série 6 de modèles fait 1 730 impressions Bing et 31 téléchargements dès sa première semaine.",
+        "L’encart du test montré après un téléchargement n’a reçu que 3 clics pour 195 affichages.",
+        "Le test « pointage et planning » n’a encore aucune impression Google ; la page « bâtiment » en fait 570 dès sa première semaine."
+      ],
+      "doneItems": [
+        {
+          "kind": "action",
+          "title": "Test auprès des IA refait sur seize questions d’acheteur",
+          "detail": "Trois assistants. Sur les douze questions habituelles, Dibodev est nommé 8 fois sur 36 (9 la semaine d’avant, 12 attendues). Sur les quatre questions des pages du 6 décembre, 4 fois sur 12 (1 au départ), toujours par ChatGPT et trois fois avec le prix."
+        },
+        {
+          "kind": "action",
+          "title": "Un contrôle « hors Rennes » ajouté au test",
+          "detail": "Une question reposée en se disant à Lyon : Dibodev n’est plus nommé par aucun assistant. Quatre questions de contrôle seront comptées à part à chaque test."
+        },
+        {
+          "kind": "page",
+          "title": "Deux pages de service pour deux pannes urgentes : site qui ne s’affiche plus, mails qui arrivent en spam",
+          "detail": "Les demandes devenues des clients venaient d’un problème à régler vite. Ces deux pannes avaient un outil gratuit sur le site mais pas de page qui dit qui s’en occupe ; elles en ont une, dans les trois langues, avec les prix déjà publics.",
+          "url": "https://dibodev.fr/depannage-site-internet"
+        },
+        {
+          "kind": "page",
+          "title": "Nouvelle page métier avec son test : logiciel pour restaurant",
+          "detail": "Caisse, planning, achats et réservation : les logiciels du marché avec leurs prix publics, un test en six questions et un modèle gratuit de relevé de températures et de plan de nettoyage.",
+          "url": "https://dibodev.fr/outils/logiciel-restaurant"
+        },
+        {
+          "kind": "action",
+          "title": "Demandes d’indexation à Google",
+          "detail": "Quatre modèles en anglais et en espagnol encore inconnus de Google, puis les nouvelles pages du jour dans la limite du quota quotidien. Le modèle de facture, vu comme une page en double depuis dix jours, est indexé."
+        }
+      ],
+      "decisions": [
+        "Les titres « Word » des anciens modèles restent : 58 clics Google dans la semaine pour 40 attendus. Les dix titres restants ne sont pas touchés.",
+        "Pas de travail de plus sur l’article Mode IA : il amène des particuliers, pas des acheteurs.",
+        "Priorité aux pannes urgentes : ce sont des demandes de ce type qui sont devenues des clients, pas celles des tests par métier.",
+        "Pas de nouvelle série de modèles cette semaine : ils font monter Bing et Copilot, mais 3 téléchargements sur 195 mènent à un test.",
+        "Les objectifs Google distinguent maintenant le site sans les articles sur le Mode IA, pour ne pas confondre curiosité de particuliers et pages d’acheteurs.",
+        "Les articles « alternative à » restent en pause."
+      ],
+      "followUps": [
+        "Refaire le test complet des IA le 20 décembre, avec les quatre questions de contrôle « hors Rennes ».",
+        "Juger le 20 décembre l’encart après téléchargement (réécrit s’il reste sous 5 clics), les deux calculateurs et le test « pointage et planning ».",
+        "Donner le 20 décembre de nouveaux titres aux guides PHP par hébergeur : le support de PHP 8.2 s’arrête le 31 décembre.",
+        "Mettre l’outil à jour le jour où Google lance sa mise à jour de décembre, toujours annoncée sans date.",
+        "Relire les pages que Google n’a pas encore indexées : lettres de relance, fiche de renseignements, article Mode IA en anglais."
+      ],
+      "nextTargets": [
+        {
+          "label": "Impressions Google hors sécurité et hors articles Mode IA",
+          "goal": 29500
+        },
+        {
+          "label": "Impressions Google hors sécurité",
+          "goal": 45000,
+          "metric": "googleImpressionsExcludingSecurity"
+        },
+        {
+          "label": "Clics Google hors sécurité",
+          "goal": 255,
+          "metric": "googleClicksExcludingSecurity"
+        },
+        {
+          "label": "Impressions Google du site entier",
+          "goal": 48000,
+          "metric": "googleImpressions"
+        },
+        {
+          "label": "Clics Google du site entier",
+          "goal": 280,
+          "metric": "googleClicks"
+        },
+        {
+          "label": "Impressions Bing sur sept jours",
+          "goal": 12500,
+          "metric": "bingImpressions"
+        },
+        {
+          "label": "Clics Bing sur sept jours",
+          "goal": 185,
+          "metric": "bingClicks"
+        },
+        {
+          "label": "Citations Copilot",
+          "goal": 4400,
+          "metric": "copilotCitations"
+        },
+        {
+          "label": "Visites venues d’une IA",
+          "goal": 55,
+          "metric": "aiVisits"
+        },
+        {
+          "label": "Réponses d’IA qui nomment Dibodev, sur 36",
+          "goal": 10
+        },
+        {
+          "label": "Pages lues par les IA pour répondre",
+          "goal": 150
+        },
+        {
+          "label": "Téléchargements de modèles",
+          "goal": 270,
+          "metric": "templateDownloads"
+        },
+        {
+          "label": "Tests lancés",
+          "goal": 12
+        },
+        {
+          "label": "Demandes sérieuses",
+          "goal": 2,
+          "metric": "contactRequests"
+        }
+      ],
+      "experiments": [
+        {
+          "name": "Pages de service pour deux pannes urgentes",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 20 décembre",
+          "stopRule": "Deux questions posées à trois assistants avant la mise en ligne : Dibodev nommé 0 fois sur 6. Attendu le 20 décembre : 2 fois sur 6, puis une demande sur l’un de ces sujets avant le 10 janvier.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev, sur 6",
+              "value": 0,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Être nommé par les IA sur les questions d’acheteur",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Test refait à chaque point",
+          "stopRule": "Douze questions posées à trois assistants. Attendu le 13 décembre : 12 réponses, dont une sur PHP, Joomla ou Gmail ; obtenu 8, dont PHP et Joomla. Attendu le 20 décembre : 10.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev",
+              "value": 8,
+              "goal": 12
+            }
+          ]
+        },
+        {
+          "name": "Quatre pages de service du 6 décembre",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Relevé le 13 décembre, refait le 20",
+          "stopRule": "Agent IA, tableau de bord, application mobile, maintenance : nommé 1 fois sur 12 au départ, 4 attendues le 13 décembre, 5 le 20.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev, sur 12",
+              "value": 4,
+              "goal": 4
+            }
+          ]
+        },
+        {
+          "name": "Nouvelle page métier : logiciel pour restaurant",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Premier relevé le 20 décembre, jugée le 27",
+          "stopRule": "Attendu la première semaine pleine : 300 impressions Google, comme la page « bâtiment » qui en a fait 570.",
+          "progress": [
+            {
+              "label": "Impressions Google",
+              "value": 0,
+              "goal": 300
+            }
+          ]
+        },
+        {
+          "name": "Le test du métier montré dès le téléchargement d’un modèle",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Jugé le 20 décembre",
+          "stopRule": "Attendu : 15 clics par semaine sur le test proposé après un téléchargement et 30 tests lancés. Première semaine sous 5 clics ; une seconde, et le texte de l’encart est réécrit.",
+          "progress": [
+            {
+              "label": "Clics sur le test, par semaine",
+              "value": 3,
+              "goal": 15
+            },
+            {
+              "label": "Tests lancés, par semaine",
+              "value": 6,
+              "goal": 30
+            }
+          ]
+        },
+        {
+          "name": "Modèles gratuits, série 6",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 13 décembre, jugée le 20",
+          "stopRule": "Attendu la première semaine pleine : 800 impressions Bing, 300 impressions Google et 25 téléchargements pour les quatre modèles. Les trois sont dépassés.",
+          "progress": [
+            {
+              "label": "Impressions Bing",
+              "value": 1730,
+              "goal": 800
+            },
+            {
+              "label": "Impressions Google",
+              "value": 669,
+              "goal": 300
+            },
+            {
+              "label": "Téléchargements",
+              "value": 31,
+              "goal": 25
+            }
+          ]
+        },
+        {
+          "name": "Test « pointage et planning » proposé après les modèles du personnel",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Premier relevé le 13 décembre, jugé le 20",
+          "stopRule": "Attendu : 200 impressions Google la première semaine pleine et 8 tests lancés depuis un modèle. La page est indexée mais Google ne l’affiche pas encore.",
+          "progress": [
+            {
+              "label": "Impressions Google",
+              "value": 0,
+              "goal": 200
+            },
+            {
+              "label": "Tests lancés depuis un modèle",
+              "value": 0,
+              "goal": 8
+            }
+          ]
+        },
+        {
+          "name": "Le format Word dans les titres de 17 modèles",
+          "deadline": "2026-12-13",
+          "deadlineLabel": "Jugé le 13 décembre : gardé",
+          "stopRule": "Ces 17 pages recevaient 34 clics Google par semaine avant le changement. Attendu : au moins 40 ; retour aux anciens titres sous 25.",
+          "progress": [
+            {
+              "label": "Clics Google de la semaine",
+              "value": 58,
+              "goal": 40
+            }
+          ]
+        },
+        {
+          "name": "Calculateurs d’heures de travail et de TVA",
+          "deadline": "2026-12-20",
+          "deadlineLabel": "Jugés le 20 décembre",
+          "stopRule": "Sous 500 impressions cumulées le 20 décembre, pas d’autre calculateur. Un seul calcul fait dans la semaine.",
+          "progress": [
+            {
+              "label": "Calculs de la semaine",
+              "value": 1,
+              "goal": 20
+            }
+          ]
         }
       ]
     }

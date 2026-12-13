@@ -263,11 +263,6 @@ export const EMAIL_DELIVERABILITY_CHECK_PAGE_EN: DibodevEmailDeliverabilityCheck
       invalidDomain: 'Ask the question',
     },
   },
-  offer: {
-    emphasizedIntro: 'Rather have me handle it?',
-    text: 'SPF, DKIM and DMARC set up in your DNS zone (OVH, o2switch, IONOS, Gandi, Infomaniak…), existing SPF record merged, DKIM enabled at each sending service, test emails and a written report. Free diagnosis, set-up on quote, reply within 24 hours.',
-    linkLabel: 'Request a quote',
-  },
   mobileContactBar: {
     text: 'Your emails land in spam?',
     buttonLabel: 'Send my domain',
