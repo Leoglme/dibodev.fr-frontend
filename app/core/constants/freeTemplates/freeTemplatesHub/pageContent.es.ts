@@ -5,25 +5,25 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Plantillas francesas gratis por oficio: presupuestos y más',
     description:
-      '36 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
+      '40 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
     inLanguage: 'es',
   },
   breadcrumbLabel: 'Plantillas gratuitas',
   shareImage: {
-    titleLines: ['36 plantillas francesas', 'gratis por oficio'],
+    titleLines: ['40 plantillas francesas', 'gratis por oficio'],
     highlight: 'gratis',
     subtitle:
       'Presupuestos, partes de intervención, plannings, hojas de firmas: PDF para imprimir y Excel para adaptar',
     badge: 'Sin registro ni e-mail',
     icon: 'download',
-    alt: '36 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
+    alt: '40 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
   },
   hero: {
     titlePart1: 'Plantillas ',
     titleHighlight1: 'francesas gratis',
     titlePart2: ' para tu oficio, en PDF y en Excel',
     description:
-      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: treinta y seis plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
+      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: cuarenta plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
     cta: 'Elegir una plantilla',
     templatesCountLabel: 'plantillas por oficio',
     formatsValue: '2',
@@ -328,6 +328,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
         description:
           'Nota de servicio o de información en francés para rellenar, tres ejemplos redactados (cierre, horarios, seguridad), registro de notas y acuse de lectura firmado.',
         formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'quote-template',
+        tradeLabel: 'Todos los oficios',
+        title: 'Modelo de presupuesto + seguimiento',
+        description:
+          'Presupuesto francés genérico con IVA por tipo, anticipo, mención 293 B para la franquicia, «conforme», y un Excel que calcula el presupuesto y sigue los enviados.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
+      },
+      {
+        key: 'service-agreement',
+        tradeLabel: 'Autónomos',
+        title: 'Contrato de prestación de servicios',
+        description:
+          'Contrato francés de 15 artículos entre un prestador autónomo y su cliente: entregables, precio, pago, recepción, propiedad, resolución. Modelo para adaptar.',
+        formats: 'PDF 2 páginas · Word',
+      },
+      {
+        key: 'seasonal-rental-agreement',
+        tradeLabel: 'Alquiler vacacional',
+        title: 'Contrato de alquiler vacacional + descripción',
+        description:
+          'Contrato francés para casa rural o alojamiento amueblado (arras o anticipo, fianza, tasa turística) y descripción con inventario de llegada y de salida.',
+        formats: 'PDF 2 páginas · Word · Excel 2 hojas',
+      },
+      {
+        key: 'attendance-certificate',
+        tradeLabel: 'Formación y prácticas',
+        title: 'Certificado de asistencia + certificado de prácticas',
+        description:
+          'Certificado francés de asistencia a una formación, una reunión o un evento, horas día a día, y certificado de fin de prácticas con la duración efectiva.',
+        formats: 'PDF 2 páginas · Word · Excel 2 hojas',
       },
     ],
   },

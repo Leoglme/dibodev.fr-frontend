@@ -543,6 +543,68 @@ export const RESTAURANT_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+export const HAIR_SALON_SOFTWARE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'hair-salon-software',
+  routeName: 'tools-hair-salon-software',
+  icon: 'Scissors',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous tenez un salon de coiffure ou un institut${NBSP}?`,
+      text: 'En 6 questions, le test vous dit quel logiciel choisir pour les rendez-vous en ligne, les rappels, la caisse, le fichier clients et le planning de l’équipe, avec les prix 2026 des logiciels de coiffure et d’esthétique.',
+      linkLabel: `Faire le test${NBSP}: quel logiciel pour mon salon${NBSP}?`,
+      listLabel: `Quel logiciel pour mon salon de coiffure${NBSP}?`,
+      hubDescription: `Rendez-vous en ligne, rappels, caisse, fiches clients${NBSP}: le logiciel qui convient à votre salon de coiffure, votre institut ou votre activité à domicile, et son prix.`,
+    },
+    en: {
+      emphasizedIntro: 'Running a hair salon or beauty institute in France?',
+      text: 'In 6 questions, the test tells you which software to choose for online booking, reminders, the till, client records and the staff schedule, with the 2026 prices of the salon software on the French market.',
+      linkLabel: 'Take the test: which software for my salon?',
+      listLabel: 'Which software for my hair salon?',
+      hubDescription:
+        'Online booking, reminders, till, client records: the software that fits your hair salon, beauty institute or home visits, and its price.',
+    },
+    es: {
+      emphasizedIntro: '¿Llevas una peluquería o un centro de estética en Francia?',
+      text: 'En 6 preguntas, el test te dice qué programa elegir para las reservas en línea, los recordatorios, la caja, las fichas de clientes y la planificación del equipo, con los precios 2026 de los programas para salones del mercado francés.',
+      linkLabel: 'Hacer el test: ¿qué software para mi salón?',
+      listLabel: '¿Qué software para mi peluquería?',
+      hubDescription:
+        'Reservas en línea, recordatorios, caja, fichas de clientes: el programa que encaja con tu peluquería, tu centro de estética o tu actividad a domicilio, y su precio.',
+    },
+  },
+}
+
+export const LODGING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'lodging-software',
+  routeName: 'tools-lodging-software',
+  icon: 'KeyRound',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous louez un gîte, des chambres d’hôtes ou un petit hôtel${NBSP}?`,
+      text: 'En 6 questions, le test vous dit quel logiciel choisir pour les calendriers Airbnb et Booking.com, le ménage et les arrivées, la taxe de séjour et les factures, avec les prix 2026 des logiciels pour gîtes et hôtels.',
+      linkLabel: `Faire le test${NBSP}: quel logiciel pour mon gîte ou mon hôtel${NBSP}?`,
+      listLabel: `Quel logiciel pour mon gîte ou mon hôtel${NBSP}?`,
+      hubDescription: `Calendriers des plateformes, réservation en direct, ménage, taxe de séjour, factures${NBSP}: les logiciels qui conviennent à vos gîtes, à vos chambres d’hôtes ou à votre petit hôtel, et leur prix.`,
+    },
+    en: {
+      emphasizedIntro: 'Running a holiday rental, a B&B or a small hotel in France?',
+      text: 'In 6 questions, the test tells you which software to choose for Airbnb and Booking.com calendars, cleaning and check-ins, the tourist tax and invoices, with the 2026 prices of the holiday rental and hotel software on the French market.',
+      linkLabel: 'Take the test: which software for my holiday rental or hotel?',
+      listLabel: 'Which software for my holiday rental or hotel?',
+      hubDescription:
+        'Platform calendars, direct bookings, cleaning, tourist tax, invoices: the software that fits your holiday rentals, B&B or small hotel, and its price.',
+    },
+    es: {
+      emphasizedIntro: '¿Tienes una casa rural, una casa de huéspedes o un hotel pequeño en Francia?',
+      text: 'En 6 preguntas, el test te dice qué programa elegir para los calendarios de Airbnb y Booking.com, la limpieza y las llegadas, la tasa turística y las facturas, con los precios 2026 del software para alojamientos del mercado francés.',
+      linkLabel: 'Hacer el test: ¿qué software para mi alojamiento turístico?',
+      listLabel: '¿Qué software para mi alojamiento turístico?',
+      hubDescription:
+        'Calendarios de las plataformas, reserva directa, limpieza, tasa turística, facturas: los programas que encajan con tu casa rural, tu casa de huéspedes o tu hotel pequeño, y su precio.',
+    },
+  },
+}
+
 export const TIME_TRACKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   toolId: 'time-tracking-software',
   routeName: 'tools-time-tracking-software',
@@ -974,6 +1036,8 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   LEISURE_BOOKING_SOFTWARE_TEASER,
   CONSTRUCTION_COMPANY_SOFTWARE_TEASER,
   RESTAURANT_SOFTWARE_TEASER,
+  HAIR_SALON_SOFTWARE_TEASER,
+  LODGING_SOFTWARE_TEASER,
   TIME_TRACKING_SOFTWARE_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,

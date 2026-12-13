@@ -351,6 +351,16 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     to: localePath('tools-restaurant-software'),
   },
   {
+    key: 'hairSalonSoftware',
+    title: t('footer.tools.hairSalonSoftware'),
+    to: localePath('tools-hair-salon-software'),
+  },
+  {
+    key: 'lodgingSoftware',
+    title: t('footer.tools.lodgingSoftware'),
+    to: localePath('tools-lodging-software'),
+  },
+  {
     key: 'timeTrackingSoftware',
     title: t('footer.tools.timeTrackingSoftware'),
     to: localePath('tools-time-tracking-software'),

@@ -1,0 +1,252 @@
+import type { DibodevTradeQuizWording } from '~/core/types/DibodevTradeSoftwareQuiz'
+
+/** English wording of the holiday rental, guest room and small hotel software test (French market). */
+export const LODGING_QUIZ_WORDING_EN: DibodevTradeQuizWording = {
+  numberLocale: 'en-GB',
+  quizName: 'Which software for your holiday rentals or hotel?',
+  questions: [
+    {
+      id: 'team',
+      title: 'How many rentals or rooms do you let?',
+      helpText: 'Gîtes, flats, B&B rooms or hotel rooms, all counted.',
+      leadMessageLabel: 'Rentals or rooms',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '1', unit: 'rental', icon: null },
+        { id: '2-4', label: '2 to 4', unit: 'rentals or rooms', icon: null },
+        { id: '5-10', label: '5 to 10', unit: 'rentals or rooms', icon: null },
+        { id: '10+', label: '10+', unit: 'rentals or rooms', icon: null },
+      ],
+    },
+    {
+      id: 'sites',
+      title: 'At how many addresses?',
+      helpText: 'Each place where you welcome guests, even in the same village.',
+      leadMessageLabel: 'Addresses',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '1', unit: 'address', icon: null },
+        { id: '2-3', label: '2 or 3', unit: 'addresses', icon: null },
+        { id: '4+', label: '4+', unit: 'addresses', icon: null },
+      ],
+    },
+    {
+      id: 'scope',
+      title: 'Where do your guests book?',
+      helpText: '',
+      leadMessageLabel: 'Platforms',
+      display: 'cards',
+      selection: 'multiple',
+      maxSelected: null,
+      options: [
+        { id: 'airbnb', label: 'Airbnb', unit: '', icon: 'KeyRound' },
+        { id: 'booking', label: 'Booking.com', unit: '', icon: 'Globe' },
+        { id: 'gitesDeFrance', label: 'Gîtes de France', unit: '', icon: 'MapPin' },
+        { id: 'direct', label: 'Directly, by phone, by email or on my website', unit: '', icon: 'Laptop' },
+      ],
+    },
+    {
+      id: 'pains',
+      title: 'What takes up most of your time?',
+      helpText: '',
+      leadMessageLabel: 'What takes time',
+      display: 'list',
+      selection: 'multiple',
+      maxSelected: 3,
+      options: [
+        { id: 'calendarSync', label: 'Keeping the calendars up to date on each platform', unit: '', icon: null },
+        { id: 'cleaning', label: 'Organising cleaning and linen between two stays', unit: '', icon: null },
+        { id: 'arrivals', label: 'Preparing check-ins, keys and guest messages', unit: '', icon: null },
+        { id: 'touristTax', label: 'Calculating and declaring the tourist tax', unit: '', icon: null },
+        { id: 'invoices', label: 'Making invoices and bills', unit: '', icon: null },
+        { id: 'deposits', label: 'Tracking deposits and balances', unit: '', icon: null },
+        { id: 'policeForms', label: 'Keeping the police forms of foreign guests', unit: '', icon: null },
+        { id: 'occupancy', label: 'Tracking the occupancy and revenue of each rental', unit: '', icon: null },
+      ],
+    },
+    {
+      id: 'current',
+      title: 'Do you already use software?',
+      helpText: '',
+      leadMessageLabel: 'Current software',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        {
+          id: 'none',
+          label: 'No, the platforms’ calendars, a diary and a spreadsheet',
+          unit: '',
+          icon: 'FileSpreadsheet',
+        },
+        {
+          id: 'unfit',
+          label: 'Yes, but it does not fit the way we work, or we still copy things by hand',
+          unit: '',
+          icon: 'AlertCircle',
+        },
+        { id: 'fit', label: 'Yes, and it suits us', unit: '', icon: 'CheckCircle' },
+      ],
+    },
+    {
+      id: 'priority',
+      title: 'What matters most to you?',
+      helpText: '',
+      leadMessageLabel: 'Priority',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'budget', label: 'Getting started fast, on a small budget', unit: '', icon: 'Zap' },
+        { id: 'simple', label: 'A simple tool, on the phone too', unit: '', icon: 'Smile' },
+        {
+          id: 'rules',
+          label: 'A tool that links bookings, cleaning, tourist tax and invoices',
+          unit: '',
+          icon: 'SlidersHorizontal',
+        },
+        {
+          id: 'ownership',
+          label: 'No longer depending on a subscription, and keeping our data',
+          unit: '',
+          icon: 'KeyRound',
+        },
+      ],
+    },
+  ],
+  conjunction: 'and',
+  priceRangeTemplate: '€{min} to €{max}',
+  weeksRangeTemplate: '{min} to {max} weeks',
+  recapTeamWords: {
+    '1': 'a single rental',
+    '2-4': '2 to 4 rentals or rooms',
+    '5-10': '5 to 10 rentals or rooms',
+    '10+': 'more than 10 rentals or rooms',
+  },
+  recapSitesWords: {
+    '1': 'a single address',
+    '2-3': '2 or 3 addresses',
+    '4+': 'at least 4 addresses',
+  },
+  recapScopeWords: {
+    airbnb: 'on Airbnb',
+    booking: 'on Booking.com',
+    gitesDeFrance: 'through Gîtes de France',
+    direct: 'directly',
+  },
+  recapScopeTemplate: 'bookings {items}',
+  complementPainWords: {
+    calendarSync: 'the calendars',
+    cleaning: 'cleaning between stays',
+    arrivals: 'check-ins',
+    touristTax: 'the tourist tax',
+    invoices: 'invoices',
+    deposits: 'deposits and balances',
+    policeForms: 'police forms',
+    occupancy: 'occupancy tracking',
+  },
+  features: {
+    calendarSync:
+      'A single calendar for all your rentals, kept up to date on every platform as soon as a booking comes in',
+    cleaning:
+      'The cleaning and linen schedule built from departures and arrivals, sent every morning to whoever does it',
+    arrivals:
+      'Pre-arrival messages sent automatically, with the time, the access details and the welcome book of each rental',
+    touristTax:
+      'The tourist tax counted for each stay at your town’s rate, and the statement ready for the declaration: nights, guests and amount',
+    invoices: 'The invoice or bill of each stay, made from the booking and sent to the guest',
+    deposits: 'Deposits and balances tracked booking by booking, with a reminder before arrival',
+    policeForms: 'Police forms filled in online by foreign guests before arrival, and kept for 6 months',
+    occupancy: 'A dashboard of occupancy, average nightly rate and revenue of each rental, month by month',
+    airbnbSync: 'Airbnb bookings arriving in your calendar, with no double booking',
+    bookingSync: 'Booking.com bookings arriving in your calendar, with prices and availability kept up to date',
+    gitesDeFranceLink: 'Gîtes de France bookings brought into the same calendar as the others',
+    directBooking: 'A booking engine on your website, with the deposit paid online and no platform commission',
+    multiSite: 'The occupancy, cleaning and revenue of each address side by side',
+  },
+  checks: {
+    primary: 'Do the bookings from all your platforms arrive in a single calendar, without copying anything?',
+    calendarSync:
+      'Does the software connect to the platforms, or only through iCal, and how much does each connected platform cost?',
+    cleaning:
+      'Is the cleaning schedule built automatically from departures, and can whoever does it see it on their phone?',
+    arrivals: 'Do pre-arrival messages go out automatically, and in which plan?',
+    touristTax: 'Does the software count the tourist tax at your town’s rate, and produce the statement to declare it?',
+    invoices: 'Are invoices made from the booking, and will they be ready for e-invoicing?',
+    deposits: 'Does the software track deposits and balances, and what fees does it take on online payments?',
+    policeForms: 'Does online check-in collect what the police form requires, and keep it for 6 months?',
+    occupancy: 'Can occupancy and revenue be read rental by rental, without a manual export?',
+    airbnbSync: 'Is the link with Airbnb direct, and what is left to do on Airbnb itself?',
+    bookingSync: 'Does the link with Booking.com update prices and availability, or only the dates?',
+    gitesDeFranceLink: 'Do Gîtes de France bookings arrive in the calendar, or do they have to be entered by hand?',
+    directBooking: 'Is the direct booking engine included, and what commission or fees does it take?',
+    export: 'Can you export your data (bookings, guests, rates) if you change software?',
+  },
+  market: {
+    eyebrow: 'Budget to plan for',
+    priceRange: 'From €12',
+    priceSuffix: 'per month, depending on the publisher, the plan and the number of rentals',
+    priceExamples: [
+      { label: 'Lodgify', value: 'from €12/month' },
+      { label: 'Beds24', value: '€14.90/month + €3/room' },
+      { label: 'Smoobu', value: '€29 to €55/month' },
+      { label: 'Elloha', value: '€49 or €59/month' },
+    ],
+    footnote:
+      'Eviivo starts at €40 excl. VAT per month, Thaïs PMS shows €65 excl. VAT per month for a 10-room hotel. Many publishers do not say whether VAT is included. Amenitiz, Mews and Misterbooking are on quote.',
+    footnoteLink: { label: 'See all prices', href: '#software' },
+    adviceTitle: 'Check before choosing',
+    disclaimer: 'Public prices checked on 13 December 2026.',
+    ctaLabel: 'Ask for free advice',
+    leadFormTitle: 'Free advice to choose your software',
+    leadFormIntro:
+      'I reply within 24 hours, by email first, or by phone if you prefer. Your answers to the test are attached to your message.',
+    leadBudget: 'Off-the-shelf software, from €12 per month',
+  },
+  project: {
+    eyebrow: 'Price range, fixed price',
+    durationLabel: 'Lead time',
+    maintenanceLabel: 'Maintenance',
+    maintenanceValue: '€100 to €300/month',
+    complementFootnote: 'Paid once, on top of your current subscription.',
+    customFootnote: 'Paid once: the tool and its code belong to you.',
+    adviceTitle: 'To plan first',
+    disclaimer: 'Indicative result. The final price is set in the quote.',
+    ctaLabel: 'Get my estimate',
+    leadFormTitle: 'Get my detailed estimate',
+    leadFormIntro:
+      'I reply within 24 hours with first ideas and a more precise budget. Your answers to the test are attached to your message.',
+    leadBudgetTemplate: '{range} ({kind})',
+    complementKind: 'custom extension',
+    customKind: 'custom tool',
+  },
+  results: {
+    custom: {
+      title: 'A custom tool for your accommodation',
+      explanation:
+        'With many rentals across several addresses, off-the-shelf software handles the calendars well, but cleaning, the tourist tax, invoices and the figures of each rental often end up in a spreadsheet. A tool designed for you brings all of it together, the way you work, and it belongs to you. Your channel manager stays in place, connected to the tool.',
+    },
+    complement: {
+      title: 'Keep your software, add a custom extension',
+      explanation:
+        'Your software handles the calendars and the bookings, no need to change it. A small tool connected to it can sort out what still takes up your time{pains}.',
+      painsTemplate: ': {list}',
+    },
+    solo: {
+      title: 'Off-the-shelf software is enough for you',
+      explanation:
+        'For a single rental, small software covers the essentials: Lodgify starts at €12 per month, Beds24 at €14.90 per month plus €3 per room, and most can be tried for free. A custom tool would not pay off.',
+      keepCurrentSentence: ' If yours suits you, keep it.',
+    },
+    market: {
+      title: 'Off-the-shelf software is enough for now',
+      explanation:
+        'At your size, a channel manager with a direct booking engine covers the essentials. Look above all at how it charges: per rental, per room or per connected platform, and fees on online payments at some publishers. A custom tool would cost you more than it would save you today.',
+      unfitSentence: ' If yours does not suit you, compare two or three using the points below before switching.',
+    },
+  },
+}

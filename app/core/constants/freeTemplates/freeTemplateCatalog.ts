@@ -180,6 +180,25 @@ import {
   INTERNAL_MEMO_TEMPLATE_XLSX_PATH,
 } from '~/core/constants/freeTemplates/internalMemo/pageShared'
 import {
+  QUOTE_TEMPLATE_PDF_PATH,
+  QUOTE_TEMPLATE_ROUTE_NAME,
+  QUOTE_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/quoteTemplate/pageShared'
+import {
+  SERVICE_AGREEMENT_TEMPLATE_PDF_PATH,
+  SERVICE_AGREEMENT_TEMPLATE_ROUTE_NAME,
+} from '~/core/constants/freeTemplates/serviceAgreement/pageShared'
+import {
+  SEASONAL_RENTAL_AGREEMENT_TEMPLATE_PDF_PATH,
+  SEASONAL_RENTAL_AGREEMENT_TEMPLATE_ROUTE_NAME,
+  SEASONAL_RENTAL_AGREEMENT_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/seasonalRentalAgreement/pageShared'
+import {
+  ATTENDANCE_CERTIFICATE_TEMPLATE_PDF_PATH,
+  ATTENDANCE_CERTIFICATE_TEMPLATE_ROUTE_NAME,
+  ATTENDANCE_CERTIFICATE_TEMPLATE_XLSX_PATH,
+} from '~/core/constants/freeTemplates/attendanceCertificate/pageShared'
+import {
   AUTO_REPAIR_SHOP_SOFTWARE_TEASER,
   BIKE_SHOP_SOFTWARE_TEASER,
   BODY_SHOP_SOFTWARE_TEASER,
@@ -194,6 +213,7 @@ import {
   INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
   LANDSCAPING_SOFTWARE_TEASER,
   LEISURE_BOOKING_SOFTWARE_TEASER,
+  LODGING_SOFTWARE_TEASER,
   PERSONAL_TRAINER_SOFTWARE_TEASER,
   PLUMBING_HEATING_SOFTWARE_TEASER,
   TIME_TRACKING_SOFTWARE_TEASER,
@@ -203,13 +223,13 @@ import {
 export const FREE_TEMPLATES_HUB_ROUTE_NAME: string = 'tools-free-templates'
 
 /** Day the hub last changed (templates added); the templates carry their own date. */
-export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-12-06'
+export const FREE_TEMPLATES_HUB_UPDATED_AT: string = '2026-12-13'
 
 /** `location` of the PostHog events sent from the hub and from every template page. */
 export const FREE_TEMPLATES_HUB_TRACKING_LOCATION: string = 'free_templates_hub'
 export const FREE_TEMPLATE_PAGE_TRACKING_LOCATION: string = 'free_template_page'
 
-/** The thirty-six templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
+/** The forty templates in the order of the hub: one per trade tool page, then the documents every small business uses, newest last. */
 export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
   {
     key: 'plumber-quote',
@@ -498,5 +518,37 @@ export const FREE_TEMPLATE_CATALOG: DibodevFreeTemplateCatalogEntry[] = [
     xlsxPath: INTERNAL_MEMO_TEMPLATE_XLSX_PATH,
     icon: 'Bell',
     teaser: TIME_TRACKING_SOFTWARE_TEASER,
+  },
+  {
+    key: 'quote-template',
+    routeName: QUOTE_TEMPLATE_ROUTE_NAME,
+    pdfPath: QUOTE_TEMPLATE_PDF_PATH,
+    xlsxPath: QUOTE_TEMPLATE_XLSX_PATH,
+    icon: 'Euro',
+    teaser: E_INVOICING_SCOPE_TEASER,
+  },
+  {
+    key: 'service-agreement',
+    routeName: SERVICE_AGREEMENT_TEMPLATE_ROUTE_NAME,
+    pdfPath: SERVICE_AGREEMENT_TEMPLATE_PDF_PATH,
+    xlsxPath: null,
+    icon: 'ClipboardCheck',
+    teaser: FIELD_SERVICE_SOFTWARE_TEASER,
+  },
+  {
+    key: 'seasonal-rental-agreement',
+    routeName: SEASONAL_RENTAL_AGREEMENT_TEMPLATE_ROUTE_NAME,
+    pdfPath: SEASONAL_RENTAL_AGREEMENT_TEMPLATE_PDF_PATH,
+    xlsxPath: SEASONAL_RENTAL_AGREEMENT_TEMPLATE_XLSX_PATH,
+    icon: 'KeyRound',
+    teaser: LODGING_SOFTWARE_TEASER,
+  },
+  {
+    key: 'attendance-certificate',
+    routeName: ATTENDANCE_CERTIFICATE_TEMPLATE_ROUTE_NAME,
+    pdfPath: ATTENDANCE_CERTIFICATE_TEMPLATE_PDF_PATH,
+    xlsxPath: ATTENDANCE_CERTIFICATE_TEMPLATE_XLSX_PATH,
+    icon: 'CheckCircle',
+    teaser: TRAINING_CENTER_SOFTWARE_TEASER,
   },
 ]

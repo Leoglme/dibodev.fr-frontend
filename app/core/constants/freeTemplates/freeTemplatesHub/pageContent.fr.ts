@@ -4,17 +4,17 @@ import { NBSP } from '~/core/constants/typography'
 export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = {
   meta: {
     title: `Modèles gratuits par métier${NBSP}: devis, bons, plannings`,
-    description: `36 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
+    description: `40 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
     inLanguage: 'fr-FR',
   },
   breadcrumbLabel: 'Modèles gratuits',
   shareImage: {
-    titleLines: ['36 modèles gratuits', 'pour votre métier'],
+    titleLines: ['40 modèles gratuits', 'pour votre métier'],
     highlight: 'gratuits',
     subtitle: 'Devis, bons d’intervention, plannings, feuilles d’émargement : PDF à imprimer et Excel à adapter',
     badge: 'Sans inscription ni e-mail',
     icon: 'download',
-    alt: `36 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
+    alt: `40 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
   },
   hero: {
     titlePart1: 'Des modèles ',
@@ -325,6 +325,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = 
         description:
           'Note de service ou d’information à remplir, trois exemples rédigés (fermeture, horaires, sécurité), registre des notes et prise de connaissance signée.',
         formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'quote-template',
+        tradeLabel: 'Tous métiers',
+        title: 'Modèle de devis + suivi des devis',
+        description:
+          'Devis générique avec TVA par taux, acompte, mention 293 B pour la franchise, « bon pour accord », et un Excel qui calcule le devis et suit ceux envoyés.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'service-agreement',
+        tradeLabel: 'Indépendants',
+        title: 'Contrat de prestation de services',
+        description:
+          'Contrat de 15 articles entre un prestataire indépendant et son client : livrables, prix, paiement, réception, propriété, résiliation. Modèle à adapter.',
+        formats: 'PDF 2 pages · Word',
+      },
+      {
+        key: 'seasonal-rental-agreement',
+        tradeLabel: 'Gîtes et meublés',
+        title: 'Contrat de location saisonnière + état descriptif',
+        description:
+          'Contrat pour gîte ou meublé de tourisme (arrhes ou acompte, dépôt de garantie, taxe de séjour) et état descriptif avec état des lieux d’arrivée et de départ.',
+        formats: 'PDF 2 pages · Word · Excel 2 feuilles',
+      },
+      {
+        key: 'attendance-certificate',
+        tradeLabel: 'Formation et stages',
+        title: 'Attestation de présence + attestation de stage',
+        description:
+          'Attestation de présence à une formation, une réunion ou un événement, heures jour par jour, et attestation de fin de stage avec la durée effective.',
+        formats: 'PDF 2 pages · Word · Excel 2 feuilles',
       },
     ],
   },

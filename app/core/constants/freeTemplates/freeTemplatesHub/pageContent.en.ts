@@ -4,24 +4,24 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Free French templates by trade: quotes, slips, schedules',
     description:
-      '36 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
+      '40 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
     inLanguage: 'en',
   },
   breadcrumbLabel: 'Free templates',
   shareImage: {
-    titleLines: ['36 free French', 'templates by trade'],
+    titleLines: ['40 free French', 'templates by trade'],
     highlight: 'free',
     subtitle: 'Quotes, intervention slips, schedules, attendance sheets: PDF to print and Excel to adapt',
     badge: 'No sign-up, no email',
     icon: 'download',
-    alt: '36 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
+    alt: '40 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
   },
   hero: {
     titlePart1: 'Free ',
     titleHighlight1: 'French templates',
     titlePart2: ' for your trade, as PDF and Excel',
     description:
-      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: thirty-six templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
+      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: forty templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
     cta: 'Choose a template',
     templatesCountLabel: 'templates by trade',
     formatsValue: '2',
@@ -327,6 +327,38 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
         description:
           'Internal memo or notice in French to fill in, three written examples (closure, working hours, safety), register of memos and signed acknowledgement.',
         formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'quote-template',
+        tradeLabel: 'All trades',
+        title: 'Quote template + quote tracking',
+        description:
+          'Generic French quote with VAT per rate, deposit, the 293 B mention for VAT-exempt businesses, signed approval, and an Excel that totals the quote and tracks those sent.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
+      },
+      {
+        key: 'service-agreement',
+        tradeLabel: 'Freelancers',
+        title: 'Service agreement',
+        description:
+          '15-article French contract between a freelance provider and a client: deliverables, price, payment, acceptance, ownership, termination. A template to adapt.',
+        formats: 'PDF 2 pages · Word',
+      },
+      {
+        key: 'seasonal-rental-agreement',
+        tradeLabel: 'Holiday rentals',
+        title: 'Seasonal rental agreement + property description',
+        description:
+          'French contract for a holiday cottage or furnished rental (deposit, security deposit, tourist tax) and property description with check-in and check-out inventory.',
+        formats: 'PDF 2 pages · Word · Excel 2 sheets',
+      },
+      {
+        key: 'attendance-certificate',
+        tradeLabel: 'Training and internships',
+        title: 'Attendance certificate + internship certificate',
+        description:
+          'French certificate of attendance at a training course, meeting or event, hours day by day, and end-of-internship certificate with the actual duration.',
+        formats: 'PDF 2 pages · Word · Excel 2 sheets',
       },
     ],
   },
