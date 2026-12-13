@@ -87,7 +87,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     spfHostHint: '(o déjalo vacío)',
     recordValueLabel: 'Valor',
     emptySpfText: 'Marca tu correo y tus programas, o escribe una dirección IP: tu SPF aparece aquí.',
-    dnsLookupCountTemplate: `Consultas DNS en el primer nivel: {count}${NBSP}de {limit}`,
+    dnsLookupCountTemplate: `Consultas DNS en el primer nivel: {count}${NBSP}de${NBSP}{limit}`,
     dnsLookupNestedNote:
       'Cada include puede pedir otras consultas en el proveedor (Infomaniak indica 4 para el suyo). Una vez publicado el registro, la herramienta de comprobación cuenta el total real.',
     dnsLookupLimitWarningTemplate:

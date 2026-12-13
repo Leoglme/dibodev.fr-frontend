@@ -83,7 +83,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     spfHostHint: '(ou laissez vide)',
     recordValueLabel: 'Valeur',
     emptySpfText: `Cochez votre messagerie et vos logiciels, ou saisissez une adresse IP${NBSP}: votre SPF s’écrit ici.`,
-    dnsLookupCountTemplate: `Recherches DNS au premier niveau${NBSP}: {count}${NBSP}sur {limit}`,
+    dnsLookupCountTemplate: `Recherches DNS au premier niveau${NBSP}: {count}${NBSP}sur${NBSP}{limit}`,
     dnsLookupNestedNote: `Chaque include peut en demander d’autres chez le fournisseur (Infomaniak en annonce 4 pour le sien). Une fois la ligne publiée, l’outil de vérification compte le total réel.`,
     dnsLookupLimitWarningTemplate: `Plus de {limit} recherches DNS ({count})${NBSP}: les destinataires renvoient une erreur permanente et votre SPF ne compte plus. Retirez les logiciels que vous n’utilisez plus, ou remplacez un include par les adresses IP du serveur.`,
     txtStringLengthWarning: `Plus de 255 caractères${NBSP}: si votre hébergeur refuse la ligne, coupez-la en deux morceaux entre guillemets dans le même enregistrement (RFC${NBSP}7208, section 3.3).`,

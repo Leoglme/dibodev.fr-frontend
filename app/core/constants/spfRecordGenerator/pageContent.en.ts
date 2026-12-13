@@ -5,6 +5,7 @@ import {
   GOOGLE_SENDER_GUIDELINES_SOURCE,
   SPF_RFC_SOURCE,
 } from '~/core/constants/spfRecordGenerator/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 /** English content of the SPF and DMARC generator page. */
 export const SPF_RECORD_GENERATOR_PAGE_EN: DibodevSpfRecordGeneratorPageContent = {
@@ -85,7 +86,7 @@ export const SPF_RECORD_GENERATOR_PAGE_EN: DibodevSpfRecordGeneratorPageContent 
     spfHostHint: '(or leave empty)',
     recordValueLabel: 'Value',
     emptySpfText: 'Tick your mailbox and your tools, or type an IP address: your SPF record appears here.',
-    dnsLookupCountTemplate: 'Top-level DNS lookups: {count} of {limit}',
+    dnsLookupCountTemplate: `Top-level DNS lookups: {count}${NBSP}of${NBSP}{limit}`,
     dnsLookupNestedNote:
       'Each include may trigger more lookups at the provider (Infomaniak states 4 for its own). Once the record is live, the check tool counts the real total.',
     dnsLookupLimitWarningTemplate:
