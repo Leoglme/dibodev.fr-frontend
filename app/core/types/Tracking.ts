@@ -50,6 +50,11 @@ import type { DibodevPublicAidProjectType, DibodevPublicAidStatus } from '~/core
 import type { DibodevSiteAtelierDevice } from '~/core/types/DibodevSiteAtelier'
 import type { DibodevSiteCheckErrorKind } from '~/core/types/DibodevSiteCheck'
 import type { DibodevSiteCheckToolKey } from '~/core/types/DibodevSiteCheckReport'
+import type {
+  DibodevSpfAllQualifier,
+  DibodevSpfGeneratedRecordKind,
+  DibodevSpfProviderKey,
+} from '~/core/types/DibodevSpfRecord'
 import type { DibodevTradeWebsiteKey } from '~/core/types/DibodevTradeWebsite'
 import type { DibodevVatCalculatorMode, DibodevVatDirection } from '~/core/types/DibodevVat'
 import type {
@@ -283,6 +288,17 @@ export type TrackingEventPayloads = {
   [TRACKING_EVENTS.workHoursCalculated]: { location: string; workedDayCount: number; exceedsReference: boolean }
   [TRACKING_EVENTS.vatCalculatorStarted]: { location: string }
   [TRACKING_EVENTS.vatCalculated]: { location: string; mode: DibodevVatCalculatorMode; direction: DibodevVatDirection }
+  [TRACKING_EVENTS.spfRecordGeneratorStarted]: { location: string }
+  [TRACKING_EVENTS.spfRecordGenerated]: {
+    location: string
+    providers: DibodevSpfProviderKey[]
+    hasCustomEntries: boolean
+    allQualifier: DibodevSpfAllQualifier
+    dnsLookupCount: number
+    exceedsDnsLookupLimit: boolean
+    hasReportAddress: boolean
+  }
+  [TRACKING_EVENTS.spfRecordCopied]: { location: string; record: DibodevSpfGeneratedRecordKind }
   [TRACKING_EVENTS.siteCheckReportRequested]: {
     location: string
     tool: DibodevSiteCheckToolKey

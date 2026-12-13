@@ -124,6 +124,12 @@ export const TRACKING_EVENTS = {
   vatCalculatorStarted: 'vat_calculator_started',
   /** First result of the VAT calculator, with the mode (one amount or quote lines) and the direction of the conversion: never an amount nor a line name. */
   vatCalculated: 'vat_calculated',
+  /** First action in the SPF and DMARC generator (sent once per page view). */
+  spfRecordGeneratorStarted: 'spf_record_generator_started',
+  /** First SPF record generated, once unchanged for 1.5 s: providers ticked and shape of the record, never the IPs, domains or address typed. */
+  spfRecordGenerated: 'spf_record_generated',
+  /** An SPF or DMARC record copied from the generator. */
+  spfRecordCopied: 'spf_record_copied',
   /** First action in the Google update checker (tab, file or example), sent once per page view, with the way in. */
   googleUpdateImpactCheckStarted: 'google_update_impact_check_started',
   /** A verdict of the Google update checker, from the export or the test: never a page, a figure nor a file name. */

@@ -229,6 +229,7 @@
     "siteMaintenance": "Website or app maintenance",
     "websiteRepair": "Broken website repair",
     "emailSpamFix": "Emails in spam: SPF, DKIM, DMARC",
+    "endOfLifeCalendar": "End of support calendar",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
@@ -275,6 +276,7 @@
       "coldCallingCheck": "Cold calling ban: can I still call?",
       "hostingStatus": "Is my web host down?",
       "workHoursCalculator": "Work hours calculator",
+      "spfRecordGenerator": "SPF and DMARC generator",
       "vatCalculator": "French VAT calculator",
       "budgetEstimator": "Budget estimator",
       "freeTemplates": "Free templates: quotes, slips, schedules"

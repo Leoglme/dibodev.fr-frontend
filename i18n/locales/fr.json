@@ -230,6 +230,7 @@
     "siteMaintenance": "Maintenance de site ou d’application",
     "websiteRepair": "Dépannage de site en panne",
     "emailSpamFix": "Mails en spam : SPF, DKIM, DMARC",
+    "endOfLifeCalendar": "Calendrier des fins de support",
     "pricing": "Tarifs",
     "about": "À propos",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
@@ -275,6 +276,7 @@
       "coldCallingCheck": "Démarchage téléphonique interdit ?",
       "hostingStatus": "Mon hébergeur est-il en panne ?",
       "workHoursCalculator": "Calcul des heures de travail",
+      "spfRecordGenerator": "Générateur SPF et DMARC",
       "vatCalculator": "Calcul de TVA, HT et TTC",
       "budgetEstimator": "Estimateur de budget",
       "freeTemplates": "Modèles gratuits : devis, bons, plannings"

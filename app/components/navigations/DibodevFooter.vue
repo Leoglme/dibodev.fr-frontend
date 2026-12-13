@@ -256,6 +256,7 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.siteMaintenance'), to: localePath('maintenance-service') },
   { title: t('footer.websiteRepair'), to: localePath('website-repair-service') },
   { title: t('footer.emailSpamFix'), to: localePath('email-deliverability-service') },
+  { title: t('footer.endOfLifeCalendar'), to: localePath('software-end-of-life-calendar') },
   { title: t('footer.eInvoicingCheck'), to: localePath('tools-e-invoicing-software-check') },
   { title: t('footer.myProjects'), to: localePath('projects') },
   { title: t('footer.blog'), to: localePath('/blog') },
@@ -434,6 +435,11 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     key: 'workHoursCalculator',
     title: t('footer.tools.workHoursCalculator'),
     to: localePath('tools-work-hours-calculator'),
+  },
+  {
+    key: 'spfRecordGenerator',
+    title: t('footer.tools.spfRecordGenerator'),
+    to: localePath('tools-spf-record-generator'),
   },
   {
     key: 'vatCalculator',

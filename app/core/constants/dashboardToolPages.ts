@@ -216,6 +216,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-free-templates-attendance-certificate': { label: 'Attestation de présence', onlineSince: '2026-12-13' },
   'tools-work-hours-calculator': { label: 'Calcul des heures de travail', onlineSince: '2026-11-22' },
   'tools-vat-calculator': { label: 'Calcul de TVA, HT et TTC', onlineSince: '2026-11-22' },
+  'tools-spf-record-generator': { label: 'Générateur SPF et DMARC', onlineSince: '2026-12-13' },
   'trade-websites': { label: 'Sites internet par métier (hub)', onlineSince: '2026-11-02' },
   'trade-websites-plumber': { label: 'Site internet pour plombier', onlineSince: '2026-11-02' },
   'trade-websites-electrician': { label: 'Site internet pour électricien', onlineSince: '2026-11-02' },

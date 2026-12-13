@@ -13,6 +13,7 @@ import { GOOGLE_UPDATE_IMPACT_CHECK_TEASER } from '~/core/constants/googleUpdate
 import { WEB_ACCESSIBILITY_SCOPE_TEASER } from '~/core/constants/webAccessibilityScope/pageShared'
 import { LEGAL_NOTICE_GENERATOR_TEASER } from '~/core/constants/legalNotice/pageShared'
 import { EMAIL_DELIVERABILITY_CHECK_ROUTE_NAME } from '~/core/constants/emailDeliverabilityCheck/pageShared'
+import { SPF_RECORD_GENERATOR_ROUTE_NAME } from '~/core/constants/spfRecordGenerator/pageShared'
 import { E_INVOICING_SCOPE_QUIZ_ID } from '~/core/constants/eInvoicingScopeQuiz'
 import { NBSP } from '~/core/constants/typography'
 import { PROJECT_SPECIFICATION_TEASER } from '~/core/constants/projectSpecification/pageShared'
@@ -1017,6 +1018,40 @@ export const EMAIL_DELIVERABILITY_CHECK_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+export const SPF_RECORD_GENERATOR_TEASER: DibodevToolTeaserContent = {
+  toolId: 'spf-record-generator',
+  routeName: SPF_RECORD_GENERATOR_ROUTE_NAME,
+  icon: 'ShieldCheck',
+  wording: {
+    fr: {
+      emphasizedIntro: `Pas encore de SPF, ou un SPF à refaire${NBSP}?`,
+      text: `Cochez votre messagerie et vos logiciels d’envoi${NBSP}: le générateur écrit la ligne SPF prête à coller, compte les recherches DNS (limite de 10) et ajoute une ligne DMARC de départ.`,
+      linkLabel: 'Générer mon SPF et mon DMARC',
+      listLabel: 'Générateur SPF et DMARC',
+      hubDescription: `Google Workspace, Microsoft 365, OVHcloud, IONOS, o2switch, Mailjet…${NBSP}: la valeur officielle de chaque fournisseur, un seul SPF, la limite des 10 recherches DNS vérifiée et la ligne DMARC.`,
+      hubMeta: '15 fournisseurs · résultat immédiat',
+    },
+    en: {
+      emphasizedIntro: 'No SPF record yet, or one to redo?',
+      text: 'Tick your mailbox and your sending tools: the generator writes the SPF record ready to paste, counts its DNS lookups (limit of 10) and adds a starting DMARC record.',
+      linkLabel: 'Generate my SPF and DMARC records',
+      listLabel: 'SPF and DMARC generator',
+      hubDescription:
+        'Google Workspace, Microsoft 365, OVHcloud, IONOS, o2switch, Mailjet…: each provider’s official value, a single SPF record, the 10 DNS lookup limit checked and the DMARC record.',
+      hubMeta: '15 providers · instant result',
+    },
+    es: {
+      emphasizedIntro: '¿Aún sin SPF, o con un SPF que rehacer?',
+      text: 'Marca tu correo y tus programas de envío: el generador escribe el SPF listo para pegar, cuenta las consultas DNS (límite de 10) y añade un registro DMARC inicial.',
+      linkLabel: 'Generar mi SPF y mi DMARC',
+      listLabel: 'Generador SPF y DMARC',
+      hubDescription:
+        'Google Workspace, Microsoft 365, OVHcloud, IONOS, o2switch, Mailjet…: el valor oficial de cada proveedor, un solo SPF, el límite de 10 consultas DNS comprobado y el registro DMARC.',
+      hubMeta: '15 proveedores · resultado inmediato',
+    },
+  },
+}
+
 /** Every test, listed together on the business software page and the tools hub. */
 export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   DRIVING_SCHOOL_SOFTWARE_TEASER,
@@ -1053,6 +1088,7 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   HOSTING_STATUS_TEASER,
   PROJECT_SPECIFICATION_TEASER,
   EMAIL_DELIVERABILITY_CHECK_TEASER,
+  SPF_RECORD_GENERATOR_TEASER,
   GMAIL_SEND_AS_CHECK_TEASER,
   E_INVOICING_CHECK_TEASER,
   E_INVOICING_SCOPE_TEASER,
