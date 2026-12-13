@@ -5,7 +5,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Website down or critical error: who can fix it?',
     description:
-      'WordPress critical error, blank page, 500 error? Léo Guillaume, freelance, repairs your site remotely. Free first opinion, PHP update from €190.',
+      'WordPress critical error, blank page, 500 error? Léo Guillaume, freelance, repairs your site remotely. Free first opinion, repair from €190.',
     serviceName: 'Repair of broken websites (WordPress critical error, blank page, 500 error)',
   },
   breadcrumbLabel: 'Website repair',
@@ -13,31 +13,31 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     titleLines: ['Your website no longer loads?', 'I fix it'],
     highlight: 'I fix it',
     subtitle: 'Critical error, blank page, 500 error, site broken after a PHP change',
-    badge: 'Free first opinion within 48 h',
-    alt: 'Your website no longer loads? Léo Guillaume fixes it remotely, free first opinion within 48 hours',
+    badge: 'Free first opinion within 24 h',
+    alt: 'Your website no longer loads? Léo Guillaume fixes it remotely, free first opinion within 24 hours',
   },
   hero: {
     titlePart1: 'Your website no longer loads? ',
     titleHighlight1: 'I fix it',
     titlePart2: ' remotely',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, and I repair broken websites remotely, anywhere in France. The message “There has been a critical error on this website”, a blank page, a 500 error, a site broken after the host changed the PHP version: I first make a copy of the site off the server, I look for the cause, I fix it, and I write down what I found and did. It starts with a free first opinion within 48 hours, by email; the repair is priced in a quote after the diagnosis, and the WordPress and PHP update costs €190 to €390.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I repair broken websites remotely, anywhere in France. The message “There has been a critical error on this website”, a blank page, a 500 error, a site broken after the host changed the PHP version: I first make a copy of the site off the server, I look for the cause, I fix it, and I write down what I found and did. It starts with a free first opinion within 24 hours, by email; a repair starts at €190, with the price written in a quote after the diagnosis, and the WordPress and PHP update costs €190 to €390.',
     ctaText: 'Send my website link',
     secondaryCtaText: 'See the price guide',
-    reassurances: ['Free first opinion within 48 h', 'Copy of the site before anything', 'Written report of the cause'],
+    reassurances: ['Free first opinion within 24 h', 'Copy of the site before anything', 'Written report of the cause'],
   },
   offers: {
     anchorId: 'prices',
     eyebrow: 'Price guide',
     title: 'The repair is priced after the diagnosis',
     intro:
-      'I cannot give the price of a repair without knowing the cause: a plugin that does not support the new PHP version is not the same work as an abandoned theme or a hacked site. The first opinion is free. The repair gets a quote by options, after the diagnosis. To give you an idea, here are the prices I show for the closest services.',
+      'A repair starts at €190. I cannot give the exact price without knowing the cause: a plugin that does not support the new PHP version is not the same work as an abandoned theme or a hacked site. The first opinion is free. The repair gets a quote by options, after the diagnosis. To give you an idea, here are the prices I show for the closest services.',
     cards: [
       {
         title: 'First opinion',
         price: 'Free',
         description:
-          'You send me the link to your website and what you see. Within 48 hours, I tell you by email what I can see from the outside: what the site is built with, the PHP version when the server shows it, the most likely lead and where to start. No commitment.',
+          'You send me the link to your website and what you see. Within 24 hours, I tell you by email what I can see from the outside: what the site is built with, the PHP version when the server shows it, the most likely lead and where to start. No commitment.',
         isHighlighted: true,
       },
       {
@@ -65,7 +65,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      'Repair of a broken website: priced in a quote, after the diagnosis, because the price depends on the cause.',
+      'Repair of a broken website: from €190. The exact price is written in a quote after the diagnosis, because it depends on the cause.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change. Afterwards, if you wish, maintenance costs €100 to €300 per month.',
       'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
     ],
@@ -160,7 +160,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         title: 'Not for: an emergency to handle within the hour',
         description:
-          'I do not do on-call work and I do not come on site. I reply within 48 hours, by email first, by phone next. A large platform that cannot wait needs a team with an on-call service.',
+          'I do not do on-call work and I do not come on site. I reply within 24 hours, by email first, by phone next. A large platform that cannot wait needs a team with an on-call service.',
       },
     ],
   },
@@ -171,7 +171,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     steps: [
       {
         label: 'First opinion',
-        title: 'Free, within 48 hours',
+        title: 'Free, within 24 hours',
         description:
           'You send me the link and what you see. I look at what can be seen from the outside and reply by email: what the site is built with, the most likely lead, where to start.',
       },
@@ -202,12 +202,12 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'My website no longer loads: who can fix it?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, repairs broken websites remotely, anywhere in France: WordPress critical error, blank page, 500 error, site broken after a PHP version change. I make a full copy of the site off the server, look for the cause, fix it, and give you a written report. I work on WordPress, Joomla and PHP websites. The first opinion is free, within 48 hours, by email.',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, repairs broken websites remotely, anywhere in France: WordPress critical error, blank page, 500 error, site broken after a PHP version change. I make a full copy of the site off the server, look for the cause, fix it, and give you a written report. I work on WordPress, Joomla and PHP websites. The first opinion is free, within 24 hours, by email.',
       },
       {
         question: 'How much does it cost to repair a broken website?',
         answer:
-          'The first opinion is free. The repair is priced in a quote after the diagnosis, because the price depends on the cause. To give you an idea, here are the prices I show for the closest services: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; the upgrade of business software, an intranet or an application starts at €690; a rebuilt brochure website starts at €1,500; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. To give you an idea, here are the prices I show for the closest services: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; the upgrade of business software, an intranet or an application starts at €690; a rebuilt brochure website starts at €1,500; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
       },
       {
         question: '“There has been a critical error on this website”: what should I do first?',
@@ -254,7 +254,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   contactCta: {
     title: 'Send me the link to your website',
     description:
-      'Free first opinion within 48 hours, by email. Then a quote by options, and nothing is changed before you agree on a price.',
+      'Free first opinion within 24 hours, by email. Then a quote by options, and nothing is changed before you agree on a price.',
     button: 'Send my website link',
   },
   mobileContactBar: {

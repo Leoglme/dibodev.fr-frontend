@@ -12,7 +12,7 @@ export const ESTIMATOR_OPTIONS: DibodevEstimatorOption[] = ['dataImport', 'integ
 
 /**
  * Indicative ranges, consistent with the public price grid (site from 1 500 €, tool from 2 500 €,
- * management software 5 000 to 15 000 €). The quote is what counts; these only help a visitor situate a project.
+ * management software 5 000 to 15 000 €, which is also the ceiling of every estimate). The quote is what counts; these only help a visitor situate a project.
  */
 export const ESTIMATOR_BASE_RANGES: Record<
   DibodevEstimatorProjectKind,
@@ -31,7 +31,7 @@ export const ESTIMATOR_BASE_RANGES: Record<
   software: {
     small: { minPrice: 5000, maxPrice: 8000, minWeeks: 5, maxWeeks: 8 },
     medium: { minPrice: 8000, maxPrice: 15000, minWeeks: 8, maxWeeks: 12 },
-    large: { minPrice: 15000, maxPrice: 25000, minWeeks: 12, maxWeeks: 20 },
+    large: { minPrice: 10000, maxPrice: 15000, minWeeks: 12, maxWeeks: 20 },
   },
 }
 
@@ -45,6 +45,12 @@ export const ESTIMATOR_OPTION_EFFECTS: Record<DibodevEstimatorOption, { priceFac
 
 /** Prices are rounded to the nearest 500 € so the estimate reads as a range, not as a quote. */
 const PRICE_ROUNDING: number = 500
+
+/** Highest price an estimate can show, whatever the add-ons: the top of the public price grid. */
+const ESTIMATE_PRICE_CEILING: number = 15000
+
+/** Lower bound shown when the add-ons push the whole range above the ceiling. */
+const ESTIMATE_CAPPED_MIN_PRICE: number = 10000
 
 /**
  * Computes an indicative price and duration range.
@@ -67,9 +73,12 @@ export function estimateBudget(
     (weeks: number, option: DibodevEstimatorOption): number => weeks + ESTIMATOR_OPTION_EFFECTS[option].extraWeeks,
     0,
   )
+  const minPrice: number = Math.round((base.minPrice * priceFactor) / PRICE_ROUNDING) * PRICE_ROUNDING
+  const maxPrice: number = Math.round((base.maxPrice * priceFactor) / PRICE_ROUNDING) * PRICE_ROUNDING
+
   return {
-    minPrice: Math.round((base.minPrice * priceFactor) / PRICE_ROUNDING) * PRICE_ROUNDING,
-    maxPrice: Math.round((base.maxPrice * priceFactor) / PRICE_ROUNDING) * PRICE_ROUNDING,
+    minPrice: Math.min(minPrice, ESTIMATE_CAPPED_MIN_PRICE),
+    maxPrice: Math.min(maxPrice, ESTIMATE_PRICE_CEILING),
     minWeeks: base.minWeeks + extraWeeks,
     maxWeeks: base.maxWeeks + extraWeeks,
   }

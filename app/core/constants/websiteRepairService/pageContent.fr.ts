@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Site en panne ou erreur critique${NBSP}: qui peut le réparer${NBSP}?`,
-    description: `Erreur critique WordPress, page blanche, erreur 500${NBSP}? Léo Guillaume, freelance, répare votre site à distance. Avis gratuit, mise à jour PHP dès 190${NBSP}€.`,
+    description: `Erreur critique WordPress, page blanche, erreur 500${NBSP}? Léo Guillaume, freelance, répare votre site à distance. Avis gratuit, réparation dès 190${NBSP}€.`,
     serviceName: 'Dépannage de sites internet en panne (erreur critique WordPress, page blanche, erreur 500)',
   },
   breadcrumbLabel: 'Dépannage de site internet',
@@ -13,18 +13,18 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     titleLines: ['Votre site ne s’affiche plus ?', 'Je le répare'],
     highlight: 'Je le répare',
     subtitle: 'Erreur critique, page blanche, erreur 500, site cassé après PHP',
-    badge: 'Premier avis gratuit sous 48 h',
-    alt: 'Votre site ne s’affiche plus ? Léo Guillaume le répare à distance, premier avis gratuit sous 48 h',
+    badge: 'Premier avis gratuit sous 24 h',
+    alt: 'Votre site ne s’affiche plus ? Léo Guillaume le répare à distance, premier avis gratuit sous 24 h',
   },
   hero: {
     titlePart1: `Votre site ne s’affiche plus${NBSP}? `,
     titleHighlight1: 'Je le répare',
     titlePart2: ' à distance',
-    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je répare les sites en panne à distance, partout en France. Message «${NBSP}Il y a eu une erreur critique sur ce site${NBSP}», page blanche, erreur 500, site cassé après un changement de version de PHP chez l’hébergeur${NBSP}: je fais d’abord une copie du site hors du serveur, je cherche la cause, je corrige, et je vous écris ce que j’ai trouvé et fait. Ça commence par un premier avis gratuit sous 48${NBSP}h, par e-mail${NBSP}; la réparation se chiffre sur devis après le diagnostic, et la mise à jour de WordPress et de PHP coûte de 190 à 390${NBSP}€.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je répare les sites en panne à distance, partout en France. Message «${NBSP}Il y a eu une erreur critique sur ce site${NBSP}», page blanche, erreur 500, site cassé après un changement de version de PHP chez l’hébergeur${NBSP}: je fais d’abord une copie du site hors du serveur, je cherche la cause, je corrige, et je vous écris ce que j’ai trouvé et fait. Ça commence par un premier avis gratuit sous 24${NBSP}h, par e-mail${NBSP}; la réparation commence à 190${NBSP}€, prix écrit dans un devis après le diagnostic, et la mise à jour de WordPress et de PHP coûte de 190 à 390${NBSP}€.`,
     ctaText: 'Envoyer le lien de mon site',
     secondaryCtaText: 'Voir les repères de prix',
     reassurances: [
-      `Premier avis gratuit sous 48${NBSP}h`,
+      `Premier avis gratuit sous 24${NBSP}h`,
       'Copie du site avant tout',
       'Compte rendu écrit de la cause',
     ],
@@ -33,12 +33,12 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     anchorId: 'prix',
     eyebrow: 'Repères de prix',
     title: 'La réparation se chiffre après le diagnostic',
-    intro: `Je ne peux pas donner le prix d’une réparation sans connaître la cause${NBSP}: une extension qui ne supporte pas la nouvelle version de PHP ne demande pas le même travail qu’un thème abandonné ou un site piraté. Le premier avis est gratuit. La réparation fait l’objet d’un devis par options, après le diagnostic. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches.`,
+    intro: `Une réparation commence à 190${NBSP}€. Je ne peux pas donner le prix exact sans connaître la cause${NBSP}: une extension qui ne supporte pas la nouvelle version de PHP ne demande pas le même travail qu’un thème abandonné ou un site piraté. Le premier avis est gratuit. La réparation fait l’objet d’un devis par options, après le diagnostic. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches.`,
     cards: [
       {
         title: 'Premier avis',
         price: 'Gratuit',
-        description: `Vous m’envoyez le lien de votre site et ce que vous voyez. Sous 48${NBSP}h, je vous dis par e-mail ce que je vois de l’extérieur${NBSP}: avec quoi le site est fait, la version de PHP quand le serveur l’affiche, la piste la plus probable et par où commencer. Sans engagement.`,
+        description: `Vous m’envoyez le lien de votre site et ce que vous voyez. Sous 24${NBSP}h, je vous dis par e-mail ce que je vois de l’extérieur${NBSP}: avec quoi le site est fait, la version de PHP quand le serveur l’affiche, la piste la plus probable et par où commencer. Sans engagement.`,
         isHighlighted: true,
       },
       {
@@ -63,7 +63,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      `Réparation d’un site en panne${NBSP}: sur devis, après le diagnostic, parce que le prix dépend de la cause.`,
+      `Réparation d’un site en panne${NBSP}: à partir de 190${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification. Ensuite, si vous le souhaitez, la maintenance coûte de 100 à 300${NBSP}€ par mois.`,
       'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
     ],
@@ -148,7 +148,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: `Pas fait pour${NBSP}: l’urgence à traiter dans l’heure`,
-        description: `Je ne fais pas d’astreinte et je n’interviens pas sur place. Je réponds sous 48${NBSP}h, par e-mail d’abord, par téléphone ensuite. Une grande plateforme qui ne peut pas attendre doit passer par une équipe qui fait de l’astreinte.`,
+        description: `Je ne fais pas d’astreinte et je n’interviens pas sur place. Je réponds sous 24${NBSP}h, par e-mail d’abord, par téléphone ensuite. Une grande plateforme qui ne peut pas attendre doit passer par une équipe qui fait de l’astreinte.`,
       },
     ],
   },
@@ -159,7 +159,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     steps: [
       {
         label: 'Premier avis',
-        title: `Gratuit, sous 48${NBSP}h`,
+        title: `Gratuit, sous 24${NBSP}h`,
         description: `Vous m’envoyez le lien et ce que vous voyez. Je regarde ce qui se voit de l’extérieur et je vous réponds par e-mail${NBSP}: avec quoi le site est fait, la piste la plus probable, par où commencer.`,
       },
       {
@@ -185,11 +185,11 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: `Mon site ne s’affiche plus${NBSP}: qui peut le réparer${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, répare les sites en panne à distance, partout en France${NBSP}: erreur critique WordPress, page blanche, erreur 500, site cassé après un changement de version de PHP. Je fais une copie complète du site hors du serveur, je cherche la cause, je corrige, et je vous remets un compte rendu écrit. Je travaille sur WordPress, Joomla et les sites en PHP. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail.`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, répare les sites en panne à distance, partout en France${NBSP}: erreur critique WordPress, page blanche, erreur 500, site cassé après un changement de version de PHP. Je fais une copie complète du site hors du serveur, je cherche la cause, je corrige, et je vous remets un compte rendu écrit. Je travaille sur WordPress, Joomla et les sites en PHP. Le premier avis est gratuit, sous 24${NBSP}h, par e-mail.`,
       },
       {
         question: `Combien coûte la réparation d’un site en panne${NBSP}?`,
-        answer: `Le premier avis est gratuit. La réparation se chiffre sur devis après le diagnostic, parce que le prix dépend de la cause. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la montée de version d’un logiciel métier, d’un intranet ou d’une application commence à 690${NBSP}€${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la montée de version d’un logiciel métier, d’un intranet ou d’une application commence à 690${NBSP}€${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
       },
       {
         question: `«${NBSP}Il y a eu une erreur critique sur ce site${NBSP}»${NBSP}: que faire en premier${NBSP}?`,
@@ -227,7 +227,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   },
   contactCta: {
     title: 'Envoyez-moi le lien de votre site',
-    description: `Premier avis gratuit sous 48${NBSP}h, par e-mail. Ensuite un devis par options, et rien n’est modifié avant votre accord sur un prix.`,
+    description: `Premier avis gratuit sous 24${NBSP}h, par e-mail. Ensuite un devis par options, et rien n’est modifié avant votre accord sur un prix.`,
     button: 'Envoyer le lien de mon site',
   },
   mobileContactBar: {

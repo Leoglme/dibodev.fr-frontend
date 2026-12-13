@@ -13,6 +13,8 @@ export type DibodevPricingLineId =
   | 'joomlaCustomUpgrade'
   | 'gmailForwarding'
   | 'gmailWorkspace'
+  | 'emailAuthenticationSetup'
+  | 'websiteRepair'
   | 'hackedWordpress'
   | 'templateWebsite'
   | 'customWebsite'

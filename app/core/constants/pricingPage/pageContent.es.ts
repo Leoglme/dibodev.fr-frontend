@@ -108,6 +108,25 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             linkLabel: 'La oferta de dirección profesional',
           },
           {
+            id: 'emailAuthenticationSetup',
+            name: 'Correos en spam: configuración de SPF, DKIM y DMARC',
+            coverage:
+              'Apunto todo lo que envía en tu nombre: un solo SPF, DKIM activado en cada programa, DMARC, correos de prueba e informe escrito.',
+            price: `90€`,
+            priceCondition: 'Precio fijo, tras una primera opinión gratuita.',
+            linkLabel: 'La oferta de correos en spam',
+          },
+          {
+            id: 'websiteRepair',
+            name: 'Web caída: reparación a distancia',
+            coverage:
+              'Error crítico de WordPress, página en blanco, error 500: copia de la web fuera del servidor, búsqueda de la causa, corrección e informe escrito.',
+            price: `Desde 190€`,
+            priceCondition:
+              'El precio exacto está escrito en un presupuesto tras el diagnóstico gratuito: depende de la causa.',
+            linkLabel: 'La oferta de reparación',
+          },
+          {
             id: 'hackedWordpress',
             name: 'Web WordPress hackeada',
             coverage:

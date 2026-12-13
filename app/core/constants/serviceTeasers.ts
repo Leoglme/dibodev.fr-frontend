@@ -144,19 +144,19 @@ export const WEBSITE_REPAIR_SERVICE_TEASER: DibodevToolTeaserContent = {
   wording: {
     fr: {
       emphasizedIntro: `Votre site ne s’affiche plus${NBSP}?`,
-      text: `Erreur critique WordPress, page blanche, erreur 500, site cassé après un changement de version de PHP${NBSP}: je cherche la cause et je répare à distance, avec une copie du site avant tout. Premier avis gratuit sous 48${NBSP}h, mise à jour de WordPress et de PHP de 190 à 390${NBSP}€.`,
+      text: `Erreur critique WordPress, page blanche, erreur 500, site cassé après un changement de version de PHP${NBSP}: je cherche la cause et je répare à distance, avec une copie du site avant tout. Premier avis gratuit sous 24${NBSP}h, réparation à partir de 190${NBSP}€.`,
       linkLabel: 'Voir l’offre de dépannage',
       listLabel: `Site en panne${NBSP}: dépannage à distance`,
     },
     en: {
       emphasizedIntro: 'Your website no longer loads?',
-      text: 'WordPress critical error, blank page, 500 error, site broken after a PHP version change: I find the cause and repair it remotely, with a copy of the site before anything. Free first opinion within 48 hours, WordPress and PHP update from €190 to €390.',
+      text: 'WordPress critical error, blank page, 500 error, site broken after a PHP version change: I find the cause and repair it remotely, with a copy of the site before anything. Free first opinion within 24 hours, repair from €190.',
       linkLabel: 'See the repair offer',
       listLabel: 'Broken website: remote repair',
     },
     es: {
       emphasizedIntro: '¿Tu web ya no se muestra?',
-      text: `Error crítico de WordPress, página en blanco, error 500, web rota tras un cambio de versión de PHP: busco la causa y la reparo a distancia, con una copia de la web antes de nada. Primera opinión gratuita en 48${NBSP}h, actualización de WordPress y PHP de 190 a 390${NBSP}€.`,
+      text: `Error crítico de WordPress, página en blanco, error 500, web rota tras un cambio de versión de PHP: busco la causa y la reparo a distancia, con una copia de la web antes de nada. Primera opinión gratuita en 24${NBSP}h, reparación desde 190${NBSP}€.`,
       linkLabel: 'Ver la oferta de reparación',
       listLabel: 'Web caída: reparación a distancia',
     },
@@ -171,19 +171,19 @@ export const EMAIL_DELIVERABILITY_SERVICE_TEASER: DibodevToolTeaserContent = {
   wording: {
     fr: {
       emphasizedIntro: `Vous préférez que je règle vos mails${NBSP}?`,
-      text: `Je liste tout ce qui envoie en votre nom, je règle SPF, DKIM et DMARC chez votre hébergeur et dans chaque logiciel, puis j’envoie des mails de test. Premier avis gratuit sous 48${NBSP}h, réglage sur devis, adresse professionnelle à partir de 90${NBSP}€.`,
+      text: `Je liste tout ce qui envoie en votre nom, je règle SPF, DKIM et DMARC chez votre hébergeur et dans chaque logiciel, puis j’envoie des mails de test. Premier avis gratuit sous 24${NBSP}h, réglage à 90${NBSP}€, prix fixe.`,
       linkLabel: 'Voir l’offre mails en spam',
       listLabel: `Mails en spam${NBSP}: réglage SPF, DKIM, DMARC`,
     },
     en: {
       emphasizedIntro: 'Rather have me fix your emails?',
-      text: 'I list everything that sends in your name, set up SPF, DKIM and DMARC at your host and in each software tool, then send test emails. Free first opinion within 48 hours, setup priced in a quote, business email address from €90.',
+      text: 'I list everything that sends in your name, set up SPF, DKIM and DMARC at your host and in each software tool, then send test emails. Free first opinion within 24 hours, setup at €90, fixed price.',
       linkLabel: 'See the emails-in-spam offer',
       listLabel: 'Emails in spam: SPF, DKIM, DMARC setup',
     },
     es: {
       emphasizedIntro: '¿Prefieres que configure yo tus correos?',
-      text: `Apunto todo lo que envía en tu nombre, configuro SPF, DKIM y DMARC en tu hosting y en cada programa, y después envío correos de prueba. Primera opinión gratuita en 48${NBSP}h, configuración con presupuesto, dirección profesional desde 90${NBSP}€.`,
+      text: `Apunto todo lo que envía en tu nombre, configuro SPF, DKIM y DMARC en tu hosting y en cada programa, y después envío correos de prueba. Primera opinión gratuita en 24${NBSP}h, configuración a 90${NBSP}€, precio fijo.`,
       linkLabel: 'Ver la oferta de correos en spam',
       listLabel: 'Correos en spam: configuración SPF, DKIM, DMARC',
     },

@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: '¿Correos en spam? Quién configura SPF, DKIM y DMARC',
-    description: `¿Tus correos profesionales llegan a spam? Léo Guillaume, freelance, configura SPF, DKIM y DMARC a distancia. Opinión gratis, correo pro desde 90${NBSP}€.`,
+    description: `¿Tus correos profesionales llegan a spam? Léo Guillaume, freelance, configura SPF, DKIM y DMARC a distancia. Opinión gratis, configuración a 90${NBSP}€.`,
     serviceName: 'Configuración de SPF, DKIM y DMARC para correos profesionales que llegan a spam',
   },
   breadcrumbLabel: 'Correos en spam: SPF, DKIM y DMARC',
@@ -13,18 +13,18 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     titleLines: ['¿Tus correos pro en spam?', 'Configuro SPF, DKIM, DMARC'],
     highlight: 'Configuro SPF, DKIM, DMARC',
     subtitle: 'Buzón, programa de facturas, formulario de la web: todos tus envíos',
-    badge: 'Primera opinión gratis en 48 h',
-    alt: '¿Tus correos profesionales llegan a spam? Léo Guillaume configura SPF, DKIM y DMARC a distancia, primera opinión gratis en 48 h',
+    badge: 'Primera opinión gratis en 24 h',
+    alt: '¿Tus correos profesionales llegan a spam? Léo Guillaume configura SPF, DKIM y DMARC a distancia, primera opinión gratis en 24 h',
   },
   hero: {
     titlePart1: '¿Tus correos profesionales llegan a spam? ',
     titleHighlight1: 'Configuro SPF, DKIM y DMARC',
     titlePart2: ' a distancia',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y configuro el envío de correos profesionales a distancia, en toda Francia. Cuando tus presupuestos llegan a la carpeta de spam de tus clientes, o ya no les llegan, miro tres ajustes de tu dominio (SPF, DKIM y DMARC), los corrijo en tu hosting y en cada programa que envía en tu nombre, y después envío correos de prueba. Empieza con una primera opinión gratuita en 48${NBSP}h, por correo; la configuración se presupuesta después del diagnóstico, y la dirección profesional se configura desde 90${NBSP}€.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y configuro el envío de correos profesionales a distancia, en toda Francia. Cuando tus presupuestos llegan a la carpeta de spam de tus clientes, o ya no les llegan, miro tres ajustes de tu dominio (SPF, DKIM y DMARC), los corrijo en tu hosting y en cada programa que envía en tu nombre, y después envío correos de prueba. Empieza con una primera opinión gratuita en 24${NBSP}h, por correo; la configuración de SPF, DKIM y DMARC cuesta después 90${NBSP}€, precio fijo.`,
     ctaText: 'Enviar mi dominio',
     secondaryCtaText: 'Ver los precios orientativos',
     reassurances: [
-      `Primera opinión gratis en 48${NBSP}h`,
+      `Primera opinión gratis en 24${NBSP}h`,
       'Todos tus envíos en una lista',
       'Correos de prueba antes de cerrar',
     ],
@@ -33,13 +33,12 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     anchorId: 'precios',
     eyebrow: 'Precios orientativos',
     title: 'La configuración se presupuesta después del diagnóstico',
-    intro:
-      'No puedo darte el precio de una configuración sin saber lo que hay: un dominio con un solo buzón no pide el mismo trabajo que un dominio desde el que envían el buzón, el programa de facturas, la newsletter y el formulario de la web. La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC tiene un presupuesto por opciones, después del diagnóstico. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas.',
+    intro: `La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo: está escrito en un presupuesto antes de cualquier cambio. Estos son también los precios que muestro para las intervenciones más parecidas.`,
     cards: [
       {
         title: 'Primera opinión',
         price: 'Gratis',
-        description: `Me envías tu dominio. En 48${NBSP}h te digo por correo lo que leo en tu DNS: tu proveedor de correo, lo que dicen SPF, DKIM y DMARC, lo que falta y en qué orden corregirlo. La comprobación online de este sitio responde al momento. Sin compromiso.`,
+        description: `Me envías tu dominio. En 24${NBSP}h te digo por correo lo que leo en tu DNS: tu proveedor de correo, lo que dicen SPF, DKIM y DMARC, lo que falta y en qué orden corregirlo. La comprobación online de este sitio responde al momento. Sin compromiso.`,
         isHighlighted: true,
         link: { label: 'Comprobar mi dominio ahora mismo', to: '/es/herramientas/correos-llegan-a-spam' },
       },
@@ -60,7 +59,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
     ],
     notes: [
-      'Configuración de SPF, DKIM y DMARC: con presupuesto, después del diagnóstico, porque el precio depende de tu hosting, de cuántos programas envían en tu nombre y de lo que ya está configurado.',
+      `Configuración de SPF, DKIM y DMARC: 90${NBSP}€, precio fijo, correos de prueba e informe escrito incluidos.`,
       'Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio.',
       'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
     ],
@@ -164,7 +163,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     steps: [
       {
         label: 'Primera opinión',
-        title: `Gratis, en 48${NBSP}h`,
+        title: `Gratis, en 24${NBSP}h`,
         description:
           'Me envías tu dominio. Leo tu DNS y te respondo por correo: lo que está configurado, lo que falta, por dónde empezar.',
       },
@@ -194,11 +193,11 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         question:
           'Mis correos profesionales llegan al spam de mis clientes: ¿quién puede configurar SPF, DKIM y DMARC?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, lo hace a distancia, en toda Francia. Leo lo que está configurado en el DNS de tu dominio, apunto todo lo que envía en tu nombre (buzón, programa de facturas, newsletter, formulario de la web), configuro SPF, DKIM y DMARC en tu hosting y en cada programa, y después envío correos de prueba y te entrego un informe escrito. La primera opinión es gratuita, en 48${NBSP}h, por correo.`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, lo hace a distancia, en toda Francia. Leo lo que está configurado en el DNS de tu dominio, apunto todo lo que envía en tu nombre (buzón, programa de facturas, newsletter, formulario de la web), configuro SPF, DKIM y DMARC en tu hosting y en cada programa, y después envío correos de prueba y te entrego un informe escrito. La primera opinión es gratuita, en 24${NBSP}h, por correo.`,
       },
       {
         question: '¿Cuánto cuesta configurar SPF, DKIM y DMARC?',
-        answer: `La primera opinión es gratuita. La configuración se presupuesta después del diagnóstico, porque el precio depende de tu hosting, de cuántos programas envían en tu nombre y del estado del SPF actual. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: desde 90${NBSP}€ para reenviar tu dirección profesional a Gmail comprobando que los correos llegan y no van a spam; desde 190${NBSP}€ para pasar a Google Workspace, con la autenticación de los envíos configurada, más la suscripción que se paga a Google. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo. Estos son también los precios que muestro para las intervenciones más parecidas: desde 90${NBSP}€ para reenviar tu dirección profesional a Gmail comprobando que los correos llegan y no van a spam; desde 190${NBSP}€ para pasar a Google Workspace, con la autenticación de los envíos configurada, más la suscripción que se paga a Google. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
       },
       {
         question: 'Envío pocos correos: ¿me afecta?',
@@ -243,7 +242,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
   },
   contactCta: {
     title: 'Envíame tu dominio',
-    description: `Primera opinión gratuita en 48${NBSP}h, por correo. Después, un presupuesto por opciones, y no se modifica nada antes de que aceptes un precio.`,
+    description: `Primera opinión gratuita en 24${NBSP}h, por correo. Después, un presupuesto por opciones, y no se modifica nada antes de que aceptes un precio.`,
     button: 'Enviar mi dominio',
   },
   mobileContactBar: {

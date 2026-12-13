@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Mails pro en spam${NBSP}: qui règle SPF, DKIM et DMARC${NBSP}?`,
-    description: `Vos mails pro arrivent en spam chez vos clients${NBSP}? Léo Guillaume, freelance, règle SPF, DKIM et DMARC à distance. Avis gratuit, adresse pro dès 90${NBSP}€.`,
+    description: `Vos mails pro arrivent en spam chez vos clients${NBSP}? Léo Guillaume, freelance, règle SPF, DKIM et DMARC à distance. Avis gratuit, réglage à 90${NBSP}€.`,
     serviceName: 'Réglage de SPF, DKIM et DMARC pour les mails professionnels qui arrivent en spam',
   },
   breadcrumbLabel: `Mails en spam${NBSP}: SPF, DKIM et DMARC`,
@@ -13,28 +13,28 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     titleLines: ['Vos mails pro en spam ?', 'Je règle SPF, DKIM, DMARC'],
     highlight: 'Je règle SPF, DKIM, DMARC',
     subtitle: 'Boîte mail, logiciel de factures, formulaire du site : tous vos envois',
-    badge: 'Premier avis gratuit sous 48 h',
-    alt: 'Vos mails professionnels arrivent en spam ? Léo Guillaume règle SPF, DKIM et DMARC à distance, premier avis gratuit sous 48 h',
+    badge: 'Premier avis gratuit sous 24 h',
+    alt: 'Vos mails professionnels arrivent en spam ? Léo Guillaume règle SPF, DKIM et DMARC à distance, premier avis gratuit sous 24 h',
   },
   hero: {
     titlePart1: `Vos mails professionnels arrivent en spam${NBSP}? `,
     titleHighlight1: 'Je règle SPF, DKIM et DMARC',
     titlePart2: ' à distance',
-    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je règle l’envoi des mails professionnels à distance, partout en France. Quand vos devis arrivent en spam chez vos clients, ou ne sont plus reçus du tout, je regarde trois réglages de votre nom de domaine (SPF, DKIM et DMARC), je les corrige chez votre hébergeur et chez chaque logiciel qui envoie en votre nom, puis j’envoie des mails de test. Ça commence par un premier avis gratuit sous 48${NBSP}h, par e-mail${NBSP}; le réglage se chiffre sur devis après le diagnostic, et l’adresse professionnelle se règle à partir de 90${NBSP}€.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je règle l’envoi des mails professionnels à distance, partout en France. Quand vos devis arrivent en spam chez vos clients, ou ne sont plus reçus du tout, je regarde trois réglages de votre nom de domaine (SPF, DKIM et DMARC), je les corrige chez votre hébergeur et chez chaque logiciel qui envoie en votre nom, puis j’envoie des mails de test. Ça commence par un premier avis gratuit sous 24${NBSP}h, par e-mail${NBSP}; le réglage de SPF, DKIM et DMARC coûte ensuite 90${NBSP}€, prix fixe.`,
     ctaText: 'Envoyer mon nom de domaine',
     secondaryCtaText: 'Voir les repères de prix',
-    reassurances: [`Premier avis gratuit sous 48${NBSP}h`, 'Tous vos envois listés', 'Mails de test avant de clore'],
+    reassurances: [`Premier avis gratuit sous 24${NBSP}h`, 'Tous vos envois listés', 'Mails de test avant de clore'],
   },
   offers: {
     anchorId: 'prix',
     eyebrow: 'Repères de prix',
     title: 'Le réglage se chiffre après le diagnostic',
-    intro: `Je ne peux pas donner le prix d’un réglage sans savoir ce qui est en place${NBSP}: un domaine avec une seule boîte mail ne demande pas le même travail qu’un domaine où envoient la boîte, le logiciel de factures, la newsletter et le formulaire du site. Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC fait l’objet d’un devis par options, après le diagnostic. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches.`,
+    intro: `Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe${NBSP}: il est écrit dans un devis avant toute modification. Voici aussi les prix que j’affiche pour les interventions les plus proches.`,
     cards: [
       {
         title: 'Premier avis',
         price: 'Gratuit',
-        description: `Vous m’envoyez votre nom de domaine. Sous 48${NBSP}h, je vous dis par e-mail ce que je lis dans votre DNS${NBSP}: votre fournisseur de boîte mail, ce que disent SPF, DKIM et DMARC, ce qui manque et dans quel ordre le corriger. La vérification en ligne de ce site, elle, répond tout de suite. Sans engagement.`,
+        description: `Vous m’envoyez votre nom de domaine. Sous 24${NBSP}h, je vous dis par e-mail ce que je lis dans votre DNS${NBSP}: votre fournisseur de boîte mail, ce que disent SPF, DKIM et DMARC, ce qui manque et dans quel ordre le corriger. La vérification en ligne de ce site, elle, répond tout de suite. Sans engagement.`,
         isHighlighted: true,
         link: { label: 'Vérifier mon domaine tout de suite', to: '/outils/mes-mails-arrivent-en-spam' },
       },
@@ -54,7 +54,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
     ],
     notes: [
-      `Réglage de SPF, DKIM et DMARC${NBSP}: sur devis, après le diagnostic, parce que le prix dépend de votre hébergeur, du nombre de logiciels qui envoient en votre nom et de ce qui est déjà en place.`,
+      `Réglage de SPF, DKIM et DMARC${NBSP}: 90${NBSP}€, prix fixe, mails de test et compte rendu écrit compris.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
       'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
     ],
@@ -147,7 +147,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     steps: [
       {
         label: 'Premier avis',
-        title: `Gratuit, sous 48${NBSP}h`,
+        title: `Gratuit, sous 24${NBSP}h`,
         description: `Vous m’envoyez votre nom de domaine. Je lis votre DNS et je vous réponds par e-mail${NBSP}: ce qui est en place, ce qui manque, par où commencer.`,
       },
       {
@@ -173,11 +173,11 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     questions: [
       {
         question: `Mes mails professionnels arrivent en spam chez mes clients${NBSP}: qui peut régler SPF, DKIM et DMARC${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, le fait à distance, partout en France. Je lis ce qui est en place dans le DNS de votre nom de domaine, je liste tout ce qui envoie en votre nom (boîte mail, logiciel de factures, newsletter, formulaire du site), je règle SPF, DKIM et DMARC chez votre hébergeur et chez chaque logiciel, puis j’envoie des mails de test et je vous remets un compte rendu écrit. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail.`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, le fait à distance, partout en France. Je lis ce qui est en place dans le DNS de votre nom de domaine, je liste tout ce qui envoie en votre nom (boîte mail, logiciel de factures, newsletter, formulaire du site), je règle SPF, DKIM et DMARC chez votre hébergeur et chez chaque logiciel, puis j’envoie des mails de test et je vous remets un compte rendu écrit. Le premier avis est gratuit, sous 24${NBSP}h, par e-mail.`,
       },
       {
         question: `Combien coûte le réglage de SPF, DKIM et DMARC${NBSP}?`,
-        answer: `Le premier avis est gratuit. Le réglage se chiffre sur devis après le diagnostic, parce que le prix dépend de votre hébergeur, du nombre de logiciels qui envoient en votre nom et de l’état du SPF existant. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: à partir de 90${NBSP}€ pour transférer votre adresse professionnelle vers Gmail en vérifiant que les mails arrivent et ne partent pas en spam${NBSP}; à partir de 190${NBSP}€ pour passer à Google Workspace, authentification des envois réglée, plus l’abonnement payé à Google. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe. Voici aussi les prix que j’affiche pour les interventions les plus proches${NBSP}: à partir de 90${NBSP}€ pour transférer votre adresse professionnelle vers Gmail en vérifiant que les mails arrivent et ne partent pas en spam${NBSP}; à partir de 190${NBSP}€ pour passer à Google Workspace, authentification des envois réglée, plus l’abonnement payé à Google. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
       },
       {
         question: `J’envoie peu de mails${NBSP}: suis-je concerné${NBSP}?`,
@@ -215,7 +215,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
   },
   contactCta: {
     title: 'Envoyez-moi votre nom de domaine',
-    description: `Premier avis gratuit sous 48${NBSP}h, par e-mail. Ensuite un devis par options, et rien n’est modifié avant votre accord sur un prix.`,
+    description: `Premier avis gratuit sous 24${NBSP}h, par e-mail. Ensuite un devis par options, et rien n’est modifié avant votre accord sur un prix.`,
     button: 'Envoyer mon nom de domaine',
   },
   mobileContactBar: {

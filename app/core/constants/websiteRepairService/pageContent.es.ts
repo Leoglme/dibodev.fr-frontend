@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: '¿Web caída o error crítico? Quién puede repararla',
-    description: `¿Error crítico de WordPress, página en blanco, error 500? Léo Guillaume, freelance, repara tu web a distancia. Opinión gratis, PHP desde 190${NBSP}€.`,
+    description: `¿Error crítico de WordPress, página en blanco, error 500? Léo Guillaume, freelance, repara tu web a distancia. Opinión gratis, reparación desde 190${NBSP}€.`,
     serviceName: 'Reparación de webs caídas (error crítico de WordPress, página en blanco, error 500)',
   },
   breadcrumbLabel: 'Reparación de web',
@@ -13,18 +13,18 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     titleLines: ['¿Tu web ya no se muestra?', 'Te la reparo'],
     highlight: 'Te la reparo',
     subtitle: 'Error crítico, página en blanco, error 500, web rota tras un cambio de PHP',
-    badge: 'Primera opinión gratis en 48 h',
-    alt: '¿Tu web ya no se muestra? Léo Guillaume la repara a distancia, primera opinión gratis en 48 h',
+    badge: 'Primera opinión gratis en 24 h',
+    alt: '¿Tu web ya no se muestra? Léo Guillaume la repara a distancia, primera opinión gratis en 24 h',
   },
   hero: {
     titlePart1: '¿Tu web ya no se muestra? ',
     titleHighlight1: 'Te la reparo',
     titlePart2: ' a distancia',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y reparo webs caídas a distancia, en toda Francia. El mensaje «Ha habido un error crítico en esta web», una página en blanco, un error 500, una web rota después de que el hosting cambiara la versión de PHP: primero hago una copia de la web fuera del servidor, busco la causa, la corrijo y te escribo lo que he encontrado y hecho. Empieza con una primera opinión gratuita en 48${NBSP}h, por correo; la reparación se presupuesta después del diagnóstico, y la actualización de WordPress y de PHP cuesta de 190 a 390${NBSP}€.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y reparo webs caídas a distancia, en toda Francia. El mensaje «Ha habido un error crítico en esta web», una página en blanco, un error 500, una web rota después de que el hosting cambiara la versión de PHP: primero hago una copia de la web fuera del servidor, busco la causa, la corrijo y te escribo lo que he encontrado y hecho. Empieza con una primera opinión gratuita en 24${NBSP}h, por correo; la reparación empieza en 190${NBSP}€, con el precio escrito en un presupuesto después del diagnóstico, y la actualización de WordPress y de PHP cuesta de 190 a 390${NBSP}€.`,
     ctaText: 'Enviar el enlace de mi web',
     secondaryCtaText: 'Ver los precios orientativos',
     reassurances: [
-      `Primera opinión gratis en 48${NBSP}h`,
+      `Primera opinión gratis en 24${NBSP}h`,
       'Copia de la web antes de nada',
       'Informe escrito de la causa',
     ],
@@ -33,13 +33,12 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     anchorId: 'precios',
     eyebrow: 'Precios orientativos',
     title: 'La reparación se presupuesta después del diagnóstico',
-    intro:
-      'No puedo darte el precio de una reparación sin conocer la causa: un plugin que no soporta la nueva versión de PHP no pide el mismo trabajo que un tema abandonado o una web hackeada. La primera opinión es gratuita. La reparación tiene un presupuesto por opciones, después del diagnóstico. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas.',
+    intro: `Una reparación empieza en 190${NBSP}€. No puedo darte el precio exacto sin conocer la causa: un plugin que no soporta la nueva versión de PHP no pide el mismo trabajo que un tema abandonado o una web hackeada. La primera opinión es gratuita. La reparación tiene un presupuesto por opciones, después del diagnóstico. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas.`,
     cards: [
       {
         title: 'Primera opinión',
         price: 'Gratis',
-        description: `Me envías el enlace de tu web y lo que ves. En 48${NBSP}h te digo por correo lo que veo desde fuera: con qué está hecha la web, la versión de PHP cuando el servidor la muestra, la pista más probable y por dónde empezar. Sin compromiso.`,
+        description: `Me envías el enlace de tu web y lo que ves. En 24${NBSP}h te digo por correo lo que veo desde fuera: con qué está hecha la web, la versión de PHP cuando el servidor la muestra, la pista más probable y por dónde empezar. Sin compromiso.`,
         isHighlighted: true,
       },
       {
@@ -66,7 +65,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      'Reparación de una web caída: con presupuesto, después del diagnóstico, porque el precio depende de la causa.',
+      `Reparación de una web caída: desde 190${NBSP}€. El precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa.`,
       `Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio. Después, si quieres, el mantenimiento cuesta de 100 a 300${NBSP}€ al mes.`,
       'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
     ],
@@ -161,7 +160,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'No está pensado para: la urgencia que hay que resolver en una hora',
-        description: `No hago guardias y no me desplazo. Respondo en 48${NBSP}h, primero por correo y después por teléfono. Una gran plataforma que no puede esperar necesita un equipo con servicio de guardia.`,
+        description: `No hago guardias y no me desplazo. Respondo en 24${NBSP}h, primero por correo y después por teléfono. Una gran plataforma que no puede esperar necesita un equipo con servicio de guardia.`,
       },
     ],
   },
@@ -172,7 +171,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     steps: [
       {
         label: 'Primera opinión',
-        title: `Gratis, en 48${NBSP}h`,
+        title: `Gratis, en 24${NBSP}h`,
         description:
           'Me envías el enlace y lo que ves. Miro lo que se ve desde fuera y te respondo por correo: con qué está hecha la web, la pista más probable, por dónde empezar.',
       },
@@ -202,11 +201,11 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: 'Mi web ya no se muestra: ¿quién puede repararla?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, repara webs caídas a distancia, en toda Francia: error crítico de WordPress, página en blanco, error 500, web rota tras un cambio de versión de PHP. Hago una copia completa de la web fuera del servidor, busco la causa, la corrijo y te entrego un informe escrito. Trabajo con WordPress, Joomla y webs en PHP. La primera opinión es gratuita, en 48${NBSP}h, por correo.`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, repara webs caídas a distancia, en toda Francia: error crítico de WordPress, página en blanco, error 500, web rota tras un cambio de versión de PHP. Hago una copia completa de la web fuera del servidor, busco la causa, la corrijo y te entrego un informe escrito. Trabajo con WordPress, Joomla y webs en PHP. La primera opinión es gratuita, en 24${NBSP}h, por correo.`,
       },
       {
         question: '¿Cuánto cuesta reparar una web caída?',
-        answer: `La primera opinión es gratuita. La reparación se presupuesta después del diagnóstico, porque el precio depende de la causa. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; la actualización de un software de gestión, una intranet o una aplicación empieza en 690${NBSP}€; una web corporativa rehecha empieza en 1500${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; la actualización de un software de gestión, una intranet o una aplicación empieza en 690${NBSP}€; una web corporativa rehecha empieza en 1500${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
       },
       {
         question: '«Ha habido un error crítico en esta web»: ¿qué hago primero?',
@@ -249,7 +248,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   },
   contactCta: {
     title: 'Envíame el enlace de tu web',
-    description: `Primera opinión gratuita en 48${NBSP}h, por correo. Después, un presupuesto por opciones, y no se modifica nada antes de que aceptes un precio.`,
+    description: `Primera opinión gratuita en 24${NBSP}h, por correo. Después, un presupuesto por opciones, y no se modifica nada antes de que aceptes un precio.`,
     button: 'Enviar el enlace de mi web',
   },
   mobileContactBar: {

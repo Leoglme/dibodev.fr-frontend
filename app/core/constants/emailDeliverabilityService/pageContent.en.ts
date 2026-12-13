@@ -5,7 +5,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
   meta: {
     title: 'Business emails going to spam: who fixes SPF, DKIM, DMARC?',
     description:
-      'Your business emails land in spam? Léo Guillaume, freelance, fixes SPF, DKIM and DMARC remotely. Free first opinion, business email from €90.',
+      'Your business emails land in spam? Léo Guillaume, freelance, fixes SPF, DKIM and DMARC remotely. Free first opinion, setup at €90.',
     serviceName: 'SPF, DKIM and DMARC setup for business emails that go to spam',
   },
   breadcrumbLabel: 'Emails going to spam: SPF, DKIM and DMARC',
@@ -13,31 +13,31 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     titleLines: ['Business emails in spam?', 'I fix SPF, DKIM, DMARC'],
     highlight: 'I fix SPF, DKIM, DMARC',
     subtitle: 'Mailbox, invoicing software, website form: everything you send',
-    badge: 'Free first opinion within 48 h',
-    alt: 'Your business emails go to spam? Léo Guillaume fixes SPF, DKIM and DMARC remotely, free first opinion within 48 hours',
+    badge: 'Free first opinion within 24 h',
+    alt: 'Your business emails go to spam? Léo Guillaume fixes SPF, DKIM and DMARC remotely, free first opinion within 24 hours',
   },
   hero: {
     titlePart1: 'Your business emails go to spam? ',
     titleHighlight1: 'I fix SPF, DKIM and DMARC',
     titlePart2: ' remotely',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, and I fix business email sending remotely, anywhere in France. When your quotes land in your customers’ spam folder, or are no longer received at all, I look at three settings of your domain name (SPF, DKIM and DMARC), I fix them at your host and in every software tool that sends in your name, then I send test emails. It starts with a free first opinion within 48 hours, by email; the setup is priced in a quote after the diagnosis, and a business email address is set up from €90.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I fix business email sending remotely, anywhere in France. When your quotes land in your customers’ spam folder, or are no longer received at all, I look at three settings of your domain name (SPF, DKIM and DMARC), I fix them at your host and in every software tool that sends in your name, then I send test emails. It starts with a free first opinion within 24 hours, by email; the SPF, DKIM and DMARC setup then costs €90, a fixed price.',
     ctaText: 'Send my domain name',
     secondaryCtaText: 'See the price guide',
-    reassurances: ['Free first opinion within 48 h', 'Everything you send listed', 'Test emails before closing'],
+    reassurances: ['Free first opinion within 24 h', 'Everything you send listed', 'Test emails before closing'],
   },
   offers: {
     anchorId: 'prices',
     eyebrow: 'Price guide',
     title: 'The setup is priced after the diagnosis',
     intro:
-      'I cannot give the price of a setup without knowing what is in place: a domain with a single mailbox is not the same work as a domain where the mailbox, the invoicing software, the newsletter and the website form all send. The first opinion is free. The SPF, DKIM and DMARC setup gets a quote by options, after the diagnosis. To give you an idea, here are the prices I show for the closest services.',
+      'The first opinion is free. The SPF, DKIM and DMARC setup costs €90, a fixed price: it is written in a quote before any change. Here are also the prices I show for the closest services.',
     cards: [
       {
         title: 'First opinion',
         price: 'Free',
         description:
-          'You send me your domain name. Within 48 hours, I tell you by email what I read in your DNS: your mailbox provider, what SPF, DKIM and DMARC say, what is missing and in which order to fix it. The online check on this site answers right away. No commitment.',
+          'You send me your domain name. Within 24 hours, I tell you by email what I read in your DNS: your mailbox provider, what SPF, DKIM and DMARC say, what is missing and in which order to fix it. The online check on this site answers right away. No commitment.',
         isHighlighted: true,
         link: { label: 'Check my domain right now', to: '/en/tools/email-spam-check-spf-dkim-dmarc' },
       },
@@ -59,7 +59,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
     ],
     notes: [
-      'SPF, DKIM and DMARC setup: priced in a quote, after the diagnosis, because the price depends on your host, on how many software tools send in your name and on what is already in place.',
+      'SPF, DKIM and DMARC setup: €90, fixed price, test emails and written report included.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
       'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
     ],
@@ -163,7 +163,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     steps: [
       {
         label: 'First opinion',
-        title: 'Free, within 48 hours',
+        title: 'Free, within 24 hours',
         description:
           'You send me your domain name. I read your DNS and reply by email: what is in place, what is missing, where to start.',
       },
@@ -194,12 +194,12 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'My business emails go to my customers’ spam: who can set up SPF, DKIM and DMARC?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, does it remotely, anywhere in France. I read what is in place in your domain name’s DNS, list everything that sends in your name (mailbox, invoicing software, newsletter, website form), set up SPF, DKIM and DMARC at your host and in each software tool, then send test emails and give you a written report. The first opinion is free, within 48 hours, by email.',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, does it remotely, anywhere in France. I read what is in place in your domain name’s DNS, list everything that sends in your name (mailbox, invoicing software, newsletter, website form), set up SPF, DKIM and DMARC at your host and in each software tool, then send test emails and give you a written report. The first opinion is free, within 24 hours, by email.',
       },
       {
         question: 'How much does it cost to set up SPF, DKIM and DMARC?',
         answer:
-          'The first opinion is free. The setup is priced in a quote after the diagnosis, because the price depends on your host, on how many software tools send in your name and on the state of the existing SPF. To give you an idea, here are the prices I show for the closest services: from €90 to forward your business address to Gmail while checking that emails arrive and do not go to spam; from €190 to move to Google Workspace, with sender authentication set up, plus the subscription paid to Google. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. The SPF, DKIM and DMARC setup costs €90, a fixed price. Here are also the prices I show for the closest services: from €90 to forward your business address to Gmail while checking that emails arrive and do not go to spam; from €190 to move to Google Workspace, with sender authentication set up, plus the subscription paid to Google. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
       },
       {
         question: 'I send few emails: am I concerned?',
@@ -246,7 +246,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
   contactCta: {
     title: 'Send me your domain name',
     description:
-      'Free first opinion within 48 hours, by email. Then a quote by options, and nothing is changed before you agree on a price.',
+      'Free first opinion within 24 hours, by email. Then a quote by options, and nothing is changed before you agree on a price.',
     button: 'Send my domain name',
   },
   mobileContactBar: {

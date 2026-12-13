@@ -50,6 +50,10 @@ export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPric
   // app/core/constants/gmailBusinessEmailService/pageContent.fr.ts (offers.cards)
   gmailForwarding: { routeName: 'gmail-business-email-service', priceInEuros: 90, isStartingPrice: true },
   gmailWorkspace: { routeName: 'gmail-business-email-service', priceInEuros: 190, isStartingPrice: true },
+  // app/core/constants/emailDeliverabilityService/pageContent.fr.ts (offers.notes), fixed price set on 13 December 2026
+  emailAuthenticationSetup: { routeName: 'email-deliverability-service', priceInEuros: 90, isStartingPrice: false },
+  // app/core/constants/websiteRepairService/pageContent.fr.ts (offers.notes), starting price set on 13 December 2026
+  websiteRepair: { routeName: 'website-repair-service', priceInEuros: 190, isStartingPrice: true },
   // app/core/constants/hackedWordpressService/pageContent.fr.ts: quoted after the free diagnosis
   hackedWordpress: { routeName: 'hacked-wordpress-service', priceInEuros: null, isStartingPrice: false },
   // app/core/constants/websitePriceBarometer/pageContent.fr.ts (Dibodev source and FAQ)
