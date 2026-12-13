@@ -29,7 +29,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
   offers: {
     anchorId: 'prices',
     eyebrow: 'Price guide',
-    title: 'The setup is priced after the diagnosis',
+    title: 'The setup at a fixed price: €90',
     intro:
       'The first opinion is free. The SPF, DKIM and DMARC setup costs €90, a fixed price: it is written in a quote before any change. Here are also the prices I show for the closest services.',
     cards: [
@@ -91,7 +91,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         title: 'DMARC tightened step by step',
         description:
-          'First a p=none policy with a report address, to see without blocking anything. Then, after reading the reports, quarantine and then reject.',
+          'First a p=none policy with a report address, to see without blocking anything. Then, after reading the reports, p=quarantine and then p=reject.',
       },
       {
         title: 'Sending tested',
@@ -183,7 +183,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         label: 'Tests and next steps',
         title: 'Test emails, written report, then tightening',
         description:
-          'Test emails, a written report, then, after a few weeks of clean reports, moving DMARC to quarantine and reject.',
+          'Test emails, a written report, then, after a few weeks of clean reports, moving DMARC to p=quarantine and then p=reject.',
       },
     ],
   },

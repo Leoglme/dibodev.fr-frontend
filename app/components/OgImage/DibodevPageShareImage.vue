@@ -94,6 +94,14 @@ const PAGE_ICON_PATHS: Record<ShareImagePage, string[]> = {
   websitePriceBarometer: ['M3 3v16a2 2 0 0 0 2 2h16', 'M18 17V9', 'M13 17V5', 'M8 17v-3'],
   publicAid: ['M3 22h18', 'M6 18v-7', 'M10 18v-7', 'M14 18v-7', 'M18 18v-7', 'M12 2 20 7H4z'],
   townHallWebsitesStudy: ['M3 22h18', 'M6 18v-7', 'M10 18v-7', 'M14 18v-7', 'M18 18v-7', 'M12 2 20 7H4z'],
+  softwareEndOfLifeCalendar: [
+    'M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5',
+    'M16 2v4',
+    'M8 2v4',
+    'M3 10h5',
+    'M17.5 17.5 16 16.3V14',
+    'M22 16a6 6 0 1 1-12 0 6 6 0 0 1 12 0',
+  ],
   projects: [
     'm6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2',
   ],

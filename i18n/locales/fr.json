@@ -18,6 +18,7 @@
         "priceBarometer": "Prix d’un logiciel sur mesure",
         "websitePriceBarometer": "Prix d’un site internet",
         "townHallWebsitesStudy": "Sites des mairies : l’étude 2026",
+        "softwareEndOfLifeCalendar": "Calendrier des fins de support",
         "publicAid": "Aides pour votre site ou logiciel",
         "blog": "Le blog : web, IA et outils métier"
       }
@@ -262,24 +263,24 @@
       "timeTrackingSoftware": "Logiciel de pointage et de planning",
       "bodyShopSoftware": "Logiciel pour carrosserie",
       "inventoryManagementSoftware": "Logiciel de gestion de stock",
-      "eInvoicingScope": "Facture électronique : suis-je concerné ?",
-      "wordpressHackCheck": "Site WordPress piraté : vérifier",
-      "emailDeliverabilityCheck": "E-mails en spam : vérifier SPF, DKIM, DMARC",
-      "gmailSendAsCheck": "Gmail, janvier 2027 : mon adresse est-elle concernée ?",
-      "websiteHealthCheck": "Tester mon site : 8 vérifications",
-      "googleUpdateImpactCheck": "Mise à jour Google : mon site est-il touché ?",
-      "aiReadabilityCheck": "Mon site est-il lisible par ChatGPT ?",
-      "gdprCookieCheck": "Site conforme RGPD ? Tester les cookies",
+      "eInvoicingScope": "Facture électronique : suis-je concerné ?",
+      "wordpressHackCheck": "Site WordPress piraté : vérifier",
+      "emailDeliverabilityCheck": "E-mails en spam : vérifier SPF, DKIM, DMARC",
+      "gmailSendAsCheck": "Gmail, janvier 2027 : mon adresse est-elle concernée ?",
+      "websiteHealthCheck": "Tester mon site : 8 vérifications",
+      "googleUpdateImpactCheck": "Mise à jour Google : mon site est-il touché ?",
+      "aiReadabilityCheck": "Mon site est-il lisible par ChatGPT ?",
+      "gdprCookieCheck": "Site conforme RGPD ? Tester les cookies",
       "legalNoticeGenerator": "Mentions légales et confidentialité : générateur",
       "webAccessibilityScope": "Accessibilité du site : suis-je concerné ?",
       "projectSpecification": "Cahier des charges : générateur et modèles",
-      "coldCallingCheck": "Démarchage téléphonique interdit ?",
-      "hostingStatus": "Mon hébergeur est-il en panne ?",
+      "coldCallingCheck": "Démarchage téléphonique interdit ?",
+      "hostingStatus": "Mon hébergeur est-il en panne ?",
       "workHoursCalculator": "Calcul des heures de travail",
       "spfRecordGenerator": "Générateur SPF et DMARC",
       "vatCalculator": "Calcul de TVA, HT et TTC",
       "budgetEstimator": "Estimateur de budget",
-      "freeTemplates": "Modèles gratuits : devis, bons, plannings"
+      "freeTemplates": "Modèles gratuits : devis, bons, plannings"
     }
   },
   "toolsHubPage": {

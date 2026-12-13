@@ -135,7 +135,7 @@ export const RESTAURANT_QUIZ_WORDING_EN: DibodevTradeQuizWording = {
     tableService: 'table service',
     quickService: 'fast food, takeaway or delivery',
     centralKitchen: 'central kitchen',
-    events: 'groups and private hire',
+    events: 'groups or private hire',
   },
   recapScopeTemplate: '{items}',
   complementPainWords: {
@@ -198,7 +198,7 @@ export const RESTAURANT_QUIZ_WORDING_EN: DibodevTradeQuizWording = {
     priceSuffix: 'per month for each tool, depending on the publisher and the plan',
     priceExamples: [
       { label: 'SumUp (till)', value: 'free or €49 excl. VAT/month' },
-      { label: 'Lightspeed', value: '€89 to €249/month' },
+      { label: 'Lightspeed (till)', value: '€89 to €249/month' },
       { label: 'Combo (rota)', value: 'from €68/month' },
       { label: 'Koust (stock)', value: '€80 to €210/month' },
     ],

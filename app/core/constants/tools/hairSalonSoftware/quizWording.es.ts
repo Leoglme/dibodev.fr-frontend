@@ -147,7 +147,7 @@ export const HAIR_SALON_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
   recapScopeTemplate: '{items}',
   complementPainWords: {
     onlineBooking: 'las citas por teléfono',
-    noShows: 'las ausencias y cancelaciones',
+    noShows: 'las ausencias o cancelaciones',
     cashUp: 'el cierre de caja',
     staffPlanning: 'los turnos y las horas del equipo',
     commissions: 'las comisiones de los empleados',

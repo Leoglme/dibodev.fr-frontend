@@ -42,6 +42,7 @@ const NUMERIC_ENTITY_REGEX: RegExp = /&#(\d+);/g
 const TRAILING_SLASH_REGEX: RegExp = /\/$/
 
 const INFOMANIAK_SERVICES_START_REGEX: RegExp = /id="services"/i
+const INFOMANIAK_NO_EVENTS_REGEX: RegExp = /class="[^"]*\bno-events\b/i
 const INFOMANIAK_HISTORY_START_REGEX: RegExp = /id="events-history"/i
 const INFOMANIAK_EVENT_TITLE_REGEX: RegExp = /class="services__title[^"]*"[^>]*>([\s\S]*?)<\/h4>/gi
 const INFOMANIAK_EVENT_LABEL_REGEX: RegExp = /class="label--([a-z_]+)[^"]*"[^>]*>([^<]*)</i
@@ -506,16 +507,18 @@ export class HostingStatusService {
    * Reads the status page of Infomaniak: the open events already started, then the sixty-day history.
    * @param {HostingInfomaniakSource} source - The page.
    * @returns {Promise<HostingSourceReadResult>} The state and the incidents.
+   * @throws {Error} When the page has neither its open events nor its « no event » block, or no history.
    */
   private static async readInfomaniak(source: HostingInfomaniakSource): Promise<HostingSourceReadResult> {
     const html: string = await this.fetchText(source.url, BROWSER_USER_AGENT)
     const servicesStart: number = html.search(INFOMANIAK_SERVICES_START_REGEX)
     const historyStart: number = html.search(INFOMANIAK_HISTORY_START_REGEX)
+    const hasNoOpenEvents: boolean = servicesStart < 0 && INFOMANIAK_NO_EVENTS_REGEX.test(html.slice(0, historyStart))
 
-    if (servicesStart < 0 || historyStart < 0) {
+    if (historyStart < 0 || (servicesStart < 0 && !hasNoOpenEvents)) {
       throw new Error('Infomaniak status page without the expected blocks')
     }
-    const openBlock: string = html.slice(servicesStart, historyStart)
+    const openBlock: string = hasNoOpenEvents ? '' : html.slice(servicesStart, historyStart)
     const historyBlock: string = html.slice(historyStart)
     const activeIncidents: HostingIncident[] = []
     const titleMatches: RegExpMatchArray[] = [...openBlock.matchAll(INFOMANIAK_EVENT_TITLE_REGEX)]

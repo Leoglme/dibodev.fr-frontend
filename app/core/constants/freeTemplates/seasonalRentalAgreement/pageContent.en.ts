@@ -10,6 +10,7 @@ import {
   SEASONAL_RENTAL_WRITTEN_CONTRACT_SOURCE,
   TOURIST_TAX_HOST_DUTIES_SOURCE,
 } from '~/core/constants/freeTemplates/seasonalRentalAgreement/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
@@ -32,11 +33,10 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
   hero: {
     titleBefore: '',
     titleHighlight: 'Holiday rental agreement',
-    titleAfter: ': free French template, Word, PDF and Excel (+ description of the premises)',
+    titleAfter: `: free French template, Word, PDF and Excel (+${NBSP}description of the premises)`,
     reassurances: ['Agreement + description', 'Tourist tax and balance calculated', 'No sign-up, no email'],
     aboutTitle: 'About the template',
-    description:
-      'In France, letting a gîte, a house or a furnished flat to holidaymakers calls for a written contract (contrat de location saisonnière) with the price and a description of the premises (état descriptif). This template, in French and based on French law, is written for owners who let directly, without an agency, and want clear terms on what causes most disputes: arrhes or acompte, cancellation, security deposit and check-in report. Page 1 is the agreement, page 2 the description with the check-in and check-out report; the Excel file calculates each stay and keeps the register of your lets.',
+    description: `In France, letting a gîte, a house or a furnished flat to holidaymakers calls for a written contract (contrat de location saisonnière) with the price and a description of the premises (état descriptif). This template, in French and based on French law, is written for owners who let directly, without an agency, and want clear terms on what causes most disputes: arrhes or acompte, cancellation, security deposit and check-in report. Page 1 is the agreement, page${NBSP}2 the description with the check-in and check-out report; the Excel file calculates each stay and keeps the register of your lets.`,
     authorIntro: 'Template prepared by',
     authorBio:
       'a business software developer near Rennes, France. Before writing this agreement, I read the Service-Public pages on holiday lets between individuals and on the town hall declaration, and the DGCCRF pages on seasonal lets and on deposits.',
@@ -99,7 +99,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
         title: 'Stay calculator and register of stays',
         format: '“Calcul du séjour” and “Registre des séjours” sheets of the Excel file',
         items: [
-          'The number of nights is calculated from the dates, with a warning above 90',
+          'The number of nights is calculated from the dates, with a warning above 90 nights',
           'The estimated tourist tax is calculated: town rate × nights × liable guests',
           'The total, the balance due and the deposit to return after deductions are calculated; choosing “arrhes” or “acompte” shows what happens on cancellation',
           'The register keeps one line per agreement, with the number of stays, nights let, total, amount still due and tourist tax to pay over at the top',
@@ -111,8 +111,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
     anchorId: 'how-to-fill',
     eyebrow: 'How to fill it in',
     title: 'Preparing a holiday rental agreement in four steps',
-    intro:
-      'The PDF is filled in by hand, the Word and Excel files on screen. Start with page 2: a well-filled description serves for every let of the property.',
+    intro: `The PDF is filled in by hand, the Word and Excel files on screen. Start with page${NBSP}2: a well-filled description serves for every let of the property.`,
     steps: [
       {
         label: 'Step 1',
@@ -135,8 +134,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
       {
         label: 'Step 4',
         title: 'Do the check-in report together',
-        description:
-          'At arrival and again at departure, fill in the bottom of page 2 with the guest present, read the meters and take dated photos. Then return the deposit as the agreement says, minus only the sums you can prove.',
+        description: `At arrival and again at departure, fill in the bottom of page${NBSP}2 with the guest present, read the meters and take dated photos. Then return the deposit as the agreement says, minus only the sums you can prove.`,
       },
     ],
   },
@@ -157,7 +155,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplateP
       {
         contextLabel: 'Description of the premises',
         title: 'What the description must say',
-        text: 'The owner hands it over before signing to any future guest who asks. It gives the address, the owner’s name and contact details, the location in the town, a description of the property, its furniture and equipment, the price and payment terms, charges not included and, if any, the tourist tax, the security deposit, the registration number and the owner’s status. A furnished tourist property must also hold a minimum of furniture and equipment, which the checklist on page 2 follows.',
+        text: `The owner hands it over before signing to any future guest who asks. It gives the address, the owner’s name and contact details, the location in the town, a description of the property, its furniture and equipment, the price and payment terms, charges not included and, if any, the tourist tax, the security deposit, the registration number and the owner’s status. A furnished tourist property must also hold a minimum of furniture and equipment, which the checklist on page${NBSP}2 follows.`,
         sourceName: SEASONAL_RENTAL_RULES_SOURCE.name,
         sourceUrl: SEASONAL_RENTAL_RULES_SOURCE.url,
       },

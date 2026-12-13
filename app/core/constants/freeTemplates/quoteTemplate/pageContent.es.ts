@@ -10,6 +10,7 @@ import {
   QUOTE_TEMPLATE_UPDATED_AT,
   QUOTE_TEMPLATE_XLSX_PATH,
 } from '~/core/constants/freeTemplates/quoteTemplate/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 /** Spanish content of the generic quote template page (the files themselves are in French). */
 export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
@@ -34,7 +35,7 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   hero: {
     titleBefore: '',
     titleHighlight: 'Modelo de presupuesto',
-    titleAfter: ': plantilla francesa gratis en Word, Excel y PDF (+ seguimiento)',
+    titleAfter: `: plantilla francesa gratis en Word, Excel y PDF (+${NBSP}seguimiento)`,
     reassurances: [
       'Presupuesto + menciones por oficio',
       'Excel con IVA y seguimiento calculados',
@@ -106,7 +107,7 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
         items: [
           '80 presupuestos: número, fecha, cliente, objeto, importes sin y con IVA, válido hasta, estado (enviado, aceptado, rechazado, facturado), fecha de recordatorio, número de factura',
           'Un estado por línea: pendiente con los días que quedan, caducado, aceptado por facturar, facturado o rechazado',
-          'Una alerta: número repetido, presupuesto facturado sin número de factura, total con IVA inferior al total sin IVA, presupuesto que caduca en 7 días sin recordatorio',
+          `Una alerta: número repetido, presupuesto facturado sin número de factura, total con IVA inferior al total sin IVA, presupuesto que caduca en 7${NBSP}días sin recordatorio`,
           'Arriba, los presupuestos pendientes y su importe, los aceptados, el importe aceptado y la tasa de aceptación',
           'Parámetros: tus datos, validez y suma al encargar por defecto, franquicia, tu tarifa por hora, tu plazo de pago, tu tipo de penalización y cuatro tipos de IVA modificables',
         ],
@@ -141,8 +142,7 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
       {
         label: 'Paso 4',
         title: 'La validez, la suma al encargar y la firma',
-        description:
-          'Fija la fecha hasta la que mantienes tus precios y marca anticipo o arras para la suma pagada al encargar. Firma, envía y anótalo en el seguimiento del Excel: te avisa del presupuesto que caduca en 7 días. El cliente firma con «bon pour accord».',
+        description: `Fija la fecha hasta la que mantienes tus precios y marca anticipo o arras para la suma pagada al encargar. Firma, envía y anótalo en el seguimiento del Excel: te avisa del presupuesto que caduca en 7${NBSP}días. El cliente firma con «bon pour accord».`,
       },
     ],
   },
@@ -150,8 +150,7 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
     anchorId: 'normas',
     eyebrow: 'Lo que dice la ley francesa',
     title: 'Lo que debe decir un presupuesto en Francia, y lo que compromete',
-    intro:
-      'Seis reglas leídas el 13 de diciembre de 2026 en Entreprendre.Service-Public.fr, en el sitio de la DGCCRF y en Légifrance. Cada oficio tiene sus textos, que pueden cambiar: si dudas, lee la ficha oficial del tuyo. No es un consejo jurídico.',
+    intro: `Seis reglas leídas el 13${NBSP}de${NBSP}diciembre de 2026 en Entreprendre.Service-Public.fr, en el sitio de la DGCCRF y en Légifrance. Cada oficio tiene sus textos, que pueden cambiar: si dudas, lee la ficha oficial del tuyo. No es un consejo jurídico.`,
     facts: [
       {
         contextLabel: 'DGCCRF',
@@ -184,14 +183,14 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
       {
         contextLabel: 'Cliente empresa',
         title: 'Penalizaciones por retraso e indemnización de 40 €',
-        text: 'Entre empresas, el plazo pactado no puede superar 60 días desde la fecha de la factura, y las condiciones de pago fijan el tipo de las penalizaciones por retraso, que no puede ser inferior a tres veces el tipo de interés legal. Se añade una indemnización fija por gastos de cobro de 40 euros. El modelo las anuncia desde el presupuesto.',
+        text: `Entre empresas, el plazo pactado no puede superar 60${NBSP}días desde la fecha de la factura, y las condiciones de pago fijan el tipo de las penalizaciones por retraso, que no puede ser inferior a tres veces el tipo de interés legal. Se añade una indemnización fija por gastos de cobro de 40 euros. El modelo las anuncia desde el presupuesto.`,
         sourceName: B2B_PAYMENT_TERMS_RULE_SOURCE.name,
         sourceUrl: B2B_PAYMENT_TERMS_RULE_SOURCE.url,
       },
       {
         contextLabel: 'Microempresa',
         title: 'Franquicia de IVA, EI y seguro',
-        text: 'Con la franquicia de IVA, la mención «TVA non applicable, art. 293 B du CGI» pasa a ser «TVA non applicable, art. L. 223 et s. du CIBS» desde el 1 de septiembre de 2026; la antigua se sigue aceptando en facturas y documentos comerciales hasta el 31 de diciembre de 2027. El artesano cuyo seguro es obligatorio lo indica en sus presupuestos y facturas, con los datos de la aseguradora y la zona cubierta.',
+        text: `Con la franquicia de IVA, la mención «TVA non applicable, art. 293 B du CGI» pasa a ser «TVA non applicable, art. L. 223 et s. du CIBS» desde el 1${NBSP}de${NBSP}septiembre de 2026; la antigua se sigue aceptando en facturas y documentos comerciales hasta el 31${NBSP}de${NBSP}diciembre de 2027. El artesano cuyo seguro es obligatorio lo indica en sus presupuestos y facturas, con los datos de la aseguradora y la zona cubierta.`,
         sourceName: MICRO_BUSINESS_DOCUMENTS_SOURCE.name,
         sourceUrl: MICRO_BUSINESS_DOCUMENTS_SOURCE.url,
       },
@@ -233,8 +232,7 @@ export const QUOTE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
       },
       {
         question: 'Microempresario: ¿cómo hago un presupuesto sin IVA?',
-        answer:
-          'Escribe tu nombre y apellido seguidos de «EI», tu SIREN, y marca «TVA non applicable, art. 293 B du CGI»: el total sin IVA es el precio a pagar. Desde el 1 de septiembre de 2026, la nueva redacción es «TVA non applicable, art. L. 223 et s. du CIBS»; la antigua se acepta hasta el 31 de diciembre de 2027. En el Excel, «Oui» en los parámetros quita el IVA y muestra la mención.',
+        answer: `Escribe tu nombre y apellido seguidos de «EI», tu SIREN, y marca «TVA non applicable, art. 293 B du CGI»: el total sin IVA es el precio a pagar. Desde el 1${NBSP}de${NBSP}septiembre de 2026, la nueva redacción es «TVA non applicable, art. L. 223 et s. du CIBS»; la antigua se acepta hasta el 31${NBSP}de${NBSP}diciembre de 2027. En el Excel, «Oui» en los parámetros quita el IVA y muestra la mención.`,
       },
       {
         question: '¿Cómo funciona la versión Excel?',

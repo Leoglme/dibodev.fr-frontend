@@ -22,9 +22,11 @@
               />
               <span class="grid min-w-0 gap-0.5">
                 <span class="text-[15px] leading-5 font-medium text-gray-100">{{ provider.name }}</span>
-                <span v-if="provider.spfMechanism" class="font-mono text-[13px] leading-5 break-all text-gray-200">{{
-                  provider.spfMechanism
-                }}</span>
+                <span
+                  v-if="provider.spfMechanism"
+                  class="font-mono text-[13px] leading-5 wrap-anywhere text-gray-200"
+                  >{{ provider.spfMechanism }}</span
+                >
                 <span v-else class="text-muted text-[13px] leading-5">{{ props.wording.noSpfEntryLabel }}</span>
                 <span v-if="props.wording.providerNotes[provider.key]" class="text-muted text-[13px] leading-5">{{
                   props.wording.providerNotes[provider.key]
@@ -55,7 +57,7 @@
         <p id="spf-all-qualifier-label" class="text-[15px] font-medium text-gray-100">
           {{ props.wording.allQualifierLabel }}
         </p>
-        <div class="grid grid-cols-2 gap-2" role="group" aria-labelledby="spf-all-qualifier-label">
+        <div class="grid gap-2 sm:grid-cols-2" role="group" aria-labelledby="spf-all-qualifier-label">
           <button
             v-for="allQualifier in SPF_ALL_QUALIFIERS"
             :key="allQualifier"
@@ -119,19 +121,33 @@
         >
           <p class="text-[15px] leading-6 font-medium">{{ dnsLookupCountText }}</p>
           <p v-if="spfRecord.exceedsDnsLookupLimit" class="spf-warning" role="alert">
-            <DibodevIcon name="AlertCircle" mode="stroke" :width="18" :height="18" aria-hidden="true" />
+            <DibodevIcon
+              class="mt-[3px] shrink-0"
+              name="AlertCircle"
+              mode="stroke"
+              :width="18"
+              :height="18"
+              aria-hidden="true"
+            />
             {{ dnsLookupLimitWarningText }}
           </p>
           <p v-if="spfRecord.exceedsTxtStringLength" class="spf-warning">
-            <DibodevIcon name="AlertCircle" mode="stroke" :width="18" :height="18" aria-hidden="true" />
+            <DibodevIcon
+              class="mt-[3px] shrink-0"
+              name="AlertCircle"
+              mode="stroke"
+              :width="18"
+              :height="18"
+              aria-hidden="true"
+            />
             {{ props.wording.txtStringLengthWarning }}
           </p>
-          <p class="text-sm leading-6 text-white/70">{{ props.wording.dnsLookupNestedNote }}</p>
+          <p class="text-sm leading-6 text-white/85">{{ props.wording.dnsLookupNestedNote }}</p>
         </DibodevDnsTxtRecord>
         <section v-else class="grid gap-3" aria-live="polite">
-          <h3 class="text-xs font-medium tracking-[0.08em] text-white/85 uppercase">
+          <h2 class="text-xs font-medium tracking-[0.08em] text-white/85 uppercase">
             {{ props.wording.spfResultLabel }}
-          </h3>
+          </h2>
           <p class="text-[15px] leading-6 text-white/85">
             {{
               hasSelectedOnlyNoSpfEntryProviders
@@ -153,7 +169,7 @@
           :copyStatusText="copyStatusTexts.dmarc"
           @copy="copyRecord('dmarc')"
         >
-          <p v-if="!dmarcRecord.isReportAddressValid" class="text-sm leading-6 text-white/70">
+          <p v-if="!dmarcRecord.isReportAddressValid" class="text-sm leading-6 text-white/85">
             {{ props.wording.dmarcWithoutReportsNote }}
           </p>
         </DibodevDnsTxtRecord>
@@ -168,7 +184,7 @@
           </NuxtLink>
         </p>
 
-        <p class="text-sm leading-6 text-white/70">{{ props.wording.privacyNote }}</p>
+        <p class="text-sm leading-6 text-white/85">{{ props.wording.privacyNote }}</p>
       </div>
     </div>
   </div>

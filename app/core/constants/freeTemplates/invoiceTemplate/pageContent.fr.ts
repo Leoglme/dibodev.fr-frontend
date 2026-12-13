@@ -78,7 +78,7 @@ export const INVOICE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
         title: 'Facture',
         format: `Page 1 du PDF et du Word, feuille «${NBSP}Facture${NBSP}» de l’Excel`,
         items: [
-          `En tête${NBSP}: numéro, date d’émission, date de la vente ou de la prestation, numéro du bon de commande s’il existe`,
+          `En-tête${NBSP}: numéro, date d’émission, date de la vente ou de la prestation, numéro du bon de commande s’il existe`,
           `Vous${NBSP}: nom et prénom suivis de «${NBSP}EI${NBSP}», ou dénomination, forme et capital pour une société, adresse, SIREN, n° de TVA${NBSP}; le client${NBSP}: nom, adresse, SIREN, n° de TVA, adresse de livraison si elle diffère`,
           `Nature de l’opération en trois cases (biens, services, les deux) et case «${NBSP}option pour le paiement de la taxe d’après les débits${NBSP}»`,
           `11 lignes (15 dans l’Excel)${NBSP}: désignation, quantité, unité, prix unitaire HT, remise, taux de TVA, total HT, plus une ligne pour les frais de transport ou d’emballage`,

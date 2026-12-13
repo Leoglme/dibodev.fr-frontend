@@ -40,8 +40,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     description:
       'El SPF es un registro TXT de tu nombre de dominio que lista los servidores autorizados a enviar correos con tu dirección. Solo puede haber uno, que reúna tu correo y cada programa que escribe en tu nombre (newsletters, facturas, tienda online). El generador usa el valor que cada proveedor da en su ayuda oficial, añade tus direcciones IP, cuenta las consultas DNS que tendrán que hacer los destinatarios (10 como máximo según la RFC 7208) y escribe también un registro DMARC en observación (p=none), el primer paso que Google pide a los grandes remitentes.',
     authorIntro: 'Generador preparado por',
-    authorBio:
-      'desarrollador freelance cerca de Rennes (Francia). Configuro el envío de correos de las webs, tiendas online y programas de gestión que entrego a pequeñas empresas. Para este generador, el 13 de diciembre de 2026 releí la ayuda oficial de cada proveedor, las RFC 7208 y 7489 y los requisitos de envío de Google.',
+    authorBio: `desarrollador freelance cerca de Rennes (Francia). Configuro el envío de correos de las webs, tiendas online y programas de gestión que entrego a pequeñas empresas. Para este generador, el 13${NBSP}de${NBSP}diciembre de 2026 releí la ayuda oficial de cada proveedor, las RFC 7208 y 7489 y los requisitos de envío de Google.`,
   },
   generator: {
     providerGroupTitles: {
@@ -64,7 +63,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     customEntriesLabel: 'Otro servidor o programa (opcional)',
     customEntriesPlaceholder: '203.0.113.10\ninclude:spf.ejemplo.com',
     customEntriesHint:
-      'Una dirección IP (servidor de tu web, programa instalado en tu oficina) o un include: que te da otro programa, uno por línea. También puedes pegar tu SPF actual: v=spf1 y el final en all se ignoran.',
+      'Una dirección IP (servidor de tu web, programa instalado en tu oficina) o un include: que te da otro programa, uno por línea. También puedes pegar tu SPF actual: el inicio v=spf1 y el final (~all, -all) se ignoran.',
     invalidCustomEntriesTemplate:
       'Descartado, formato no reconocido: {entries}. Los mecanismos ptr y redirect no se aceptan.',
     allQualifierLabel: 'Final del registro',
@@ -73,14 +72,12 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
       fail: '-all (estricto)',
     },
     allQualifierHints: {
-      softfail:
-        'Un correo que llega de un servidor no listado se considera sospechoso («softfail», RFC 7208). Es la buena opción para empezar: un olvido no bloquea tus envíos.',
+      softfail: `Un correo que llega de un servidor no listado se considera sospechoso («softfail», RFC${NBSP}7208). Es la buena opción para empezar: un olvido no bloquea tus envíos.`,
       fail: 'Un correo que llega de un servidor no listado se declara no autorizado («fail») y puede rechazarse. Elígelo solo cuando estés seguro de haber listado todo lo que envía en tu nombre.',
     },
     reportAddressLabel: 'Dirección que recibe los informes DMARC (opcional)',
     reportAddressPlaceholder: 'dmarc@tu-empresa.es',
-    reportAddressHint:
-      'Los proveedores de correo envían allí informes sobre los correos recibidos en tu nombre. Una dirección dedicada evita llenar tu buzón. Si está en otro dominio, ese dominio debe autorizarla (RFC 7489, sección 7.1).',
+    reportAddressHint: `Los proveedores de correo envían allí informes sobre los correos recibidos en tu nombre. Una dirección dedicada evita llenar tu buzón. Si está en otro dominio, ese dominio debe autorizarla (RFC${NBSP}7489, sección 7.1).`,
     invalidReportAddressText: 'Esta dirección no parece completa: el registro DMARC se escribe sin informes.',
     clearButton: 'Borrar todo',
     spfResultLabel: 'Tu registro SPF',
@@ -90,13 +87,12 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     spfHostHint: '(o déjalo vacío)',
     recordValueLabel: 'Valor',
     emptySpfText: 'Marca tu correo y tus programas, o escribe una dirección IP: tu SPF aparece aquí.',
-    dnsLookupCountTemplate: 'Consultas DNS en el primer nivel: {count} de {limit}',
+    dnsLookupCountTemplate: `Consultas DNS en el primer nivel: {count}${NBSP}de {limit}`,
     dnsLookupNestedNote:
       'Cada include puede pedir otras consultas en el proveedor (Infomaniak indica 4 para el suyo). Una vez publicado el registro, la herramienta de comprobación cuenta el total real.',
     dnsLookupLimitWarningTemplate:
       'Más de {limit} consultas DNS ({count}): los destinatarios devuelven un error permanente y tu SPF deja de contar. Quita los programas que ya no usas, o cambia un include por las direcciones IP del servidor.',
-    txtStringLengthWarning:
-      'Más de 255 caracteres: si tu proveedor rechaza la línea, córtala en dos trozos entre comillas dentro del mismo registro (RFC 7208, sección 3.3).',
+    txtStringLengthWarning: `Más de 255 caracteres: si tu proveedor rechaza la línea, córtala en dos trozos entre comillas dentro del mismo registro (RFC${NBSP}7208, sección 3.3).`,
     onlyNoSpfEntryProvidersText:
       'Los programas marcados no piden entrada SPF. Marca también tu correo para escribir el SPF de tus propios correos.',
     dmarcWithoutReportsNote:
@@ -111,7 +107,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
   },
   method: {
     eyebrow: 'Dónde pegarlos',
-    title: 'Tres pasos en tu proveedor de dominio',
+    title: 'Cuatro pasos, de la zona DNS a la comprobación',
     intro:
       'Los dos registros se pegan donde se gestiona el DNS de tu dominio: casi siempre en la empresa que te lo vendió (OVHcloud, IONOS, o2switch, Gandi, LWS…), a veces en Cloudflare.',
     steps: [
@@ -130,8 +126,13 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
       {
         label: 'DMARC',
         title: 'Añade el registro DMARC',
+        description: 'Crea un registro TXT con nombre _dmarc y el valor copiado, y guarda la zona.',
+      },
+      {
+        label: 'Comprobación',
+        title: 'Compruébalo unas horas después',
         description:
-          'Crea un registro TXT con nombre _dmarc y el valor copiado. Espera unas horas a que el DNS se actualice y compruébalo con la herramienta «¿Mis correos llegan a spam?».',
+          'El DNS tarda unas horas en actualizarse. Después, prueba tu dominio con la herramienta «¿Mis correos llegan a spam?»: vuelve a leer tu SPF y tu DMARC en el DNS público.',
       },
     ],
   },
@@ -139,7 +140,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     anchorId: 'reglas',
     eyebrow: 'Las reglas',
     title: 'Lo que dicen las RFC y Google',
-    intro: 'Releído el 13 de diciembre de 2026 en rfc-editor.org y support.google.com.',
+    intro: `Releído el 13${NBSP}de${NBSP}diciembre de 2026 en rfc-editor.org y support.google.com.`,
     facts: [
       {
         contextLabel: 'RFC 7208, sección 4.6.4',
@@ -165,7 +166,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
       {
         contextLabel: 'RFC 7489, secciones 6.1 y 6.3',
         title: 'DMARC, un registro bajo _dmarc',
-        text: 'La política se publica en un registro TXT bajo _dmarc.tu-dominio. Empieza por v=DMARC1, lleva p= (none, quarantine o reject) y, para recibir informes, rua=mailto:. La página de la RFC indica que ahora la sustituyen las RFC 9989 a 9991.',
+        text: `La política se publica en un registro TXT bajo _dmarc.tu-dominio. Empieza por v=DMARC1, lleva p= (none, quarantine o reject) y, para recibir informes, rua=mailto:. La página de la RFC indica que ahora la sustituyen las RFC${NBSP}9989 a${NBSP}9991.`,
         sourceName: DMARC_RFC_SOURCE.name,
         sourceUrl: DMARC_RFC_SOURCE.url,
       },
@@ -192,8 +193,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     anchorId: 'proveedores',
     eyebrow: 'Los valores',
     title: 'El include de cada proveedor y su fuente',
-    intro:
-      'Cada valor viene de la ayuda oficial del proveedor, leída el 13 de diciembre de 2026. Un proveedor sin valor oficial no se propone: HubSpot, por ejemplo, da un valor propio de cada cuenta, que se copia en el campo libre.',
+    intro: `Cada valor viene de la ayuda oficial del proveedor, leída el 13${NBSP}de${NBSP}diciembre de 2026. Un proveedor sin valor oficial no se propone: HubSpot, por ejemplo, da un valor propio de cada cuenta, que se copia en el campo libre.`,
     nameColumnLabel: 'Proveedor',
     detailColumnLabel: 'Lo que pide en el SPF',
     linkColumnLabel: 'Fuente',
@@ -218,7 +218,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
   },
   faq: {
     eyebrow: 'Preguntas frecuentes',
-    title: 'SPF y DMARC, claros',
+    title: 'SPF y DMARC, explicados',
     questions: [
       {
         question: '¿Qué es un registro SPF?',
@@ -227,8 +227,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
       },
       {
         question: '¿Por qué un solo SPF por dominio?',
-        answer:
-          'Porque lo exige la RFC 7208 (sección 3.2). Con dos registros v=spf1, el destinatario devuelve un error permanente y tu SPF deja de contar. Cuando un programa nuevo te dé su include, añádelo a la línea existente, o márcalo todo aquí y sustituye la línea antigua por la nueva.',
+        answer: `Porque lo exige la RFC${NBSP}7208 (sección 3.2). Con dos registros v=spf1, el destinatario devuelve un error permanente y tu SPF deja de contar. Cuando un programa nuevo te dé su include, añádelo a la línea existente, o márcalo todo aquí y sustituye la línea antigua por la nueva.`,
       },
       {
         question: '~all o -all: ¿cuál elijo?',
@@ -263,7 +262,7 @@ export const SPF_RECORD_GENERATOR_PAGE_ES: DibodevSpfRecordGeneratorPageContent 
     checkToolLabel: 'Comprobar mi dominio',
   },
   mobileBar: {
-    text: `SPF, DKIM y DMARC configurados por 90${NBSP}€`,
+    text: `SPF, DKIM y DMARC configurados por${NBSP}90${NBSP}€`,
     button: 'Pedir',
   },
 }

@@ -10,6 +10,7 @@ import {
   INTERNSHIP_HOST_DUTIES_SOURCE,
   MANDATORY_TRAINING_WORKING_TIME_SOURCE,
 } from '~/core/constants/freeTemplates/attendanceCertificate/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   meta: {
@@ -32,11 +33,10 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePage
   hero: {
     titleBefore: '',
     titleHighlight: 'Certificate of attendance',
-    titleAfter: ': free French template, Word, PDF and Excel (+ internship certificate)',
+    titleAfter: `: free French template, Word, PDF and Excel (+${NBSP}internship certificate)`,
     reassurances: ['Attendance + internship', 'Hours and duration calculated', 'No sign-up, no email'],
     aboutTitle: 'About the template',
-    description:
-      'A participant asks you for proof that they attended your training course, meeting or day: for their employer, their file or their hours. This template (attestation de présence), in French and based on French law, is written for the organiser who signs it and wants to certify only what they can prove: dates, hours, full or partial attendance. Page 1 is the certificate of attendance, page 2 the end-of-internship certificate that the host organisation must hand over; the Excel file calculates the hours and keeps the register of certificates issued.',
+    description: `A participant asks you for proof that they attended your training course, meeting or day: for their employer, their file or their hours. This template (attestation de présence), in French and based on French law, is written for the organiser who signs it and wants to certify only what they can prove: dates, hours, full or partial attendance. Page 1 is the certificate of attendance, page${NBSP}2 the end-of-internship certificate that the host organisation must hand over; the Excel file calculates the hours and keeps the register of certificates issued.`,
     authorIntro: 'Template prepared by',
     authorBio:
       'a business software developer near Rennes, France. Before writing this template, I read what Service-Public says about internship certificates and internship length, and what the French Labour Code says about funded and mandatory training.',
@@ -135,8 +135,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePage
       {
         label: 'Step 4',
         title: 'Hand it over and keep a record',
-        description:
-          'Give the certificate to the participant and log it in the Excel register, with the date issued and the record kept. For an intern, fill in page 2 at the end of the internship: the host organisation must hand it over.',
+        description: `Give the certificate to the participant and log it in the Excel register, with the date issued and the record kept. For an intern, fill in page${NBSP}2 at the end of the internship: the host organisation must hand it over.`,
       },
     ],
   },

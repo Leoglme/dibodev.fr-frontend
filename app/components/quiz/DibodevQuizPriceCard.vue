@@ -31,11 +31,8 @@
         class="flex items-baseline justify-between border-b border-white/15 last:border-b-0"
         :class="isCompact ? 'gap-3 py-2' : 'gap-4 py-3'"
       >
-        <dt class="font-medium" :class="isCompact ? 'text-[13px]' : 'text-[15px]'">{{ priceDetail.label }}</dt>
-        <dd
-          class="text-right text-white/90 tabular-nums"
-          :class="isCompact ? 'min-w-0 text-[13px]' : 'text-[15px] whitespace-nowrap'"
-        >
+        <dt class="shrink-0 font-medium" :class="isCompact ? 'text-[13px]' : 'text-[15px]'">{{ priceDetail.label }}</dt>
+        <dd class="min-w-0 text-right text-white/90 tabular-nums" :class="isCompact ? 'text-[13px]' : 'text-[15px]'">
           {{ priceDetail.value }}
         </dd>
       </div>

@@ -10,6 +10,7 @@ import {
   SEASONAL_RENTAL_WRITTEN_CONTRACT_SOURCE,
   TOURIST_TAX_HOST_DUTIES_SOURCE,
 } from '~/core/constants/freeTemplates/seasonalRentalAgreement/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
@@ -33,7 +34,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplateP
   hero: {
     titleBefore: '',
     titleHighlight: 'Contrato de alquiler vacacional',
-    titleAfter: ': plantilla gratis en francés, Word, PDF y Excel (+ descripción del alojamiento)',
+    titleAfter: `: plantilla gratis en francés, Word, PDF y Excel (+${NBSP}descripción del alojamiento)`,
     reassurances: ['Contrato + descripción', 'Tasa turística y saldo calculados', 'Sin registro ni e-mail'],
     aboutTitle: 'Sobre la plantilla',
     description:
@@ -100,7 +101,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplateP
         title: 'Cálculo de la estancia y registro de estancias',
         format: 'Hojas «Calcul du séjour» y «Registre des séjours» del Excel',
         items: [
-          'El número de noches se calcula a partir de las fechas, con un aviso por encima de 90',
+          `El número de noches se calcula a partir de las fechas, con un aviso por encima de 90${NBSP}noches`,
           'La tasa turística prevista se calcula: tarifa del municipio × noches × personas sujetas',
           'El total, el saldo pendiente y la fianza que devolver tras las retenciones se calculan; elegir «arrhes» o «acompte» muestra qué pasa si se cancela',
           'El registro guarda una línea por contrato, con arriba el número de estancias, las noches alquiladas, el total, lo pendiente y la tasa turística que ingresar',
@@ -178,8 +179,8 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplateP
       },
       {
         contextLabel: 'Declaración en el ayuntamiento',
-        title: '90 días como máximo, y un número en cada anuncio',
-        text: 'Un mismo cliente no puede sumar más de 90 días consecutivos de alquiler por año civil. El alojamiento se declara en el ayuntamiento: declaración con registro en los municipios que la han implantado, que da un número de 13 caracteres que aparece en cada anuncio, o declaración simple con el formulario cerfa 14004 en los demás. No declarar expone a una multa civil de hasta 5000 € en el primer caso y a una multa de hasta 450 € en el segundo.',
+        title: `90${NBSP}días como máximo, y un número en cada anuncio`,
+        text: `Un mismo cliente no puede sumar más de 90${NBSP}días consecutivos de alquiler por año civil. El alojamiento se declara en el ayuntamiento: declaración con registro en los municipios que la han implantado, que da un número de 13 caracteres que aparece en cada anuncio, o declaración simple con el formulario cerfa 14004 en los demás. No declarar expone a una multa civil de hasta 5000 € en el primer caso y a una multa de hasta 450 € en el segundo.`,
         sourceName: FURNISHED_TOURIST_RENTAL_REGISTRATION_SOURCE.name,
         sourceUrl: FURNISHED_TOURIST_RENTAL_REGISTRATION_SOURCE.url,
       },

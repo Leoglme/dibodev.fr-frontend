@@ -12,6 +12,7 @@ import {
   SERVICE_AGREEMENT_TEMPLATE_UPDATED_AT,
   SERVICE_PRICE_SETTING_SOURCE,
 } from '~/core/constants/freeTemplates/serviceAgreement/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 /** Spanish content of the service agreement template page (the files themselves are in French). */
 export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
@@ -88,7 +89,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
           'Cláusula 9: propiedad de los entregables, en tres opciones (derechos de uso precisados, derechos que guarda el prestador, no aplica)',
           'Cláusulas 10 y 11: confidencialidad y su duración, derecho a citar al cliente como referencia, responsabilidad, seguro, obligación de medios o de resultado',
           'Cláusula 12: penalización por retraso opcional, por día y con tope',
-          'Cláusulas 13 y 14: resolución tras requerimiento, preaviso y derecho de desistimiento de 14 días cuando se aplica',
+          `Cláusulas 13 y 14: resolución tras requerimiento, preaviso y derecho de desistimiento de 14${NBSP}días cuando se aplica`,
           'Cláusula 15 y final: arreglo amistoso, lista de anexos, lugar, fecha y firmas «lu et approuvé» de ambas partes',
         ],
       },
@@ -131,8 +132,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
     anchorId: 'normas',
     eyebrow: 'Lo que dice la ley francesa',
     title: 'Los artículos de ley franceses detrás de las cláusulas',
-    intro:
-      'Seis textos releídos en Légifrance el 13 de diciembre de 2026. Explican por qué el modelo te hace escribir el precio, el plazo de pago o el desistimiento. El resto del contrato depende de tu acuerdo con el cliente. No es un consejo jurídico.',
+    intro: `Seis textos releídos en Légifrance el 13${NBSP}de${NBSP}diciembre de 2026. Explican por qué el modelo te hace escribir el precio, el plazo de pago o el desistimiento. El resto del contrato depende de tu acuerdo con el cliente. No es un consejo jurídico.`,
     facts: [
       {
         contextLabel: 'Código civil, art. 1103',
@@ -157,15 +157,15 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
       },
       {
         contextLabel: 'Código de comercio, art. L441-10',
-        title: 'Entre empresas, 60 días como máximo',
-        text: 'Salvo pacto, el plazo de pago es de 30 días tras la ejecución de la prestación, y el plazo pactado no puede superar 60 días desde la fecha de la factura. El tipo de las penalizaciones por retraso no puede ser inferior a tres veces el tipo de interés legal, y se añade una indemnización fija de 40 € (artículo D441-5).',
+        title: `Entre empresas, 60${NBSP}días como máximo`,
+        text: `Salvo pacto, el plazo de pago es de 30${NBSP}días tras la ejecución de la prestación, y el plazo pactado no puede superar 60${NBSP}días desde la fecha de la factura. El tipo de las penalizaciones por retraso no puede ser inferior a tres veces el tipo de interés legal, y se añade una indemnización fija de 40 € (artículo D441-5).`,
         sourceName: B2B_PAYMENT_TERMS_RULE_SOURCE.name,
         sourceUrl: B2B_PAYMENT_TERMS_RULE_SOURCE.url,
       },
       {
         contextLabel: 'Código de consumo, art. L221-18',
-        title: 'Firmado fuera de tu local, 14 días para desistir',
-        text: 'Un consumidor que firma a distancia o fuera del establecimiento del prestador tiene 14 días para desistir, sin dar motivo, desde la celebración del contrato en el caso de una prestación de servicios. El artículo L221-3 extiende esta regla a una empresa de cinco empleados o menos, cuando el trabajo queda fuera de su actividad principal.',
+        title: `Firmado fuera de tu local, 14${NBSP}días para desistir`,
+        text: `Un consumidor que firma a distancia o fuera del establecimiento del prestador tiene 14${NBSP}días para desistir, sin dar motivo, desde la celebración del contrato en el caso de una prestación de servicios. El artículo L221-3 extiende esta regla a una empresa de cinco empleados o menos, cuando el trabajo queda fuera de su actividad principal.`,
         sourceName: OFF_PREMISES_WITHDRAWAL_SOURCE.name,
         sourceUrl: OFF_PREMISES_WITHDRAWAL_SOURCE.url,
       },
@@ -209,8 +209,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
       },
       {
         question: '¿Qué cambia con un cliente particular?',
-        answer:
-          'Dos cosas. Si firmas en su casa o a distancia, tiene 14 días para desistir: marca la segunda casilla de la cláusula 14 y adjunta el formulario. Y una suma pagada por adelantado son arras salvo pacto en contrario: puede echarse atrás perdiéndola, y tú devolviendo el doble. Las penalizaciones por retraso y la indemnización de 40 € solo afectan a clientes empresa.',
+        answer: `Dos cosas. Si firmas en su casa o a distancia, tiene 14${NBSP}días para desistir: marca la segunda casilla de la cláusula 14 y adjunta el formulario. Y una suma pagada por adelantado son arras salvo pacto en contrario: puede echarse atrás perdiéndola, y tú devolviendo el doble. Las penalizaciones por retraso y la indemnización de 40 € solo afectan a clientes empresa.`,
       },
       {
         question: '¿Se pueden prever penalizaciones si el prestador se retrasa?',
@@ -225,7 +224,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageConte
     ],
   },
   excelLimits: {
-    title: '¿Cuándo Excel ya no basta?',
+    title: '¿Cuándo Word ya no basta?',
     description:
       'Cuando los contratos, los presupuestos, las intervenciones y las facturas viven en carpetas separadas y copias los mismos datos en cada encargo, una herramienta que los une te devuelve horas. Cuéntame tu actividad: te respondo en 24 horas, y si basta con un software del mercado, te lo digo.',
     button: 'Hablar de mi proyecto',

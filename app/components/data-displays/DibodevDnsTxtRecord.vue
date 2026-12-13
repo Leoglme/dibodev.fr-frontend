@@ -1,17 +1,17 @@
 <template>
   <section class="grid gap-3" aria-live="polite">
-    <h3 class="text-xs font-medium tracking-[0.08em] text-white/85 uppercase">{{ props.title }}</h3>
+    <h2 class="text-xs font-medium tracking-[0.08em] text-white/85 uppercase">{{ props.title }}</h2>
     <dl class="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1 text-sm leading-6">
-      <dt class="text-white/70">{{ props.typeLabel }}</dt>
+      <dt class="text-white/85">{{ props.typeLabel }}</dt>
       <dd>TXT</dd>
-      <dt class="text-white/70">{{ props.hostLabel }}</dt>
+      <dt class="text-white/85">{{ props.hostLabel }}</dt>
       <dd>
         <span class="font-mono">{{ props.hostName }}</span>
-        <span v-if="props.hostHint" class="text-white/70"> {{ props.hostHint }}</span>
+        <span v-if="props.hostHint" class="ml-1 text-white/85">{{ props.hostHint }}</span>
       </dd>
-      <dt class="text-white/70">{{ props.valueLabel }}</dt>
+      <dt class="text-white/85">{{ props.valueLabel }}</dt>
     </dl>
-    <code class="rounded-xl bg-white/10 px-4 py-3 font-mono text-[15px] leading-6 break-all">{{
+    <code class="rounded-xl bg-white/10 px-4 py-3 font-mono text-[15px] leading-6 wrap-anywhere">{{
       props.recordValue
     }}</code>
     <slot />

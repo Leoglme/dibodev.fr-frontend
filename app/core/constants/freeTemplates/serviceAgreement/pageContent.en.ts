@@ -12,6 +12,7 @@ import {
   SERVICE_AGREEMENT_TEMPLATE_UPDATED_AT,
   SERVICE_PRICE_SETTING_SOURCE,
 } from '~/core/constants/freeTemplates/serviceAgreement/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 /** English content of the service agreement template page (the files themselves are in French). */
 export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
@@ -122,8 +123,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageConte
       {
         label: 'Step 4',
         title: 'Read, initial, sign',
-        description:
-          'Print two copies, initial page 1, write “lu et approuvé” and sign with the client. Each keeps one, with the appendices. If the job changes along the way, make an additional signed quote before doing the new work.',
+        description: `Print two copies, initial page${NBSP}1, write “lu et approuvé” and sign with the client. Each keeps one, with the appendices. If the job changes along the way, make an additional signed quote before doing the new work.`,
       },
     ],
   },
@@ -225,7 +225,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageConte
     ],
   },
   excelLimits: {
-    title: 'When Excel is no longer enough?',
+    title: 'When Word is no longer enough?',
     description:
       'When contracts, quotes, jobs and invoices live in separate folders and you retype the same information for each job, a tool that links them gives you hours back. Describe your business to me: I reply within 24 hours, and if off-the-shelf software is enough, I tell you so.',
     button: 'Discuss my project',

@@ -134,7 +134,7 @@ export const HAIR_SALON_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
       {
         contextLabel: 'Code de l’artisanat, article L121-1',
         title: 'Un salon sous le contrôle d’une personne qualifiée',
-        text: `Un salon de coiffure travaille sous le contrôle effectif et permanent d’une personne titulaire d’un BP ou d’un BM, ou à défaut de 3 ans de pratique professionnelle. Le patron peut exercer sans BP si une personne présente au salon l’a. À domicile, la personne qui coiffe a au moins le CAP de coiffure. En esthétique, il faut un CAP ou un diplôme équivalent (article R121-2).`,
+        text: `Un salon de coiffure travaille sous le contrôle effectif et permanent d’une personne titulaire d’un BP ou d’un BM, ou à défaut de 3 ans de pratique professionnelle. Le patron peut exercer sans BP si une personne présente au salon l’a. À domicile, la personne qui coiffe a au moins le CAP de coiffure, ou à défaut 3 ans de pratique professionnelle. En esthétique, il faut un CAP ou un diplôme équivalent (article R121-2).`,
         sourceName: HAIR_AND_BEAUTY_RULES_SOURCE.name,
         sourceUrl: HAIR_AND_BEAUTY_RULES_SOURCE.url,
       },
@@ -304,7 +304,7 @@ export const HAIR_SALON_PAGE_CONTENT_FR: DibodevSoftwareToolPageContent = {
       },
       {
         question: `Faut-il un BP pour ouvrir un salon de coiffure${NBSP}?`,
-        answer: `Le salon travaille sous le contrôle effectif et permanent d’une personne titulaire d’un BP ou d’un BM, ou à défaut de 3 ans de pratique professionnelle. Vous pouvez donc ouvrir sans BP si une personne présente au salon l’a. Pour coiffer à domicile, il faut au moins le CAP de coiffure, détenu par la personne qui coiffe. En esthétique, un CAP ou un diplôme équivalent suffit (DGCCRF).`,
+        answer: `Le salon travaille sous le contrôle effectif et permanent d’une personne titulaire d’un BP ou d’un BM, ou à défaut de 3 ans de pratique professionnelle. Vous pouvez donc ouvrir sans BP si une personne présente au salon l’a. Pour coiffer à domicile, la personne qui coiffe a au moins le CAP de coiffure, ou à défaut 3 ans de pratique professionnelle. En esthétique, un CAP ou un diplôme équivalent suffit (DGCCRF).`,
       },
       {
         question: `Faut-il remettre une note au client${NBSP}?`,

@@ -70,7 +70,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConte
         title: 'Les parties, la mission et l’argent',
         format: 'Page 1 du PDF et du Word',
         items: [
-          `En tête${NBSP}: n° du contrat, n° du devis joint, date de signature`,
+          `En-tête${NBSP}: n° du contrat, n° du devis joint, date de signature`,
           `Le prestataire (nom suivi de «${NBSP}EI${NBSP}» ou dénomination, SIREN, adresse, représentant, assurance) et le client, avec une case professionnel ou particulier`,
           `Articles 1 à 3${NBSP}: l’objet, un tableau de six livrables avec leur format et leur date, la date de début, la fin et le lieu`,
           `Article 4${NBSP}: forfait ou prix à l’heure ou à la journée, TVA ou «${NBSP}TVA non applicable, art. 293 B du CGI${NBSP}», frais en plus ou non`,
@@ -115,7 +115,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConte
       {
         label: 'Étape 4',
         title: 'Relire, parapher, signer',
-        description: `Imprimez deux exemplaires, paraphez la page 1, écrivez «${NBSP}lu et approuvé${NBSP}» et signez avec le client. Chacun garde le sien, avec les annexes. Si la mission change en cours de route, faites un devis complémentaire signé avant de réaliser le nouveau travail.`,
+        description: `Imprimez deux exemplaires, paraphez la page${NBSP}1, écrivez «${NBSP}lu et approuvé${NBSP}» et signez avec le client. Chacun garde le sien, avec les annexes. Si la mission change en cours de route, faites un devis complémentaire signé avant de réaliser le nouveau travail.`,
       },
     ],
   },
@@ -123,7 +123,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConte
     anchorId: 'regles',
     eyebrow: 'Ce que disent les textes',
     title: 'Les articles de loi derrière les clauses du modèle',
-    intro: `Six textes relus sur Légifrance le 13 décembre 2026. Ils expliquent pourquoi le modèle vous fait écrire le prix, le délai de paiement ou la rétractation. Le reste du contrat relève de votre accord avec le client. Ce n’est pas un conseil juridique.`,
+    intro: `Six textes relus sur Légifrance le 13${NBSP}décembre 2026. Ils expliquent pourquoi le modèle vous fait écrire le prix, le délai de paiement ou la rétractation. Le reste du contrat relève de votre accord avec le client. Ce n’est pas un conseil juridique.`,
     facts: [
       {
         contextLabel: 'Code civil, art. 1103',
@@ -148,14 +148,14 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConte
       },
       {
         contextLabel: 'Code de commerce, art. L441-10',
-        title: 'Entre professionnels, 60 jours au plus',
+        title: `Entre professionnels, 60${NBSP}jours au plus`,
         text: `Sauf accord, le délai de paiement est de 30${NBSP}jours après l’exécution de la prestation, et le délai convenu ne peut dépasser 60${NBSP}jours après la date de la facture. Le taux des pénalités de retard ne peut être inférieur à trois fois le taux d’intérêt légal, et une indemnité forfaitaire de 40${NBSP}€ s’y ajoute (article D441-5).`,
         sourceName: B2B_PAYMENT_TERMS_RULE_SOURCE.name,
         sourceUrl: B2B_PAYMENT_TERMS_RULE_SOURCE.url,
       },
       {
         contextLabel: 'Code de la consommation, art. L221-18',
-        title: 'Signé hors de vos locaux, 14 jours pour se rétracter',
+        title: `Signé hors de vos locaux, 14${NBSP}jours pour se rétracter`,
         text: `Un consommateur qui signe à distance ou hors de l’établissement du prestataire dispose de 14${NBSP}jours pour se rétracter, sans motif, à compter de la conclusion du contrat pour une prestation de services. L’article L221-3 étend cette règle à un professionnel d’au plus cinq salariés, quand la mission sort de son activité principale.`,
         sourceName: OFF_PREMISES_WITHDRAWAL_SOURCE.name,
         sourceUrl: OFF_PREMISES_WITHDRAWAL_SOURCE.url,
@@ -208,7 +208,7 @@ export const SERVICE_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConte
     ],
   },
   excelLimits: {
-    title: `Quand Excel ne suffit plus${NBSP}?`,
+    title: `Quand Word ne suffit plus${NBSP}?`,
     description: `Quand les contrats, les devis, les interventions et les factures vivent dans des dossiers séparés et que vous recopiez les mêmes informations à chaque mission, un outil qui les relie vous rend des heures. Décrivez-moi votre activité${NBSP}: je vous réponds sous 24${NBSP}h, et si un logiciel du marché suffit, je vous le dis.`,
     button: 'Discuter de mon projet',
     toolPageLinkLabel: `Quel logiciel de gestion d’interventions${NBSP}?`,

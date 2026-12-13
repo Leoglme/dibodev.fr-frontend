@@ -9,6 +9,9 @@ import { JOOMLA_VERSION_GUIDE_SLUGS } from '~/core/constants/joomlaVersionCheck/
 import { PHP_UPDATE_SERVICE_ROUTE_NAME } from '~/core/constants/phpUpdateService/pageShared'
 import { PHP_VULNERABILITY_CHECK_TEASER } from '~/core/constants/tools/toolTeasers'
 
+/** Day the dates of the calendar were last read on their official pages: move it at each re-read. */
+export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT: string = '2026-12-13'
+
 /** Tables of the page, in display order. */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_KEYS: DibodevSoftwareEndOfLifePeriodKey[] = [
   'endedOrEndingIn2026',

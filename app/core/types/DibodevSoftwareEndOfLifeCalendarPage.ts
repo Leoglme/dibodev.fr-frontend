@@ -95,6 +95,8 @@ export type DibodevSoftwareEndOfLifeCalendarPageContent = {
   meta: {
     title: string
     description: string
+    inLanguage: string
+    schemaAbout: string
   }
   breadcrumbLabel: string
   hero: {

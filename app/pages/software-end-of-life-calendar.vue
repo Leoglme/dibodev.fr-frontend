@@ -106,10 +106,13 @@ import DibodevPriceListSection from '~/components/sections/DibodevPriceListSecti
 import DibodevSourcedFactsSection from '~/components/sections/DibodevSourcedFactsSection.vue'
 import { useAllArticlesWithTranslations } from '~/composables/useArticlesWithTranslations'
 import { useBreadcrumbTrail } from '~/composables/useBreadcrumbTrail'
+import { usePageShareImage } from '~/composables/usePageShareImage'
+import { ORGANIZATION_ID, PERSON_ID } from '~/config/schema'
 import {
   SOFTWARE_END_OF_LIFE_CALENDAR_ACTION_KEYS,
   SOFTWARE_END_OF_LIFE_CALENDAR_ACTION_ROUTE_NAMES,
   SOFTWARE_END_OF_LIFE_CALENDAR_ENTRIES,
+  SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT,
   SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_ANCHOR_IDS,
   SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_KEYS,
   SOFTWARE_END_OF_LIFE_CALENDAR_RELATED_ARTICLE_SLUGS,
@@ -131,13 +134,30 @@ definePageMeta({
 })
 
 const FIRST_PERIOD_ANCHOR: string = `#${SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_ANCHOR_IDS.endedOrEndingIn2026}`
+const SITE_URL: string = 'https://dibodev.fr'
 
 const { locale }: { locale: WritableComputedRef<string> } = useI18n()
 const localePath: ReturnType<typeof useLocalePath> = useLocalePath()
+const route: ReturnType<typeof useRoute> = useRoute()
 const pageLocale: SupportedLocale = (locale.value as SupportedLocale) || 'fr'
 const page: DibodevSoftwareEndOfLifeCalendarPageContent =
   SOFTWARE_END_OF_LIFE_CALENDAR_PAGES[pageLocale] ?? SOFTWARE_END_OF_LIFE_CALENDAR_PAGES.fr
+usePageShareImage('softwareEndOfLifeCalendar')
 const { data: articlesPool } = await useAllArticlesWithTranslations()
+
+const webPageSchemaJson: string = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${SITE_URL}${route.path}#webpage`,
+  url: `${SITE_URL}${route.path}`,
+  name: page.meta.title,
+  description: page.meta.description,
+  inLanguage: page.meta.inLanguage,
+  dateModified: SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT,
+  author: { '@id': PERSON_ID },
+  publisher: { '@id': ORGANIZATION_ID },
+  about: { '@type': 'Thing', name: page.meta.schemaAbout },
+})
 
 const breadcrumbs: ComputedRef<DibodevBreadcrumbItem[]> = useBreadcrumbTrail((): DibodevBreadcrumbItem[] => [
   { label: page.breadcrumbLabel, to: null },
@@ -209,6 +229,9 @@ useHead({
     { name: 'description', content: page.meta.description },
     { property: 'og:title', content: page.meta.title },
     { property: 'og:description', content: page.meta.description },
+  ],
+  script: [
+    { type: 'application/ld+json', key: 'schema-software-end-of-life-calendar-webpage', innerHTML: webPageSchemaJson },
   ],
 })
 </script>

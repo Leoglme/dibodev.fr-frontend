@@ -37,8 +37,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     aboutTitle: 'À propos du générateur',
     description: `Le SPF est une ligne TXT de votre nom de domaine qui liste les serveurs autorisés à envoyer des mails avec votre adresse. Il en faut un seul, qui réunit votre messagerie et chaque logiciel qui écrit en votre nom (newsletters, factures, boutique). Le générateur reprend la valeur que chaque fournisseur donne dans son aide officielle, ajoute vos adresses IP, compte les recherches DNS que les destinataires devront faire (10 au maximum selon la RFC 7208) et écrit aussi une ligne DMARC en observation (p=none), le premier pas que Gmail demande aux gros expéditeurs.`,
     authorIntro: 'Générateur préparé par',
-    authorBio:
-      'développeur freelance près de Rennes. Je règle l’envoi des mails des sites, des boutiques et des logiciels que je livre à des TPE et des PME. Pour ce générateur, j’ai relu le 13 décembre 2026 l’aide officielle de chaque fournisseur, les RFC 7208 et 7489 et les exigences d’envoi de Google.',
+    authorBio: `développeur freelance près de Rennes. Je règle l’envoi des mails des sites, des boutiques et des logiciels que je livre à des TPE et des PME. Pour ce générateur, j’ai relu le 13${NBSP}décembre 2026 l’aide officielle de chaque fournisseur, les RFC${NBSP}7208 et 7489 et les exigences d’envoi de Google.`,
   },
   generator: {
     providerGroupTitles: {
@@ -61,7 +60,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     noSpfEntryLabel: 'Rien à ajouter au SPF',
     customEntriesLabel: 'Autre serveur ou logiciel (facultatif)',
     customEntriesPlaceholder: '203.0.113.10\ninclude:spf.exemple.com',
-    customEntriesHint: `Une adresse IP (serveur de votre site, logiciel installé chez vous) ou un include: donné par un autre logiciel, un par ligne. Vous pouvez aussi coller votre SPF actuel${NBSP}: v=spf1 et la fin en all sont ignorés.`,
+    customEntriesHint: `Une adresse IP (serveur de votre site, logiciel installé chez vous) ou un include: donné par un autre logiciel, un par ligne. Vous pouvez aussi coller votre SPF actuel${NBSP}: le début v=spf1 et la fin (~all, -all) sont ignorés.`,
     invalidCustomEntriesTemplate: `Non repris, format non reconnu${NBSP}: {entries}. Les mécanismes ptr et redirect ne sont pas acceptés.`,
     allQualifierLabel: 'Fin de l’enregistrement',
     allQualifierLabels: {
@@ -69,12 +68,12 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
       fail: '-all (strict)',
     },
     allQualifierHints: {
-      softfail: `Un mail venu d’un serveur non listé est jugé suspect («${NBSP}softfail${NBSP}», RFC 7208). Le bon choix pour commencer${NBSP}: un oubli ne bloque pas vos envois.`,
+      softfail: `Un mail venu d’un serveur non listé est jugé suspect («${NBSP}softfail${NBSP}», RFC${NBSP}7208). Le bon choix pour commencer${NBSP}: un oubli ne bloque pas vos envois.`,
       fail: `Un mail venu d’un serveur non listé est déclaré non autorisé («${NBSP}fail${NBSP}») et peut être refusé. À choisir seulement quand vous êtes sûr d’avoir listé tout ce qui envoie en votre nom.`,
     },
     reportAddressLabel: 'Adresse qui reçoit les rapports DMARC (facultatif)',
     reportAddressPlaceholder: 'dmarc@votre-entreprise.fr',
-    reportAddressHint: `Les messageries y envoient des rapports sur les mails reçus en votre nom. Une adresse dédiée évite d’encombrer votre boîte. Si elle est sur un autre domaine, ce domaine doit l’autoriser (RFC 7489, section 7.1).`,
+    reportAddressHint: `Les messageries y envoient des rapports sur les mails reçus en votre nom. Une adresse dédiée évite d’encombrer votre boîte. Si elle est sur un autre domaine, ce domaine doit l’autoriser (RFC${NBSP}7489, section 7.1).`,
     invalidReportAddressText: `Cette adresse ne semble pas complète${NBSP}: la ligne DMARC est écrite sans rapports.`,
     clearButton: 'Tout effacer',
     spfResultLabel: 'Votre enregistrement SPF',
@@ -84,10 +83,10 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     spfHostHint: '(ou laissez vide)',
     recordValueLabel: 'Valeur',
     emptySpfText: `Cochez votre messagerie et vos logiciels, ou saisissez une adresse IP${NBSP}: votre SPF s’écrit ici.`,
-    dnsLookupCountTemplate: `Recherches DNS au premier niveau${NBSP}: {count} sur {limit}`,
+    dnsLookupCountTemplate: `Recherches DNS au premier niveau${NBSP}: {count}${NBSP}sur {limit}`,
     dnsLookupNestedNote: `Chaque include peut en demander d’autres chez le fournisseur (Infomaniak en annonce 4 pour le sien). Une fois la ligne publiée, l’outil de vérification compte le total réel.`,
     dnsLookupLimitWarningTemplate: `Plus de {limit} recherches DNS ({count})${NBSP}: les destinataires renvoient une erreur permanente et votre SPF ne compte plus. Retirez les logiciels que vous n’utilisez plus, ou remplacez un include par les adresses IP du serveur.`,
-    txtStringLengthWarning: `Plus de 255 caractères${NBSP}: si votre hébergeur refuse la ligne, coupez-la en deux morceaux entre guillemets dans le même enregistrement (RFC 7208, section 3.3).`,
+    txtStringLengthWarning: `Plus de 255 caractères${NBSP}: si votre hébergeur refuse la ligne, coupez-la en deux morceaux entre guillemets dans le même enregistrement (RFC${NBSP}7208, section 3.3).`,
     onlyNoSpfEntryProvidersText:
       'Les logiciels cochés ne demandent pas d’entrée SPF. Cochez aussi votre messagerie pour écrire le SPF de vos propres mails.',
     dmarcWithoutReportsNote:
@@ -102,7 +101,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
   },
   method: {
     eyebrow: 'Où coller ces lignes',
-    title: 'Trois étapes chez votre hébergeur de domaine',
+    title: 'Quatre étapes, de la zone DNS à la vérification',
     intro: `Les deux lignes se collent là où se gère le DNS de votre domaine${NBSP}: le plus souvent chez celui qui vous l’a vendu (OVHcloud, IONOS, o2switch, Gandi, LWS…), parfois chez Cloudflare.`,
     steps: [
       {
@@ -118,7 +117,12 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
       {
         label: 'DMARC',
         title: 'Ajoutez la ligne DMARC',
-        description: `Créez une ligne TXT de nom _dmarc avec la valeur copiée. Attendez quelques heures que le DNS se mette à jour, puis vérifiez avec l’outil «${NBSP}Mes mails arrivent en spam${NBSP}?${NBSP}».`,
+        description: 'Créez une ligne TXT de nom _dmarc avec la valeur copiée, puis enregistrez la zone.',
+      },
+      {
+        label: 'Vérification',
+        title: 'Vérifiez quelques heures après',
+        description: `Le DNS met quelques heures à se mettre à jour. Testez ensuite votre domaine avec l’outil «${NBSP}Mes mails arrivent en spam${NBSP}?${NBSP}»${NBSP}: il relit votre SPF et votre DMARC dans le DNS public.`,
       },
     ],
   },
@@ -126,7 +130,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     anchorId: 'regles',
     eyebrow: 'Les règles',
     title: 'Ce que disent les RFC et Google',
-    intro: 'Relu le 13 décembre 2026 sur rfc-editor.org et support.google.com.',
+    intro: `Relu le 13${NBSP}décembre 2026 sur rfc-editor.org et support.google.com.`,
     facts: [
       {
         contextLabel: 'RFC 7208, section 4.6.4',
@@ -152,7 +156,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
       {
         contextLabel: 'RFC 7489, sections 6.1 et 6.3',
         title: 'DMARC, une ligne sous _dmarc',
-        text: `La politique se publie dans une ligne TXT sous _dmarc.votre-domaine. Elle commence par v=DMARC1, porte p= (none, quarantine ou reject) et, pour recevoir des rapports, rua=mailto:. La page de la RFC indique qu’elle est désormais remplacée par les RFC 9989 à 9991.`,
+        text: `La politique se publie dans une ligne TXT sous _dmarc.votre-domaine. Elle commence par v=DMARC1, porte p= (none, quarantine ou reject) et, pour recevoir des rapports, rua=mailto:. La page de la RFC indique qu’elle est désormais remplacée par les RFC${NBSP}9989 à${NBSP}9991.`,
         sourceName: DMARC_RFC_SOURCE.name,
         sourceUrl: DMARC_RFC_SOURCE.url,
       },
@@ -179,7 +183,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     anchorId: 'fournisseurs',
     eyebrow: 'Les valeurs',
     title: 'L’include de chaque fournisseur et sa source',
-    intro: `Chaque valeur vient de l’aide officielle du fournisseur, lue le 13 décembre 2026. Un fournisseur sans valeur officielle n’est pas proposé${NBSP}: HubSpot, par exemple, donne une valeur propre à chaque compte, à copier dans le champ libre.`,
+    intro: `Chaque valeur vient de l’aide officielle du fournisseur, lue le 13${NBSP}décembre 2026. Un fournisseur sans valeur officielle n’est pas proposé${NBSP}: HubSpot, par exemple, donne une valeur propre à chaque compte, à copier dans le champ libre.`,
     nameColumnLabel: 'Fournisseur',
     detailColumnLabel: 'Ce qu’il demande dans le SPF',
     linkColumnLabel: 'Source',
@@ -212,7 +216,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
       },
       {
         question: `Pourquoi un seul SPF par domaine${NBSP}?`,
-        answer: `Parce que la RFC 7208 (section 3.2) l’impose. Avec deux lignes v=spf1, le destinataire renvoie une erreur permanente et votre SPF ne compte plus du tout. Quand un nouveau logiciel vous donne son include, ajoutez-le dans la ligne existante, ou cochez tout ici et remplacez l’ancienne ligne par la nouvelle.`,
+        answer: `Parce que la RFC${NBSP}7208 (section 3.2) l’impose. Avec deux lignes v=spf1, le destinataire renvoie une erreur permanente et votre SPF ne compte plus du tout. Quand un nouveau logiciel vous donne son include, ajoutez-le dans la ligne existante, ou cochez tout ici et remplacez l’ancienne ligne par la nouvelle.`,
       },
       {
         question: `~all ou -all${NBSP}: lequel choisir${NBSP}?`,
@@ -243,7 +247,7 @@ export const SPF_RECORD_GENERATOR_PAGE_FR: DibodevSpfRecordGeneratorPageContent 
     checkToolLabel: 'Vérifier mon domaine',
   },
   mobileBar: {
-    text: `SPF, DKIM et DMARC réglés pour 90${NBSP}€`,
+    text: `SPF, DKIM et DMARC réglés pour${NBSP}90${NBSP}€`,
     button: 'Demander',
   },
 }

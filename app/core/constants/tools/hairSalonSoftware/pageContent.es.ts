@@ -146,7 +146,7 @@ export const HAIR_SALON_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
       {
         contextLabel: 'Código de la artesanía francés, artículo L121-1',
         title: 'Un salón bajo el control de una persona cualificada',
-        text: 'Una peluquería trabaja bajo el control efectivo y permanente de una persona con un BP o un BM (títulos franceses de maestría en peluquería), o en su defecto con 3 años de práctica profesional. El dueño puede ejercer sin BP si una persona presente en el salón lo tiene. A domicilio, quien peina tiene al menos el CAP de peluquería. En estética, hace falta un CAP o un título equivalente (artículo R121-2).',
+        text: 'Una peluquería trabaja bajo el control efectivo y permanente de una persona con un BP o un BM (títulos franceses de maestría en peluquería), o en su defecto con 3 años de práctica profesional. El dueño puede ejercer sin BP si una persona presente en el salón lo tiene. A domicilio, quien peina tiene al menos el CAP de peluquería, o en su defecto 3 años de práctica profesional. En estética, hace falta un CAP o un título equivalente (artículo R121-2).',
         sourceName: HAIR_AND_BEAUTY_RULES_SOURCE.name,
         sourceUrl: HAIR_AND_BEAUTY_RULES_SOURCE.url,
       },
@@ -323,7 +323,7 @@ export const HAIR_SALON_PAGE_CONTENT_ES: DibodevSoftwareToolPageContent = {
       {
         question: '¿Hace falta un BP para abrir una peluquería en Francia?',
         answer:
-          'El salón trabaja bajo el control efectivo y permanente de una persona con un BP o un BM, o en su defecto con 3 años de práctica profesional. Así que puedes abrir sin BP si una persona presente en el salón lo tiene. Para peinar a domicilio, quien peina necesita al menos el CAP de peluquería. En estética, basta un CAP o un título equivalente (DGCCRF).',
+          'El salón trabaja bajo el control efectivo y permanente de una persona con un BP o un BM, o en su defecto con 3 años de práctica profesional. Así que puedes abrir sin BP si una persona presente en el salón lo tiene. Para peinar a domicilio, quien peina necesita al menos el CAP de peluquería, o en su defecto 3 años de práctica profesional. En estética, basta un CAP o un título equivalente (DGCCRF).',
       },
       {
         question: '¿Hay que entregar una nota al cliente?',

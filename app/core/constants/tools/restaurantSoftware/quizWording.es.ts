@@ -146,7 +146,7 @@ export const RESTAURANT_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
     tableService: 'servicio en mesa',
     quickService: 'comida rápida, para llevar o a domicilio',
     centralKitchen: 'cocina central',
-    events: 'grupos y eventos privados',
+    events: 'grupos o eventos privados',
   },
   recapScopeTemplate: '{items}',
   complementPainWords: {
@@ -209,7 +209,7 @@ export const RESTAURANT_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
     priceSuffix: 'al mes por cada programa, según el editor y la oferta',
     priceExamples: [
       { label: 'SumUp (caja)', value: `gratis o 49${NBSP}€ sin IVA/mes` },
-      { label: 'Lightspeed', value: `89 a 249${NBSP}€/mes` },
+      { label: 'Lightspeed (caja)', value: `89 a 249${NBSP}€/mes` },
       { label: 'Combo (turnos)', value: `desde 68${NBSP}€/mes` },
       { label: 'Koust (stock)', value: `80 a 210${NBSP}€/mes` },
     ],

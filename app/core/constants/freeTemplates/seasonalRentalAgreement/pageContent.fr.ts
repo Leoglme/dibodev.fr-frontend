@@ -32,10 +32,10 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
   hero: {
     titleBefore: '',
     titleHighlight: 'Contrat de location saisonnière',
-    titleAfter: `${NBSP}: modèle gratuit Word, PDF et Excel (+ état descriptif des lieux)`,
+    titleAfter: `${NBSP}: modèle gratuit Word, PDF et Excel (+${NBSP}état descriptif des lieux)`,
     reassurances: ['Contrat + état descriptif', 'Taxe de séjour et solde calculés', 'Sans inscription ni e-mail'],
     aboutTitle: 'À propos du modèle',
-    description: `Louer un gîte, une maison ou un appartement meublé pour les vacances demande un contrat écrit, avec le prix et un état descriptif des lieux. Ce modèle est écrit pour le propriétaire qui loue lui-même, sans agence, et veut un contrat clair sur ce qui fâche le plus souvent${NBSP}: arrhes ou acompte, annulation, dépôt de garantie et état des lieux. La page 1 est le contrat, la page 2 l’état descriptif avec l’état des lieux d’arrivée et de départ${NBSP}; l’Excel calcule le séjour et tient le registre de vos locations.`,
+    description: `Louer un gîte, une maison ou un appartement meublé pour les vacances demande un contrat écrit, avec le prix et un état descriptif des lieux. Ce modèle est écrit pour le propriétaire qui loue lui-même, sans agence, et veut un contrat clair sur ce qui fâche le plus souvent${NBSP}: arrhes ou acompte, annulation, dépôt de garantie et état des lieux. La page${NBSP}1 est le contrat, la page${NBSP}2 l’état descriptif avec l’état des lieux d’arrivée et de départ${NBSP}; l’Excel calcule le séjour et tient le registre de vos locations.`,
     authorIntro: 'Modèle préparé par',
     authorBio:
       'développeur d’applications métier près de Rennes. Avant d’écrire ce contrat, j’ai lu les fiches de Service-Public sur la location de vacances entre particuliers et sur la déclaration en mairie, et celles de la DGCCRF sur la location saisonnière et sur les arrhes.',
@@ -96,7 +96,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
         title: 'Calcul du séjour et registre des séjours',
         format: `Feuilles «${NBSP}Calcul du séjour${NBSP}» et «${NBSP}Registre des séjours${NBSP}» de l’Excel`,
         items: [
-          'Le nombre de nuits se calcule à partir des dates, avec une alerte au-delà de 90',
+          `Le nombre de nuits se calcule à partir des dates, avec une alerte au-delà de 90${NBSP}nuits`,
           `La taxe de séjour prévisionnelle se calcule${NBSP}: tarif de la commune × nuits × personnes assujetties`,
           `Le total, le solde à payer et le dépôt à rendre après retenues se calculent${NBSP}; le choix «${NBSP}arrhes${NBSP}» ou «${NBSP}acompte${NBSP}» affiche ce qui se passe en cas d’annulation`,
           'Le registre garde une ligne par contrat, avec en tête le nombre de séjours, les nuits louées, le total, le reste dû et la taxe de séjour à reverser',
@@ -108,7 +108,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
     anchorId: 'remplir',
     eyebrow: 'Comment le remplir',
     title: 'Préparer un contrat de location saisonnière en quatre étapes',
-    intro: `Le PDF se remplit à la main, le Word et l’Excel à l’écran. Commencez par la page 2${NBSP}: un état descriptif bien rempli vaut pour toutes les locations du logement.`,
+    intro: `Le PDF se remplit à la main, le Word et l’Excel à l’écran. Commencez par la page${NBSP}2${NBSP}: un état descriptif bien rempli vaut pour toutes les locations du logement.`,
     steps: [
       {
         label: 'Étape 1',
@@ -128,7 +128,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
       {
         label: 'Étape 4',
         title: 'Faire l’état des lieux ensemble',
-        description: `À l’arrivée puis au départ, remplissez le bas de la page 2 en présence du locataire, relevez les compteurs et prenez des photos datées. Rendez ensuite le dépôt de garantie selon le contrat, diminué seulement des sommes que vous pouvez justifier.`,
+        description: `À l’arrivée puis au départ, remplissez le bas de la page${NBSP}2 en présence du locataire, relevez les compteurs et prenez des photos datées. Rendez ensuite le dépôt de garantie selon le contrat, diminué seulement des sommes que vous pouvez justifier.`,
       },
     ],
   },
@@ -148,7 +148,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
       {
         contextLabel: 'État descriptif',
         title: 'Ce que l’état descriptif doit dire',
-        text: `Le loueur le remet avant la signature au futur client qui le demande. Il indique l’adresse du logement, le nom et les coordonnées du loueur, la situation dans la commune, la description du logement, son mobilier et ses équipements, le prix et ses modalités de paiement, les charges non comprises et, s’ils existent, la taxe de séjour, le dépôt de garantie, le numéro d’enregistrement et le statut du loueur. Un meublé de tourisme contient aussi un minimum de meubles et d’équipements, que la liste à cocher de la page 2 reprend.`,
+        text: `Le loueur le remet avant la signature au futur client qui le demande. Il indique l’adresse du logement, le nom et les coordonnées du loueur, la situation dans la commune, la description du logement, son mobilier et ses équipements, le prix et ses modalités de paiement, les charges non comprises et, s’ils existent, la taxe de séjour, le dépôt de garantie, le numéro d’enregistrement et le statut du loueur. Un meublé de tourisme contient aussi un minimum de meubles et d’équipements, que la liste à cocher de la page${NBSP}2 reprend.`,
         sourceName: SEASONAL_RENTAL_RULES_SOURCE.name,
         sourceUrl: SEASONAL_RENTAL_RULES_SOURCE.url,
       },
@@ -168,7 +168,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
       },
       {
         contextLabel: 'Déclaration en mairie',
-        title: '90 jours au plus, et un numéro dans chaque annonce',
+        title: `90${NBSP}jours au plus, et un numéro dans chaque annonce`,
         text: `Un même client ne peut pas totaliser plus de 90${NBSP}jours consécutifs de location par année civile. Le meublé se déclare en mairie${NBSP}: déclaration avec enregistrement dans les communes qui l’ont mise en place, qui donne un numéro à 13${NBSP}caractères à afficher dans chaque annonce, ou déclaration simple par le cerfa n°${NBSP}14004 ailleurs. Ne pas déclarer expose à une amende civile pouvant aller jusqu’à 5${NBSP}000${NBSP}€ dans le premier cas et à une amende pouvant aller jusqu’à 450${NBSP}€ dans le second.`,
         sourceName: FURNISHED_TOURIST_RENTAL_REGISTRATION_SOURCE.name,
         sourceUrl: FURNISHED_TOURIST_RENTAL_REGISTRATION_SOURCE.url,
@@ -196,7 +196,7 @@ export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_CONTENT_FR: DibodevFreeTemplateP
       },
       {
         question: `Qu’est-ce que l’état descriptif d’un meublé de tourisme${NBSP}?`,
-        answer: `C’est le document qui décrit le logement avant la signature${NBSP}: son adresse, sa situation dans la commune, ses pièces, son mobilier et ses équipements, le prix, les charges, la taxe de séjour et le dépôt de garantie s’ils existent, le numéro d’enregistrement et le statut du loueur. Il ne faut pas le confondre avec l’état des lieux, fait à l’arrivée et au départ. La page 2 du modèle réunit les deux.`,
+        answer: `C’est le document qui décrit le logement avant la signature${NBSP}: son adresse, sa situation dans la commune, ses pièces, son mobilier et ses équipements, le prix, les charges, la taxe de séjour et le dépôt de garantie s’ils existent, le numéro d’enregistrement et le statut du loueur. Il ne faut pas le confondre avec l’état des lieux, fait à l’arrivée et au départ. La page${NBSP}2 du modèle réunit les deux.`,
       },
       {
         question: `Arrhes ou acompte${NBSP}: que choisir pour une location de vacances${NBSP}?`,

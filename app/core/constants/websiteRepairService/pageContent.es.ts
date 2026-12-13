@@ -18,7 +18,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   },
   hero: {
     titlePart1: '¿Tu web ya no se muestra? ',
-    titleHighlight1: 'Te la reparo',
+    titleHighlight1: `Te${NBSP}la${NBSP}reparo`,
     titlePart2: ' a distancia',
     description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y reparo webs caídas a distancia, en toda Francia. El mensaje «Ha habido un error crítico en esta web», una página en blanco, un error 500, una web rota después de que el hosting cambiara la versión de PHP: primero hago una copia de la web fuera del servidor, busco la causa, la corrijo y te escribo lo que he encontrado y hecho. Empieza con una primera opinión gratuita en 24${NBSP}h, por correo; la reparación empieza en 190${NBSP}€, con el precio escrito en un presupuesto después del diagnóstico, y la actualización de WordPress y de PHP cuesta de 190 a 390${NBSP}€.`,
     ctaText: 'Enviar el enlace de mi web',
@@ -46,7 +46,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         price: `De 190 a 390${NBSP}€`,
         description: `WordPress, el tema, los plugins y la versión de PHP: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Copia de seguridad fuera del servidor, prueba en una copia e informe escrito incluidos.`,
         isHighlighted: false,
-        link: { label: 'La oferta de actualización y sus precios', to: '/es/actualizacion-php-web-software' },
+        link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Software de gestión, intranet, aplicación',
@@ -54,7 +54,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         description:
           'Cuando una herramienta a medida ya no arranca tras un cambio de versión: actualización de PHP y del framework, pruebas en una copia, puesta en producción acompañada.',
         isHighlighted: false,
-        link: { label: 'La oferta de actualización y sus precios', to: '/es/actualizacion-php-web-software' },
+        link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Web corporativa que rehacer',
@@ -131,9 +131,8 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Una web rota tras un cambio de versión de PHP',
-        description:
-          'Según php.net (página «Supported Versions», leída el 13 de diciembre de 2026), PHP 8.2 deja de recibir correcciones de seguridad después del 31 de diciembre de 2026. Los hostings retiran después las versiones antiguas y pasan las webs a una versión más reciente, y un tema o un plugin antiguo puede entonces romper la web.',
-        link: { label: 'La oferta de actualización y sus precios', to: '/es/actualizacion-php-web-software' },
+        description: `Según php.net (página «Supported Versions», leída el 13${NBSP}de${NBSP}diciembre de 2026), PHP${NBSP}8.2 deja de recibir correcciones de seguridad después del 31${NBSP}de${NBSP}diciembre de 2026. Los hostings retiran después las versiones antiguas y pasan las webs a una versión más reciente, y un tema o un plugin antiguo puede entonces romper la web.`,
+        link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'La web no responde en absoluto',
@@ -143,15 +142,14 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Una web Joomla',
-        description:
-          'El método es el mismo: copia, búsqueda de la causa, corrección, informe escrito. En noviembre de 2026 pasé la web Joomla de un gabinete de psicología de Joomla 5.4 a Joomla 6 y de PHP 8.2 a PHP 8.3, con la misma presentación y los mismos formularios.',
+        description: `El método es el mismo: copia, búsqueda de la causa, corrección, informe escrito. En noviembre de 2026 pasé la web Joomla de un gabinete de psicología de Joomla${NBSP}5.4 a Joomla${NBSP}6 y de PHP${NBSP}8.2 a PHP${NBSP}8.3, con la misma presentación y los mismos formularios.`,
         link: { label: 'La oferta Joomla y sus precios', to: '/es/actualizacion-web-joomla' },
       },
       {
         title: 'Una web que hace cosas raras',
         description:
           'Una redirección a otra web, páginas que no has escrito en Google, un error crítico que aparece sin ninguna actualización: puede que la web esté hackeada. La limpieza tiene su propia página.',
-        link: { label: 'La oferta de limpieza de una web hackeada', to: '/es/limpieza-wordpress-hackeado' },
+        link: { label: `La oferta de limpieza de una web${NBSP}hackeada`, to: '/es/limpieza-wordpress-hackeado' },
       },
       {
         title: 'No está pensado para: una web hecha con un creador online',
@@ -214,7 +212,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: 'Mi hosting ha cambiado la versión de PHP y mi web está rota: ¿qué hago?',
-        answer: `Si tu hosting todavía lo permite, volver a la versión anterior puede devolver la web a internet mientras se hace la actualización como es debido. Pero solo da un respiro: según php.net (leído el 13 de diciembre de 2026), PHP 8.2 deja de recibir correcciones de seguridad después del 31 de diciembre de 2026, y PHP 8.3 después del 31 de diciembre de 2027. La reparación de verdad es actualizar WordPress, el tema y los plugins en una copia, y después pasar a una versión mantenida: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada.`,
+        answer: `Si tu hosting todavía lo permite, volver a la versión anterior puede devolver la web a internet mientras se hace la actualización como es debido. Pero solo da un respiro: según php.net (leído el 13${NBSP}de${NBSP}diciembre de 2026), PHP${NBSP}8.2 deja de recibir correcciones de seguridad después del 31${NBSP}de${NBSP}diciembre de 2026, y PHP${NBSP}8.3 después del 31${NBSP}de${NBSP}diciembre de 2027. La reparación de verdad es actualizar WordPress, el tema y los plugins en una copia, y después pasar a una versión mantenida: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada.`,
       },
       {
         question: 'Mi web no responde en absoluto: ¿es culpa del hosting?',
@@ -243,8 +241,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   },
   relatedArticles: {
     title: 'Para entender antes de decidir',
-    intro:
-      'Fin de PHP 8.2, hostings que retiran las versiones antiguas, el fallo de octubre de 2026, webs hackeadas, copias de seguridad: lo que he escrito sobre estos temas.',
+    intro: `Fin de PHP${NBSP}8.2, hostings que retiran las versiones antiguas, el fallo de octubre de 2026, webs hackeadas, copias de seguridad: lo que he escrito sobre estos temas.`,
   },
   contactCta: {
     title: 'Envíame el enlace de tu web',

@@ -6,27 +6,28 @@ import { NBSP } from '~/core/constants/typography'
 export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOfLifeCalendarPageContent = {
   meta: {
     title: 'Fin de soporte 2027: PHP, Windows, Joomla, WordPress',
-    description:
-      'PHP 8.2, Windows 10, Joomla 5, Office, Node.js, Ubuntu: cuándo deja de recibir parches de seguridad cada uno, según las fuentes oficiales.',
+    description: `PHP${NBSP}8.2, Windows${NBSP}10, Joomla${NBSP}5, Office, Node.js, Ubuntu: cuándo deja de recibir parches de seguridad cada uno, según las fuentes oficiales.`,
+    inLanguage: 'es-ES',
+    schemaAbout:
+      'Fin de los parches de seguridad de PHP, WordPress, Joomla, Drupal, PrestaShop, Windows, Office, Node.js, MySQL y Ubuntu',
   },
   breadcrumbLabel: 'Calendario de fin de soporte',
   hero: {
     titlePart1: 'Fin de soporte 2027: ',
     titleHighlight: 'PHP, WordPress, Joomla, Windows…',
     titlePart2: ' el calendario para pequeñas empresas',
-    description:
-      'Soy Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia. Hago estas actualizaciones a distancia, en toda Francia. Aquí tienes, en una sola página, el día en que cada software habitual deja de recibir parches de seguridad, leído el 13 de diciembre de 2026 en la página oficial del desarrollador, con lo que cambia para tu web o tus ordenadores. La página está pensada sobre todo para empresas francesas, pero las fechas valen en todas partes.',
+    description: `Soy Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia. Hago estas actualizaciones a distancia, en toda Francia. Aquí tienes, en una sola página, el día en que cada software habitual deja de recibir parches de seguridad, leído el 13${NBSP}de${NBSP}diciembre de 2026 en la página oficial del desarrollador, con lo que cambia para tu web o tus ordenadores. La página está pensada sobre todo para empresas francesas, pero las fechas valen en todas partes.`,
     cta: 'Ver el calendario',
     ctaSecondary: 'Ver la versión de PHP de mi web',
     reassurances: [
-      'Fechas leídas el 13 de diciembre de 2026',
+      `Fechas leídas el 13${NBSP}de${NBSP}diciembre de 2026`,
       'Una fuente oficial por fila',
       'Ordenado por fecha, de 2025 a 2028',
     ],
     stats: [
       { value: '26', label: 'versiones de software' },
-      { value: '31/12/2026', label: 'fin de PHP 8.2' },
-      { value: '12/10/2027', label: 'fin de Joomla 5 y del ESU de Windows 10' },
+      { value: '31/12/2026', label: `fin de PHP${NBSP}8.2` },
+      { value: '12/10/2027', label: `fin de Joomla${NBSP}5 y del ESU de Windows${NBSP}10` },
     ],
   },
   table: {
@@ -37,15 +38,13 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
     readingNoteEmphasizedIntro: 'Cómo leer esta tabla:',
     readingNoteText:
       '«fin de soporte» significa aquí el fin de los parches de seguridad del desarrollador. Al día siguiente, la web o el ordenador siguen funcionando. Pero un fallo descubierto después ya no se corregirá en esa versión.',
-    readingNoteFootnote:
-      'Cada fecha viene de la página oficial del desarrollador, enlazada en su fila, leída el 13 de diciembre de 2026. Cuando el fabricante ofrece parches ampliados (Microsoft, Ubuntu), se indica en la fila.',
+    readingNoteFootnote: `Cada fecha viene de la página oficial del desarrollador, enlazada en su fila, leída el 13${NBSP}de${NBSP}diciembre de 2026. Cuando el fabricante ofrece parches ampliados (Microsoft, Ubuntu), se indica en la fila.`,
   },
   periods: {
     endedOrEndingIn2026: {
       eyebrow: 'Ya terminado, o fin en 2026',
       title: 'Estas versiones ya no tienen soporte, o les queda poco',
-      intro:
-        'Si tu web, tu tienda o tus ordenadores usan alguna de ellas, es lo primero. PHP 8.2 termina el 31 de diciembre de 2026, dentro de unos días.',
+      intro: `Si tu web, tu tienda o tus ordenadores usan alguna de ellas, es lo primero. PHP${NBSP}8.2 termina el 31${NBSP}de${NBSP}diciembre de 2026, dentro de unos días.`,
     },
     endingIn2027: {
       eyebrow: 'Fin en 2027',
@@ -59,170 +58,157 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
     },
     withoutFixedDate: {
       eyebrow: 'Sin fecha anunciada',
-      title: 'WordPress y PrestaShop 8.2 no tienen fecha fija',
+      title: `WordPress y PrestaShop${NBSP}8.2 no tienen fecha fija`,
       intro: 'Sus desarrolladores no publican una fecha de fin por versión. Esto es lo que escriben realmente.',
     },
   },
   entries: {
     drupal7: {
-      softwareName: 'Drupal 7',
-      endOfSecurityFixesLabel: '5 de enero de 2025',
+      softwareName: `Drupal${NBSP}7`,
+      endOfSecurityFixesLabel: `5${NBSP}de${NBSP}enero de 2025`,
       endOfSecurityFixesNote: 'Fin de vida',
-      whatChanges:
-        'Ningún parche desde hace casi dos años. Pasar a Drupal 11 es una migración de la web, no una simple actualización.',
+      whatChanges: `Ningún parche desde hace casi dos años. Pasar a Drupal${NBSP}11 es una migración de la web, no una simple actualización.`,
     },
     ubuntu2004: {
-      softwareName: 'Ubuntu 20.04 LTS (servidor)',
+      softwareName: `Ubuntu${NBSP}20.04 LTS (servidor)`,
       endOfSecurityFixesLabel: 'Mayo de 2025',
       endOfSecurityFixesNote: 'Parches ampliados con Ubuntu Pro hasta mayo de 2030',
       whatChanges:
         'Sin Ubuntu Pro, el servidor ya no recibe los parches estándar. Pregunta la versión a tu proveedor de hosting o de informática.',
     },
     prestashop17: {
-      softwareName: 'PrestaShop 1.7',
-      endOfSecurityFixesLabel: 'Con la salida de PrestaShop 9',
-      endOfSecurityFixesNote: 'PrestaShop 9 anunciado el 10 de junio de 2025',
+      softwareName: `PrestaShop${NBSP}1.7`,
+      endOfSecurityFixesLabel: `Con la salida de PrestaShop${NBSP}9`,
+      endOfSecurityFixesNote: `PrestaShop${NBSP}9 anunciado el 10${NBSP}de${NBSP}junio de 2025`,
       whatChanges:
         'PrestaShop escribió que la 1.7 dejaría de mantenerse al salir la 9. Una tienda en 1.7 debe pasar a la 8.2 o a la 9: hay que revisar módulos y plantilla.',
     },
     windows10: {
-      softwareName: 'Windows 10 (Home y Pro)',
-      endOfSecurityFixesLabel: '14 de octubre de 2025',
+      softwareName: `Windows${NBSP}10 (Home y${NBSP}Pro)`,
+      endOfSecurityFixesLabel: `14${NBSP}de${NBSP}octubre de 2025`,
       endOfSecurityFixesNote: 'Parches ampliados (ESU) posibles, ver 2027',
-      whatChanges:
-        'El ordenador sigue funcionando, pero sin ESU ya no recibe parches. Pasa a Windows 11 si el equipo lo permite; si no, inscríbelo en el ESU.',
+      whatChanges: `El ordenador sigue funcionando, pero sin ESU ya no recibe parches. Pasa a Windows${NBSP}11 si el equipo lo permite; si no, inscríbelo en el ESU.`,
     },
     office2016And2019: {
-      softwareName: 'Office 2016 y Office 2019',
-      endOfSecurityFixesLabel: '14 de octubre de 2025',
+      softwareName: `Office${NBSP}2016 y Office${NBSP}2019`,
+      endOfSecurityFixesLabel: `14${NBSP}de${NBSP}octubre de 2025`,
       endOfSecurityFixesNote: 'Fin del soporte extendido',
       whatChanges:
         'Word, Excel y Outlook siguen abriéndose, sin parches. Abrir un adjunto con trampa es más arriesgado.',
     },
     joomla4: {
-      softwareName: 'Joomla 4',
-      endOfSecurityFixesLabel: '14 de octubre de 2025',
+      softwareName: `Joomla${NBSP}4`,
+      endOfSecurityFixesLabel: `14${NBSP}de${NBSP}octubre de 2025`,
       endOfSecurityFixesNote: 'Ningún parche',
-      whatChanges:
-        'La web debe pasar a Joomla 5 y luego a Joomla 6, una versión tras otra, revisando la plantilla y las extensiones.',
+      whatChanges: `La web debe pasar a Joomla${NBSP}5 y luego a Joomla${NBSP}6, una versión tras otra, revisando la plantilla y las extensiones.`,
     },
     php81: {
-      softwareName: 'PHP 8.1',
-      endOfSecurityFixesLabel: '31 de diciembre de 2025',
+      softwareName: `PHP${NBSP}8.1`,
+      endOfSecurityFixesLabel: `31${NBSP}de${NBSP}diciembre de 2025`,
       endOfSecurityFixesNote: 'Fin de vida, como todas las versiones anteriores',
-      whatChanges:
-        'Una web en PHP 8.1 o anterior ya no recibe parches. Tu proveedor de hosting también puede dejar de ofrecer esta versión.',
+      whatChanges: `Una web en PHP${NBSP}8.1 o anterior ya no recibe parches. Tu proveedor de hosting también puede dejar de ofrecer esta versión.`,
     },
     mysql80: {
-      softwareName: 'MySQL 8.0',
-      endOfSecurityFixesLabel: '21 de abril de 2026',
+      softwareName: `MySQL${NBSP}8.0`,
+      endOfSecurityFixesLabel: `21${NBSP}de${NBSP}abril de 2026`,
       endOfSecurityFixesNote: 'Pasado a «Sustaining Support» en Oracle',
-      whatChanges:
-        'Es la base de datos de muchas webs. Oracle recomienda MySQL 8.4 LTS. En un hosting compartido, suele cambiarla el proveedor: pregúntale la fecha.',
+      whatChanges: `Es la base de datos de muchas webs. Oracle recomienda MySQL${NBSP}8.4 LTS. En un hosting compartido, suele cambiarla el proveedor: pregúntale la fecha.`,
     },
     node20: {
-      softwareName: 'Node.js 20',
-      endOfSecurityFixesLabel: '30 de abril de 2026',
+      softwareName: `Node.js${NBSP}20`,
+      endOfSecurityFixesLabel: `30${NBSP}de${NBSP}abril de 2026`,
       endOfSecurityFixesNote: 'Fin de vida',
-      whatChanges:
-        'Afecta a las aplicaciones web escritas en JavaScript de servidor. Pasa a Node.js 24 o 26, tras una prueba.',
+      whatChanges: `Afecta a las aplicaciones web escritas en JavaScript de servidor. Pasa a Node.js${NBSP}24 o 26, tras una prueba.`,
     },
     windows11Version24h2: {
-      softwareName: 'Windows 11 versión 24H2 (Home y Pro)',
-      endOfSecurityFixesLabel: '13 de octubre de 2026',
+      softwareName: `Windows${NBSP}11 versión 24H2 (Home y${NBSP}Pro)`,
+      endOfSecurityFixesLabel: `13${NBSP}de${NBSP}octubre de 2026`,
       endOfSecurityFixesNote: 'Fin de las actualizaciones de esta versión',
-      whatChanges:
-        'Windows 11 sigue con soporte, pero cada versión tiene su fecha. Instala la versión 25H2 o 26H2 desde Windows Update.',
+      whatChanges: `Windows${NBSP}11 sigue con soporte, pero cada versión tiene su fecha. Instala la versión 25H2 o 26H2 desde Windows Update.`,
     },
     office2021: {
-      softwareName: 'Office 2021',
-      endOfSecurityFixesLabel: '13 de octubre de 2026',
+      softwareName: `Office${NBSP}2021`,
+      endOfSecurityFixesLabel: `13${NBSP}de${NBSP}octubre de 2026`,
       endOfSecurityFixesNote: 'Fin del soporte',
-      whatChanges:
-        'Igual que Office 2016: sigue abriéndose, sin parches. Prevé una versión de Office todavía con soporte, o Microsoft 365.',
+      whatChanges: `Igual que Office${NBSP}2016: sigue abriéndose, sin parches. Prevé una versión de Office todavía con soporte, o Microsoft 365.`,
     },
     drupal10: {
-      softwareName: 'Drupal 10',
-      endOfSecurityFixesLabel: '11 de diciembre de 2026',
+      softwareName: `Drupal${NBSP}10`,
+      endOfSecurityFixesLabel: `11${NBSP}de${NBSP}diciembre de 2026`,
       endOfSecurityFixesNote: 'Fin de vida',
-      whatChanges: 'Pasar a Drupal 11, con soporte hasta principios de diciembre de 2028.',
+      whatChanges: `Pasar a Drupal${NBSP}11, con soporte hasta principios de diciembre de 2028.`,
     },
     php82: {
-      softwareName: 'PHP 8.2',
-      endOfSecurityFixesLabel: '31 de diciembre de 2026',
+      softwareName: `PHP${NBSP}8.2`,
+      endOfSecurityFixesLabel: `31${NBSP}de${NBSP}diciembre de 2026`,
       endOfSecurityFixesNote: 'Dentro de unos días',
-      whatChanges:
-        'La web sigue funcionando, pero un fallo descubierto después de esta fecha ya no se corregirá. Actualiza la web y luego pase a PHP 8.4.',
+      whatChanges: `La web sigue funcionando, pero un fallo descubierto después de esta fecha ya no se corregirá. Actualiza la web y luego pasa a PHP${NBSP}8.4.`,
     },
     windowsServer2016: {
       softwareName: 'Windows Server 2016',
-      endOfSecurityFixesLabel: '12 de enero de 2027',
+      endOfSecurityFixesLabel: `12${NBSP}de${NBSP}enero de 2027`,
       endOfSecurityFixesNote: 'Parches ampliados (ESU) de pago hasta enero de 2030',
       whatChanges:
         'El servidor de la oficina (archivos, software de gestión) dejará de recibir parches. Su sustitución o migración se prepara ya.',
     },
     node22: {
-      softwareName: 'Node.js 22',
-      endOfSecurityFixesLabel: '30 de abril de 2027',
+      softwareName: `Node.js${NBSP}22`,
+      endOfSecurityFixesLabel: `30${NBSP}de${NBSP}abril de 2027`,
       endOfSecurityFixesNote: 'Versión LTS en mantenimiento',
-      whatChanges:
-        'Pasar a Node.js 24, con soporte hasta el 30 de abril de 2028, o a Node.js 26, con soporte hasta el 30 de abril de 2029.',
+      whatChanges: `Pasar a Node.js${NBSP}24, con soporte hasta el 30${NBSP}de${NBSP}abril de 2028, o a Node.js${NBSP}26, con soporte hasta el 30${NBSP}de${NBSP}abril de 2029.`,
     },
     ubuntu2204: {
-      softwareName: 'Ubuntu 22.04 LTS (servidor)',
+      softwareName: `Ubuntu${NBSP}22.04 LTS (servidor)`,
       endOfSecurityFixesLabel: 'Mayo de 2027',
       endOfSecurityFixesNote: 'Parches ampliados con Ubuntu Pro hasta mayo de 2032',
-      whatChanges: 'Fin del mantenimiento estándar. Pasar a Ubuntu 24.04 LTS, con soporte hasta mayo de 2029.',
+      whatChanges: `Fin del mantenimiento estándar. Pasar a Ubuntu${NBSP}24.04 LTS, con soporte hasta mayo de 2029.`,
     },
     windows10ConsumerEsu: {
-      softwareName: 'Windows 10 con ESU (programa para particulares)',
-      endOfSecurityFixesLabel: '12 de octubre de 2027',
+      softwareName: `Windows${NBSP}10 con ESU (programa para particulares)`,
+      endOfSecurityFixesLabel: `12${NBSP}de${NBSP}octubre de 2027`,
       endOfSecurityFixesNote: 'Fin de los parches ampliados para particulares',
-      whatChanges:
-        'Último plazo para un ordenador con Windows 10 inscrito en el ESU para particulares. Después, hace falta Windows 11 u otro ordenador.',
+      whatChanges: `Último plazo para un ordenador con Windows${NBSP}10 inscrito en el ESU para particulares. Después, hace falta Windows${NBSP}11 u otro ordenador.`,
     },
     joomla5: {
-      softwareName: 'Joomla 5',
-      endOfSecurityFixesLabel: '12 de octubre de 2027',
-      endOfSecurityFixesNote: 'Solo parches de seguridad desde el 13 de octubre de 2026',
-      whatChanges:
-        'Pasar a Joomla 6, con soporte hasta el 16 de octubre de 2029, revisando la plantilla y las extensiones.',
+      softwareName: `Joomla${NBSP}5`,
+      endOfSecurityFixesLabel: `12${NBSP}de${NBSP}octubre de 2027`,
+      endOfSecurityFixesNote: `Solo parches de seguridad desde el 13${NBSP}de${NBSP}octubre de 2026`,
+      whatChanges: `Pasar a Joomla${NBSP}6, con soporte hasta el 16${NBSP}de${NBSP}octubre de 2029, revisando la plantilla y las extensiones.`,
     },
     windows11Version25h2: {
-      softwareName: 'Windows 11 versión 25H2 (Home y Pro)',
-      endOfSecurityFixesLabel: '12 de octubre de 2027',
+      softwareName: `Windows${NBSP}11 versión 25H2 (Home y${NBSP}Pro)`,
+      endOfSecurityFixesLabel: `12${NBSP}de${NBSP}octubre de 2027`,
       endOfSecurityFixesNote: 'Fin de las actualizaciones de esta versión',
       whatChanges: 'Basta con dejar que Windows Update instale la versión siguiente, si el ordenador la recibe.',
     },
     php83: {
-      softwareName: 'PHP 8.3',
-      endOfSecurityFixesLabel: '31 de diciembre de 2027',
+      softwareName: `PHP${NBSP}8.3`,
+      endOfSecurityFixesLabel: `31${NBSP}de${NBSP}diciembre de 2027`,
       endOfSecurityFixesNote: 'Solo parches de seguridad desde finales de 2025',
-      whatChanges: 'Sigue con soporte todo 2027. Pasa a PHP 8.4 en la próxima actualización de la web.',
+      whatChanges: `Sigue con soporte todo 2027. Pasa a PHP${NBSP}8.4 en la próxima actualización de la web.`,
     },
     node24: {
-      softwareName: 'Node.js 24',
-      endOfSecurityFixesLabel: '30 de abril de 2028',
+      softwareName: `Node.js${NBSP}24`,
+      endOfSecurityFixesLabel: `30${NBSP}de${NBSP}abril de 2028`,
       endOfSecurityFixesNote: 'Versión LTS en mantenimiento',
-      whatChanges:
-        'Sigue con soporte en 2027. Para una actualización hecha ahora, Node.js 26 tiene un año más de soporte.',
+      whatChanges: `Sigue con soporte en 2027. Para una actualización hecha ahora, Node.js${NBSP}26 tiene un año más de soporte.`,
     },
     windows11Version26h2: {
-      softwareName: 'Windows 11 versión 26H2 (Home y Pro)',
-      endOfSecurityFixesLabel: '9 de octubre de 2028',
+      softwareName: `Windows${NBSP}11 versión 26H2 (Home y${NBSP}Pro)`,
+      endOfSecurityFixesLabel: `10${NBSP}de${NBSP}octubre de 2028`,
       endOfSecurityFixesNote: 'Versión más reciente',
-      whatChanges: 'La versión que hay que instalar hoy en un ordenador compatible con Windows 11.',
+      whatChanges: `La versión que hay que instalar hoy en un ordenador compatible con Windows${NBSP}11.`,
     },
     drupal11: {
-      softwareName: 'Drupal 11',
+      softwareName: `Drupal${NBSP}11`,
       endOfSecurityFixesLabel: 'Principios de diciembre de 2028',
       endOfSecurityFixesNote: 'Día exacto aún no publicado',
-      whatChanges: 'La versión de destino para una web todavía en Drupal 10.',
+      whatChanges: `La versión de destino para una web todavía en Drupal${NBSP}10.`,
     },
     php84: {
-      softwareName: 'PHP 8.4',
-      endOfSecurityFixesLabel: '31 de diciembre de 2028',
-      endOfSecurityFixesNote: 'PHP 8.5 con soporte hasta el 31 de diciembre de 2029',
+      softwareName: `PHP${NBSP}8.4`,
+      endOfSecurityFixesLabel: `31${NBSP}de${NBSP}diciembre de 2028`,
+      endOfSecurityFixesNote: `PHP${NBSP}8.5 con soporte hasta el 31${NBSP}de${NBSP}diciembre de 2029`,
       whatChanges: 'La versión de destino para una web actualizada ahora, si sus extensiones la admiten.',
     },
     wordpress: {
@@ -233,11 +219,10 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
         'El equipo de seguridad lleva parches a versiones antiguas «por cortesía», sin decir a cuáles. Quédate en la última versión, plugins incluidos.',
     },
     prestashop82: {
-      softwareName: 'PrestaShop 8.2',
-      endOfSecurityFixesLabel: 'Con la salida de PrestaShop 10',
+      softwareName: `PrestaShop${NBSP}8.2`,
+      endOfSecurityFixesLabel: `Con la salida de PrestaShop${NBSP}10`,
       endOfSecurityFixesNote: 'Solo parches críticos y de seguridad',
-      whatChanges:
-        'En mantenimiento ampliado desde la salida de PrestaShop 9. Terminará cuando salga PrestaShop 10, sin fecha anunciada: prepara el paso a la 9.',
+      whatChanges: `En mantenimiento ampliado desde la salida de PrestaShop${NBSP}9. Terminará cuando salga PrestaShop${NBSP}10, sin fecha anunciada: prepara el paso a la 9.`,
     },
   },
   actions: {
@@ -275,24 +260,24 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
     intro: 'Los puntos que necesitan una explicación. Cada fila del calendario enlaza también a su página oficial.',
     facts: [
       {
-        contextLabel: '31 de diciembre de 2026',
-        title: 'PHP 8.2, y luego una versión por año',
-        text: 'PHP 8.2 recibe parches de seguridad hasta el 31 de diciembre de 2026, PHP 8.3 hasta el 31 de diciembre de 2027, PHP 8.4 hasta el 31 de diciembre de 2028 y PHP 8.5 hasta el 31 de diciembre de 2029.',
+        contextLabel: `31${NBSP}de${NBSP}diciembre de 2026`,
+        title: `PHP${NBSP}8.2, y luego una versión por año`,
+        text: `PHP${NBSP}8.2 recibe parches de seguridad hasta el 31${NBSP}de${NBSP}diciembre de 2026, PHP${NBSP}8.3 hasta el 31${NBSP}de${NBSP}diciembre de 2027, PHP${NBSP}8.4 hasta el 31${NBSP}de${NBSP}diciembre de 2028 y PHP${NBSP}8.5 hasta el 31${NBSP}de${NBSP}diciembre de 2029.`,
         sourceName: 'PHP, versiones con soporte',
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.phpSupportedVersions.url,
       },
       {
         contextLabel: 'Microsoft',
         title: 'Cómo leer las fechas de Microsoft',
-        text: 'Microsoft muestra el fin a las 6:59, hora del Pacífico, del día siguiente al último día de soporte. Este calendario da ese último día, como los anuncios de Microsoft: el 14 de octubre de 2025 para Windows 10.',
-        sourceName: 'Microsoft, ciclo de vida de Windows 10',
+        text: `Microsoft muestra el fin a las 6:59, hora del Pacífico, del día siguiente al último día de soporte. Este calendario da ese último día, como los anuncios de Microsoft: el 14${NBSP}de${NBSP}octubre de 2025 para Windows${NBSP}10.`,
+        sourceName: `Microsoft, ciclo de vida de Windows${NBSP}10`,
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.windows10HomeAndPro.url,
       },
       {
         contextLabel: 'Tres años como máximo',
-        title: 'Windows 10 en una empresa',
+        title: `Windows${NBSP}10 en una empresa`,
         text: 'Una organización puede comprar el ESU por licencias por volumen: 61 dólares por ordenador el primer año, con el precio duplicado cada año, tres años como máximo tras el fin del soporte.',
-        sourceName: 'Microsoft, programa ESU para Windows 10',
+        sourceName: `Microsoft, programa ESU para Windows${NBSP}10`,
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.windows10EsuOrganizations.url,
       },
       {
@@ -303,16 +288,16 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.wordpressSecurity.url,
       },
       {
-        contextLabel: '10 de junio de 2025',
-        title: 'PrestaShop 9 ha salido, la 1.7 ya no se mantiene',
-        text: 'En enero de 2023, PrestaShop escribió que el mantenimiento de la 1.7 terminaría al salir la 9. PrestaShop 9 se anunció el 10 de junio de 2025. La 8.2 tiene soporte hasta que salga la 10.',
-        sourceName: 'PrestaShop, anuncio de PrestaShop 9',
+        contextLabel: `10${NBSP}de${NBSP}junio de 2025`,
+        title: `PrestaShop${NBSP}9 ha salido, la 1.7 ya no se mantiene`,
+        text: `En enero de 2023, PrestaShop escribió que el mantenimiento de la 1.7 terminaría al salir la 9. PrestaShop${NBSP}9 se anunció el 10${NBSP}de${NBSP}junio de 2025. La 8.2 tiene soporte hasta que salga la 10.`,
+        sourceName: `PrestaShop, anuncio de PrestaShop${NBSP}9`,
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.prestashop9Release.url,
       },
       {
-        contextLabel: '21 de abril de 2026',
-        title: 'MySQL 8.0 pasa a «Sustaining Support»',
-        text: 'Oracle ya no publica parches nuevos para MySQL 8.0 y recomienda pasar a MySQL 8.4 LTS o 9.7 LTS.',
+        contextLabel: `21${NBSP}de${NBSP}abril de 2026`,
+        title: `MySQL${NBSP}8.0 pasa a «Sustaining Support»`,
+        text: `Oracle ya no publica parches nuevos para MySQL${NBSP}8.0 y recomienda pasar a MySQL${NBSP}8.4 LTS o 9.7 LTS.`,
         sourceName: 'MySQL, avisos de fin de vida',
         sourceUrl: SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES.mysqlEndOfLifeNotices.url,
       },
@@ -327,9 +312,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
     title: 'Fin de soporte: tus preguntas',
     questions: [
       {
-        question: '¿Hasta cuándo tienen soporte PHP 8.2 y PHP 8.3?',
-        answer:
-          'PHP 8.2 recibe parches de seguridad hasta el 31 de diciembre de 2026, PHP 8.3 hasta el 31 de diciembre de 2027. PHP 8.4 llega al 31 de diciembre de 2028, PHP 8.5 al 31 de diciembre de 2029. PHP 8.1 y anteriores ya no reciben ninguno. Fuente: php.net, leído el 13 de diciembre de 2026.',
+        question: `¿Hasta cuándo tienen soporte PHP${NBSP}8.2 y PHP${NBSP}8.3?`,
+        answer: `PHP${NBSP}8.2 recibe parches de seguridad hasta el 31${NBSP}de${NBSP}diciembre de 2026, PHP${NBSP}8.3 hasta el 31${NBSP}de${NBSP}diciembre de 2027. PHP${NBSP}8.4 llega al 31${NBSP}de${NBSP}diciembre de 2028, PHP${NBSP}8.5 al 31${NBSP}de${NBSP}diciembre de 2029. PHP${NBSP}8.1 y anteriores ya no reciben ninguno. Fuente: php.net, leído el 13${NBSP}de${NBSP}diciembre de 2026.`,
       },
       {
         question: '¿Mi web deja de funcionar el día del fin de soporte?',
@@ -337,9 +321,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
           'No. La web o el ordenador siguen funcionando. Lo que se acaba son los parches: un fallo descubierto después de la fecha queda abierto. Los problemas suelen llegar más tarde, cuando el hosting retira la versión antigua de PHP o una extensión deja de admitirla.',
       },
       {
-        question: '¿Puedo seguir usando Windows 10?',
-        answer:
-          'El soporte terminó el 14 de octubre de 2025. Microsoft ofrece parches ampliados (ESU): hasta el 12 de octubre de 2027 en el programa para particulares, y hasta tres años tras el fin del soporte para las organizaciones. Sin ESU, pasa a Windows 11 o cambia de ordenador.',
+        question: `¿Puedo seguir usando Windows${NBSP}10?`,
+        answer: `El soporte terminó el 14${NBSP}de${NBSP}octubre de 2025. Microsoft ofrece parches ampliados (ESU): hasta el 12${NBSP}de${NBSP}octubre de 2027 en el programa para particulares, y hasta tres años tras el fin del soporte para las organizaciones. Sin ESU, pasa a Windows${NBSP}11 o cambia de ordenador.`,
       },
       {
         question: '¿Hasta cuándo tiene soporte mi versión de WordPress?',
@@ -347,9 +330,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
           'WordPress no publica una fecha de fin por versión. Su página de seguridad dice que solo la última versión tiene soporte oficial, y que se llevan parches a versiones antiguas «por cortesía». Lo más seguro: la última versión, con los plugins al día.',
       },
       {
-        question: 'Joomla 4 o Joomla 5: ¿qué hago?',
-        answer:
-          'Joomla 4 no recibe nada desde el 14 de octubre de 2025. Joomla 5 recibe parches de seguridad hasta el 12 de octubre de 2027. El destino es Joomla 6, con soporte hasta el 16 de octubre de 2029, pasando una versión tras otra.',
+        question: `Joomla${NBSP}4 o Joomla${NBSP}5: ¿qué hago?`,
+        answer: `Joomla${NBSP}4 no recibe nada desde el 14${NBSP}de${NBSP}octubre de 2025. Joomla${NBSP}5 recibe parches de seguridad hasta el 12${NBSP}de${NBSP}octubre de 2027. El destino es Joomla${NBSP}6, con soporte hasta el 16${NBSP}de${NBSP}octubre de 2029, pasando una versión tras otra.`,
       },
       {
         question: '¿Cómo sé qué versión uso?',
@@ -364,7 +346,7 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_ES: DibodevSoftwareEndOf
   },
   relatedArticles: {
     title: 'Para saber más',
-    intro: 'Las guías para pasar a una versión de PHP con soporte y a Joomla 6.',
+    intro: `Las guías para pasar a una versión de PHP con soporte y a Joomla${NBSP}6.`,
   },
   contactCta: {
     title: '¿Alguna de estas fechas afecta a tu web?',

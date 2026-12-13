@@ -54,7 +54,7 @@
           <span class="text-xl leading-[1.15] font-medium whitespace-nowrap tabular-nums sm:text-2xl">{{
             option.label
           }}</span>
-          <span class="text-muted text-sm">{{ option.unit }}</span>
+          <span class="text-muted text-center text-sm">{{ option.unit }}</span>
         </template>
 
         <template v-else-if="props.question.display === 'cards'">

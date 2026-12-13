@@ -32,7 +32,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
   hero: {
     titleBefore: '',
     titleHighlight: 'Modèle de devis',
-    titleAfter: ` gratuit${NBSP}: Word, Excel et PDF (+ suivi des devis)`,
+    titleAfter: ` gratuit${NBSP}: Word, Excel et PDF (+${NBSP}suivi des devis)`,
     reassurances: ['Devis + mentions par activité', 'Excel avec TVA et suivi calculés', 'Sans inscription ni e-mail'],
     aboutTitle: 'À propos du modèle',
     description: `Un devis en français, pour un artisan, un indépendant ou une petite entreprise, quel que soit le métier. La première page est le devis lui-même${NBSP}: vos coordonnées et votre assurance, le client, le lieu, les lignes avec leur taux de TVA, le taux horaire et les frais de déplacement, les totaux, la somme versée à la commande (acompte ou arrhes, à cocher) et la signature «${NBSP}bon pour accord${NBSP}». La seconde vous fait vérifier, avant l’envoi, les mentions qu’exige votre activité (bâtiment, services à la personne, déménagement), rappelle ce que la signature engage et garde la trace du devis jusqu’à la facture. L’Excel calcule le devis et tient le suivi de tous ceux que vous envoyez.`,
@@ -73,7 +73,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
         title: 'Devis',
         format: `Page 1 du PDF et du Word, feuille «${NBSP}Devis${NBSP}» de l’Excel`,
         items: [
-          `En tête${NBSP}: le n° du devis, sa date, la date jusqu’à laquelle il est valable, et deux cases${NBSP}: gratuit ou payant, avec son prix`,
+          `En-tête${NBSP}: le n° du devis, sa date, la date jusqu’à laquelle il est valable, et deux cases${NBSP}: gratuit ou payant, avec son prix`,
           `Vous${NBSP}: nom et prénom suivis de «${NBSP}EI${NBSP}», ou dénomination, forme et capital, adresse, SIREN, n° de TVA et assurance professionnelle si votre métier l’exige`,
           'Le client, son SIREN s’il est professionnel, le lieu d’exécution, l’objet, la date de début et la durée',
           `10 lignes (13 dans l’Excel)${NBSP}: désignation, quantité, unité, prix unitaire HT, taux de TVA, total HT, plus une ligne pour les frais de déplacement, le taux horaire TTC et le décompte du temps`,
@@ -113,7 +113,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
       {
         label: 'Étape 1',
         title: 'Vérifiez la colonne de votre activité',
-        description: `Commencez par la page 2${NBSP}: si vous travaillez dans le bâtiment, les services à la personne ou le déménagement, votre devis a sa propre liste de mentions. Dans les autres métiers, les six points de la DGCCRF suffisent comme base.`,
+        description: `Commencez par la page${NBSP}2${NBSP}: si vous travaillez dans le bâtiment, les services à la personne ou le déménagement, votre devis a sa propre liste de mentions. Dans les autres métiers, les six points de la DGCCRF suffisent comme base.`,
       },
       {
         label: 'Étape 2',
@@ -136,7 +136,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
     anchorId: 'regles',
     eyebrow: 'Ce que disent les textes',
     title: 'Ce qu’un devis doit dire, et ce qu’il engage',
-    intro: `Six règles lues le 13 décembre 2026 sur Entreprendre.Service-Public.fr, sur le site de la DGCCRF et sur Légifrance. Chaque activité a ses textes, qui peuvent changer${NBSP}: en cas de doute, relisez la fiche de la vôtre. Ce n’est pas un conseil juridique.`,
+    intro: `Six règles lues le 13${NBSP}décembre 2026 sur Entreprendre.Service-Public.fr, sur le site de la DGCCRF et sur Légifrance. Chaque activité a ses textes, qui peuvent changer${NBSP}: en cas de doute, relisez la fiche de la vôtre. Ce n’est pas un conseil juridique.`,
     facts: [
       {
         contextLabel: 'DGCCRF',
@@ -176,7 +176,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
       {
         contextLabel: 'Micro-entreprise',
         title: 'Franchise de TVA, EI et assurance',
-        text: `En franchise en base, la mention «${NBSP}TVA non applicable, art. 293 B du CGI${NBSP}» devient «${NBSP}TVA non applicable, art. L.${NBSP}223 et s. du CIBS${NBSP}» depuis le 1er septembre 2026${NBSP}; l’ancienne reste acceptée sur les factures et documents commerciaux jusqu’au 31 décembre 2027. L’artisan dont l’assurance est obligatoire l’indique sur ses devis et factures, avec les coordonnées de l’assureur et la zone couverte.`,
+        text: `En franchise en base, la mention «${NBSP}TVA non applicable, art. 293 B du CGI${NBSP}» devient «${NBSP}TVA non applicable, art. L.${NBSP}223 et s. du CIBS${NBSP}» depuis le 1er${NBSP}septembre 2026${NBSP}; l’ancienne reste acceptée sur les factures et documents commerciaux jusqu’au 31${NBSP}décembre 2027. L’artisan dont l’assurance est obligatoire l’indique sur ses devis et factures, avec les coordonnées de l’assureur et la zone couverte.`,
         sourceName: MICRO_BUSINESS_DOCUMENTS_SOURCE.name,
         sourceUrl: MICRO_BUSINESS_DOCUMENTS_SOURCE.url,
       },
@@ -196,7 +196,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
       },
       {
         question: `Quelles sont les mentions obligatoires d’un devis${NBSP}?`,
-        answer: `Il n’y a pas une liste unique${NBSP}: elle dépend de votre activité. La base attendue par la DGCCRF${NBSP}: les coordonnées des parties, le détail de chaque prestation en quantité et en prix unitaire, le taux horaire, les frais de déplacement, la durée de validité, la date et la signature du professionnel. La page 2 du modèle donne en plus les listes du bâtiment, des services à la personne et du déménagement.`,
+        answer: `Il n’y a pas une liste unique${NBSP}: elle dépend de votre activité. La base attendue par la DGCCRF${NBSP}: les coordonnées des parties, le détail de chaque prestation en quantité et en prix unitaire, le taux horaire, les frais de déplacement, la durée de validité, la date et la signature du professionnel. La page${NBSP}2 du modèle donne en plus les listes du bâtiment, des services à la personne et du déménagement.`,
       },
       {
         question: `Peut-on faire payer un devis${NBSP}?`,
@@ -212,7 +212,7 @@ export const QUOTE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageContent = {
       },
       {
         question: `Auto-entrepreneur${NBSP}: comment faire un devis sans TVA${NBSP}?`,
-        answer: `Écrivez votre nom et votre prénom suivis de «${NBSP}EI${NBSP}», votre SIREN, et cochez la case «${NBSP}TVA non applicable, art. 293 B du CGI${NBSP}»${NBSP}: le total HT est le prix à payer. Depuis le 1er septembre 2026, la nouvelle rédaction est «${NBSP}TVA non applicable, art. L.${NBSP}223 et s. du CIBS${NBSP}»${NBSP}; l’ancienne reste acceptée jusqu’au 31 décembre 2027. Dans l’Excel, «${NBSP}Oui${NBSP}» dans les paramètres retire la TVA et affiche la mention.`,
+        answer: `Écrivez votre nom et votre prénom suivis de «${NBSP}EI${NBSP}», votre SIREN, et cochez la case «${NBSP}TVA non applicable, art. 293 B du CGI${NBSP}»${NBSP}: le total HT est le prix à payer. Depuis le 1er${NBSP}septembre 2026, la nouvelle rédaction est «${NBSP}TVA non applicable, art. L.${NBSP}223 et s. du CIBS${NBSP}»${NBSP}; l’ancienne reste acceptée jusqu’au 31${NBSP}décembre 2027. Dans l’Excel, «${NBSP}Oui${NBSP}» dans les paramètres retire la TVA et affiche la mention.`,
       },
       {
         question: `Comment fonctionne la version Excel${NBSP}?`,

@@ -10,6 +10,7 @@ import {
   QUOTE_TEMPLATE_UPDATED_AT,
   QUOTE_TEMPLATE_XLSX_PATH,
 } from '~/core/constants/freeTemplates/quoteTemplate/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 /** English content of the generic quote template page (the files themselves are in French). */
 export const QUOTE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
@@ -32,7 +33,7 @@ export const QUOTE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
   hero: {
     titleBefore: '',
     titleHighlight: 'Quote template',
-    titleAfter: ': free French model in Word, Excel and PDF (+ quote follow-up)',
+    titleAfter: `: free French model in Word, Excel and PDF (+${NBSP}quote follow-up)`,
     reassurances: ['Quote + mentions by trade', 'Excel with VAT and follow-up calculated', 'No sign-up, no email'],
     aboutTitle: 'About the template',
     description:
@@ -117,8 +118,7 @@ export const QUOTE_TEMPLATE_CONTENT_EN: DibodevFreeTemplatePageContent = {
       {
         label: 'Step 1',
         title: 'Check the column for your trade',
-        description:
-          'Start with page 2: if you work in building, home services or removals, your quote has its own list of mentions. In other trades, the six DGCCRF points are the base.',
+        description: `Start with page${NBSP}2: if you work in building, home services or removals, your quote has its own list of mentions. In other trades, the six DGCCRF points are the base.`,
       },
       {
         label: 'Step 2',

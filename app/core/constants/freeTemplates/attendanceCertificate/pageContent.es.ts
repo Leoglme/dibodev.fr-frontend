@@ -10,6 +10,7 @@ import {
   INTERNSHIP_HOST_DUTIES_SOURCE,
   MANDATORY_TRAINING_WORKING_TIME_SOURCE,
 } from '~/core/constants/freeTemplates/attendanceCertificate/pageShared'
+import { NBSP } from '~/core/constants/typography'
 
 export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePageContent = {
   meta: {
@@ -32,7 +33,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePage
   hero: {
     titleBefore: '',
     titleHighlight: 'Certificado de asistencia',
-    titleAfter: ': plantilla gratis en francés, Word, PDF y Excel (+ certificado de prácticas)',
+    titleAfter: `: plantilla gratis en francés, Word, PDF y Excel (+${NBSP}certificado de prácticas)`,
     reassurances: ['Asistencia + fin de prácticas', 'Horas y duración calculadas', 'Sin registro ni e-mail'],
     aboutTitle: 'Sobre la plantilla',
     description:
@@ -89,7 +90,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePage
         format: 'Página 2 del PDF y del Word',
         items: [
           'Los apartados del modelo de Service-Public: entidad de acogida, estudiante, formación seguida y centro, fechas de inicio y de fin',
-          'La duración efectiva total, con la conversión: horas de presencia, días (7 horas = 1 día), meses (22 días = 1 mes)',
+          `La duración efectiva total, con la conversión: horas de presencia, días (7 horas = 1 día), meses (22${NBSP}días = 1 mes)`,
           'El importe total de la gratificación pagada, o «sans objet» (no procede)',
           'Un recuadro opcional para las tareas confiadas al estudiante',
           'Una nota en cuatro puntos: lo que prueba un certificado, las formaciones financiadas, las obligatorias y las prácticas',
@@ -163,8 +164,8 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePage
       },
       {
         contextLabel: 'Duración de las prácticas',
-        title: '7 horas hacen un día, 22 días hacen un mes',
-        text: 'La duración de las prácticas se cuenta en presencia efectiva del estudiante en la entidad de acogida: 7 horas de presencia, seguidas o no, equivalen a un día, y 22 días de presencia a un mes. El máximo de 6 meses se alcanza a las 924 horas de presencia efectiva en el año académico. El Excel hace la conversión.',
+        title: `7 horas hacen un día, 22${NBSP}días hacen un mes`,
+        text: `La duración de las prácticas se cuenta en presencia efectiva del estudiante en la entidad de acogida: 7 horas de presencia, seguidas o no, equivalen a un día, y 22${NBSP}días de presencia a un mes. El máximo de 6 meses se alcanza a las 924 horas de presencia efectiva en el año académico. El Excel hace la conversión.`,
         sourceName: INTERNSHIP_HOST_DUTIES_SOURCE.name,
         sourceUrl: INTERNSHIP_HOST_DUTIES_SOURCE.url,
       },
@@ -227,8 +228,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_ES: DibodevFreeTemplatePage
       },
       {
         question: '¿Cómo se calcula la duración de unas prácticas en días y meses?',
-        answer:
-          'Se parte de las horas de presencia efectiva. 7 horas de presencia, seguidas o no, hacen un día, y 22 días de presencia hacen un mes: 308 horas, por ejemplo, son 44 días, es decir 2 meses. El límite de 6 meses se alcanza a las 924 horas en el año académico. El Excel hace el cálculo al pie de la primera hoja.',
+        answer: `Se parte de las horas de presencia efectiva. 7 horas de presencia, seguidas o no, hacen un día, y 22${NBSP}días de presencia hacen un mes: 308 horas, por ejemplo, son 44${NBSP}días, es decir 2 meses. El límite de 6 meses se alcanza a las 924 horas en el año académico. El Excel hace el cálculo al pie de la primera hoja.`,
       },
       {
         question: '¿Cómo funciona la versión Excel?',

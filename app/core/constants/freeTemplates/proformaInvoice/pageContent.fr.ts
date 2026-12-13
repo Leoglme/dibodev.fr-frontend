@@ -73,7 +73,7 @@ export const PROFORMA_INVOICE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePageConten
         title: 'Facture pro forma',
         format: `Page 1 du PDF et du Word, feuille «${NBSP}Pro forma${NBSP}» de l’Excel`,
         items: [
-          `En tête${NBSP}: la mention «${NBSP}Facture pro forma, document sans valeur comptable${NBSP}», le n° PF, la date d’émission, la date de fin de validité et votre référence`,
+          `En-tête${NBSP}: la mention «${NBSP}Facture pro forma, document sans valeur comptable${NBSP}», le n° PF, la date d’émission, la date de fin de validité et votre référence`,
           `Vous${NBSP}: nom et prénom suivis de «${NBSP}EI${NBSP}», ou dénomination, forme et capital, adresse, SIREN, n° de TVA${NBSP}; le client, son contact et son adresse de livraison`,
           `La raison de l’envoi en cinq cases${NBSP}: acompte, dossier de financement, formalités d’import, accord avant la commande, autre`,
           `10 lignes (12 dans l’Excel)${NBSP}: désignation, quantité, unité, prix unitaire HT, remise, taux de TVA, total HT, plus une ligne pour les frais de transport ou d’emballage`,

@@ -1,4 +1,5 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
+import { NBSP } from '~/core/constants/typography'
 
 // Facts read on 13 December 2026: php.net "Supported Versions" (see `WEBSITE_REPAIR_SERVICE_OFFICIAL_SOURCES`); the rest comes from the other service pages of the site.
 export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
@@ -18,7 +19,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   },
   hero: {
     titlePart1: 'Your website no longer loads? ',
-    titleHighlight1: 'I fix it',
+    titleHighlight1: `I${NBSP}fix${NBSP}it`,
     titlePart2: ' remotely',
     description:
       'I am Léo Guillaume, a freelance developer near Rennes, and I repair broken websites remotely, anywhere in France. The message “There has been a critical error on this website”, a blank page, a 500 error, a site broken after the host changed the PHP version: I first make a copy of the site off the server, I look for the cause, I fix it, and I write down what I found and did. It starts with a free first opinion within 24 hours, by email; a repair starts at €190, with the price written in a quote after the diagnosis, and the WordPress and PHP update costs €190 to €390.',
@@ -130,8 +131,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'A site broken after a PHP version change',
-        description:
-          'According to php.net (“Supported Versions” page, read on 13 December 2026), PHP 8.2 gets no more security fixes after 31 December 2026. Hosts then withdraw the old versions and move sites to a newer one, and an old theme or plugin can then break the site.',
+        description: `According to php.net (“Supported Versions” page, read on 13 December 2026), PHP${NBSP}8.2 gets no more security fixes after 31 December 2026. Hosts then withdraw the old versions and move sites to a newer one, and an old theme or plugin can then break the site.`,
         link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
       },
       {
@@ -142,8 +142,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'A Joomla website',
-        description:
-          'The method is the same: copy, search for the cause, fix, written report. In November 2026, I moved the Joomla website of a psychology practice from Joomla 5.4 to Joomla 6 and from PHP 8.2 to PHP 8.3, with the same layout and the same forms.',
+        description: `The method is the same: copy, search for the cause, fix, written report. In November 2026, I moved the Joomla website of a psychology practice from Joomla${NBSP}5.4 to Joomla${NBSP}6 and from PHP${NBSP}8.2 to PHP${NBSP}8.3, with the same layout and the same forms.`,
         link: { label: 'The Joomla offer and its prices', to: '/en/joomla-website-update' },
       },
       {
@@ -216,8 +215,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         question: 'My host changed the PHP version and my site is broken: what should I do?',
-        answer:
-          'If your host still allows it, going back to the previous version can bring the site back online while the update is done properly. But it only buys time: according to php.net (read on 13 December 2026), PHP 8.2 gets no more security fixes after 31 December 2026, and PHP 8.3 after 31 December 2027. The real repair is to update WordPress, the theme and the plugins on a copy, then move to a supported version: €190 for a brochure website, €390 for an online shop or a busy site.',
+        answer: `If your host still allows it, going back to the previous version can bring the site back online while the update is done properly. But it only buys time: according to php.net (read on 13 December 2026), PHP${NBSP}8.2 gets no more security fixes after 31 December 2026, and PHP${NBSP}8.3 after 31 December 2027. The real repair is to update WordPress, the theme and the plugins on a copy, then move to a supported version: €190 for a brochure website, €390 for an online shop or a busy site.`,
       },
       {
         question: 'My website does not respond at all: is it my host’s fault?',
@@ -248,8 +246,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   },
   relatedArticles: {
     title: 'To understand before you decide',
-    intro:
-      'End of PHP 8.2, hosts dropping old versions, the October 2026 vulnerability, hacked sites, backups: what I have written on these topics.',
+    intro: `End of PHP${NBSP}8.2, hosts dropping old versions, the October 2026 vulnerability, hacked sites, backups: what I have written on these topics.`,
   },
   contactCta: {
     title: 'Send me the link to your website',

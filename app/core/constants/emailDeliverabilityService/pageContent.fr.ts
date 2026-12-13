@@ -6,7 +6,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
   meta: {
     title: `Mails pro en spam${NBSP}: qui règle SPF, DKIM et DMARC${NBSP}?`,
     description: `Vos mails pro arrivent en spam chez vos clients${NBSP}? Léo Guillaume, freelance, règle SPF, DKIM et DMARC à distance. Avis gratuit, réglage à 90${NBSP}€.`,
-    serviceName: 'Réglage de SPF, DKIM et DMARC pour les mails professionnels qui arrivent en spam',
+    serviceName: `Réglage de SPF, DKIM et DMARC pour les mails professionnels qui arrivent en${NBSP}spam`,
   },
   breadcrumbLabel: `Mails en spam${NBSP}: SPF, DKIM et DMARC`,
   shareImage: {
@@ -28,7 +28,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
   offers: {
     anchorId: 'prix',
     eyebrow: 'Repères de prix',
-    title: 'Le réglage se chiffre après le diagnostic',
+    title: `Le réglage à prix fixe${NBSP}: 90${NBSP}€`,
     intro: `Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe${NBSP}: il est écrit dans un devis avant toute modification. Voici aussi les prix que j’affiche pour les interventions les plus proches.`,
     cards: [
       {
@@ -48,7 +48,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         title: 'Passer en Google Workspace',
         price: `À partir de 190${NBSP}€`,
-        description: `Votre Gmail devient professionnel et vous écrivez avec votre adresse professionnelle. Je valide votre nom de domaine, je recrée vos adresses, je bascule la réception chez Google, je règle l’authentification des envois et je teste. L’abonnement Google (6,80 à 8,10${NBSP}€ HT par mois et par boîte, prix lus le 19 novembre 2026) se paie à Google, à votre nom.`,
+        description: `Votre Gmail devient professionnel et vous écrivez avec votre adresse professionnelle. Je valide votre nom de domaine, je recrée vos adresses, je bascule la réception chez Google, je règle l’authentification des envois et je teste. L’abonnement Google (6,80 à 8,10${NBSP}€ HT par mois et par boîte, prix lus le 19${NBSP}novembre 2026) se paie à Google, à votre nom.`,
         isHighlighted: false,
         link: { label: 'L’offre adresse pro dans Gmail', to: '/adresse-mail-professionnelle-gmail' },
       },
@@ -60,12 +60,12 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     ],
     ctaLabel: 'Envoyer mon nom de domaine',
     highlightLabel: 'Toujours la première étape',
-    toolLinkText: 'Vérifier d’abord mon domaine gratuitement',
+    toolLinkText: 'Vérifier mon domaine gratuitement',
   },
   included: {
     anchorId: 'garanties',
     eyebrow: 'Dans chaque réglage',
-    title: 'Ce qui ne change pas, quel que soit votre hébergeur',
+    title: `Ce qui ne change pas, quel${NBSP}que soit votre hébergeur`,
     intro: `Un réglage DNS mal fait peut bloquer tous vos mails d’un coup. D’où ces précautions.`,
     items: [
       {
@@ -79,11 +79,11 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         title: 'Un seul SPF, qui reste lisible',
-        description: `Un seul enregistrement SPF pour le domaine, avec tous vos services, et sous la limite de 10 consultations DNS que fixe la RFC 7208. Au-delà, les destinataires l’ignorent.`,
+        description: `Un seul enregistrement SPF pour le domaine, avec tous vos services, et sous la limite de 10 consultations DNS que fixe la RFC${NBSP}7208. Passé cette limite, les destinataires l’ignorent.`,
       },
       {
         title: 'DMARC durci pas à pas',
-        description: `D’abord une politique p=none avec une adresse de rapports, pour voir sans rien bloquer. Ensuite, après lecture des rapports, quarantine puis reject.`,
+        description: `D’abord une politique p=none avec une adresse de rapports, pour voir sans rien bloquer. Ensuite, après lecture des rapports, p=quarantine puis p=reject.`,
       },
       {
         title: 'Envois testés',
@@ -105,8 +105,8 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     items: [
       {
         title: 'Vos devis arrivent en spam chez vos clients',
-        description: `Orange exige désormais SPF, DKIM et DMARC de tous les expéditeurs, quel que soit le volume (règles mises à jour le 1er septembre 2026)${NBSP}; laposte.net le demande depuis septembre 2025. Un artisan qui écrit à des clients en @orange.fr est concerné dès son premier devis.`,
-        link: { label: 'Tester si mes mails arrivent en spam', to: '/outils/mes-mails-arrivent-en-spam' },
+        description: `Orange exige désormais SPF, DKIM et DMARC de tous les expéditeurs, quel que soit le volume (règles mises à jour le 1er${NBSP}septembre 2026)${NBSP}; laposte.net le demande depuis septembre 2025. Un artisan qui écrit à des clients en @orange.fr est concerné dès son premier devis.`,
+        link: { label: `Tester si mes mails arrivent en${NBSP}spam`, to: '/outils/mes-mails-arrivent-en-spam' },
       },
       {
         title: 'Vos mails reviennent avec un message d’erreur',
@@ -163,7 +163,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         label: 'Tests et suite',
         title: 'Mails de test, compte rendu, puis durcissement',
-        description: `Des mails de test, un compte rendu écrit, puis, après quelques semaines de rapports propres, le passage de DMARC en quarantine et en reject.`,
+        description: `Des mails de test, un compte rendu écrit, puis, après quelques semaines de rapports propres, le passage de DMARC en p=quarantine puis en p=reject.`,
       },
     ],
   },
@@ -181,7 +181,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         question: `J’envoie peu de mails${NBSP}: suis-je concerné${NBSP}?`,
-        answer: `Oui. Le seuil de 5${NBSP}000 messages par jour n’existe que chez Google et Microsoft, et ne concerne que leurs boîtes. Orange exige SPF, DKIM et DMARC de tous les expéditeurs (règles mises à jour le 1er septembre 2026), laposte.net depuis septembre 2025, iCloud sans seuil. Et même chez Gmail, un mail sans SPF ni DKIM peut être refusé avec l’erreur 5.7.26 dès le premier envoi.`,
+        answer: `Oui. Le seuil de 5${NBSP}000 messages par jour n’existe que chez Google et Microsoft, et ne concerne que leurs boîtes. Orange exige SPF, DKIM et DMARC de tous les expéditeurs (règles mises à jour le 1er${NBSP}septembre 2026), laposte.net depuis septembre 2025, iCloud sans seuil. Et même chez Gmail, un mail sans SPF ni DKIM peut être refusé avec l’erreur 5.7.26 dès le premier envoi.`,
       },
       {
         question: `Mon hébergeur a déjà mis le SPF${NBSP}: pourquoi mes mails partent-ils en spam${NBSP}?`,

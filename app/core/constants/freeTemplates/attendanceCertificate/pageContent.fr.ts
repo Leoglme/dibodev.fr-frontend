@@ -32,10 +32,10 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
   hero: {
     titleBefore: '',
     titleHighlight: 'Attestation de présence',
-    titleAfter: `${NBSP}: modèle gratuit Word, PDF et Excel (+ attestation de stage)`,
+    titleAfter: `${NBSP}: modèle gratuit Word, PDF et Excel (+${NBSP}attestation de stage)`,
     reassurances: ['Présence + fin de stage', 'Heures et durée calculées', 'Sans inscription ni e-mail'],
     aboutTitle: 'À propos du modèle',
-    description: `Un participant vous demande une preuve qu’il a suivi votre formation, votre réunion ou votre journée${NBSP}: pour son employeur, son dossier ou ses heures. Ce modèle est écrit pour l’organisateur qui doit la signer, et qui veut n’attester que ce qu’il peut prouver${NBSP}: des dates, des heures, une présence entière ou partielle. La page 1 est l’attestation de présence, la page 2 l’attestation de fin de stage, que l’organisme d’accueil doit remettre${NBSP}; l’Excel calcule les heures et tient le registre des attestations remises.`,
+    description: `Un participant vous demande une preuve qu’il a suivi votre formation, votre réunion ou votre journée${NBSP}: pour son employeur, son dossier ou ses heures. Ce modèle est écrit pour l’organisateur qui doit la signer, et qui veut n’attester que ce qu’il peut prouver${NBSP}: des dates, des heures, une présence entière ou partielle. La page${NBSP}1 est l’attestation de présence, la page${NBSP}2 l’attestation de fin de stage, que l’organisme d’accueil doit remettre${NBSP}; l’Excel calcule les heures et tient le registre des attestations remises.`,
     authorIntro: 'Modèle préparé par',
     authorBio:
       'développeur d’applications métier près de Rennes. Avant d’écrire ce modèle, j’ai lu ce que Service-Public dit de l’attestation de stage et de la durée d’un stage, et ce que le Code du travail dit des formations financées et des formations obligatoires.',
@@ -128,7 +128,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
       {
         label: 'Étape 4',
         title: 'Remettre et garder la trace',
-        description: `Remettez l’attestation au participant et notez-la au registre de l’Excel, avec la date de remise et la pièce conservée. Pour un stagiaire, remplissez la page 2 à la fin du stage${NBSP}: l’organisme d’accueil doit la lui remettre.`,
+        description: `Remettez l’attestation au participant et notez-la au registre de l’Excel, avec la date de remise et la pièce conservée. Pour un stagiaire, remplissez la page${NBSP}2 à la fin du stage${NBSP}: l’organisme d’accueil doit la lui remettre.`,
       },
     ],
   },
@@ -136,7 +136,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
     anchorId: 'regles',
     eyebrow: 'Ce que la règle impose',
     title: 'Ce que la loi dit d’une attestation de présence et de stage',
-    intro: `Signer une attestation engage celui qui la signe, et le stage a ses propres règles. Six points comptent${NBSP}; elles résument les pages officielles lues le jour de la mise à jour et ne remplacent pas l’avis d’un juriste.`,
+    intro: `Signer une attestation engage celui qui la signe, et le stage a ses propres règles. Six points comptent${NBSP}; ils résument les pages officielles lues le jour de la mise à jour et ne remplacent pas l’avis d’un juriste.`,
     facts: [
       {
         contextLabel: 'Code pénal, 441-7',
@@ -154,7 +154,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
       },
       {
         contextLabel: 'Durée d’un stage',
-        title: '7 heures font un jour, 22 jours font un mois',
+        title: `7 heures font un jour, 22${NBSP}jours font un mois`,
         text: `La durée d’un stage se compte en présence effective du stagiaire dans l’organisme d’accueil${NBSP}: 7${NBSP}heures de présence, consécutives ou non, représentent une journée, et 22${NBSP}jours de présence représentent un mois. La durée maximale de 6${NBSP}mois est atteinte dès 924${NBSP}heures de présence effective dans l’année d’enseignement. L’Excel fait cette conversion.`,
         sourceName: INTERNSHIP_HOST_DUTIES_SOURCE.name,
         sourceUrl: INTERNSHIP_HOST_DUTIES_SOURCE.url,
@@ -162,7 +162,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
       {
         contextLabel: 'Modèle de Service-Public',
         title: 'Ce que l’attestation de stage contient',
-        text: `Le modèle d’attestation de stage de Service-Public demande l’organisme d’accueil et son signataire, le stagiaire, la formation suivie et l’organisme de formation, puis les dates de début et de fin du stage, sa durée totale en mois ou en semaines et le montant total de la gratification. La page 2 du modèle reprend ces rubriques et ajoute le détail du calcul.`,
+        text: `Le modèle d’attestation de stage de Service-Public demande l’organisme d’accueil et son signataire, le stagiaire, la formation suivie et l’organisme de formation, puis les dates de début et de fin du stage, sa durée totale en mois ou en semaines et le montant total de la gratification. La page${NBSP}2 du modèle reprend ces rubriques et ajoute le détail du calcul.`,
         sourceName: INTERNSHIP_CERTIFICATE_MODEL_SOURCE.name,
         sourceUrl: INTERNSHIP_CERTIFICATE_MODEL_SOURCE.url,
       },
@@ -192,7 +192,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
       },
       {
         question: `Que doit contenir une attestation de présence${NBSP}?`,
-        answer: `Qui atteste (l’organisateur, son signataire et sa fonction), qui était présent, à quelle action, à quelles dates et pour combien d’heures, si la présence a été entière ou partielle, puis la date, la signature et le cachet. Ajoutez une référence (convention, devis, dossier) pour que le document se rattache à l’action. La page 1 du modèle suit cet ordre.`,
+        answer: `Qui atteste (l’organisateur, son signataire et sa fonction), qui était présent, à quelle action, à quelles dates et pour combien d’heures, si la présence a été entière ou partielle, puis la date, la signature et le cachet. Ajoutez une référence (convention, devis, dossier) pour que le document se rattache à l’action. La page${NBSP}1 du modèle suit cet ordre.`,
       },
       {
         question: `Qui signe l’attestation de présence${NBSP}?`,
@@ -208,7 +208,7 @@ export const ATTENDANCE_CERTIFICATE_TEMPLATE_CONTENT_FR: DibodevFreeTemplatePage
       },
       {
         question: `Faut-il remettre une attestation à la fin d’un stage${NBSP}?`,
-        answer: `Oui, l’organisme d’accueil la remet au stagiaire à la fin du stage. Elle mentionne la durée totale du stage et, si nécessaire, le montant total de la gratification versée. La page 2 du modèle reprend les rubriques du modèle de Service-Public et ajoute la conversion des heures de présence en jours et en mois.`,
+        answer: `Oui, l’organisme d’accueil la remet au stagiaire à la fin du stage. Elle mentionne la durée totale du stage et, si nécessaire, le montant total de la gratification versée. La page${NBSP}2 du modèle reprend les rubriques du modèle de Service-Public et ajoute la conversion des heures de présence en jours et en mois.`,
       },
       {
         question: `Comment calculer la durée d’un stage en jours et en mois${NBSP}?`,

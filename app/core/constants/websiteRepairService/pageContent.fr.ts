@@ -18,7 +18,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   },
   hero: {
     titlePart1: `Votre site ne s’affiche plus${NBSP}? `,
-    titleHighlight1: 'Je le répare',
+    titleHighlight1: `Je${NBSP}le${NBSP}répare`,
     titlePart2: ' à distance',
     description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je répare les sites en panne à distance, partout en France. Message «${NBSP}Il y a eu une erreur critique sur ce site${NBSP}», page blanche, erreur 500, site cassé après un changement de version de PHP chez l’hébergeur${NBSP}: je fais d’abord une copie du site hors du serveur, je cherche la cause, je corrige, et je vous écris ce que j’ai trouvé et fait. Ça commence par un premier avis gratuit sous 24${NBSP}h, par e-mail${NBSP}; la réparation commence à 190${NBSP}€, prix écrit dans un devis après le diagnostic, et la mise à jour de WordPress et de PHP coûte de 190 à 390${NBSP}€.`,
     ctaText: 'Envoyer le lien de mon site',
@@ -124,23 +124,23 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Un site cassé après un changement de version de PHP',
-        description: `D’après php.net (page «${NBSP}Supported Versions${NBSP}», lue le 13 décembre 2026), PHP 8.2 ne reçoit plus de correctifs de sécurité après le 31 décembre 2026. Les hébergeurs retirent ensuite les anciennes versions et font passer les sites sur une version plus récente, et un thème ou une extension ancienne peut alors casser le site.`,
+        description: `D’après php.net (page «${NBSP}Supported Versions${NBSP}», lue le 13${NBSP}décembre 2026), PHP${NBSP}8.2 ne reçoit plus de correctifs de sécurité après le 31${NBSP}décembre 2026. Les hébergeurs retirent ensuite les anciennes versions et font passer les sites sur une version plus récente, et un thème ou une extension ancienne peut alors casser le site.`,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Le site ne répond plus du tout',
         description: `Avant de chercher dans le site, il faut savoir si la panne vient de l’hébergeur. L’outil gratuit «${NBSP}Votre hébergeur est-il en panne${NBSP}?${NBSP}» de ce site affiche l’état annoncé par six hébergeurs.`,
-        link: { label: 'Voir si mon hébergeur est en panne', to: '/outils/hebergeur-en-panne' },
+        link: { label: `Voir si mon hébergeur est en${NBSP}panne`, to: '/outils/hebergeur-en-panne' },
       },
       {
         title: 'Un site Joomla',
-        description: `La méthode est la même${NBSP}: copie, recherche de la cause, correction, compte rendu écrit. En novembre 2026, j’ai passé le site Joomla d’un cabinet de psychologie de Joomla 5.4 à Joomla 6 et de PHP 8.2 à PHP 8.3, avec la même présentation et les mêmes formulaires.`,
+        description: `La méthode est la même${NBSP}: copie, recherche de la cause, correction, compte rendu écrit. En novembre 2026, j’ai passé le site Joomla d’un cabinet de psychologie de Joomla${NBSP}5.4 à Joomla${NBSP}6 et de PHP${NBSP}8.2 à PHP${NBSP}8.3, avec la même présentation et les mêmes formulaires.`,
         link: { label: 'L’offre Joomla et ses prix', to: '/mise-a-jour-site-joomla' },
       },
       {
         title: 'Un site qui fait des choses étranges',
         description: `Une redirection vers un autre site, des pages que vous n’avez pas écrites dans Google, une erreur critique apparue sans aucune mise à jour${NBSP}: le site est peut-être piraté. Le nettoyage a sa propre page.`,
-        link: { label: 'L’offre de nettoyage d’un site piraté', to: '/site-wordpress-pirate-nettoyage' },
+        link: { label: `L’offre de nettoyage d’un site${NBSP}piraté`, to: '/site-wordpress-pirate-nettoyage' },
       },
       {
         title: `Pas fait pour${NBSP}: un site fait avec un créateur en ligne`,
@@ -197,7 +197,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Mon hébergeur a changé la version de PHP et mon site est cassé${NBSP}: que faire${NBSP}?`,
-        answer: `Si votre hébergeur le permet encore, revenir à la version d’avant peut remettre le site en ligne, le temps de faire la mise à jour proprement. Mais ce n’est qu’un répit${NBSP}: d’après php.net (lu le 13 décembre 2026), PHP 8.2 ne reçoit plus de correctifs de sécurité après le 31 décembre 2026, et PHP 8.3 après le 31 décembre 2027. La vraie réparation, c’est de mettre WordPress, le thème et les extensions à jour sur une copie, puis de passer sur une version suivie${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé.`,
+        answer: `Si votre hébergeur le permet encore, revenir à la version d’avant peut remettre le site en ligne, le temps de faire la mise à jour proprement. Mais ce n’est qu’un répit${NBSP}: d’après php.net (lu le 13${NBSP}décembre 2026), PHP${NBSP}8.2 ne reçoit plus de correctifs de sécurité après le 31${NBSP}décembre 2026, et PHP${NBSP}8.3 après le 31${NBSP}décembre 2027. La vraie réparation, c’est de mettre WordPress, le thème et les extensions à jour sur une copie, puis de passer sur une version suivie${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé.`,
       },
       {
         question: `Mon site ne répond plus du tout${NBSP}: est-ce la faute de l’hébergeur${NBSP}?`,
@@ -223,7 +223,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   },
   relatedArticles: {
     title: 'Pour comprendre avant de décider',
-    intro: `Fin de PHP 8.2, hébergeur qui arrête les anciennes versions, faille d’octobre 2026, site piraté, sauvegardes${NBSP}: ce que j’ai écrit sur ces sujets.`,
+    intro: `Fin de PHP${NBSP}8.2, hébergeur qui arrête les anciennes versions, faille d’octobre 2026, site piraté, sauvegardes${NBSP}: ce que j’ai écrit sur ces sujets.`,
   },
   contactCta: {
     title: 'Envoyez-moi le lien de votre site',

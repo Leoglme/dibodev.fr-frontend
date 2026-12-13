@@ -8,6 +8,7 @@ export type ShareImagePage =
   | 'priceBarometer'
   | 'websitePriceBarometer'
   | 'townHallWebsitesStudy'
+  | 'softwareEndOfLifeCalendar'
   | 'publicAid'
   | 'projects'
   | 'blog'

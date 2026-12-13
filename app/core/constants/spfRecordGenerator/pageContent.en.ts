@@ -59,7 +59,7 @@ export const SPF_RECORD_GENERATOR_PAGE_EN: DibodevSpfRecordGeneratorPageContent 
     customEntriesLabel: 'Other server or tool (optional)',
     customEntriesPlaceholder: '203.0.113.10\ninclude:spf.example.com',
     customEntriesHint:
-      'An IP address (your website’s server, software installed on your premises) or an include: given by another tool, one per line. You can also paste your current SPF record: v=spf1 and the all ending are skipped.',
+      'An IP address (your website’s server, software installed on your premises) or an include: given by another tool, one per line. You can also paste your current SPF record: the leading v=spf1 and the ending (~all, -all) are skipped.',
     invalidCustomEntriesTemplate:
       'Left out, format not recognised: {entries}. The ptr and redirect terms are not accepted.',
     allQualifierLabel: 'End of the record',
@@ -106,7 +106,7 @@ export const SPF_RECORD_GENERATOR_PAGE_EN: DibodevSpfRecordGeneratorPageContent 
   },
   method: {
     eyebrow: 'Where to paste them',
-    title: 'Three steps at your domain host',
+    title: 'Four steps, from the DNS zone to the check',
     intro:
       'Both records go wherever your domain’s DNS is managed: usually the company that sold you the domain (OVHcloud, IONOS, o2switch, Gandi, LWS…), sometimes Cloudflare.',
     steps: [
@@ -125,8 +125,13 @@ export const SPF_RECORD_GENERATOR_PAGE_EN: DibodevSpfRecordGeneratorPageContent 
       {
         label: 'DMARC',
         title: 'Add the DMARC record',
+        description: 'Create a TXT record named _dmarc with the copied value, then save the zone.',
+      },
+      {
+        label: 'Check',
+        title: 'Check a few hours later',
         description:
-          'Create a TXT record named _dmarc with the copied value. Wait a few hours for DNS to update, then check with the email spam check tool.',
+          'DNS takes a few hours to update. Then test your domain with the “Do my emails land in spam?” tool: it reads your SPF and DMARC records back from public DNS.',
       },
     ],
   },

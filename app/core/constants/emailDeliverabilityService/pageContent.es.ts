@@ -32,7 +32,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
   offers: {
     anchorId: 'precios',
     eyebrow: 'Precios orientativos',
-    title: 'La configuración se presupuesta después del diagnóstico',
+    title: `La configuración a precio fijo: 90${NBSP}€`,
     intro: `La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo: está escrito en un presupuesto antes de cualquier cambio. Estos son también los precios que muestro para las intervenciones más parecidas.`,
     cards: [
       {
@@ -53,7 +53,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         title: 'Pasar a Google Workspace',
         price: `Desde 190${NBSP}€`,
-        description: `Tu Gmail se vuelve profesional y escribes con tu dirección profesional. Valido tu dominio, vuelvo a crear tus direcciones, paso la recepción a Google, configuro la autenticación de los envíos y hago pruebas. La suscripción de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes por buzón, precios leídos el 19 de noviembre de 2026) se paga a Google, a tu nombre.`,
+        description: `Tu Gmail se vuelve profesional y escribes con tu dirección profesional. Valido tu dominio, vuelvo a crear tus direcciones, paso la recepción a Google, configuro la autenticación de los envíos y hago pruebas. La suscripción de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes por buzón, precios leídos el 19${NBSP}de${NBSP}noviembre de 2026) se paga a Google, a tu nombre.`,
         isHighlighted: false,
         link: { label: 'La oferta de correo profesional en Gmail', to: '/es/correo-profesional-gmail' },
       },
@@ -65,7 +65,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     ],
     ctaLabel: 'Enviar mi dominio',
     highlightLabel: 'Siempre el primer paso',
-    toolLinkText: 'Comprobar primero mi dominio gratis',
+    toolLinkText: 'Comprobar mi dominio gratis',
   },
   included: {
     anchorId: 'garantias',
@@ -85,13 +85,12 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Un solo SPF, que siga siendo legible',
-        description:
-          'Un solo registro SPF para el dominio, con todos tus servicios, y por debajo del límite de 10 consultas DNS que fija la RFC 7208. Por encima, los destinatarios lo ignoran.',
+        description: `Un solo registro SPF para el dominio, con todos tus servicios, y por debajo del límite de 10 consultas DNS que fija la RFC${NBSP}7208. Por encima, los destinatarios lo ignoran.`,
       },
       {
         title: 'DMARC endurecido paso a paso',
         description:
-          'Primero una política p=none con una dirección para los informes, para ver sin bloquear nada. Después, tras leer los informes, quarantine y luego reject.',
+          'Primero una política p=none con una dirección para los informes, para ver sin bloquear nada. Después, tras leer los informes, p=quarantine y luego p=reject.',
       },
       {
         title: 'Envíos probados',
@@ -114,8 +113,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     items: [
       {
         title: 'Tus presupuestos llegan al spam de tus clientes',
-        description:
-          'Orange exige ahora SPF, DKIM y DMARC a todos los remitentes, sea cual sea el volumen (reglas actualizadas el 1 de septiembre de 2026); laposte.net los pide desde septiembre de 2025. Un profesional que escribe a clientes con @orange.fr está afectado desde el primer presupuesto.',
+        description: `Orange exige ahora SPF, DKIM y DMARC a todos los remitentes, sea cual sea el volumen (reglas actualizadas el 1${NBSP}de${NBSP}septiembre de 2026); laposte.net los pide desde septiembre de 2025. Un profesional que escribe a clientes con @orange.fr está afectado desde el primer presupuesto.`,
         link: { label: 'Comprobar si mis correos llegan a spam', to: '/es/herramientas/correos-llegan-a-spam' },
       },
       {
@@ -182,7 +180,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         label: 'Pruebas y siguientes pasos',
         title: 'Correos de prueba, informe escrito y después endurecimiento',
         description:
-          'Correos de prueba, un informe escrito y, tras unas semanas de informes limpios, el paso de DMARC a quarantine y a reject.',
+          'Correos de prueba, un informe escrito y, tras unas semanas de informes limpios, el paso de DMARC a p=quarantine y luego a p=reject.',
       },
     ],
   },
@@ -201,7 +199,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         question: 'Envío pocos correos: ¿me afecta?',
-        answer: `Sí. El umbral de 5000 mensajes al día solo existe en Google y Microsoft, y solo afecta a sus propios buzones. Orange exige SPF, DKIM y DMARC a todos los remitentes (reglas actualizadas el 1 de septiembre de 2026), laposte.net desde septiembre de 2025, iCloud sin umbral. E incluso en Gmail, un correo sin SPF ni DKIM puede ser rechazado con el error 5.7.26 desde el primer envío.`,
+        answer: `Sí. El umbral de 5000 mensajes al día solo existe en Google y Microsoft, y solo afecta a sus propios buzones. Orange exige SPF, DKIM y DMARC a todos los remitentes (reglas actualizadas el 1${NBSP}de${NBSP}septiembre de 2026), laposte.net desde septiembre de 2025, iCloud sin umbral. E incluso en Gmail, un correo sin SPF ni DKIM puede ser rechazado con el error 5.7.26 desde el primer envío.`,
       },
       {
         question: 'Mi hosting ya puso el SPF: ¿por qué mis correos van a spam?',

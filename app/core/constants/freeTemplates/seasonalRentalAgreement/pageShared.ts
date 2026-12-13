@@ -5,7 +5,7 @@ import type { DibodevSourceReference } from '~/core/types/DibodevSoftwareToolPag
 // - https://www.service-public.gouv.fr/particuliers/vosdroits/F2043 (checked by Service-Public on 21 May 2026)
 // - https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/location-immobiliere-saisonniere
 // - https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/acompte-arrhes-avoir (written on 21 November 2019)
-// - https://www.economie.gouv.fr/entreprises/taxe-sejour-tourisme (written on 15 January 2026)
+// - https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/autres-impots-et-taxes/taxe-de-sejour-quelles-sont-les-obligations-des-hebergeurs (written on 15 January 2026)
 
 /** Day the template and the rules were last checked: move it when the files or the facts change. */
 export const SEASONAL_RENTAL_AGREEMENT_TEMPLATE_UPDATED_AT: string = '2026-12-13'
@@ -51,5 +51,5 @@ export const ADVANCE_PAYMENT_QUALIFICATION_SOURCE: DibodevSourceReference = {
 /** Bercy Infos Entreprises, tourist tax: per-night tax shown apart on the invoice, minors exempt, rates on taxesejour.impots.gouv.fr. */
 export const TOURIST_TAX_HOST_DUTIES_SOURCE: DibodevSourceReference = {
   name: 'economie.gouv.fr',
-  url: 'https://www.economie.gouv.fr/entreprises/taxe-sejour-tourisme',
+  url: 'https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/autres-impots-et-taxes/taxe-de-sejour-quelles-sont-les-obligations-des-hebergeurs',
 }

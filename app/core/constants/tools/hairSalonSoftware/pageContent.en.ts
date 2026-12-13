@@ -151,7 +151,7 @@ export const HAIR_SALON_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         contextLabel: 'French Crafts Code, article L121-1',
         title: 'A salon under the control of a qualified person',
-        text: 'A hair salon works under the effective and permanent control of a person holding a BP or a BM (French master hairdressing diplomas), or failing that, with 3 years of professional practice. The owner can work without a BP if someone present in the salon holds one. For home visits, the person doing the hair holds at least the CAP in hairdressing. In beauty care, a CAP or an equivalent diploma is required (article R121-2).',
+        text: 'A hair salon works under the effective and permanent control of a person holding a BP or a BM (French master hairdressing diplomas), or failing that, with 3 years of professional practice. The owner can work without a BP if someone present in the salon holds one. For home visits, the person doing the hair holds at least the CAP in hairdressing, or failing that, has 3 years of professional practice. In beauty care, a CAP or an equivalent diploma is required (article R121-2).',
         sourceName: HAIR_AND_BEAUTY_RULES_SOURCE.name,
         sourceUrl: HAIR_AND_BEAUTY_RULES_SOURCE.url,
       },
@@ -329,7 +329,7 @@ export const HAIR_SALON_PAGE_CONTENT_EN: DibodevSoftwareToolPageContent = {
       {
         question: 'Do you need a BP to open a hair salon in France?',
         answer:
-          'The salon works under the effective and permanent control of a person holding a BP or a BM, or failing that, with 3 years of professional practice. So you can open without a BP if someone present in the salon holds one. To do hair in clients’ homes, the person doing the hair needs at least the CAP in hairdressing. In beauty care, a CAP or an equivalent diploma is enough (DGCCRF).',
+          'The salon works under the effective and permanent control of a person holding a BP or a BM, or failing that, with 3 years of professional practice. So you can open without a BP if someone present in the salon holds one. To do hair in clients’ homes, the person doing the hair needs at least the CAP in hairdressing, or failing that, 3 years of professional practice. In beauty care, a CAP or an equivalent diploma is enough (DGCCRF).',
       },
       {
         question: 'Do you have to give the client a bill?',
