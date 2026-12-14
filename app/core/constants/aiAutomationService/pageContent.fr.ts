@@ -147,11 +147,13 @@ export const AI_AUTOMATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         title: `Pas besoin de moi${NBSP}: un outil tout fait suffit`,
         description:
           'Parfois, la fonction qu’il vous faut existe déjà dans votre messagerie ou dans votre logiciel, ou un outil du marché fait le travail pour quelques réglages. Quand c’est votre cas, je vous le dis dès le premier avis, et vous n’avez rien à me commander.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: laisser l’IA décider seule, ni l’urgence`,
         description:
           'Je ne construis pas un outil qui refuse un client, fixe un prix ou tranche un litige sans qu’une personne ait relu. Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place.',
+        isOutOfScope: true,
       },
     ],
   },

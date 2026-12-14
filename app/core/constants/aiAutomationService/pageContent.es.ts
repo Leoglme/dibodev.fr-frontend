@@ -156,11 +156,13 @@ export const AI_AUTOMATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         title: 'No me necesitas: basta con una herramienta ya hecha',
         description:
           'A veces la función que necesitas ya existe en tu correo o en tu programa, o una herramienta del mercado hace el trabajo con unos pocos ajustes. Cuando es tu caso, te lo digo en la primera opinión, y no tienes nada que encargarme.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: dejar que la IA decida sola, ni las urgencias',
         description:
           'No construyo una herramienta que rechace a un cliente, fije un precio o resuelva un conflicto sin que una persona lo haya revisado. No hago reparaciones en la misma hora ni intervengo in situ.',
+        isOutOfScope: true,
       },
     ],
   },

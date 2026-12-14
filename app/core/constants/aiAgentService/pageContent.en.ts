@@ -156,16 +156,19 @@ export const AI_AGENT_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         title: 'You do not need me: few requests, or a ready-made chat',
         description:
           'If you get three requests a week, a good contact form is enough. If the chat built into software you already use covers your need, I tell you so in the first opinion, and you have nothing to order from me.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: regulated advice with nobody to approve it',
         description:
           'I do not build an assistant that gives medical or legal advice on its own. In those trades, it can direct people, take a request or answer about practical matters, but a qualified person approves the rest.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: letting the AI commit the business, or emergencies',
         description:
           'I do not build an assistant that grants a refund, sets a price or confirms a commitment on its own. I do not do repairs within the hour and I do not work on site.',
+        isOutOfScope: true,
       },
     ],
   },

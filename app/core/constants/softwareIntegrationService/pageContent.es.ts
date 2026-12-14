@@ -148,6 +148,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         title: 'No me necesitas: basta con un conector ya hecho',
         description:
           'Algunos programas se conectan entre sí con un ajuste o con un conector que vende su editor. Cuando es tu caso, te lo digo en la primera opinión, y no tienes nada que encargarme.',
+        isOutOfScope: true,
       },
       {
         title: 'No es posible: un programa cerrado',
@@ -158,6 +159,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         title: 'No es para: los grandes programas de empresa, las urgencias, los desplazamientos',
         description:
           'No conecto un software empresarial como SAP, ni un programa escrito con una tecnología con la que no trabajo. No hago reparaciones en la misma hora ni intervengo in situ.',
+        isOutOfScope: true,
       },
     ],
   },

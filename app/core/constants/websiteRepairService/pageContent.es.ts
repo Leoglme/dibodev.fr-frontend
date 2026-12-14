@@ -155,10 +155,12 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         title: 'No está pensado para: una web hecha con un creador online',
         description:
           'Con Wix, Jimdo o Shopify, la parte técnica la gestiona la plataforma. Si la web ya no se muestra, su soporte es el interlocutor adecuado; te lo digo en la primera opinión.',
+        isOutOfScope: true,
       },
       {
         title: 'No está pensado para: la urgencia que hay que resolver en una hora',
         description: `No hago guardias y no me desplazo. Respondo en 24${NBSP}h, primero por correo y después por teléfono. Una gran plataforma que no puede esperar necesita un equipo con servicio de guardia.`,
+        isOutOfScope: true,
       },
     ],
   },

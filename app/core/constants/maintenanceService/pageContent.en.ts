@@ -151,16 +151,19 @@ export const MAINTENANCE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         title: 'Not for: a site built with an online website builder',
         description:
           'With Wix, Jimdo or another online website builder, the provider handles the technical updates. You do not need me for that.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: night and weekend on-call',
         description:
           'I do not promise work at night or at weekends, nor repairs within the hour. A large platform that needs this should go to a team that provides on-call cover.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: on-site work',
         description:
           'I do not work on site. Everything is done remotely, with the access, by email first, then by phone.',
+        isOutOfScope: true,
       },
     ],
   },

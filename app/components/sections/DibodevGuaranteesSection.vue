@@ -10,10 +10,11 @@
           class="flex gap-4 rounded-lg border border-gray-300 bg-white p-6"
         >
           <span
-            class="bg-accent-tint text-primary flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
+            :class="guarantee.isOutOfScope ? 'bg-gray-800 text-gray-200' : 'bg-accent-tint text-primary'"
             aria-hidden="true"
           >
-            <DibodevIcon name="Check" mode="stroke" :width="18" :height="18" />
+            <DibodevIcon :name="guarantee.isOutOfScope ? 'X' : 'Check'" mode="stroke" :width="18" :height="18" />
           </span>
           <div class="grid gap-1.5">
             <h3 class="text-lg leading-snug font-medium text-gray-100">{{ guarantee.title }}</h3>
@@ -60,7 +61,7 @@ const COLUMNS_CLASSES: Record<DibodevGuaranteesColumns, string> = {
 }
 
 /**
- * "What you get" section: concrete guarantees listed with check marks.
+ * "What you get" section: concrete guarantees listed with check marks, and a cross for the cases the offer does not cover.
  */
 const props: DibodevGuaranteesSectionProps = defineProps({
   anchorId: {

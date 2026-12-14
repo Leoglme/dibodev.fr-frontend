@@ -42,11 +42,11 @@
 
     <div ref="contactBlock" class="border-t border-gray-300 pt-6">
       <div v-if="props.conversionView === 'cta'" class="grid gap-4">
-        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
+        <div class="flex flex-col items-center gap-3">
           <DibodevButton icon="ArrowRight" iconPosition="right" class="w-full sm:w-auto" @click="emit('open-form')">
             {{ props.result.ctaLabel }}
           </DibodevButton>
-          <p class="text-center text-[15px] text-gray-200 sm:text-left">
+          <p class="text-center text-[15px] text-gray-200">
             {{ t('quizTunnel.callMe') }}
             <a
               :href="`tel:${PHONE_E164}`"
@@ -57,7 +57,7 @@
             </a>
           </p>
         </div>
-        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-sm text-gray-200 sm:justify-start">
+        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-sm text-gray-200">
           <li v-for="reassuranceKey in CTA_REASSURANCE_KEYS" :key="reassuranceKey" class="flex items-center gap-1.5">
             <DibodevIcon
               name="Check"

@@ -153,15 +153,18 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         title: 'No es para: una web que no es ni WordPress ni Joomla',
         description:
           'Una tienda PrestaShop o Shopify, una web Wix, una herramienta con la que no trabajo: te lo digo en la primera opinión, en lugar de aprender a tu costa con una web hackeada.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: una urgencia que resolver en la misma hora',
         description: `No hago guardias ni intervengo in situ. Si la web pone en peligro a tus visitantes, pide enseguida a tu hosting que la ponga en mantenimiento; respondo en 48${NBSP}h, primero por correo.`,
+        isOutOfScope: true,
       },
       {
         title: 'No es para: una investigación o una denuncia',
         description:
           'Limpio y pongo en seguridad; no hago peritajes judiciales. Para Francia, la ficha «Défiguration de site Internet, que faire ?» del sitio oficial cybermalveillance.gouv.fr (leída el 29 de noviembre de 2026) aconseja conservar las pruebas y presentar una denuncia en la comisaría, en la gendarmería o ante el fiscal. Si piensas hacerlo, dímelo antes de la limpieza.',
+        isOutOfScope: true,
       },
     ],
   },

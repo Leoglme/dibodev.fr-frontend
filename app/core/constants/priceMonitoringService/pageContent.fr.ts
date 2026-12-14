@@ -148,11 +148,13 @@ export const PRICE_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         title: `Pas fait pour${NBSP}: des milliers de références sur les grandes places de marché`,
         description:
           'Pour ce besoin, des logiciels de veille tarifaire par abonnement existent, par exemple Prisync, Price2Spy ou NetRivals de Lengow, qui se présentent tous les trois comme des logiciels de suivi des prix concurrents pour le commerce en ligne (sites officiels lus le 29 novembre 2026). Si l’un d’eux couvre votre besoin, je vous le dis au premier avis.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: forcer un site qui refuse, ni le relevé à la minute`,
         description:
           'Je ne relève pas un site qui s’y oppose, ni des pages réservées à un compte qui n’est pas le vôtre. Et l’outil lit chaque jour ou chaque semaine, pas en continu.',
+        isOutOfScope: true,
       },
     ],
   },

@@ -154,16 +154,19 @@ export const AI_AGENT_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         title: 'No me necesitas: pocas solicitudes, o un chat ya hecho',
         description:
           'Si recibes tres solicitudes a la semana, basta con un buen formulario de contacto. Si el chat integrado en un programa que ya usas cubre tu necesidad, te lo digo en la primera opinión, y no tienes nada que encargarme.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: un consejo regulado sin nadie que lo valide',
         description:
           'No construyo un asistente que dé solo un consejo médico o jurídico. En esos oficios puede orientar, tomar una solicitud o responder sobre la organización, pero una persona cualificada valida el resto.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: dejar que la IA comprometa a la empresa, ni las urgencias',
         description:
           'No construyo un asistente que conceda solo un reembolso, fije un precio o confirme un compromiso. No hago reparaciones en la misma hora ni intervengo in situ.',
+        isOutOfScope: true,
       },
     ],
   },

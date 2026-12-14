@@ -151,16 +151,19 @@ export const MAINTENANCE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         title: 'No es para: una web hecha con un creador en línea',
         description:
           'Con Wix, Jimdo u otro creador de webs en línea, es el proveedor quien hace las actualizaciones técnicas. No me necesitas para eso.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: guardias de noche y fin de semana',
         description:
           'No prometo intervenciones de noche ni en fin de semana, ni reparaciones en la hora. Una gran plataforma que lo necesite debe recurrir a un equipo con servicio de guardia.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: el desplazamiento',
         description:
           'No intervengo in situ. Todo se hace a distancia, con los accesos, primero por correo y después por teléfono.',
+        isOutOfScope: true,
       },
     ],
   },

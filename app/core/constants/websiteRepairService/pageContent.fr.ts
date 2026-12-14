@@ -145,10 +145,12 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       {
         title: `Pas fait pour${NBSP}: un site fait avec un créateur en ligne`,
         description: `Avec Wix, Jimdo ou Shopify, c’est l’éditeur qui gère la technique. Si le site ne s’affiche plus, son support est le bon interlocuteur${NBSP}; je vous le dis dès le premier avis.`,
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: l’urgence à traiter dans l’heure`,
         description: `Je ne fais pas d’astreinte et je n’interviens pas sur place. Je réponds sous 24${NBSP}h, par e-mail d’abord, par téléphone ensuite. Une grande plateforme qui ne peut pas attendre doit passer par une équipe qui fait de l’astreinte.`,
+        isOutOfScope: true,
       },
     ],
   },

@@ -156,11 +156,13 @@ export const PRICE_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         title: 'Not for: thousands of products on the big marketplaces',
         description:
           'For that need, subscription price monitoring software exists, for example Prisync, Price2Spy or NetRivals by Lengow, all three of which present themselves as competitor price tracking software for online retail (official sites read on 29 November 2026). If one of them covers your need, I tell you so in the first opinion.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: forcing a website that refuses, or minute-by-minute readings',
         description:
           'I do not read a website that objects to it, or pages reserved for an account that is not yours. And the tool reads every day or every week, not continuously.',
+        isOutOfScope: true,
       },
     ],
   },

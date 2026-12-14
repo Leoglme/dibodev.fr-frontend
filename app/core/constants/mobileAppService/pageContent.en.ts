@@ -161,11 +161,13 @@ export const MOBILE_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         title: 'Not for: games and consumer apps',
         description:
           'I do not build games, nor consumer apps aiming at hundreds of thousands of users. Those projects need a team, not a single freelancer.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: an idea with no budget, or a copy of the website',
         description:
           'A startup idea with no budget, I tell you so frankly in the first opinion. An app that only repeats your website brings nothing to your customers, and Apple asks for an app to go beyond a repackaged website.',
+        isOutOfScope: true,
       },
     ],
   },

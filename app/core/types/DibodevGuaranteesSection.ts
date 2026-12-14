@@ -12,11 +12,13 @@ export type DibodevGuaranteeLink = {
  * @property {string} title - Short promise (e.g. "A tool you own").
  * @property {string} description - One sentence making it concrete.
  * @property {DibodevGuaranteeLink | null} [link] - Optional link under the description, towards a related page.
+ * @property {boolean} [isOutOfScope] - True for a case the offer does not cover ("Not for: …"), shown with a cross.
  */
 export type DibodevGuarantee = {
   title: string
   description: string
   link?: DibodevGuaranteeLink | null
+  isOutOfScope?: boolean
 }
 
 /** Number of tiles per row on large screens. */

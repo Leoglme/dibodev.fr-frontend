@@ -141,6 +141,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
         title: 'You do not need me: one software tool, one or two people',
         description:
           'If your whole business fits in one software tool, its statistics screen is often enough. So is a well-kept spreadsheet, when filling it in takes only a few minutes. I tell you so in the first opinion.',
+        isOutOfScope: true,
       },
       {
         title: 'Not possible: software with no API and no export',
@@ -151,6 +152,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
         title: 'Not for: large groups, or accounting',
         description:
           'A large group that already has a management control team and an analytics tool in place does not need me. And the dashboard shows management figures: it replaces neither your accountant nor your tax return.',
+        isOutOfScope: true,
       },
     ],
   },

@@ -155,11 +155,13 @@ export const PRICE_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         title: 'No es para: miles de referencias en los grandes marketplaces',
         description:
           'Para esa necesidad existen programas de vigilancia de precios por suscripción, por ejemplo Prisync, Price2Spy o NetRivals de Lengow, que se presentan los tres como software de seguimiento de precios de la competencia para el comercio en línea (sitios oficiales leídos el 29 de noviembre de 2026). Si uno de ellos cubre tu necesidad, te lo digo en la primera opinión.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: forzar una web que se niega, ni la lectura al minuto',
         description:
           'No leo una web que se opone, ni páginas reservadas a una cuenta que no es la tuya. Y la herramienta lee cada día o cada semana, no de forma continua.',
+        isOutOfScope: true,
       },
     ],
   },

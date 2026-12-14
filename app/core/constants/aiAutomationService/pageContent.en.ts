@@ -158,11 +158,13 @@ export const AI_AUTOMATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         title: 'You do not need me: a ready-made tool is enough',
         description:
           'Sometimes the feature you need already exists in your mailbox or in your software, or a tool on the market does the job with a few settings. When that is your case, I tell you so in the first opinion, and you have nothing to order from me.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: letting the AI decide alone, or emergencies',
         description:
           'I do not build a tool that turns down a customer, sets a price or settles a dispute without a person having read it. I do not do repairs within the hour and I do not work on site.',
+        isOutOfScope: true,
       },
     ],
   },

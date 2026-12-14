@@ -128,15 +128,18 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         title: `Pas fait pour${NBSP}: une adresse @gmail.com ou @orange.fr`,
         description: `Avec une messagerie grand public, c’est elle qui gère SPF, DKIM et DMARC${NBSP}: vous n’avez accès à aucun de ces réglages. Une adresse à votre nom de domaine, elle, se règle entièrement.`,
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: la promesse de ne plus jamais finir en spam`,
         description: `SPF, DKIM et DMARC ne sont qu’une partie du filtrage. La réputation de l’adresse IP d’envoi, le contenu des messages et les signalements des destinataires comptent aussi${NBSP}: je vous dis ce que je vois, sans garantie que je ne peux pas tenir.`,
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: le déplacement`,
         description:
           'Je n’interviens pas sur place. Tout se passe à distance, avec un accès à votre zone DNS, par e-mail d’abord, par téléphone ensuite.',
+        isOutOfScope: true,
       },
     ],
   },

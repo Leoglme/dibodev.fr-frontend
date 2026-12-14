@@ -153,11 +153,13 @@ export const MOBILE_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         title: `Pas fait pour${NBSP}: les jeux et les applications grand public`,
         description:
           'Je ne développe pas de jeu, ni d’application grand public qui vise des centaines de milliers d’utilisateurs. Ces projets demandent une équipe, pas un freelance seul.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: une idée sans budget, ou une copie du site`,
         description:
           'Une idée de start-up sans budget, je vous le dis franchement au premier avis. Une application qui reprend seulement votre site n’apporte rien à vos clients, et Apple demande qu’une application aille au-delà d’un site web reconditionné.',
+        isOutOfScope: true,
       },
     ],
   },

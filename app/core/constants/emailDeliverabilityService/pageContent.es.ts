@@ -141,16 +141,19 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         title: 'No está pensado para: una dirección @gmail.com u @orange.fr',
         description:
           'Con un servicio de correo para particulares, es el propio servicio el que gestiona SPF, DKIM y DMARC: no tienes acceso a ninguno de estos ajustes. Una dirección con tu propio dominio, en cambio, se configura por completo.',
+        isOutOfScope: true,
       },
       {
         title: 'No está pensado para: la promesa de no volver a caer nunca en spam',
         description:
           'SPF, DKIM y DMARC son solo una parte del filtrado. La reputación de la IP de envío, el contenido de los mensajes y las quejas de los destinatarios también cuentan: te digo lo que veo, sin garantías que no puedo cumplir.',
+        isOutOfScope: true,
       },
       {
         title: 'No está pensado para: el desplazamiento',
         description:
           'No me desplazo. Todo se hace a distancia, con un acceso a tu zona DNS, primero por correo y después por teléfono.',
+        isOutOfScope: true,
       },
     ],
   },

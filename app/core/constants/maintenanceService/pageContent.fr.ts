@@ -146,16 +146,19 @@ export const MAINTENANCE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         title: `Pas fait pour${NBSP}: un site fait avec un créateur en ligne`,
         description:
           'Avec Wix, Jimdo ou un autre créateur de site en ligne, c’est l’éditeur qui fait les mises à jour techniques. Vous n’avez pas besoin de moi pour ça.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: l’astreinte de nuit et de week-end`,
         description:
           'Je ne promets pas d’intervention la nuit ni le week-end, ni de dépannage dans l’heure. Une grande plateforme qui en a besoin doit passer par une équipe qui fait de l’astreinte.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: le déplacement`,
         description:
           'Je n’interviens pas sur place. Tout se passe à distance, avec les accès, par e-mail d’abord, par téléphone ensuite.',
+        isOutOfScope: true,
       },
     ],
   },

@@ -144,6 +144,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
         title: 'No me necesitas: un solo programa, una o dos personas',
         description:
           'Si toda tu actividad cabe en un solo programa, su pantalla de estadísticas suele bastar. Una hoja de cálculo bien llevada también, cuando rellenarla solo lleva unos minutos. Te lo digo en la primera opinión.',
+        isOutOfScope: true,
       },
       {
         title: 'No es posible: un programa sin API ni exportación',
@@ -154,6 +155,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
         title: 'No es para: los grandes grupos ni la contabilidad',
         description:
           'Un gran grupo que ya tiene un equipo de control de gestión y una herramienta de análisis en marcha no me necesita. Y el cuadro de mando muestra cifras de gestión: no sustituye ni a tu gestor contable ni las declaraciones fiscales.',
+        isOutOfScope: true,
       },
     ],
   },

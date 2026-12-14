@@ -148,11 +148,13 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         title: `Pas fait pour${NBSP}: l’urgence dans l’heure, ni le déplacement`,
         description:
           'Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place. Tout se passe à distance, par e-mail d’abord, par téléphone ensuite.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: les gros progiciels`,
         description:
           'Je ne reprends pas un progiciel d’entreprise comme SAP, ni une technologie que je ne pratique pas. Si c’est votre cas, je vous le dis dès le premier avis, plutôt que d’apprendre à vos frais.',
+        isOutOfScope: true,
       },
     ],
   },

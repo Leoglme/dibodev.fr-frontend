@@ -144,6 +144,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
         title: `Pas besoin de moi${NBSP}: un connecteur tout fait suffit`,
         description:
           'Certains logiciels se relient entre eux par un réglage ou par un connecteur que vend leur éditeur. Quand c’est votre cas, je vous le dis dès le premier avis, et vous n’avez rien à me commander.',
+        isOutOfScope: true,
       },
       {
         title: `Pas possible${NBSP}: un logiciel fermé`,
@@ -154,6 +155,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
         title: `Pas fait pour${NBSP}: les gros progiciels, l’urgence, le déplacement`,
         description:
           'Je ne relie pas un progiciel d’entreprise comme SAP, ni un logiciel écrit avec une technologie que je ne pratique pas. Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place.',
+        isOutOfScope: true,
       },
     ],
   },

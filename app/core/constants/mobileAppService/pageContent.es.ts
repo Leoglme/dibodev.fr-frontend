@@ -162,11 +162,13 @@ export const MOBILE_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         title: 'No es para: juegos ni aplicaciones para el gran público',
         description:
           'No desarrollo juegos, ni aplicaciones para el gran público que apuntan a cientos de miles de usuarios. Esos proyectos necesitan un equipo, no un freelance solo.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: una idea sin presupuesto, o una copia de la web',
         description:
           'Una idea de startup sin presupuesto, te lo digo con franqueza en la primera opinión. Una aplicación que solo repite tu web no aporta nada a tus clientes, y Apple pide que una aplicación vaya más allá de una web reempaquetada.',
+        isOutOfScope: true,
       },
     ],
   },

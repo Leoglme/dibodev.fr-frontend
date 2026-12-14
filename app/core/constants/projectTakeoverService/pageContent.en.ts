@@ -156,11 +156,13 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         title: 'Not for: an emergency within the hour, or on-site work',
         description:
           'I do not do repairs within the hour and I do not work on site. Everything is done remotely, by email first, then by phone.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: large enterprise software',
         description:
           'I do not take over enterprise software such as SAP, or a technology I do not work with. If that is your case, I tell you so in the first opinion, rather than learning at your expense.',
+        isOutOfScope: true,
       },
     ],
   },

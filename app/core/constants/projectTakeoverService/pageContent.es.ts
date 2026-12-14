@@ -158,11 +158,13 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         title: 'No es para: una urgencia en la misma hora, ni un desplazamiento',
         description:
           'No hago reparaciones en la misma hora ni intervengo in situ. Todo se hace a distancia, primero por correo y después por teléfono.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: los grandes programas de empresa',
         description:
           'No me hago cargo de un software empresarial como SAP, ni de una tecnología con la que no trabajo. Si es tu caso, te lo digo en la primera opinión, en lugar de aprender a tu costa.',
+        isOutOfScope: true,
       },
     ],
   },

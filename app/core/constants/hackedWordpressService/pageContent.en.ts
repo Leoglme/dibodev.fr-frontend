@@ -154,16 +154,19 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         title: 'Not for: a site that is neither WordPress nor Joomla',
         description:
           'A PrestaShop or Shopify shop, a Wix site, a tool I do not work with: I tell you so in the first opinion, rather than learning at your expense on a hacked site.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: an emergency to handle within the hour',
         description:
           'I am not on call and I do not work on site. If the site puts your visitors at risk, ask your host right away to put it in maintenance mode; I answer within 48 hours, by email first.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: an investigation or a complaint',
         description:
           'I clean and secure; I do not do forensic work for a court. For France, the page “Défiguration de site Internet, que faire ?” of the official site cybermalveillance.gouv.fr (read on 29 November 2026) advises keeping the evidence and filing a complaint with the police, the gendarmerie or the public prosecutor. If you plan to do so, tell me before the clean-up.',
+        isOutOfScope: true,
       },
     ],
   },

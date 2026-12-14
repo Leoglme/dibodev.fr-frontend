@@ -149,6 +149,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         title: 'You do not need me: a ready-made connector is enough',
         description:
           'Some software tools connect to each other through a setting or a connector sold by their publisher. When that is your case, I tell you so in the first opinion, and you have nothing to order from me.',
+        isOutOfScope: true,
       },
       {
         title: 'Not possible: closed software',
@@ -159,6 +160,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         title: 'Not for: large enterprise software, emergencies, on-site work',
         description:
           'I do not connect enterprise software such as SAP, or software written with a technology I do not work with. I do not do repairs within the hour and I do not work on site.',
+        isOutOfScope: true,
       },
     ],
   },

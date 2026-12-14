@@ -136,14 +136,17 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       {
         title: `Pas fait pour${NBSP}: un site qui n’est ni WordPress ni Joomla`,
         description: `Une boutique PrestaShop ou Shopify, un site Wix, un outil que je ne pratique pas${NBSP}: je vous le dis dès le premier avis, plutôt que d’apprendre à vos frais sur un site piraté.`,
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: l’urgence à traiter dans l’heure`,
         description: `Je ne fais pas d’astreinte et je n’interviens pas sur place. Si le site met vos visiteurs en danger, demandez tout de suite à votre hébergeur de le passer en maintenance${NBSP}; je réponds sous 48${NBSP}h, par e-mail d’abord.`,
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: une enquête ou une plainte`,
         description: `Je nettoie et je remets en sécurité${NBSP}; je ne fais pas d’expertise judiciaire. La fiche «${NBSP}Défiguration de site Internet, que faire${NBSP}?${NBSP}» de cybermalveillance.gouv.fr (lue le 29 novembre 2026) conseille de conserver les preuves et de déposer plainte au commissariat, à la gendarmerie ou auprès du procureur. Si vous comptez le faire, dites-le-moi avant le nettoyage.`,
+        isOutOfScope: true,
       },
     ],
   },

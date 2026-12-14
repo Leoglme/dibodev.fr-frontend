@@ -155,11 +155,13 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         title: 'Not for: a site built with an online website builder',
         description:
           'With Wix, Jimdo or Shopify, the provider handles the technical side. If the site no longer loads, its support is the right contact; I tell you so in the first opinion.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: an emergency to handle within the hour',
         description:
           'I do not do on-call work and I do not come on site. I reply within 24 hours, by email first, by phone next. A large platform that cannot wait needs a team with an on-call service.',
+        isOutOfScope: true,
       },
     ],
   },

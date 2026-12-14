@@ -143,16 +143,19 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         title: 'Not for: a @gmail.com or @orange.fr address',
         description:
           'With a consumer mail service, the service itself manages SPF, DKIM and DMARC: you have access to none of these settings. An address on your own domain name, on the other hand, can be set up fully.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: the promise of never landing in spam again',
         description:
           'SPF, DKIM and DMARC are only part of the filtering. The reputation of the sending IP address, the content of the messages and recipients’ complaints count too: I tell you what I see, with no guarantee I cannot keep.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: on-site visits',
         description:
           'I do not come on site. Everything is done remotely, with access to your DNS zone, by email first, by phone next.',
+        isOutOfScope: true,
       },
     ],
   },

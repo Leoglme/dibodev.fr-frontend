@@ -146,16 +146,19 @@ export const AI_AGENT_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         title: `Pas besoin de moi${NBSP}: peu de demandes, ou un chat déjà prêt`,
         description:
           'Si vous recevez trois demandes par semaine, un bon formulaire de contact suffit. Si le chat intégré à un logiciel que vous utilisez déjà couvre votre besoin, je vous le dis dès le premier avis, et vous n’avez rien à me commander.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: un conseil réglementé sans personne pour valider`,
         description:
           'Je ne construis pas un assistant qui donne seul un conseil de santé ou un conseil juridique. Dans ces métiers, il peut orienter, prendre une demande ou répondre sur l’organisation, mais une personne qualifiée valide le reste.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: laisser l’IA engager l’entreprise, ni l’urgence`,
         description:
           'Je ne construis pas un assistant qui accorde seul un remboursement, fixe un prix ou confirme un engagement. Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place.',
+        isOutOfScope: true,
       },
     ],
   },

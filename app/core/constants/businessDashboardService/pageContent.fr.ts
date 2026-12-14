@@ -139,6 +139,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
         title: `Pas besoin de moi${NBSP}: un seul logiciel, une ou deux personnes`,
         description:
           'Si toute votre activité tient dans un seul logiciel, son écran de statistiques suffit souvent. Un tableur bien tenu aussi, quand le remplir ne prend que quelques minutes. Je vous le dis au premier avis.',
+        isOutOfScope: true,
       },
       {
         title: `Pas possible${NBSP}: un logiciel sans API ni export`,
@@ -148,6 +149,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       {
         title: `Pas fait pour${NBSP}: les grands groupes ni la comptabilité`,
         description: `Un grand groupe qui a déjà une équipe de contrôle de gestion et un outil d’analyse en place n’a pas besoin de moi. Et le tableau de bord montre des chiffres de gestion${NBSP}: il ne remplace ni votre expert-comptable, ni la liasse fiscale.`,
+        isOutOfScope: true,
       },
     ],
   },
