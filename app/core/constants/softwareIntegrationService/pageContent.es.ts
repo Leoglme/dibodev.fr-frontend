@@ -154,6 +154,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         title: 'No es posible: un programa cerrado',
         description:
           'Si uno de los dos programas no tiene ni exportación, ni importación, ni API, no se le puede conectar nada de forma limpia. No improviso un robot que haga clic en las pantallas por ti. Te lo digo, y vemos si es mejor cambiar ese programa.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: los grandes programas de empresa, las urgencias, los desplazamientos',

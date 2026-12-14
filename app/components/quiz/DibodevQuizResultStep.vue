@@ -42,7 +42,7 @@
 
     <div ref="contactBlock" class="border-t border-gray-300 pt-6">
       <div v-if="props.conversionView === 'cta'" class="grid gap-4">
-        <div class="flex flex-col items-center gap-3">
+        <div class="flex flex-col items-center gap-4">
           <DibodevButton icon="ArrowRight" iconPosition="right" class="w-full sm:w-auto" @click="emit('open-form')">
             {{ props.result.ctaLabel }}
           </DibodevButton>

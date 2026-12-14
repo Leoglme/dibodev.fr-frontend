@@ -10,8 +10,7 @@
           class="flex gap-4 rounded-lg border border-gray-300 bg-white p-6"
         >
           <span
-            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
-            :class="guarantee.isOutOfScope ? 'bg-gray-800 text-gray-200' : 'bg-accent-tint text-primary'"
+            class="bg-accent-tint text-primary flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
             aria-hidden="true"
           >
             <DibodevIcon :name="guarantee.isOutOfScope ? 'X' : 'Check'" mode="stroke" :width="18" :height="18" />

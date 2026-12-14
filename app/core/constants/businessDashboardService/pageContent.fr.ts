@@ -145,6 +145,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
         title: `Pas possible${NBSP}: un logiciel sans API ni export`,
         description:
           'Si un logiciel n’a ni API ni export, on ne peut lire que ce que vous exportez vous-même à la main. Le tableau de bord peut accepter ce fichier, mais cette partie restera manuelle, et je vous le dis avant.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: les grands groupes ni la comptabilité`,

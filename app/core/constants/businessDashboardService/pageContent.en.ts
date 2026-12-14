@@ -147,6 +147,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
         title: 'Not possible: software with no API and no export',
         description:
           'If a tool has neither an API nor an export, we can only read what you export yourself by hand. The dashboard can accept that file, but that part will stay manual, and I tell you before.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: large groups, or accounting',

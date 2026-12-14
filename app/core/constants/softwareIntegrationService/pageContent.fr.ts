@@ -150,6 +150,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
         title: `Pas possible${NBSP}: un logiciel fermé`,
         description:
           'Si l’un des deux logiciels n’a ni export, ni import, ni API, on ne peut rien y brancher proprement. Je ne bricole pas un robot qui clique à votre place sur les écrans. Je vous le dis, et on regarde s’il vaut mieux changer ce logiciel.',
+        isOutOfScope: true,
       },
       {
         title: `Pas fait pour${NBSP}: les gros progiciels, l’urgence, le déplacement`,

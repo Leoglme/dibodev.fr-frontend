@@ -150,6 +150,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
         title: 'No es posible: un programa sin API ni exportación',
         description:
           'Si un programa no tiene ni API ni exportación, solo se puede leer lo que exportas tú a mano. El cuadro de mando puede aceptar ese archivo, pero esa parte seguirá siendo manual, y te lo digo antes.',
+        isOutOfScope: true,
       },
       {
         title: 'No es para: los grandes grupos ni la contabilidad',

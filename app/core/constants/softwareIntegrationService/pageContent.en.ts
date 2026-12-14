@@ -155,6 +155,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         title: 'Not possible: closed software',
         description:
           'If one of the two tools has no export, no import and no API, nothing can be plugged into it cleanly. I do not hack together a robot that clicks on the screens for you. I tell you so, and we look at whether it is better to replace that tool.',
+        isOutOfScope: true,
       },
       {
         title: 'Not for: large enterprise software, emergencies, on-site work',
