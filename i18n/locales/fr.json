@@ -231,6 +231,14 @@
     "siteMaintenance": "Maintenance de site ou d’application",
     "websiteRepair": "Dépannage de site en panne",
     "emailSpamFix": "Mails en spam : SPF, DKIM, DMARC",
+    "wordpressWhiteScreen": "Site WordPress en page blanche",
+    "databaseConnectionError": "Erreur de connexion à la base de données",
+    "contactFormRepair": "Formulaire de contact qui n’envoie plus",
+    "hostingMigration": "Changer d’hébergeur",
+    "prestashopUpdate": "Mise à jour PrestaShop 1.7",
+    "drupalMigration": "Sortir de Drupal 7",
+    "outdatedWordpressUpdate": "Mise à jour d’un vieux site WordPress",
+    "accessMigration": "Remplacer une base Access",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "pricing": "Tarifs",
     "about": "À propos",
@@ -803,6 +811,30 @@
       },
       "emailSpamFix": {
         "message": "Bonjour,\nmes mails professionnels arrivent en spam chez mes clients (ou ne sont plus reçus) et je cherche quelqu'un pour régler SPF, DKIM et DMARC.\nMon nom de domaine : \nCe qui envoie des mails en mon nom (boîte mail, logiciel de factures, newsletter, formulaire du site) : \nLe message d'erreur reçu, s'il y en a un : \nMon hébergeur, si je le connais : "
+      },
+      "wordpressWhiteScreen": {
+        "message": "Bonjour,\nmon site WordPress affiche une page blanche (ou son administration est blanche) et je cherche quelqu'un pour le réparer.\nLe lien de mon site : \nCe que je vois (page blanche, erreur critique, message de maintenance…) et depuis quand : \nCe qui a changé juste avant (mise à jour, extension, thème, version de PHP) : \nL'e-mail « mode de récupération » de WordPress, si je l'ai reçu : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "databaseConnectionError": {
+        "message": "Bonjour,\nmon site affiche « Erreur lors de la connexion à la base de données » et je cherche quelqu'un pour le réparer.\nLe lien de mon site : \nAvec quoi il est fait, si je le sais (WordPress, Joomla, sur mesure…) et depuis quand l'erreur s'affiche : \nCe qui a changé juste avant (mot de passe, déménagement, mise à jour, hébergeur) : \nMon hébergeur : \nLes accès que j'ai (administration, hébergement, FTP, base de données) : "
+      },
+      "contactFormRepair": {
+        "message": "Bonjour,\nle formulaire de contact de mon site n'envoie plus les messages (je ne reçois plus rien) et je cherche quelqu'un pour le réparer.\nLe lien de mon site : \nCe que je vois quand j'envoie un message, et depuis quand : \nL'adresse qui doit recevoir les messages : \nCe qui a changé juste avant (mise à jour, extension, hébergeur) : "
+      },
+      "hostingMigration": {
+        "message": "Bonjour,\nje veux changer d'hébergeur pour mon site internet, sans coupure et sans perdre mes mails, et je cherche quelqu'un pour s'en occuper.\nLe lien de mon site : \nMon hébergeur actuel et celui que je vise (si je l'ai choisi) : \nLe nombre de boîtes mail à mon nom de domaine : \nLes accès que j'ai (hébergement, nom de domaine, administration) : "
+      },
+      "prestashopUpdate": {
+        "message": "Bonjour,\nma boutique est en PrestaShop 1.7 et je cherche quelqu'un pour la mettre à jour (vers PrestaShop 8 ou 9).\nLe lien de ma boutique : \nMa version exacte de PrestaShop, si je la connais : \nMon thème et le nombre de modules à peu près : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "drupalMigration": {
+        "message": "Bonjour,\nmon site est en Drupal 7, il ne reçoit plus de mises à jour de sécurité et je cherche quelqu'un pour le migrer.\nLe lien de mon site : \nÀ quoi il sert (présentation, actualités, espace membres, outil interne) : \nSon nombre de pages et de langues, à peu près : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "outdatedWordpressUpdate": {
+        "message": "Bonjour,\nmon site WordPress n'a pas été mis à jour depuis des années et je cherche quelqu'un pour le remettre à jour sans tout casser.\nLe lien de mon site : \nSa dernière mise à jour, à peu près : \nCe que je sais du site (thème, constructeur de pages, boutique, formulaires) : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "accessMigration": {
+        "message": "Bonjour,\nnotre entreprise tourne sur une base Access (ou un fichier Excel à macros) et je cherche quelqu'un pour la remplacer par une application web.\nCe que fait la base (clients, stock, devis, planning…) : \nLe nombre de personnes qui s'en servent : \nCe qui nous gêne aujourd'hui (accès à distance, lenteurs, plus personne pour la modifier) : \nCe que je peux envoyer (le fichier, des captures d'écran) : "
       },
       "pricing": {
         "message": "Bonjour,\nj'ai vu vos tarifs et j'aimerais un devis.\nCe dont j'ai besoin (site, logiciel, automatisation, intervention sur un site existant) : \nMon activité et le nombre de personnes concernées : \nCe que j'ai déjà (site, logiciels, fichiers) : \nMon échéance, s'il y en a une : "

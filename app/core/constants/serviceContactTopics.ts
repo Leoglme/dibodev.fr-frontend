@@ -8,6 +8,14 @@ import { MOBILE_APP_SERVICE_CONTACT_TOPIC } from '~/core/constants/mobileAppServ
 import { MAINTENANCE_SERVICE_CONTACT_TOPIC } from '~/core/constants/maintenanceService/pageShared'
 import { WEBSITE_REPAIR_SERVICE_CONTACT_TOPIC } from '~/core/constants/websiteRepairService/pageShared'
 import { EMAIL_DELIVERABILITY_SERVICE_CONTACT_TOPIC } from '~/core/constants/emailDeliverabilityService/pageShared'
+import { WORDPRESS_WHITE_SCREEN_SERVICE_CONTACT_TOPIC } from '~/core/constants/wordpressWhiteScreenService/pageShared'
+import { DATABASE_CONNECTION_ERROR_SERVICE_CONTACT_TOPIC } from '~/core/constants/databaseConnectionErrorService/pageShared'
+import { CONTACT_FORM_REPAIR_SERVICE_CONTACT_TOPIC } from '~/core/constants/contactFormRepairService/pageShared'
+import { HOSTING_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/hostingMigrationService/pageShared'
+import { PRESTASHOP_UPDATE_SERVICE_CONTACT_TOPIC } from '~/core/constants/prestashopUpdateService/pageShared'
+import { DRUPAL_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/drupalMigrationService/pageShared'
+import { OUTDATED_WORDPRESS_UPDATE_SERVICE_CONTACT_TOPIC } from '~/core/constants/outdatedWordpressUpdateService/pageShared'
+import { ACCESS_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/accessMigrationService/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
 /** Translation key of the prefilled contact message, for each `?topic=` sent by a service page. */
@@ -22,5 +30,13 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [MAINTENANCE_SERVICE_CONTACT_TOPIC]: 'contact.form.siteMaintenance.message',
   [WEBSITE_REPAIR_SERVICE_CONTACT_TOPIC]: 'contact.form.websiteRepair.message',
   [EMAIL_DELIVERABILITY_SERVICE_CONTACT_TOPIC]: 'contact.form.emailSpamFix.message',
+  [WORDPRESS_WHITE_SCREEN_SERVICE_CONTACT_TOPIC]: 'contact.form.wordpressWhiteScreen.message',
+  [DATABASE_CONNECTION_ERROR_SERVICE_CONTACT_TOPIC]: 'contact.form.databaseConnectionError.message',
+  [CONTACT_FORM_REPAIR_SERVICE_CONTACT_TOPIC]: 'contact.form.contactFormRepair.message',
+  [HOSTING_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.hostingMigration.message',
+  [PRESTASHOP_UPDATE_SERVICE_CONTACT_TOPIC]: 'contact.form.prestashopUpdate.message',
+  [DRUPAL_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.drupalMigration.message',
+  [OUTDATED_WORDPRESS_UPDATE_SERVICE_CONTACT_TOPIC]: 'contact.form.outdatedWordpressUpdate.message',
+  [ACCESS_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.accessMigration.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

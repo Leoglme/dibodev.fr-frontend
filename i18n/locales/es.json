@@ -230,6 +230,14 @@
     "siteMaintenance": "Mantenimiento de web o aplicación",
     "websiteRepair": "Reparación de web caída",
     "emailSpamFix": "Correos en spam: SPF, DKIM, DMARC",
+    "wordpressWhiteScreen": "WordPress en pantalla blanca",
+    "databaseConnectionError": "Error de conexión a la base de datos",
+    "contactFormRepair": "Formulario de contacto que no funciona",
+    "hostingMigration": "Cambiar de hosting",
+    "prestashopUpdate": "Actualización de PrestaShop 1.7",
+    "drupalMigration": "Salir de Drupal 7",
+    "outdatedWordpressUpdate": "Actualizar un WordPress antiguo",
+    "accessMigration": "Sustituir una base Access",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
@@ -803,6 +811,30 @@
       },
       "emailSpamFix": {
         "message": "Hola,\nmis correos profesionales llegan al spam de mis clientes (o ya no llegan) y busco a alguien que configure SPF, DKIM y DMARC.\nMi dominio: \nLo que envía correos en mi nombre (buzón, programa de facturas, newsletter, formulario de la web): \nEl mensaje de error recibido, si lo hay: \nMi hosting, si lo sé: "
+      },
+      "wordpressWhiteScreen": {
+        "message": "Hola,\nmi web WordPress muestra una página en blanco (o su administración está en blanco) y busco a alguien que la repare.\nEl enlace de mi web: \nLo que veo (página en blanco, error crítico, mensaje de mantenimiento…) y desde cuándo: \nLo que cambió justo antes (actualización, plugin, tema, versión de PHP): \nEl correo de WordPress sobre el «modo de recuperación», si lo he recibido: \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "databaseConnectionError": {
+        "message": "Hola,\nmi web muestra «Error al establecer una conexión con la base de datos» y busco a alguien que la repare.\nEl enlace de mi web: \nCon qué está hecha, si lo sé (WordPress, Joomla, a medida…) y desde cuándo aparece el error: \nLo que cambió justo antes (contraseña, mudanza, actualización, hosting): \nMi hosting: \nLos accesos que tengo (administración, hosting, FTP, base de datos): "
+      },
+      "contactFormRepair": {
+        "message": "Hola,\nel formulario de contacto de mi web ya no envía los mensajes (no recibo nada) y busco a alguien que lo repare.\nEl enlace de mi web: \nLo que veo cuando envío un mensaje, y desde cuándo: \nLa dirección que debe recibir los mensajes: \nLo que cambió justo antes (actualización, plugin, hosting): "
+      },
+      "hostingMigration": {
+        "message": "Hola,\nquiero cambiar de hosting para mi web, sin cortes y sin perder mis correos, y busco a alguien que se encargue.\nEl enlace de mi web: \nMi hosting actual y el que busco (si ya lo he elegido): \nEl número de buzones de mi dominio: \nLos accesos que tengo (hosting, dominio, administración): "
+      },
+      "prestashopUpdate": {
+        "message": "Hola,\nmi tienda está en PrestaShop 1.7 y busco a alguien para actualizarla (a PrestaShop 8 o 9).\nEl enlace de mi tienda: \nMi versión exacta de PrestaShop, si la sé: \nMi tema y el número aproximado de módulos: \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "drupalMigration": {
+        "message": "Hola,\nmi web está en Drupal 7, ya no recibe actualizaciones de seguridad y busco a alguien para migrarla.\nEl enlace de mi web: \nPara qué sirve (presentación, noticias, área de socios, herramienta interna): \nSu número aproximado de páginas e idiomas: \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "outdatedWordpressUpdate": {
+        "message": "Hola,\nmi web WordPress no se actualiza desde hace años y busco a alguien que la ponga al día sin romperla.\nEl enlace de mi web: \nSu última actualización, más o menos: \nLo que sé de la web (tema, maquetador, tienda, formularios): \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "accessMigration": {
+        "message": "Hola,\nnuestra empresa funciona con una base Access (o un Excel con macros) y busco a alguien que la sustituya por una aplicación web.\nLo que hace la base (clientes, stock, presupuestos, planificación…): \nCuántas personas la usan: \nLo que nos molesta hoy (acceso a distancia, lentitud, nadie para modificarla): \nLo que puedo enviar (el archivo, capturas de pantalla): "
       },
       "pricing": {
         "message": "Hola,\nhe visto tus tarifas y me gustaría un presupuesto.\nLo que necesito (web, software, automatización, intervención en una web existente): \nMi actividad y cuántas personas participan: \nLo que ya tengo (web, programas, archivos): \nMi plazo, si lo hay: "

@@ -230,6 +230,14 @@
     "siteMaintenance": "Website or app maintenance",
     "websiteRepair": "Broken website repair",
     "emailSpamFix": "Emails in spam: SPF, DKIM, DMARC",
+    "wordpressWhiteScreen": "WordPress white screen fix",
+    "databaseConnectionError": "Database connection error fix",
+    "contactFormRepair": "Contact form not working",
+    "hostingMigration": "Website hosting migration",
+    "prestashopUpdate": "PrestaShop 1.7 upgrade",
+    "drupalMigration": "Moving off Drupal 7",
+    "outdatedWordpressUpdate": "Outdated WordPress site update",
+    "accessMigration": "Replace an Access database",
     "endOfLifeCalendar": "End of support calendar",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
@@ -803,6 +811,30 @@
       },
       "emailSpamFix": {
         "message": "Hello,\nmy business emails land in my customers' spam (or are no longer received) and I am looking for someone to set up SPF, DKIM and DMARC.\nMy domain name: \nWhat sends emails in my name (mailbox, invoicing software, newsletter, website form): \nThe error message I received, if any: \nMy host, if I know it: "
+      },
+      "wordpressWhiteScreen": {
+        "message": "Hello,\nmy WordPress site shows a blank page (or its admin is blank) and I am looking for someone to repair it.\nThe link to my website: \nWhat I see (blank page, critical error, maintenance message…) and since when: \nWhat changed just before (update, plugin, theme, PHP version): \nThe WordPress \"recovery mode\" email, if I received it: \nThe access I have (admin, hosting, FTP): "
+      },
+      "databaseConnectionError": {
+        "message": "Hello,\nmy website shows \"Error establishing a database connection\" and I am looking for someone to repair it.\nThe link to my website: \nWhat it is built with, if I know (WordPress, Joomla, custom…) and since when the error shows: \nWhat changed just before (password, move, update, host): \nMy host: \nThe access I have (admin, hosting, FTP, database): "
+      },
+      "contactFormRepair": {
+        "message": "Hello,\nmy website contact form no longer sends messages (I receive nothing) and I am looking for someone to fix it.\nThe link to my website: \nWhat I see when I send a message, and since when: \nThe address that should receive the messages: \nWhat changed just before (update, plugin, host): "
+      },
+      "hostingMigration": {
+        "message": "Hello,\nI want to change web host for my website, with no downtime and without losing my emails, and I am looking for someone to take care of it.\nThe link to my website: \nMy current host and the one I am aiming for (if chosen): \nThe number of mailboxes on my domain name: \nThe access I have (hosting, domain name, admin): "
+      },
+      "prestashopUpdate": {
+        "message": "Hello,\nmy shop runs on PrestaShop 1.7 and I am looking for someone to upgrade it (to PrestaShop 8 or 9).\nThe link to my shop: \nMy exact PrestaShop version, if I know it: \nMy theme and roughly how many modules: \nThe access I have (back office, hosting, FTP): "
+      },
+      "drupalMigration": {
+        "message": "Hello,\nmy site runs on Drupal 7, it no longer gets security updates and I am looking for someone to migrate it.\nThe link to my site: \nWhat it is used for (presentation, news, members' area, internal tool): \nRoughly how many pages and languages: \nThe access I have (admin, hosting, FTP): "
+      },
+      "outdatedWordpressUpdate": {
+        "message": "Hello,\nmy WordPress site has not been updated for years and I am looking for someone to bring it up to date without breaking it.\nThe link to my website: \nIts last update, roughly: \nWhat I know about the site (theme, page builder, online shop, forms): \nThe access I have (admin, hosting, FTP): "
+      },
+      "accessMigration": {
+        "message": "Hello,\nour business runs on an Access database (or an Excel macro workbook) and I am looking for someone to replace it with a web app.\nWhat the database does (customers, stock, quotes, scheduling…): \nHow many people use it: \nWhat bothers us today (remote access, slowness, nobody left to change it): \nWhat I can send (the file, screenshots): "
       },
       "pricing": {
         "message": "Hello,\nI have seen your prices and I would like a quote.\nWhat I need (website, software, automation, work on an existing site): \nMy business and how many people are involved: \nWhat I already have (website, software, files): \nMy deadline, if there is one: "
