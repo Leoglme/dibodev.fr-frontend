@@ -39,7 +39,7 @@ const TOKEN_BYTE_LENGTH: number = 24
 const rateByAddress: Map<string, SecurityAlertRateLimitWindow> = new Map()
 let writeChain: Promise<void> = Promise.resolve()
 
-/** Subscriptions to the vulnerability and hosting outage alerts: confirmation link, unsubscribe link and sending. */
+/** Subscriptions to the vulnerability, hosting outage and Gmail cut-off alerts: confirmation link, unsubscribe link and sending. */
 export class SecurityAlertService {
   /**
    * Records a request and sends the confirmation mail; an already confirmed address is told so without a new mail.
@@ -203,7 +203,7 @@ export class SecurityAlertService {
   }
 
   /**
-   * Sends one alert to every confirmed subscriber of a topic, in their language (French when missing).
+   * Sends one alert to every confirmed subscriber of a topic, in their language (French when missing); the Gmail alert is promised once, so it skips those already written to.
    * @param {SecurityAlertTopic} topic - The topic.
    * @param {Partial<Record<MailLocale, SecurityAlertBroadcastTexts>>} texts - The texts per language.
    * @param {boolean} dryRun - When true, counts the recipients without sending.
@@ -214,7 +214,11 @@ export class SecurityAlertService {
     texts: Partial<Record<MailLocale, SecurityAlertBroadcastTexts>>,
     dryRun: boolean,
   ): Promise<SecurityAlertBroadcastResult> {
-    const recipients: SecurityAlertSubscription[] = await this.listConfirmed(topic)
+    const confirmed: SecurityAlertSubscription[] = await this.listConfirmed(topic)
+    const recipients: SecurityAlertSubscription[] =
+      topic === 'gmail'
+        ? confirmed.filter((subscription: SecurityAlertSubscription): boolean => subscription.lastNotifiedAt === null)
+        : confirmed
     const fallback: SecurityAlertBroadcastTexts | undefined = texts.fr
     let sent: number = 0
     let failed: number = 0
@@ -270,15 +274,15 @@ export class SecurityAlertService {
   }
 
   /**
-   * Reads a topic, which is `security` or `hosting:<provider>` for a provider whose status page is read.
+   * Reads a topic, which is `security`, `gmail`, or `hosting:<provider>` for a provider whose status page is read.
    * @param {unknown} value - The raw value.
    * @returns {SecurityAlertTopic | null} The topic, or null.
    */
   static parseTopic(value: unknown): SecurityAlertTopic | null {
     const topic: string = String(value ?? '').trim()
 
-    if (topic === 'security') {
-      return 'security'
+    if (topic === 'security' || topic === 'gmail') {
+      return topic
     }
     if (topic.startsWith('hosting:')) {
       const provider: string = topic.slice('hosting:'.length)
@@ -333,7 +337,7 @@ export class SecurityAlertService {
   }
 
   /**
-   * Finds the display name of the provider of a hosting topic, or null for the security topic.
+   * Finds the display name of the provider of a hosting topic, or null for the other topics.
    * @param {SecurityAlertTopic} topic - The topic.
    * @returns {string | null} The provider name.
    */

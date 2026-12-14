@@ -1223,8 +1223,8 @@
       "contentAfter": ", alojado en umami.dibodev.fr, para medir la audiencia (número de visitas, páginas vistas). Umami está configurado sin cookies. Sin reventa de datos, sin cookies publicitarias. Los datos sirven únicamente para entender el uso del sitio de forma agregada."
     },
     "securityAlerts": {
-      "title": "Alertas por correo: vulnerabilidades y caídas de hosting",
-      "paragraph1": "Cuando pides una alerta desde una herramienta del sitio (nueva vulnerabilidad PHP o WordPress, caída de tu hosting), guardo tu dirección de correo, el tema de la alerta, el nombre de dominio que hayas indicado si procede, el idioma y la fecha, en un archivo en mi servidor, únicamente para enviar esa alerta y avisarme de tu solicitud en un resumen diario. La alerta solo se activa tras tu clic en el enlace de confirmación recibido por correo; sin ese clic no se envía nada.",
+      "title": "Alertas por correo: vulnerabilidades, caídas de hosting y corte de Gmail",
+      "paragraph1": "Cuando pides una alerta desde una herramienta del sitio (nueva vulnerabilidad PHP o WordPress, caída de tu hosting, día en que Google corte el envío y la recogida de otras direcciones en Gmail gratuito), guardo tu dirección de correo, el tema de la alerta, el nombre de dominio que hayas indicado si procede, el idioma y la fecha, en un archivo en mi servidor, únicamente para enviar esa alerta y avisarme de tu solicitud en un resumen diario. La alerta solo se activa tras tu clic en el enlace de confirmación recibido por correo; sin ese clic no se envía nada.",
       "paragraph2": "Cada mensaje lleva un enlace de baja que detiene el envío de inmediato. Las direcciones no confirmadas en treinta días y las direcciones dadas de baja desde hace más de treinta días se borran. Los correos salen por el proveedor Mailjet (servidores en la Unión Europea). Ninguna dirección se transmite a terceros ni se usa para publicidad."
     },
     "siteChecks": {

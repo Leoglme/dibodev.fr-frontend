@@ -2,6 +2,7 @@ import type { SupportedLocale } from '~/core/constants/categorySlugs'
 import type {
   DibodevSecurityAlertFormWording,
   DibodevSecurityAlertPagesContent,
+  DibodevSecurityAlertTopicKind,
 } from '~/core/types/DibodevSecurityAlert'
 import { NBSP } from '~/core/constants/typography'
 
@@ -152,6 +153,46 @@ export const HOSTING_ALERT_FORM_WORDING: Record<SupportedLocale, DibodevSecurity
   },
 }
 
+/** Texts of the form of the Gmail checker: one e-mail the day free Gmail drops other addresses, or when Google gives a date. */
+export const GMAIL_ALERT_FORM_WORDING: Record<SupportedLocale, DibodevSecurityAlertFormWording> = {
+  fr: {
+    ...SECURITY_ALERT_FORM_WORDING.fr,
+    title: 'Être prévenu le jour où Google coupe',
+    titleWithSite: 'Être prévenu le jour où Google coupe',
+    intro: `Google écrit «${NBSP}à partir de janvier 2027${NBSP}», sans donner de jour. Laissez votre adresse${NBSP}: je vous écris une seule fois, le jour où la coupure commence ou quand Google annonce une date, avec ce qu’il faut faire.`,
+    consent:
+      'J’accepte de recevoir un seul e-mail sur ce sujet. Je peux me désinscrire en un clic, et mon adresse n’est jamais transmise ni utilisée pour autre chose.',
+  },
+  en: {
+    ...SECURITY_ALERT_FORM_WORDING.en,
+    title: 'Be warned the day Gmail drops your other addresses',
+    titleWithSite: 'Be warned the day Gmail drops your other addresses',
+    intro:
+      'Google says “starting January 2027” and gives no day. Leave your address: I will write to you once, the day the switch-off starts or when Google announces a date, with what to do.',
+    consent:
+      'I agree to receive a single e-mail on this subject. I can unsubscribe in one click, and my address is never passed on or used for anything else.',
+  },
+  es: {
+    ...SECURITY_ALERT_FORM_WORDING.es,
+    title: 'Recibe un aviso el día del corte de Gmail',
+    titleWithSite: 'Recibe un aviso el día del corte de Gmail',
+    intro:
+      'Google dice «a partir de enero de 2027», sin dar un día. Deja tu dirección: te escribo una sola vez, el día en que empiece el corte o cuando Google anuncie una fecha, con lo que hay que hacer.',
+    consent:
+      'Acepto recibir un solo correo sobre este tema. Puedo darme de baja con un clic, y mi dirección nunca se transmite ni se usa para otra cosa.',
+  },
+}
+
+/** The texts of the alert form for each kind of topic. */
+export const ALERT_FORM_WORDING_BY_TOPIC_KIND: Record<
+  DibodevSecurityAlertTopicKind,
+  Record<SupportedLocale, DibodevSecurityAlertFormWording>
+> = {
+  security: SECURITY_ALERT_FORM_WORDING,
+  hosting: HOSTING_ALERT_FORM_WORDING,
+  gmail: GMAIL_ALERT_FORM_WORDING,
+}
+
 /** The pages the links of the alert e-mails land on. */
 export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertPagesContent> = {
   fr: {
@@ -164,6 +205,7 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
           'Dès qu’une nouvelle faille touche les sites PHP ou WordPress, vous saurez si votre site est concerné et quoi faire.',
         hosting:
           'Dès que la page de statut de votre hébergeur annonce un incident, vous le saurez, avec un lien vers son état en direct.',
+        gmail: `Le jour où Google commence à couper «${NBSP}Envoyer en tant que${NBSP}» et la relève du courrier des autres comptes dans Gmail gratuit, ou dès qu’il annonce une date, vous recevez un e-mail avec ce qu’il faut faire. Un seul, puis plus rien.`,
       },
       linkLabel: 'Retour aux outils gratuits',
     },
@@ -171,14 +213,14 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
       meta: { title: 'Alerte désactivée — Dibodev', description: 'Vous ne recevrez plus cette alerte.' },
       title: 'Vous ne recevrez plus cette alerte',
       text: 'C’est fait : votre adresse ne recevra plus de message pour cette alerte. Vous pouvez la réactiver quand vous voulez depuis l’outil.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Retour aux outils gratuits',
     },
     invalid: {
       meta: { title: 'Lien invalide — Dibodev', description: 'Ce lien d’alerte n’est plus valable.' },
       title: 'Ce lien n’est plus valable',
       text: 'Le lien de confirmation reste valable sept jours. Redemandez l’alerte depuis l’outil pour recevoir un nouveau lien.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Retour aux outils gratuits',
     },
   },
@@ -192,6 +234,8 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
           'As soon as a new vulnerability affects PHP or WordPress sites, you will know whether your site is affected and what to do.',
         hosting:
           'As soon as the status page of your web host announces an incident, you will know, with a link to its live status.',
+        gmail:
+          'The day Google starts switching off “Send mail as” and fetching mail from other accounts in free Gmail, or as soon as it announces a date, you get one e-mail with what to do. Just one, then nothing more.',
       },
       linkLabel: 'Back to the free tools',
     },
@@ -199,14 +243,14 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
       meta: { title: 'Alert deactivated — Dibodev', description: 'You will no longer receive this alert.' },
       title: 'You will no longer receive this alert',
       text: 'Done: your address will not get any more messages for this alert. You can activate it again any time from the tool.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Back to the free tools',
     },
     invalid: {
       meta: { title: 'Invalid link — Dibodev', description: 'This alert link is no longer valid.' },
       title: 'This link is no longer valid',
       text: 'A confirmation link stays valid for seven days. Ask for the alert again from the tool to get a new link.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Back to the free tools',
     },
   },
@@ -220,6 +264,8 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
           'En cuanto una nueva vulnerabilidad afecte a las webs PHP o WordPress, sabrás si tu web está afectada y qué hacer.',
         hosting:
           'En cuanto la página de estado de tu hosting anuncie una incidencia, lo sabrás, con un enlace a su estado en directo.',
+        gmail:
+          'El día en que Google empiece a cortar «Enviar como» y la recogida del correo de otras cuentas en Gmail gratuito, o en cuanto anuncie una fecha, recibirás un correo con lo que hay que hacer. Uno solo, y nada más.',
       },
       linkLabel: 'Volver a las herramientas gratuitas',
     },
@@ -227,14 +273,14 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
       meta: { title: 'Alerta desactivada — Dibodev', description: 'Ya no recibirás esta alerta.' },
       title: 'Ya no recibirás esta alerta',
       text: 'Hecho: tu dirección no recibirá más mensajes de esta alerta. Puedes volver a activarla cuando quieras desde la herramienta.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Volver a las herramientas gratuitas',
     },
     invalid: {
       meta: { title: 'Enlace no válido — Dibodev', description: 'Este enlace de alerta ya no es válido.' },
       title: 'Este enlace ya no es válido',
       text: 'El enlace de confirmación es válido siete días. Vuelve a pedir la alerta desde la herramienta para recibir un enlace nuevo.',
-      topicTexts: { security: '', hosting: '' },
+      topicTexts: { security: '', hosting: '', gmail: '' },
       linkLabel: 'Volver a las herramientas gratuitas',
     },
   },

@@ -4,17 +4,17 @@ import { NBSP } from '~/core/constants/typography'
 export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = {
   meta: {
     title: `Modèles gratuits par métier${NBSP}: devis, bons, plannings`,
-    description: `40 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
+    description: `41 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
     inLanguage: 'fr-FR',
   },
   breadcrumbLabel: 'Modèles gratuits',
   shareImage: {
-    titleLines: ['40 modèles gratuits', 'pour votre métier'],
+    titleLines: ['41 modèles gratuits', 'pour votre métier'],
     highlight: 'gratuits',
     subtitle: 'Devis, bons d’intervention, plannings, feuilles d’émargement : PDF à imprimer et Excel à adapter',
     badge: 'Sans inscription ni e-mail',
     icon: 'download',
-    alt: `40 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
+    alt: `41 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
   },
   hero: {
     titlePart1: 'Des modèles ',
@@ -357,6 +357,14 @@ export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = 
         description:
           'Attestation de présence à une formation, une réunion ou un événement, heures jour par jour, et attestation de fin de stage avec la durée effective.',
         formats: 'PDF 2 pages · Word · Excel 2 feuilles',
+      },
+      {
+        key: 'email-address-change',
+        tradeLabel: 'Messagerie',
+        title: 'Changement d’adresse mail : messages + liste des comptes',
+        description:
+          'Trois messages prêts à copier pour prévenir clients et proches, une réponse automatique, et la liste à cocher des comptes où changer son adresse.',
+        formats: 'PDF 2 pages · Word · Excel 3 feuilles',
       },
     ],
   },

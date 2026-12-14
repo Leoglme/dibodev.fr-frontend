@@ -141,6 +141,15 @@
         class="relative"
       />
 
+      <DibodevAlertSubscriptionForm
+        v-if="shouldShowGmailCutOffAlertForm"
+        topic="gmail"
+        :site="alertSubscriptionDomain"
+        :trackingLocation="props.trackingLocation"
+        tone="dark"
+        class="relative"
+      />
+
       <div class="relative grid gap-3">
         <p class="text-[15px] leading-6 text-white/85">
           {{ outcome ? props.wording.ctaIntro : props.wording.idleCtaIntro }}
@@ -183,6 +192,7 @@ import { computed, nextTick, ref, watch } from 'vue'
 import DibodevInput from '~/components/core/DibodevInput.vue'
 import DibodevIcon from '~/components/ui/DibodevIcon.vue'
 import DibodevTogglePillGroup from '~/components/ui/DibodevTogglePillGroup.vue'
+import DibodevAlertSubscriptionForm from '~/forms/DibodevAlertSubscriptionForm.vue'
 import DibodevSiteCheckReportForm from '~/forms/DibodevSiteCheckReportForm.vue'
 import { useTracking } from '~/composables/useTracking'
 import {
@@ -362,6 +372,19 @@ const hostGuide: ComputedRef<DibodevGmailSendAsHostGuide | null> = computed((): 
   }
   return result.value.mailHost ? (props.hostGuides[result.value.mailHost.key] ?? null) : null
 })
+
+/** The alert is offered before any check, then only under a verdict that leaves something to do before the cut-off. */
+const shouldShowGmailCutOffAlertForm: ComputedRef<boolean> = computed((): boolean => {
+  if (!result.value) {
+    return true
+  }
+  return outcome.value !== null && GMAIL_SEND_AS_VERDICTS_WITH_SOLUTIONS.includes(outcome.value.verdict)
+})
+
+/** The domain kept with the alert request: the business domain checked, never the domain of an access provider. */
+const alertSubscriptionDomain: ComputedRef<string | null> = computed((): string | null =>
+  result.value && result.value.hosting !== 'consumerMailbox' ? result.value.domain : null,
+)
 
 const hostGuideTitle: ComputedRef<string> = computed((): string => fillTemplate(props.wording.hostGuideTitle))
 

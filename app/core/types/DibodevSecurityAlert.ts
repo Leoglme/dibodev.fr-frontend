@@ -1,7 +1,10 @@
 import type { DibodevHostingProviderKey } from '~/core/types/DibodevHostingStatus'
 
-/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage announced by that provider. */
-export type DibodevSecurityAlertTopic = 'security' | `hosting:${DibodevHostingProviderKey}`
+/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day free Gmail drops other addresses. */
+export type DibodevSecurityAlertTopic = 'security' | 'gmail' | `hosting:${DibodevHostingProviderKey}`
+
+/** What a topic is about, whatever the provider: it picks the texts of the form and of the landing pages. */
+export type DibodevSecurityAlertTopicKind = 'security' | 'hosting' | 'gmail'
 
 export type DibodevSecurityAlertSubscribeOutcome = 'confirmationSent' | 'alreadyConfirmed'
 
@@ -39,7 +42,7 @@ export type DibodevSecurityAlertPageContent = {
   }
   title: string
   text: string
-  topicTexts: Record<'security' | 'hosting', string>
+  topicTexts: Record<DibodevSecurityAlertTopicKind, string>
   linkLabel: string
 }
 

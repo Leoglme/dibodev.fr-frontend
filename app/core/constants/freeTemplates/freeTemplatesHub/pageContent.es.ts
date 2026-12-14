@@ -5,25 +5,25 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Plantillas francesas gratis por oficio: presupuestos y más',
     description:
-      '40 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
+      '41 plantillas francesas gratis sin registro: presupuestos, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción. PDF + Excel.',
     inLanguage: 'es',
   },
   breadcrumbLabel: 'Plantillas gratuitas',
   shareImage: {
-    titleLines: ['40 plantillas francesas', 'gratis por oficio'],
+    titleLines: ['41 plantillas francesas', 'gratis por oficio'],
     highlight: 'gratis',
     subtitle:
       'Presupuestos, partes de intervención, plannings, hojas de firmas: PDF para imprimir y Excel para adaptar',
     badge: 'Sin registro ni e-mail',
     icon: 'download',
-    alt: '40 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
+    alt: '41 plantillas francesas gratis por oficio: presupuestos, contratos, hojas de pedido y albaranes, certificados y plannings en PDF y Excel, sin registro, en dibodev.fr',
   },
   hero: {
     titlePart1: 'Plantillas ',
     titleHighlight1: 'francesas gratis',
     titlePart2: ' para tu oficio, en PDF y en Excel',
     description:
-      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: cuarenta plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
+      'Presupuesto, hoja de pedido, albarán, hoja de fichaje, nota de gastos, acta de recepción de obra, parte de intervención: cuarenta y una plantillas escritas en francés para los oficios de los tests de este sitio y para los documentos del día a día de una pequeña empresa, con las menciones que exige la norma francesa. El PDF se imprime, el Excel calcula los totales. Sin formulario, sin dejar tu e-mail.',
     cta: 'Elegir una plantilla',
     templatesCountLabel: 'plantillas por oficio',
     formatsValue: '2',
@@ -360,6 +360,14 @@ export const FREE_TEMPLATES_HUB_CONTENT_ES: DibodevFreeTemplateHubPageContent = 
         description:
           'Certificado francés de asistencia a una formación, una reunión o un evento, horas día a día, y certificado de fin de prácticas con la duración efectiva.',
         formats: 'PDF 2 páginas · Word · Excel 2 hojas',
+      },
+      {
+        key: 'email-address-change',
+        tradeLabel: 'Correo',
+        title: 'Cambio de correo electrónico: mensajes + lista de cuentas',
+        description:
+          'Tres mensajes listos para copiar y avisar a clientes y allegados, una respuesta automática y la lista de cuentas donde cambiar la dirección.',
+        formats: 'PDF 2 páginas · Word · Excel 3 hojas',
       },
     ],
   },

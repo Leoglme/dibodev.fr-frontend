@@ -214,6 +214,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
     onlineSince: '2026-12-13',
   },
   'tools-free-templates-attendance-certificate': { label: 'Attestation de présence', onlineSince: '2026-12-13' },
+  'tools-free-templates-email-address-change': { label: 'Modèle changement d’adresse mail', onlineSince: '2026-12-14' },
   'tools-work-hours-calculator': { label: 'Calcul des heures de travail', onlineSince: '2026-11-22' },
   'tools-vat-calculator': { label: 'Calcul de TVA, HT et TTC', onlineSince: '2026-11-22' },
   'tools-spf-record-generator': { label: 'Générateur SPF et DMARC', onlineSince: '2026-12-13' },

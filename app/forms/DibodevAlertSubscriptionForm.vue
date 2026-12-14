@@ -86,19 +86,20 @@ import type {
   DibodevSecurityAlertSubscribeErrorKind,
   DibodevSecurityAlertSubscribeResult,
   DibodevSecurityAlertTopic,
+  DibodevSecurityAlertTopicKind,
 } from '~/core/types/DibodevSecurityAlert'
 import type { UseTrackingReturn } from '~/composables/useTracking'
 import { computed, ref } from 'vue'
 import DibodevIcon from '~/components/ui/DibodevIcon.vue'
 import { useTracking } from '~/composables/useTracking'
 import {
-  HOSTING_ALERT_FORM_WORDING,
-  SECURITY_ALERT_FORM_WORDING,
+  ALERT_FORM_WORDING_BY_TOPIC_KIND,
   SECURITY_ALERT_PRIVACY_ANCHOR_ID,
   SECURITY_ALERT_SUBSCRIBE_API_PATH,
 } from '~/core/constants/securityAlerts/wording'
 import { TRACKING_EVENTS } from '~/core/constants/trackingEvents'
 import { QuizTextUtils } from '~/core/utils/QuizTextUtils'
+import { SecurityAlertUtils } from '~/core/utils/SecurityAlertUtils'
 
 const TONE_CLASSES: Record<DibodevAlertSubscriptionFormTone, DibodevAlertSubscriptionFormToneClasses> = {
   dark: {
@@ -160,8 +161,9 @@ const pageLocale: ComputedRef<SupportedLocale> = computed(
 )
 
 const wording: ComputedRef<DibodevSecurityAlertFormWording> = computed((): DibodevSecurityAlertFormWording => {
+  const topicKind: DibodevSecurityAlertTopicKind = SecurityAlertUtils.topicKindOf(props.topic) ?? 'security'
   const wordingByLocale: Record<SupportedLocale, DibodevSecurityAlertFormWording> =
-    props.topic === 'security' ? SECURITY_ALERT_FORM_WORDING : HOSTING_ALERT_FORM_WORDING
+    ALERT_FORM_WORDING_BY_TOPIC_KIND[topicKind]
 
   return wordingByLocale[pageLocale.value] ?? wordingByLocale.fr
 })

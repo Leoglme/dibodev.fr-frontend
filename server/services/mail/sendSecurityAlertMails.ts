@@ -6,6 +6,7 @@ import type {
   HostingIncidentMailTexts,
   SecurityAlertBroadcastTexts,
   SecurityAlertConfirmationTexts,
+  SecurityAlertConfirmationTopicTemplates,
   SecurityAlertMailDetailRow,
   SecurityAlertSubscription,
 } from '~~/server/types/tools/securityAlerts'
@@ -51,9 +52,33 @@ function formatParisTime(isoDate: string, locale: MailLocale): string {
 }
 
 /**
+ * Picks the subject, the title and the intro of a confirmation mail from the topic of the alert.
+ * @param {SecurityAlertSubscription} subscription - The subscription to confirm.
+ * @param {string | null} providerName - The provider display name for a hosting topic, null for the other topics.
+ * @param {SecurityAlertConfirmationTexts} texts - The texts in the subscriber's language.
+ * @returns {SecurityAlertConfirmationTopicTemplates} The three texts, placeholders not filled yet.
+ */
+function pickConfirmationTopicTemplates(
+  subscription: SecurityAlertSubscription,
+  providerName: string | null,
+  texts: SecurityAlertConfirmationTexts,
+): SecurityAlertConfirmationTopicTemplates {
+  if (subscription.topic === 'gmail') {
+    return { subject: texts.subjectGmail, title: texts.titleGmail, intro: texts.introGmail }
+  }
+  if (providerName !== null) {
+    return { subject: texts.subjectHosting, title: texts.titleHosting, intro: texts.introHosting }
+  }
+  if (subscription.site) {
+    return { subject: texts.subjectSecurityWithSite, title: texts.titleSecurity, intro: texts.introSecurityWithSite }
+  }
+  return { subject: texts.subjectSecurity, title: texts.titleSecurity, intro: texts.introSecurity }
+}
+
+/**
  * Sends the confirmation mail of a new alert request, with the link that activates it.
  * @param {SecurityAlertSubscription} subscription - The subscription to confirm.
- * @param {string | null} providerName - The provider display name for a hosting topic, null for the security topic.
+ * @param {string | null} providerName - The provider display name for a hosting topic, null for the other topics.
  * @returns {Promise<void>}
  */
 export async function sendSecurityAlertConfirmationMail(
@@ -64,20 +89,14 @@ export async function sendSecurityAlertConfirmationMail(
 
   const texts: SecurityAlertConfirmationTexts = SECURITY_ALERT_CONFIRMATION_TEXTS[subscription.locale]
   const values: Record<string, string> = { site: subscription.site ?? '', provider: providerName ?? '' }
-  const isHosting: boolean = providerName !== null
-  let subjectTemplate: string = texts.subjectSecurity
-  let introTemplate: string = texts.introSecurity
-
-  if (isHosting) {
-    subjectTemplate = texts.subjectHosting
-    introTemplate = texts.introHosting
-  } else if (subscription.site) {
-    subjectTemplate = texts.subjectSecurityWithSite
-    introTemplate = texts.introSecurityWithSite
-  }
-  const subject: string = fillMailTemplate(subjectTemplate, values)
-  const title: string = fillMailTemplate(isHosting ? texts.titleHosting : texts.titleSecurity, values)
-  const intro: string = fillMailTemplate(introTemplate, values)
+  const templates: SecurityAlertConfirmationTopicTemplates = pickConfirmationTopicTemplates(
+    subscription,
+    providerName,
+    texts,
+  )
+  const subject: string = fillMailTemplate(templates.subject, values)
+  const title: string = fillMailTemplate(templates.title, values)
+  const intro: string = fillMailTemplate(templates.intro, values)
   const buttonUrl: string = `${SITE_URL}${CONFIRM_API_PATH}?token=${encodeURIComponent(subscription.token)}`
   const htmlContent: string = await MjmlService.getHtml({
     viewPath: 'alert-confirmation',

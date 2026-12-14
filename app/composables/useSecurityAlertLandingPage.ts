@@ -3,8 +3,10 @@ import type { SupportedLocale } from '~/core/constants/categorySlugs'
 import type {
   DibodevSecurityAlertPageContent,
   DibodevSecurityAlertPagesContent,
+  DibodevSecurityAlertTopicKind,
 } from '~/core/types/DibodevSecurityAlert'
 import { SECURITY_ALERT_PAGES } from '~/core/constants/securityAlerts/wording'
+import { SecurityAlertUtils } from '~/core/utils/SecurityAlertUtils'
 
 /** What an alert landing page needs: its texts, the topic line and the link back to the tools. */
 export type UseSecurityAlertLandingPageReturn = {
@@ -41,16 +43,12 @@ export function useSecurityAlertLandingPage(
 
 /**
  * Picks the line of a landing page that matches the alert topic, or an empty string for an unknown topic.
- * @param {string} topic - The `?topic=` value the API appends after a confirmation: `security` or `hosting:<provider>`.
+ * @param {string} topic - The `?topic=` value the API appends after a confirmation: `security`, `gmail` or `hosting:<provider>`.
  * @param {DibodevSecurityAlertPageContent} content - The texts of the landing page.
  * @returns {string} The line of the topic.
  */
 function readTopicText(topic: string, content: DibodevSecurityAlertPageContent): string {
-  if (topic === 'security') {
-    return content.topicTexts.security
-  }
-  if (topic.startsWith('hosting:')) {
-    return content.topicTexts.hosting
-  }
-  return ''
+  const topicKind: DibodevSecurityAlertTopicKind | null = SecurityAlertUtils.topicKindOf(topic)
+
+  return topicKind ? content.topicTexts[topicKind] : ''
 }

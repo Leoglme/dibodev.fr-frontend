@@ -55,6 +55,7 @@ export type EmailCaptureDigestEntry = {
 export type EmailCaptureAlertTotals = {
   confirmedSecurity: number
   confirmedHosting: number
+  confirmedGmail: number
   pending: number
 }
 

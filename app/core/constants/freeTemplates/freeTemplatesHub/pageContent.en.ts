@@ -4,24 +4,24 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
   meta: {
     title: 'Free French templates by trade: quotes, slips, schedules',
     description:
-      '40 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
+      '41 free French templates without sign-up: quotes, purchase order, delivery note, timesheet, expense report, acceptance report. PDF + Excel.',
     inLanguage: 'en',
   },
   breadcrumbLabel: 'Free templates',
   shareImage: {
-    titleLines: ['40 free French', 'templates by trade'],
+    titleLines: ['41 free French', 'templates by trade'],
     highlight: 'free',
     subtitle: 'Quotes, intervention slips, schedules, attendance sheets: PDF to print and Excel to adapt',
     badge: 'No sign-up, no email',
     icon: 'download',
-    alt: '40 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
+    alt: '41 free French templates by trade: quotes, contracts, purchase orders and delivery notes, certificates and schedules in PDF and Excel, without sign-up, on dibodev.fr',
   },
   hero: {
     titlePart1: 'Free ',
     titleHighlight1: 'French templates',
     titlePart2: ' for your trade, as PDF and Excel',
     description:
-      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: forty templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
+      'Quote, purchase order, delivery note, timesheet, expense report, acceptance report, intervention slip: forty-one templates written in French for the trades of the tests on this site and for the everyday documents of a small business, with the wording the French rules require. The PDF prints, the Excel file calculates the totals. No form, no email address to leave.',
     cta: 'Choose a template',
     templatesCountLabel: 'templates by trade',
     formatsValue: '2',
@@ -359,6 +359,14 @@ export const FREE_TEMPLATES_HUB_CONTENT_EN: DibodevFreeTemplateHubPageContent = 
         description:
           'French certificate of attendance at a training course, meeting or event, hours day by day, and end-of-internship certificate with the actual duration.',
         formats: 'PDF 2 pages · Word · Excel 2 sheets',
+      },
+      {
+        key: 'email-address-change',
+        tradeLabel: 'Email',
+        title: 'Email address change: messages + list of accounts',
+        description:
+          'Three ready-to-copy messages to tell clients and friends, an auto-reply, and a checklist of the accounts where the address must be changed.',
+        formats: 'PDF 2 pages · Word · Excel 3 sheets',
       },
     ],
   },

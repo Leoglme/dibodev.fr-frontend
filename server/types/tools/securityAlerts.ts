@@ -1,7 +1,8 @@
 import type { HostingProviderKey } from '~~/server/types/tools/hostingStatus'
 import type { MailLocale } from '~~/server/types/mail/contact'
 
-export type SecurityAlertTopic = 'security' | `hosting:${HostingProviderKey}`
+/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day free Gmail drops other addresses. */
+export type SecurityAlertTopic = 'security' | 'gmail' | `hosting:${HostingProviderKey}`
 
 export type SecurityAlertSubscription = {
   id: string
@@ -99,12 +100,15 @@ export type SecurityAlertConfirmationTexts = {
   subjectSecurity: string
   subjectSecurityWithSite: string
   subjectHosting: string
+  subjectGmail: string
   preheader: string
   titleSecurity: string
   titleHosting: string
+  titleGmail: string
   introSecurity: string
   introSecurityWithSite: string
   introHosting: string
+  introGmail: string
   buttonLabel: string
   expiryNote: string
   ignoreNote: string
@@ -113,6 +117,13 @@ export type SecurityAlertConfirmationTexts = {
   unsubscribeLabel: string
   privacyLabel: string
   privacyUrl: string
+}
+
+/** The three texts of a confirmation mail that change with the topic, before their placeholders are filled. */
+export type SecurityAlertConfirmationTopicTemplates = {
+  subject: string
+  title: string
+  intro: string
 }
 
 export type HostingIncidentMailTexts = {

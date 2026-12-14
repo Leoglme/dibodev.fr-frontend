@@ -1223,8 +1223,8 @@
       "contentAfter": ", hébergé sur umami.dibodev.fr, pour mesurer l'audience (nombre de visites, pages vues). Umami est configuré sans cookies. Aucune revente de données, aucun cookie publicitaire. Les données servent uniquement à comprendre l'usage du site de manière agrégée."
     },
     "securityAlerts": {
-      "title": "Alertes par e-mail : failles et pannes d'hébergeur",
-      "paragraph1": "Quand vous demandez une alerte depuis un outil du site (nouvelle faille PHP ou WordPress, panne de votre hébergeur), je conserve votre adresse e-mail, le sujet de l'alerte, le nom de domaine que vous avez indiqué le cas échéant, la langue et la date, dans un fichier sur mon serveur, uniquement pour envoyer cette alerte et pour me signaler votre demande dans un récapitulatif quotidien. L'alerte n'est activée qu'après votre clic sur le lien de confirmation reçu par e-mail ; sans ce clic, rien n'est envoyé.",
+      "title": "Alertes par e-mail : failles, pannes d'hébergeur et coupure de Gmail",
+      "paragraph1": "Quand vous demandez une alerte depuis un outil du site (nouvelle faille PHP ou WordPress, panne de votre hébergeur, jour où Google coupe l'envoi et la relève des autres adresses dans Gmail gratuit), je conserve votre adresse e-mail, le sujet de l'alerte, le nom de domaine que vous avez indiqué le cas échéant, la langue et la date, dans un fichier sur mon serveur, uniquement pour envoyer cette alerte et pour me signaler votre demande dans un récapitulatif quotidien. L'alerte n'est activée qu'après votre clic sur le lien de confirmation reçu par e-mail ; sans ce clic, rien n'est envoyé.",
       "paragraph2": "Chaque message contient un lien de désinscription qui arrête l'envoi immédiatement. Les adresses non confirmées sous trente jours et les adresses désinscrites depuis plus de trente jours sont effacées. Les e-mails partent par le prestataire Mailjet (serveurs dans l'Union européenne). Aucune adresse n'est transmise à un tiers ni utilisée pour de la publicité."
     },
     "siteChecks": {

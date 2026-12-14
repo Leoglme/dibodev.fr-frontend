@@ -161,6 +161,9 @@ export class EmailCaptureDigestService {
       confirmedHosting: confirmed.filter((subscription: SecurityAlertSubscriptionOverview): boolean =>
         subscription.topic.startsWith('hosting:'),
       ).length,
+      confirmedGmail: confirmed.filter(
+        (subscription: SecurityAlertSubscriptionOverview): boolean => subscription.topic === 'gmail',
+      ).length,
       pending: active.length - confirmed.length,
     }
   }

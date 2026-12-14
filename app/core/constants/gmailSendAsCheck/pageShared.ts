@@ -68,12 +68,20 @@ export const GMAIL_SEND_AS_CONSUMER_MAILBOX_GUIDE_SLUG: string =
 
 /** Articles listed at the bottom of the page; the untranslated or unpublished ones are left out automatically. */
 export const GMAIL_SEND_AS_RELATED_ARTICLE_SLUGS: string[] = [
+  'gmail-janvier-2027-ce-qui-change',
+  'gmail-janvier-2027-entreprise-que-faire',
   'gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire',
   'passer-gmail-gratuit-google-workspace-adresse-professionnelle',
   ...GMAIL_SEND_AS_HOST_GUIDE_ARTICLES.map((guide: DibodevGmailSendAsHostGuideArticle): string => guide.slug),
   GMAIL_SEND_AS_CONSUMER_MAILBOX_GUIDE_SLUG,
   'gmail-fin-pop3-janvier-2026-ou-2027',
   'gmail-devient-il-payant-en-2027',
+  'mail-orange-sur-gmail-janvier-2027-que-faire',
+  'mail-sfr-sur-gmail-janvier-2027-que-faire',
+  'mail-free-sur-gmail-janvier-2027-que-faire',
+  'laposte-net-sur-gmail-janvier-2027-que-faire',
+  'fin-de-gmailify-janvier-2027-que-faire',
+  'adresse-mail-association-gmail-janvier-2027',
 ]
 
 /** Google help pages read on 19 November 2026; each language adds its own `?hl=`. */

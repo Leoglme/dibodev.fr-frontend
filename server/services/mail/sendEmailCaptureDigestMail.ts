@@ -45,7 +45,7 @@ const CONTACT_NOTIFICATION_SUBJECTS: Record<EmailCaptureContactKind, string> = {
 /**
  * Names what the visitor asked for, as the heading of an entry.
  * @param {EmailCaptureDigestEntry} entry - The entry.
- * @returns {string} The label ("Alerte panne o2switch", "Demande de contact envoyée").
+ * @returns {string} The label ("Alerte panne o2switch", "Alerte coupure Gmail", "Demande de contact envoyée").
  */
 function describeEntry(entry: EmailCaptureDigestEntry): string {
   const capture: EmailCapture = entry.capture
@@ -58,6 +58,9 @@ function describeEntry(entry: EmailCaptureDigestEntry): string {
   }
   if (capture.alertTopic?.startsWith('hosting:')) {
     return `Alerte panne ${SecurityAlertService.findHostingProviderName(capture.alertTopic) ?? capture.alertTopic}`
+  }
+  if (capture.alertTopic === 'gmail') {
+    return 'Alerte coupure Gmail'
   }
   return 'Alerte faille PHP / WordPress'
 }
@@ -158,7 +161,7 @@ function describeHiddenEntries(hiddenCount: number, shownCount: number): string 
  * @returns {string} The line.
  */
 function describeAlertTotals(totals: EmailCaptureAlertTotals): string {
-  return `Abonnés confirmés aux alertes : ${totals.confirmedSecurity} pour les failles, ${totals.confirmedHosting} pour les pannes d’hébergeur. En attente de confirmation : ${totals.pending}.`
+  return `Abonnés confirmés aux alertes : ${totals.confirmedSecurity} pour les failles, ${totals.confirmedHosting} pour les pannes d’hébergeur, ${totals.confirmedGmail} pour la coupure Gmail. En attente de confirmation : ${totals.pending}.`
 }
 
 /**
