@@ -139,9 +139,9 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
         link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
       },
       {
-        title: 'Not for: a large shop with lots of custom development',
+        title: 'Not for: a Shopify or Wix shop',
         description:
-          'Dozens of modules built for you, a link with a management system or marketplaces: a PrestaShop agency with a team is better placed. I tell you so in the first opinion.',
+          'On these platforms, the vendor manages the versions: there is nothing to update on your side. This page is about PrestaShop shops installed at a host.',
         isOutOfScope: true,
       },
       {

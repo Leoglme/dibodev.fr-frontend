@@ -222,7 +222,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       {
         question: '¿Qué hosting elegir?',
         answer:
-          'El que te convenga: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS y otros alojan muy bien una web corporativa o una tienda. En la primera opinión te digo lo que necesita tu web (versión de PHP, espacio, número de buzones), y comparas las ofertas con conocimiento de causa.',
+          'El que te convenga: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS y otros alojan muy bien una web corporativa o una tienda. No cobro ninguna comisión de ningún hosting. En la primera opinión te digo lo que necesita tu web (versión de PHP, espacio, número de buzones), y comparas las ofertas con conocimiento de causa.',
       },
       {
         question: '¿Mi web es demasiado antigua para mudarla?',

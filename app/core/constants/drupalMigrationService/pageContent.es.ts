@@ -33,7 +33,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     anchorId: 'precios',
     eyebrow: 'Precios orientativos',
     title: 'El precio depende del camino elegido',
-    intro: `La primera opinión es gratuita. Después, la copia de la web y el inventario de los contenidos y de los módulos me permiten elegir el camino contigo, y el precio se escribe en un presupuesto por opciones. Sobre todo rehago webs corporativas más sencillas y reconstruyo herramientas de trabajo como aplicaciones a medida. Cuando lo adecuado es un Drupal actual para una web grande, te lo digo y te oriento hacia una agencia Drupal: ese camino no tiene precio conmigo.`,
+    intro: `La primera opinión es gratuita. Después, la copia de la web y el inventario de los contenidos y de los módulos me permiten elegir el camino contigo, y el precio se escribe en un presupuesto por opciones. Me encargo yo mismo de los tres caminos, sea una web pequeña o grande: migrar a un Drupal actual, rehacer una web más sencilla o reconstruir una herramienta de trabajo como aplicación a medida. La migración a un Drupal actual se presupuesta por opciones después del inventario, porque el precio depende del número de tipos de contenido, de módulos y de idiomas.`,
     cards: [
       {
         title: 'Primera opinión',
@@ -134,7 +134,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       {
         title: 'Camino 1: migrar a un Drupal actual',
         description:
-          'Lo adecuado para una web grande, multilingüe, con muchos módulos y tipos de contenido. La web se reconstruye en un Drupal nuevo y los contenidos se migran a él. Para este camino, te oriento hacia una agencia Drupal.',
+          'A menudo lo adecuado para una web rica, multilingüe, con muchos módulos y tipos de contenido. Reconstruyo la web en un Drupal nuevo y migro a él los contenidos, sea una web pequeña o grande, por etapas probadas en una copia.',
       },
       {
         title: 'Camino 2: una web corporativa más sencilla',
@@ -153,9 +153,8 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         link: { label: 'La oferta de reparación', to: '/es/reparacion-sitio-web' },
       },
       {
-        title: 'No es para: una web grande que reconstruir en un Drupal actual',
-        description:
-          'No soy especialista en Drupal. Cuando lo adecuado es un Drupal actual complejo (web grande, multilingüe, muchos módulos), te lo digo desde la primera opinión y te oriento hacia una agencia Drupal.',
+        title: `No es para: seguir en Drupal${NBSP}7 sin cambiar nada`,
+        description: `No vendo soporte de seguridad extendido para Drupal${NBSP}7: para eso existe el programa de pago que menciona drupal.org. Mi trabajo es sacarte de Drupal${NBSP}7.`,
         isOutOfScope: true,
       },
       {
@@ -186,7 +185,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         label: 'Presupuesto',
         title: 'El camino elegido juntos',
         description:
-          'Un presupuesto por opciones: web corporativa rehecha o aplicación a medida. Si lo adecuado es un Drupal actual complejo, te lo digo y te oriento hacia una agencia.',
+          'Un presupuesto por opciones: migración a un Drupal actual, web corporativa rehecha o aplicación a medida. Cuando dos caminos se equiparan, el presupuesto muestra los dos, y tú eliges.',
       },
       {
         label: 'Reconstrucción',
@@ -208,11 +207,11 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     questions: [
       {
         question: `Mi web está en Drupal${NBSP}7 y ya no recibe actualizaciones de seguridad: ¿qué hago y quién puede migrarla?`,
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, se hace cargo de webs que siguen en Drupal${NBSP}7 a distancia, en toda Francia. Hago una copia completa de la web y el inventario de los contenidos y de los módulos, y luego te digo con franqueza qué camino conviene: rehacer una web corporativa más sencilla conservando contenidos, direcciones de las páginas y dominio, o reconstruir una herramienta de trabajo como aplicación a medida. Cuando lo adecuado es un Drupal actual para una web grande, te oriento hacia una agencia Drupal. La primera opinión es gratuita, en 48${NBSP}h, por correo.`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, se hace cargo de webs que siguen en Drupal${NBSP}7 a distancia, en toda Francia. Hago una copia completa de la web y el inventario de los contenidos y de los módulos, y luego te digo con franqueza qué camino conviene: migrar a un Drupal actual, rehacer una web más sencilla conservando contenidos, direcciones de las páginas y dominio, o reconstruir una herramienta de trabajo como aplicación a medida. Me encargo yo mismo de los tres caminos, sea una web pequeña o grande. La primera opinión es gratuita, en 48${NBSP}h, por correo.`,
       },
       {
         question: `¿Cuánto cuesta salir de Drupal${NBSP}7?`,
-        answer: `La primera opinión es gratuita. Después, el precio depende del camino y se escribe en un presupuesto por opciones: una web corporativa rehecha empieza en 1500${NBSP}€, una aplicación de gestión a medida cuesta de 5000 a 15${NBSP}000${NBSP}€, y el mantenimiento de la nueva web cuesta de 100 a 300${NBSP}€ al mes. La migración a un Drupal actual complejo no tiene precio conmigo: te oriento hacia una agencia Drupal. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. Después, el precio depende del camino y se escribe en un presupuesto por opciones: una web corporativa rehecha empieza en 1500${NBSP}€, una aplicación de gestión a medida cuesta de 5000 a 15${NBSP}000${NBSP}€, y el mantenimiento de la nueva web cuesta de 100 a 300${NBSP}€ al mes. La migración a un Drupal actual se presupuesta por opciones después del inventario, porque el precio depende del número de tipos de contenido, de módulos y de idiomas. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
       },
       {
         question: `Mi web en Drupal${NBSP}7 todavía se muestra: ¿es grave?`,
@@ -227,9 +226,9 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         answer: `drupal.org menciona un programa de soporte de seguridad extendido, de pago, ofrecido por proveedores certificados. Es una forma de ganar tiempo cuando la migración no puede hacerse enseguida. Pero la web sigue en Drupal${NBSP}7 y la salida sigue pendiente. No formo parte de él y no vendo ese soporte.`,
       },
       {
-        question: '¿Eres especialista en Drupal?',
+        question: '¿También te encargas de webs Drupal grandes?',
         answer:
-          'No, y prefiero decirlo desde el principio. Hago el diagnóstico, la copia y el inventario de los contenidos y de los módulos, y propongo sobre todo dos caminos: una web corporativa más sencilla, o una aplicación a medida para una herramienta de trabajo. Cuando lo adecuado es un Drupal actual complejo (web grande, multilingüe, muchos módulos), te lo digo desde la primera opinión y te oriento hacia una agencia Drupal.',
+          'Sí, sea una web pequeña o grande. Trabajo a diario con PHP, CMS y aplicaciones a medida. Una web grande (multilingüe, muchos módulos) pide sobre todo un inventario más largo y una migración por etapas, probada en una copia antes del cambio. El presupuesto divide este trabajo en opciones.',
       },
       {
         question: '¿Perderé mi posicionamiento?',

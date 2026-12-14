@@ -231,7 +231,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       {
         question: 'Which host should I choose?',
         answer:
-          'The one that suits you: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS and others host a brochure website or a shop very well. In the first opinion, I tell you what your site needs (PHP version, space, number of mailboxes), and you compare the offers knowing what to look for.',
+          'The one that suits you: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS and others host a brochure website or a shop very well. I take no commission from any host. In the first opinion, I tell you what your site needs (PHP version, space, number of mailboxes), and you compare the offers knowing what to look for.',
       },
       {
         question: 'Is my site too old to be moved?',

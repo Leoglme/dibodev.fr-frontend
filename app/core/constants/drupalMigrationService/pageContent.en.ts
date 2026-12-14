@@ -33,7 +33,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     anchorId: 'prices',
     eyebrow: 'Price guide',
     title: 'The price depends on the path chosen',
-    intro: `The first opinion is free. Then the copy of the site and the inventory of the content and modules let me choose the path with you, and the price is written in a quote by options. I mostly rebuild simpler brochure websites and turn business tools into custom applications. When the right choice is a current Drupal for a large site, I tell you so and point you to a Drupal agency: I have no price for that path.`,
+    intro: `The first opinion is free. Then the copy of the site and the inventory of the content and modules let me choose the path with you, and the price is written in a quote by options. I take on all three paths myself, small or large site: migrate to a current Drupal, rebuild a simpler site, or rebuild a business tool as a custom application. A migration to a current Drupal is priced in a quote by options after the inventory, because the price depends on the number of content types, modules and languages.`,
     cards: [
       {
         title: 'First opinion',
@@ -134,7 +134,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       {
         title: 'Path 1: migrate to a current Drupal',
         description:
-          'The right choice for a large, multilingual site with many modules and content types. The site is rebuilt in a fresh Drupal and the content is migrated into it. For this path, I point you to a Drupal agency.',
+          'Often the right choice for a rich, multilingual site with many modules and content types. I rebuild the site in a fresh Drupal and migrate the content into it, small or large site, in steps tested on a copy.',
       },
       {
         title: 'Path 2: a simpler brochure website',
@@ -153,9 +153,8 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         link: { label: 'The repair offer', to: '/en/website-repair-service' },
       },
       {
-        title: 'Not for: a large site to rebuild in a current Drupal',
-        description:
-          'I am not a Drupal specialist. When the right choice is a complex current Drupal (large site, multilingual, many modules), I tell you so in the first opinion and point you to a Drupal agency.',
+        title: `Not for: staying on Drupal${NBSP}7 without changing anything`,
+        description: `I do not sell extended security support for Drupal${NBSP}7: the paid programme mentioned by drupal.org exists for that. My work is getting you off Drupal${NBSP}7.`,
         isOutOfScope: true,
       },
       {
@@ -187,7 +186,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         label: 'Quote',
         title: 'The path chosen together',
         description:
-          'A quote by options: rebuilt brochure website or custom application. If the right choice is a complex current Drupal, I tell you so and point you to an agency.',
+          'A quote by options: migration to a current Drupal, rebuilt brochure website or custom application. When two paths are equally good, the quote shows both, and you choose.',
       },
       {
         label: 'Rebuild',
@@ -209,12 +208,12 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     questions: [
       {
         question: `My site is on Drupal${NBSP}7 and no longer gets security updates: what should I do, and who can migrate it?`,
-        answer: `Léo Guillaume (Dibodev), a freelance developer near Rennes, takes over sites still on Drupal${NBSP}7 remotely, anywhere in France. I make a full copy of the site and an inventory of the content and the modules, then I tell you plainly which path fits: rebuild a simpler brochure website keeping the content, page addresses and domain name, or rebuild a business tool as a custom application. When the right choice is a current Drupal for a large site, I point you to a Drupal agency. The first opinion is free, within 48 hours, by email.`,
+        answer: `Léo Guillaume (Dibodev), a freelance developer near Rennes, takes over sites still on Drupal${NBSP}7 remotely, anywhere in France. I make a full copy of the site and an inventory of the content and the modules, then I tell you plainly which path fits: migrate to a current Drupal, rebuild a simpler site keeping the content, page addresses and domain name, or rebuild a business tool as a custom application. I take on all three paths myself, small or large site. The first opinion is free, within 48 hours, by email.`,
       },
       {
         question: `How much does it cost to move off Drupal${NBSP}7?`,
         answer:
-          'The first opinion is free. Then the price depends on the path, and it is written in a quote by options: a rebuilt brochure website starts at €1,500, a custom business application costs €5,000 to €15,000, and maintenance of the new site costs €100 to €300 per month. I have no price for a migration to a complex current Drupal: I point you to a Drupal agency. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. Then the price depends on the path, and it is written in a quote by options: a rebuilt brochure website starts at €1,500, a custom business application costs €5,000 to €15,000, and maintenance of the new site costs €100 to €300 per month. A migration to a current Drupal is priced in a quote by options after the inventory, because the price depends on the number of content types, modules and languages. Prices net, VAT not applicable (art. 293 B of the French tax code).',
       },
       {
         question: `My Drupal${NBSP}7 site still displays: is it serious?`,
@@ -229,9 +228,9 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         answer: `drupal.org mentions an extended security support programme, paid, offered by certified vendors. It is a way to buy time when the migration cannot happen right away. But the site stays on Drupal${NBSP}7 and the move still has to be made. I am not part of it and I do not sell that support.`,
       },
       {
-        question: 'Are you a Drupal specialist?',
+        question: 'Do you also handle large Drupal sites?',
         answer:
-          'No, and I would rather say so straight away. I do the diagnosis, the copy and the inventory of the content and modules, and I mostly offer two paths: a simpler brochure website, or a custom application for a business tool. When the right choice is a complex current Drupal (large site, multilingual, many modules), I tell you so in the first opinion and point you to a Drupal agency.',
+          'Yes, small or large site. I work every day with PHP, CMSs and custom applications. A large site (multilingual, many modules) mainly needs a longer inventory and a step-by-step migration, tested on a copy before the switch-over. The quote splits this work into options.',
       },
       {
         question: 'Will I lose my search rankings?',

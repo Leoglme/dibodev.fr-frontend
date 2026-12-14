@@ -203,7 +203,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         question: `Quel hébergeur choisir${NBSP}?`,
-        answer: `Celui qui vous convient${NBSP}: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS et d’autres hébergent très bien un site vitrine ou une boutique. Au premier avis, je vous dis ce que votre site demande (version de PHP, place, nombre de boîtes mail), et vous comparez les offres en connaissance de cause.`,
+        answer: `Celui qui vous convient${NBSP}: o2switch, OVHcloud, IONOS, Hostinger, Infomaniak, LWS et d’autres hébergent très bien un site vitrine ou une boutique. Je ne touche aucune commission d’un hébergeur. Au premier avis, je vous dis ce que votre site demande (version de PHP, place, nombre de boîtes mail), et vous comparez les offres en connaissance de cause.`,
       },
       {
         question: `Mon site est-il trop ancien pour être déménagé${NBSP}?`,

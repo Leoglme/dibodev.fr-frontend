@@ -140,9 +140,9 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
         link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
-        title: 'No es para: una tienda grande con mucho desarrollo a medida',
+        title: 'No es para: una tienda en Shopify o Wix',
         description:
-          'Decenas de módulos hechos para ti, una conexión con un software de gestión o con marketplaces: una agencia PrestaShop con un equipo está mejor situada. Te lo digo desde la primera opinión.',
+          'En estas plataformas, es el editor quien gestiona las versiones: no hay nada que actualizar por tu parte. Esta página trata de las tiendas PrestaShop instaladas en un hosting.',
         isOutOfScope: true,
       },
       {

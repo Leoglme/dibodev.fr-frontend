@@ -135,8 +135,8 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
-        title: `Pas fait pour${NBSP}: une grosse boutique avec beaucoup de développements sur mesure`,
-        description: `Des dizaines de modules faits pour vous, un lien avec un logiciel de gestion ou des places de marché${NBSP}: une agence PrestaShop avec une équipe est mieux placée. Je vous le dis dès le premier avis.`,
+        title: `Pas fait pour${NBSP}: une boutique Shopify ou Wix`,
+        description: `Sur ces plateformes, c’est l’éditeur qui gère les versions${NBSP}: il n’y a rien à mettre à jour de votre côté. Cette page concerne les boutiques PrestaShop installées chez un hébergeur.`,
         isOutOfScope: true,
       },
       {

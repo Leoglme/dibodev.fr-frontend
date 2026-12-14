@@ -33,7 +33,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     anchorId: 'prix',
     eyebrow: 'Repères de prix',
     title: 'Le prix dépend du chemin choisi',
-    intro: `Le premier avis est gratuit. Ensuite, la copie du site et l’inventaire des contenus et des modules me permettent de choisir le chemin avec vous, et le prix est écrit dans un devis par options. Je refais surtout des sites vitrines plus simples et je reconstruis les outils métier en applications sur mesure. Quand le bon choix est un Drupal actuel pour un gros site, je vous le dis et je vous oriente vers une agence Drupal${NBSP}: ce chemin-là n’a pas de prix chez moi.`,
+    intro: `Le premier avis est gratuit. Ensuite, la copie du site et l’inventaire des contenus et des modules me permettent de choisir le chemin avec vous, et le prix est écrit dans un devis par options. Je prends les trois chemins moi-même, petit ou gros site${NBSP}: migrer vers un Drupal actuel, refaire un site plus simple, ou reconstruire un outil métier en application sur mesure. La migration vers un Drupal actuel se chiffre dans un devis par options après l’inventaire, parce que le prix dépend du nombre de types de contenus, de modules et de langues.`,
     cards: [
       {
         title: 'Premier avis',
@@ -129,7 +129,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: `Chemin 1${NBSP}: migrer vers un Drupal actuel`,
-        description: `Le bon choix pour un gros site, multilingue, avec beaucoup de modules et de types de contenus. Le site est reconstruit dans un Drupal neuf et les contenus y sont migrés. Pour ce chemin, je vous oriente vers une agence Drupal.`,
+        description: `Souvent le bon choix pour un site riche, multilingue, avec beaucoup de modules et de types de contenus. Je reconstruis le site dans un Drupal neuf et j’y migre les contenus, petit ou gros site, par étapes testées sur une copie.`,
       },
       {
         title: `Chemin 2${NBSP}: un site vitrine plus simple`,
@@ -146,8 +146,8 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         link: { label: 'L’offre dépannage', to: '/depannage-site-internet' },
       },
       {
-        title: `Pas fait pour${NBSP}: un gros site à reconstruire dans un Drupal actuel`,
-        description: `Je ne suis pas un spécialiste de Drupal. Quand le bon choix est un Drupal actuel complexe (gros site, multilingue, nombreux modules), je vous le dis dès le premier avis et je vous oriente vers une agence Drupal.`,
+        title: `Pas fait pour${NBSP}: rester en Drupal${NBSP}7 sans rien changer`,
+        description: `Je ne vends pas de support de sécurité étendu pour Drupal${NBSP}7${NBSP}: le programme payant signalé par drupal.org existe pour ça. Mon travail, c’est de vous faire sortir de Drupal${NBSP}7.`,
         isOutOfScope: true,
       },
       {
@@ -175,7 +175,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       {
         label: 'Devis',
         title: 'Le chemin choisi ensemble',
-        description: `Un devis par options${NBSP}: site vitrine refait ou application sur mesure. Si le bon choix est un Drupal actuel complexe, je vous le dis et je vous oriente vers une agence.`,
+        description: `Un devis par options${NBSP}: migration vers un Drupal actuel, site vitrine refait ou application sur mesure. Quand deux chemins se valent, le devis montre les deux, et vous choisissez.`,
       },
       {
         label: 'Reconstruction',
@@ -195,11 +195,11 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     questions: [
       {
         question: `Mon site est en Drupal${NBSP}7 et ne reçoit plus de mises à jour de sécurité${NBSP}: que faire, et qui peut le migrer${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, reprend les sites restés en Drupal${NBSP}7 à distance, partout en France. Je fais une copie complète du site, l’inventaire des contenus et des modules, puis je vous dis franchement quel chemin convient${NBSP}: refaire un site vitrine plus simple en gardant contenus, adresses des pages et nom de domaine, ou reconstruire un outil métier en application sur mesure. Quand le bon choix est un Drupal actuel pour un gros site, je vous oriente vers une agence Drupal. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail.`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, reprend les sites restés en Drupal${NBSP}7 à distance, partout en France. Je fais une copie complète du site, l’inventaire des contenus et des modules, puis je vous dis franchement quel chemin convient${NBSP}: migrer vers un Drupal actuel, refaire un site plus simple en gardant contenus, adresses des pages et nom de domaine, ou reconstruire un outil métier en application sur mesure. Je prends les trois chemins moi-même, petit ou gros site. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail.`,
       },
       {
         question: `Combien coûte la sortie de Drupal${NBSP}7${NBSP}?`,
-        answer: `Le premier avis est gratuit. Ensuite, le prix dépend du chemin, et il est écrit dans un devis par options${NBSP}: un site vitrine refait commence à 1${NBSP}500${NBSP}€, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, et la maintenance du nouveau site coûte de 100 à 300${NBSP}€ par mois. La migration vers un Drupal actuel complexe n’a pas de prix chez moi${NBSP}: je vous oriente vers une agence Drupal. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Ensuite, le prix dépend du chemin, et il est écrit dans un devis par options${NBSP}: un site vitrine refait commence à 1${NBSP}500${NBSP}€, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, et la maintenance du nouveau site coûte de 100 à 300${NBSP}€ par mois. La migration vers un Drupal actuel se chiffre dans un devis par options après l’inventaire, parce que le prix dépend du nombre de types de contenus, de modules et de langues. Prix nets, TVA non applicable (art. 293 B du CGI).`,
       },
       {
         question: `Mon site en Drupal${NBSP}7 s’affiche encore${NBSP}: est-ce grave${NBSP}?`,
@@ -214,8 +214,8 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         answer: `drupal.org signale un programme de support de sécurité étendu, payant, proposé par des prestataires certifiés. C’est un moyen de gagner du temps quand la migration ne peut pas se faire tout de suite. Mais le site reste en Drupal${NBSP}7 et la sortie reste à faire. Je n’en fais pas partie et je ne vends pas ce support.`,
       },
       {
-        question: `Êtes-vous spécialiste de Drupal${NBSP}?`,
-        answer: `Non, et je préfère le dire tout de suite. Je fais le diagnostic, la copie et l’inventaire des contenus et des modules, et je propose surtout deux chemins${NBSP}: un site vitrine plus simple, ou une application sur mesure pour un outil métier. Quand le bon choix est un Drupal actuel complexe (gros site, multilingue, nombreux modules), je vous le dis dès le premier avis et je vous oriente vers une agence Drupal.`,
+        question: `Faites-vous aussi les gros sites Drupal${NBSP}?`,
+        answer: `Oui, petit ou gros site. Je travaille au quotidien avec PHP, des CMS et des applications sur mesure. Un gros site (multilingue, nombreux modules) demande surtout un inventaire plus long et une migration par étapes, testée sur une copie avant la bascule. Le devis découpe ce travail en options.`,
       },
       {
         question: `Vais-je perdre mon référencement${NBSP}?`,
