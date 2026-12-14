@@ -7,8 +7,8 @@ import { NBSP } from '~/core/constants/typography'
 
 export const GARAGE_WEBSITE_PAGE_FR: DibodevTradeWebsitePageContent = {
   meta: {
-    title: `Site internet pour garage${NBSP}: démo à votre nom, prix 2026`,
-    description: `Voyez votre site de garage à votre nom en 2 minutes${NBSP}: 290${NBSP}€ une seule fois, domaine et hébergement compris, en ligne sous 48${NBSP}h. Sur mesure dès 1${NBSP}500${NBSP}€.`,
+    title: `Création site internet garage${NBSP}: prix 290${NBSP}€, démo gratuite`,
+    description: `Création de site internet pour garage${NBSP}: 290${NBSP}€ une seule fois, domaine et hébergement compris, sur mesure dès 1${NBSP}500${NBSP}€. Démo gratuite à votre nom en 2 minutes.`,
     inLanguage: 'fr-FR',
     serviceName: 'Création de site internet pour garage automobile',
     serviceDescription:
@@ -24,7 +24,7 @@ export const GARAGE_WEBSITE_PAGE_FR: DibodevTradeWebsitePageContent = {
     alt: `Site internet pour garage automobile${NBSP}: voyez le vôtre en 2 minutes, 290${NBSP}€ une seule fois`,
   },
   hero: {
-    titleBefore: 'Site internet pour ',
+    titleBefore: 'Création de site internet pour ',
     titleHighlight: 'garage',
     titleAfter: `${NBSP}: voyez le vôtre en 2 minutes`,
     intro: `Le nom de votre garage, votre ville, votre couleur, votre logo et vos photos${NBSP}: le site se construit sous vos yeux pendant que vous répondez. 290${NBSP}€ une seule fois sur modèle, domaine et hébergement compris, ou sur mesure à partir de 1${NBSP}500${NBSP}€.`,
