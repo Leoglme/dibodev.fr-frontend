@@ -25,8 +25,7 @@ export const SECURITY_ALERT_CONFIRMATION_TEXTS: Record<MailLocale, SecurityAlert
     introHosting: `Vous avez demandé à être prévenu quand {provider} annonce une panne. Confirmez votre adresse e${NON_BREAKING_HYPHEN}mail pour activer l’alerte.`,
     introGmail: `Vous avez demandé à être prévenu le jour où Google commence à couper «\u00a0Envoyer en tant que\u00a0» et la relève du courrier des autres comptes dans Gmail gratuit, ou annonce une date. Je vous écrirai une seule fois, avec ce qu’il faut faire. Confirmez votre adresse e${NON_BREAKING_HYPHEN}mail pour activer l’alerte.`,
     buttonLabel: 'Confirmer mon alerte',
-    expiryNote:
-      'Le lien reste valable 7 jours. Vous recevrez ensuite un seul message par événement, jamais de publicité.',
+    expiryNote: 'Le lien reste valable 7 jours. Ensuite, vous ne recevrez que l’alerte demandée, jamais de publicité.',
     ignoreNote: 'Si vous n’êtes pas à l’origine de cette demande, ignorez ce message : rien ne sera envoyé.',
     signOff: 'À bientôt,',
     footerText: `Vous recevez cet e${NON_BREAKING_HYPHEN}mail parce qu’une alerte a été demandée avec votre adresse sur dibodev.fr. Votre adresse sert uniquement à envoyer cette alerte.`,
@@ -50,7 +49,7 @@ export const SECURITY_ALERT_CONFIRMATION_TEXTS: Record<MailLocale, SecurityAlert
     introGmail: `You asked to be warned the day Google starts switching off “Send mail as” and fetching mail from other accounts in free Gmail, or announces a date. I will write to you once, with what to do. Confirm your e${NON_BREAKING_HYPHEN}mail address to activate the alert.`,
     buttonLabel: 'Confirm my alert',
     expiryNote:
-      'The link stays valid for 7 days. You will then receive a single message per event, never any advertising.',
+      'The link stays valid for 7 days. After that, you will only receive the alert you asked for, never any advertising.',
     ignoreNote: 'If you did not ask for this, ignore this message: nothing will be sent.',
     signOff: 'Talk soon,',
     footerText: `You are receiving this e${NON_BREAKING_HYPHEN}mail because an alert was requested with your address on dibodev.fr. Your address is used only to send this alert.`,
@@ -73,7 +72,7 @@ export const SECURITY_ALERT_CONFIRMATION_TEXTS: Record<MailLocale, SecurityAlert
     introHosting: `Pediste que te avisáramos cuando {provider} anuncie una caída. Confirma tu dirección de correo para activar la alerta.`,
     introGmail: `Pediste que te avisara el día en que Google empiece a cortar «Enviar como» y la recogida del correo de otras cuentas en Gmail gratuito, o anuncie una fecha. Te escribiré una sola vez, con lo que hay que hacer. Confirma tu dirección de correo para activar la alerta.`,
     buttonLabel: 'Confirmar mi alerta',
-    expiryNote: 'El enlace es válido 7 días. Después recibirás un solo mensaje por evento, nunca publicidad.',
+    expiryNote: 'El enlace es válido 7 días. Después solo recibirás la alerta que has pedido, nunca publicidad.',
     ignoreNote: 'Si no has pedido esto, ignora este mensaje: no se enviará nada.',
     signOff: 'Hasta pronto,',
     footerText:
