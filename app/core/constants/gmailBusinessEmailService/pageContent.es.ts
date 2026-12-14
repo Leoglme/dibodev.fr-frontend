@@ -4,7 +4,7 @@ import { NBSP } from '~/core/constants/typography'
 // Gmail labels are the wording of the Spanish Google help pages, as in `gmailSendAsCheck/pageContent.es.ts`.
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
-    title: `Correo profesional en Gmail tras enero de 2027: desde 90${NBSP}€`,
+    title: `Correo profesional en Gmail: ajuste a distancia desde 90${NBSP}€`,
     description: `Desde enero de 2027, Gmail gratuito ya no enviará con tu dirección profesional: ¿quién puede ayudarte? Léo Guillaume, desarrollador freelance, desde 90${NBSP}€.`,
     serviceName: 'Configuración de la dirección de correo profesional en Gmail y paso a Google Workspace',
   },
@@ -108,14 +108,14 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
           'Una dirección contacto@tu-empresa.fr leída en tu Gmail personal, configurada en su día por ti o por tu webmaster.',
       },
       {
-        title: 'Asociaciones y clubes',
+        title: 'OVHcloud, o2switch, IONOS y los demás',
         description:
-          'La dirección de la asociación leída en el Gmail personal de un voluntario. Según Google, Google Workspace es gratuito para las organizaciones sin ánimo de lucro que cumplen sus condiciones: me ocupo de la solicitud y del cambio.',
+          'Infomaniak, Gandi, Hostinger, LWS, Plesk o cPanel en un proveedor pequeño: el principio es el mismo en todas partes.',
       },
       {
-        title: 'Pequeñas empresas y equipos',
+        title: 'Varias direcciones en el mismo nombre de dominio',
         description:
-          'contacto@, presupuestos@, facturacion@, y los empleados que leen la dirección de la empresa en su Gmail personal: cada dirección se traslada, como buzón o como alias. Con presupuesto aparte a partir de dos direcciones.',
+          'contacto@, presupuestos@, facturacion@: cada una se traslada, como buzón o como alias, para que no se pierda nada en el cambio.',
       },
       {
         title: 'Correos de la web que llegan a spam',
@@ -175,18 +175,6 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         question: '¿Quién puede configurar mi dirección de correo profesional en Gmail antes de enero de 2027?',
         answer: `Tres personas pueden hacerlo: tú mismo, con la guía de tu proveedor (las guías de OVHcloud, o2switch e IONOS están en este sitio); el webmaster que configuró tu dirección; o un desarrollador como yo, que mira lo que hay, te propone la solución más sencilla, hace los ajustes en el proveedor y prueba el envío y la recepción. El diagnóstico es gratuito, y conoces el precio antes de la intervención: desde 90${NBSP}€ para mantener tu Gmail gratuito, desde 190${NBSP}€ para pasarlo a Google Workspace.`,
-      },
-      {
-        question: '¿Te ocupas del correo de una empresa de varias personas?',
-        answer: `Sí. Para una pequeña empresa cuyas direcciones se leen en cuentas de Gmail gratuitas, hago la lista de todas las direcciones del nombre de dominio, digo para cada una si necesita un buzón o un simple alias, y hago el cambio a una hora acordada, con pruebas de envío y de recepción para cada persona. El diagnóstico es gratuito y el precio se da con presupuesto, antes de cualquier modificación: depende del número de buzones. Según Google, una empresa que ya está en Google Workspace no se ve afectada por el cambio de enero de 2027, salvo si todavía recoge un buzón antiguo con «Consultar el correo de otras cuentas».`,
-      },
-      {
-        question: '¿Haces la migración de un correo de OVH, o2switch o IONOS a Google Workspace?',
-        answer: `Sí, es la intervención desde 190${NBSP}€. Valido tu nombre de dominio en Google, vuelvo a crear cada dirección, paso la recepción del correo de tu proveedor a Google, ajusto la autenticación de los envíos (SPF, DKIM, DMARC) para que tus correos no lleguen a spam, y pruebo en los dos sentidos. El buzón de tu proveedor se conserva mientras comprobamos que todo llega.`,
-      },
-      {
-        question: '¿Y para una asociación?',
-        answer: `Es el mismo trabajo, con una buena noticia: en las páginas de Google leídas el 14 de diciembre de 2026, Google Workspace para organizaciones sin ánimo de lucro cuesta 0${NBSP}€ por usuario y mes para una organización que cumple las condiciones de Google y validada por la entidad que Google designa. Hago la solicitud contigo y luego el cambio de la dirección de la asociación, desde 190${NBSP}€. La dirección deja de depender del Gmail personal de un voluntario, lo que simplifica cada relevo.`,
       },
       {
         question: '¿Por qué dos precios?',

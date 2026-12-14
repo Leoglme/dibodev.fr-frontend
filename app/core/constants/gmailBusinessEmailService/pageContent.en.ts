@@ -3,7 +3,7 @@ import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdate
 // Gmail labels are the wording of the English Google help pages, as in `gmailSendAsCheck/pageContent.en.ts`.
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
-    title: 'Business email in Gmail after January 2027: set-up from €90',
+    title: 'Business email address in Gmail: remote set-up from €90',
     description:
       'From January 2027, free Gmail will no longer send with your business address: who can help? Léo Guillaume, freelance developer: remote set-up, from €90.',
     serviceName: 'Business email address set-up in Gmail and move to Google Workspace',
@@ -111,14 +111,14 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
           'A contact@your-company.fr address read in your personal Gmail, set up one day by you or by your webmaster.',
       },
       {
-        title: 'Associations and clubs',
+        title: 'OVHcloud, o2switch, IONOS and the others',
         description:
-          'The association’s address read in a volunteer’s personal Gmail. According to Google, Google Workspace is free for nonprofits that meet its conditions: I handle the application and the switch.',
+          'Infomaniak, Gandi, Hostinger, LWS, Plesk or cPanel at a small host: the principle is the same everywhere.',
       },
       {
-        title: 'Small businesses and teams',
+        title: 'Several addresses on the same domain name',
         description:
-          'contact@, quotes@, billing@, and employees who read the company address in their personal Gmail: each address is carried over, as a mailbox or as an alias. Quoted separately beyond one address.',
+          'contact@, quotes@, billing@: each one is carried over, as a mailbox or as an alias, so that nothing is lost at the switch.',
       },
       {
         title: 'Website emails that go to spam',
@@ -179,21 +179,6 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         question: 'Who can set up my business email address in Gmail before January 2027?',
         answer:
           'Three people can: you, with your host’s guide (the guides for OVHcloud, o2switch and IONOS are on this site); the webmaster who set up your address; or a developer like me, who looks at what is in place, suggests the simplest solution, does the settings with the host and tests sending and receiving. The diagnosis is free, and you know the price before the work starts: from €90 to keep your free Gmail, from €190 to move it to Google Workspace.',
-      },
-      {
-        question: 'Do you handle email for a company of several people?',
-        answer:
-          'Yes. For a small business whose addresses are read in free Gmail accounts, I list every address on the domain name, say for each one whether it needs a mailbox or a simple alias, then make the switch at an agreed time, with sending and receiving tests for each person. The diagnosis is free and the price is quoted before any change: it depends on the number of mailboxes. According to Google, a company already on Google Workspace is not affected by the January 2027 change, unless it still fetches an old mailbox with “Check mail from other accounts”.',
-      },
-      {
-        question: 'Do you migrate OVH, o2switch or IONOS email to Google Workspace?',
-        answer:
-          'Yes, that is the job that starts at €190. I verify your domain name with Google, recreate each address, switch incoming mail from your host to Google, set up sending authentication (SPF, DKIM, DMARC) so that your emails do not land in spam, then test both ways. The mailbox at your host is kept while we check that everything arrives.',
-      },
-      {
-        question: 'What about an association or a nonprofit?',
-        answer:
-          'It is the same work, with good news: on Google’s pages read on 14 December 2026, Google Workspace for Nonprofits costs €0 per user per month for an organisation that meets Google’s conditions and is validated by the body Google appoints (in France, an association published in the Journal officiel). I make the application with you, then switch the association’s address, from €190. The address then no longer depends on a volunteer’s personal Gmail, which makes every handover simpler.',
       },
       {
         question: 'Why two prices?',
