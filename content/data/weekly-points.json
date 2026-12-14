@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "points": [
     {
       "id": "S1",
@@ -2660,22 +2660,87 @@
           "kind": "action",
           "title": "Demandes d’indexation à Google",
           "detail": "Quatre modèles en anglais et en espagnol encore inconnus de Google, puis les nouvelles pages du jour dans la limite du quota quotidien. Le modèle de facture, vu comme une page en double depuis dix jours, est indexé."
+        },
+        {
+          "kind": "update",
+          "title": "Prix affichés et premier avis sous 24 heures sur les deux pages « panne urgente »",
+          "detail": "Le dépannage d’un site a maintenant un prix de départ et le réglage des mails un prix fixe, repris sur la page Tarifs. L’estimateur de budget ne dépasse plus le plafond annoncé pour une application métier.",
+          "url": "https://dibodev.fr/tarifs"
+        },
+        {
+          "kind": "page",
+          "title": "Deux tests par métier de plus : salon de coiffure et institut, gîtes, chambres d’hôtes et petit hôtel",
+          "detail": "Ajoutés dimanche soir, après le test restaurant du matin : les logiciels du marché avec leurs prix publics et un test en quelques questions, dans les trois langues.",
+          "url": "https://dibodev.fr/outils/logiciel-salon-de-coiffure"
+        },
+        {
+          "kind": "page",
+          "title": "Quatre modèles gratuits : devis, contrat de prestation de services, contrat de location saisonnière, attestation de présence",
+          "detail": "Le hub passe à 40 modèles. Le contrat de location saisonnière renvoie au test gîtes, l’attestation de présence au test formation.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-devis"
+        },
+        {
+          "kind": "page",
+          "title": "Deux formats nouveaux : calendrier des fins de support et générateur SPF et DMARC",
+          "detail": "Une page de référence avec la date officielle de fin de support de 26 versions (PHP, WordPress, Joomla, Windows…) et un outil qui écrit les lignes à coller chez l’hébergeur pour 15 fournisseurs de messagerie. Deux paris, jugés le 10 janvier : gardés si le seuil est atteint, retirés sinon.",
+          "url": "https://dibodev.fr/calendrier-fin-de-support-logiciels"
+        },
+        {
+          "kind": "action",
+          "title": "Audit des onze pages du dimanche : mise en page, textes et sources",
+          "detail": "33 adresses relues (titre, adresse canonique, langues, liens), captures à quatre largeurs d’écran, sources officielles recontrôlées. Corrections mises en ligne le soir même."
+        },
+        {
+          "kind": "update",
+          "title": "Nouveaux titres sur six pages « site internet par métier »",
+          "detail": "Dentiste, électricien, coiffeur, paysagiste, garage, menuisier : le titre dit maintenant « création » et « prix », les liens qui y mènent disent « création », et le baromètre des prix liste ces six pages. Plombier et restaurant restent inchangés pour comparer.",
+          "url": "https://dibodev.fr/site-internet-dentiste"
+        },
+        {
+          "kind": "article",
+          "title": "Huit guides « Gmail, janvier 2027 » : un guide de référence et sept guides par cible",
+          "detail": "Entreprise, adresse Orange, SFR, Free, La Poste, Gmailify, association. En ligne en français lundi 14 décembre ; versions anglaise et espagnole en cours de traduction.",
+          "url": "https://dibodev.fr/blog/gmail-janvier-2027-ce-qui-change"
+        },
+        {
+          "kind": "update",
+          "title": "Alerte e-mail « le jour où Google coupe », modèle de changement d’adresse mail et page de service élargie",
+          "detail": "L’outil Gmail propose de laisser son adresse pour être prévenu une seule fois, le jour où Google donne une date. Un 41ᵉ modèle gratuit annonce un changement d’adresse mail. La page de service s’adresse aussi aux équipes et aux associations.",
+          "url": "https://dibodev.fr/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee"
+        },
+        {
+          "kind": "action",
+          "title": "Audit auprès des IA avec les mots des clients : 94 questions",
+          "detail": "Quarante questions écrites comme un client les pose, sur trois assistants : Dibodev nommé 10 fois sur 114 réponses, jamais sur une panne ni sur un logiciel par métier. Puis 54 questions de plus : ChatGPT le nomme 8 fois sur 54. Une page dont le titre dit le besoin est nommée ; une page générale ne l’est pas."
+        },
+        {
+          "kind": "page",
+          "title": "Huit pages de service, une par question d’acheteur",
+          "detail": "WordPress en page blanche, erreur de connexion à la base de données, formulaire de contact qui n’envoie plus, changement d’hébergeur, PrestaShop 1.7, Drupal 7, vieux WordPress, base Access à remplacer. Dans les trois langues, avec les prix déjà publics. Au départ, ChatGPT ne nomme Dibodev sur aucune de ces huit questions.",
+          "url": "https://dibodev.fr/site-wordpress-page-blanche"
         }
       ],
       "decisions": [
         "Les titres « Word » des anciens modèles restent : 58 clics Google dans la semaine pour 40 attendus. Les dix titres restants ne sont pas touchés.",
         "Pas de travail de plus sur l’article Mode IA : il amène des particuliers, pas des acheteurs.",
         "Priorité aux pannes urgentes : ce sont des demandes de ce type qui sont devenues des clients, pas celles des tests par métier.",
-        "Pas de nouvelle série de modèles cette semaine : ils font monter Bing et Copilot, mais 3 téléchargements sur 195 mènent à un test.",
+        "Modèles gratuits : aucune série prévue le matin (3 téléchargements sur 195 mènent à un test) ; quatre ajoutés le soir malgré tout, dont deux reliés à un test par métier.",
         "Les objectifs Google distinguent maintenant le site sans les articles sur le Mode IA, pour ne pas confondre curiosité de particuliers et pages d’acheteurs.",
-        "Les articles « alternative à » restent en pause."
+        "Les articles « alternative à » restent en pause.",
+        "Le programme du dimanche matin était trop court (3 pages) : il est passé à 28 pages et articles en deux jours, contre 11 la semaine d’avant. Volume et ciblage vont ensemble.",
+        "Un format nouveau à chaque point, jugé trois semaines après sa mise en ligne : gardé si son seuil est atteint, retiré sinon.",
+        "Une page par panne, par fin de support et par besoin plutôt qu’une page générale : c’est ce que les IA nomment."
       ],
       "followUps": [
         "Refaire le test complet des IA le 20 décembre, avec les quatre questions de contrôle « hors Rennes ».",
         "Juger le 20 décembre l’encart après téléchargement (réécrit s’il reste sous 5 clics), les deux calculateurs et le test « pointage et planning ».",
         "Donner le 20 décembre de nouveaux titres aux guides PHP par hébergeur : le support de PHP 8.2 s’arrête le 31 décembre.",
         "Mettre l’outil à jour le jour où Google lance sa mise à jour de décembre, toujours annoncée sans date.",
-        "Relire les pages que Google n’a pas encore indexées : lettres de relance, fiche de renseignements, article Mode IA en anglais."
+        "Relire les pages que Google n’a pas encore indexées : lettres de relance, fiche de renseignements, article Mode IA en anglais.",
+        "Reposer le 20 décembre à ChatGPT les huit questions des pages du 14 décembre : une réponse au moins doit nommer Dibodev.",
+        "Vérifier le 20 décembre les versions anglaise et espagnole des huit guides Gmail, et l’indexation des pages du 13 et du 14 décembre.",
+        "Relever le 20 décembre la position des six pages « site internet par métier » sur les recherches d’acheteur.",
+        "Déclencher l’alerte e-mail Gmail le jour où Google donne une date."
       ],
       "nextTargets": [
         {
@@ -2689,7 +2754,7 @@
         },
         {
           "label": "Clics Google hors sécurité",
-          "goal": 255,
+          "goal": 260,
           "metric": "googleClicksExcludingSecurity"
         },
         {
@@ -2732,7 +2797,7 @@
         },
         {
           "label": "Téléchargements de modèles",
-          "goal": 270,
+          "goal": 350,
           "metric": "templateDownloads"
         },
         {
@@ -2743,6 +2808,18 @@
           "label": "Demandes sérieuses",
           "goal": 2,
           "metric": "contactRequests"
+        },
+        {
+          "label": "Questions des huit pages du 14 décembre où ChatGPT nomme Dibodev, sur 8",
+          "goal": 1
+        },
+        {
+          "label": "Guides Gmail du 14 décembre indexés par Google, sur 8",
+          "goal": 6
+        },
+        {
+          "label": "Inscriptions à l’alerte e-mail Gmail",
+          "goal": 3
         }
       ],
       "experiments": [
@@ -2795,6 +2872,109 @@
               "label": "Impressions Google",
               "value": 0,
               "goal": 300
+            }
+          ]
+        },
+        {
+          "name": "Tests par métier : coiffure et institut, gîtes et petit hôtel",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Premier relevé le 20 décembre, jugés le 27",
+          "stopRule": "Attendu la première semaine pleine : 300 impressions Google pour chaque test.",
+          "progress": [
+            {
+              "label": "Impressions Google, test coiffure",
+              "value": 0,
+              "goal": 300
+            },
+            {
+              "label": "Impressions Google, test gîtes",
+              "value": 0,
+              "goal": 300
+            }
+          ]
+        },
+        {
+          "name": "Quatre modèles gratuits du 13 décembre",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Premier relevé le 20 décembre, jugés le 27",
+          "stopRule": "Attendu la première semaine pleine : 1 000 impressions Bing et 40 téléchargements pour les quatre modèles.",
+          "progress": [
+            {
+              "label": "Impressions Bing",
+              "value": 0,
+              "goal": 1000
+            },
+            {
+              "label": "Téléchargements",
+              "value": 0,
+              "goal": 40
+            }
+          ]
+        },
+        {
+          "name": "Deux formats nouveaux : calendrier des fins de support, générateur SPF et DMARC",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Jugés le 10 janvier",
+          "stopRule": "Calendrier : 300 impressions Google par semaine et une réponse d’IA qui le cite sur la fin de PHP 8.2. Générateur : 200 impressions Google par semaine et 15 enregistrements générés. Sous le seuil trois semaines après l’indexation, la page est retirée.",
+          "progress": [
+            {
+              "label": "Impressions Google du calendrier, par semaine",
+              "value": 0,
+              "goal": 300
+            },
+            {
+              "label": "Impressions Google du générateur, par semaine",
+              "value": 0,
+              "goal": 200
+            },
+            {
+              "label": "Enregistrements générés",
+              "value": 0,
+              "goal": 15
+            }
+          ]
+        },
+        {
+          "name": "Huit pages de service du 14 décembre, une par question d’acheteur",
+          "deadline": "2027-01-03",
+          "deadlineLabel": "Relevé le 20 et le 27 décembre, jugées le 3 janvier",
+          "stopRule": "Huit questions posées à ChatGPT : Dibodev nommé 0 fois au départ. Attendu : 1 fois le 20 décembre, 2 le 27, puis 3 le 3 janvier ou une demande venue d’une de ces pages. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 8",
+              "value": 0,
+              "goal": 3
+            }
+          ]
+        },
+        {
+          "name": "Titres « création » et « prix » sur six pages « site internet par métier »",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Repère le 20 décembre, jugé le 10 janvier",
+          "stopRule": "Position moyenne sur les recherches d’acheteur (création, prix, tarif, coût) : 23,7 au départ, 21 ou mieux attendu le 20 décembre. Jugement : 15 ou mieux la semaine du 4 au 10 janvier, avec un progrès plus fort que celui des deux pages laissées inchangées. Les six pages faisaient 190 impressions par semaine avant le changement.",
+          "progress": [
+            {
+              "label": "Impressions Google des six pages, par semaine",
+              "value": 190,
+              "goal": 400
+            }
+          ]
+        },
+        {
+          "name": "Guides Gmail et alerte e-mail avant janvier 2027",
+          "deadline": "2027-01-31",
+          "deadlineLabel": "Repère le 20 décembre, jugé le 31 janvier",
+          "stopRule": "Repère du 20 décembre : 6 des 8 guides indexés et 3 inscriptions à l’alerte. Sur janvier : 40 000 impressions Google, 1 500 clics et 6 demandes sur les pages Gmail ; plancher : 15 000 impressions, 500 clics et 2 demandes. Sous 5 inscriptions au 31 janvier, le formulaire d’alerte est retiré.",
+          "progress": [
+            {
+              "label": "Guides indexés par Google, sur 8",
+              "value": 0,
+              "goal": 6
+            },
+            {
+              "label": "Inscriptions à l’alerte",
+              "value": 0,
+              "goal": 25
             }
           ]
         },
