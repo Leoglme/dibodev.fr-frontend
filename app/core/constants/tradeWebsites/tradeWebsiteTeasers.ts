@@ -156,3 +156,39 @@ export const HAIR_SALON_WEBSITE_TEASER: DibodevToolTeaserContent = {
     },
   },
 }
+
+export const DENTIST_WEBSITE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'trade-website-dentist',
+  routeName: 'trade-websites-dentist',
+  icon: 'Smile',
+  wording: {
+    fr: {
+      emphasizedIntro: `Et votre site internet${NBSP}?`,
+      text: `Composez le site de votre cabinet dentaire sur un vrai modèle, avec votre nom, vos couleurs et vos photos, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
+      linkLabel: `Création de site internet pour dentiste${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour dentiste',
+    },
+    en: {
+      emphasizedIntro: 'What about your website?',
+      text: 'Build your dental practice website on a real template, with your name, colours and photos, then get the demo. A template website costs €290 paid once in France, online within 48 hours.',
+      linkLabel: 'Website for dentists: see yours in 2 minutes',
+      listLabel: 'Website for dentists',
+    },
+    es: {
+      emphasizedIntro: '¿Y tu página web?',
+      text: 'Compón la web de tu clínica dental sobre una plantilla real, con tu nombre, tus colores y tus fotos, y recibe la demo. Una web con plantilla cuesta 290 € en un solo pago en Francia, en línea en 48 h.',
+      linkLabel: 'Página web para dentista: mira la tuya en 2 minutos',
+      listLabel: 'Página web para dentista',
+    },
+  },
+}
+
+/** Trade website pages listed under the three-year comparison of the website price barometer. */
+export const PRICE_BAROMETER_TRADE_WEBSITE_TEASERS: DibodevToolTeaserContent[] = [
+  DENTIST_WEBSITE_TEASER,
+  ELECTRICIAN_WEBSITE_TEASER,
+  HAIR_SALON_WEBSITE_TEASER,
+  LANDSCAPER_WEBSITE_TEASER,
+  GARAGE_WEBSITE_TEASER,
+  CARPENTER_WEBSITE_TEASER,
+]

@@ -81,6 +81,8 @@ export type DibodevWebsitePriceBarometerPageContent = {
     columns: string[]
     rows: DibodevComparisonRow[]
     rowsShownOnSmallScreens: number
+    tradeWebsitesEmphasizedIntro: string
+    tradeWebsitesText: string
   }
   factors: DibodevWebsitePriceBarometerSectionHeading & {
     items: DibodevGuarantee[]

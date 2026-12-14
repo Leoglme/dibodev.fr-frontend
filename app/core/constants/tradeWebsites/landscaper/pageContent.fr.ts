@@ -164,7 +164,7 @@ export const LANDSCAPER_WEBSITE_PAGE_FR: DibodevTradeWebsitePageContent = {
     questions: [
       {
         question: `Combien coûte un site internet pour un paysagiste${NBSP}?`,
-        answer: `290${NBSP}€ une seule fois pour un site sur modèle, nom de domaine et hébergement compris. Un site sur mesure, avec demande de devis en ligne ou une page par commune, commence à 1${NBSP}500${NBSP}€. Le baromètre des prix d’un site internet, qui compare 20 sources françaises, donne les ordres de grandeur du marché.`,
+        answer: `290${NBSP}€ une seule fois pour un site sur modèle, nom de domaine et hébergement compris. Un site sur mesure, avec demande de devis en ligne ou une page par commune, commence à 1${NBSP}500${NBSP}€. Sur le marché, un site vitrine de 3 à 6 pages coûte 1${NBSP}000 à 2${NBSP}000${NBSP}€${NBSP}: ce sont les médianes des 20 sources françaises du baromètre des prix d’un site internet, relevées le 1er novembre 2026.`,
       },
       {
         question: `290${NBSP}€, c’est vraiment tout compris${NBSP}?`,

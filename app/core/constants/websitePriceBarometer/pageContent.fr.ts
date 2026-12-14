@@ -204,6 +204,8 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
       },
     ],
     rowsShownOnSmallScreens: 2,
+    tradeWebsitesEmphasizedIntro: `Et pour votre métier${NBSP}?`,
+    tradeWebsitesText: `Chaque page montre un exemple de site, ce qu’il doit contenir et son prix${NBSP}: 290${NBSP}€ une seule fois sur modèle, à partir de 1${NBSP}500${NBSP}€ sur mesure.`,
   },
   factors: {
     eyebrow: 'Ce qui fait varier le prix',

@@ -207,6 +207,9 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
       },
     ],
     rowsShownOnSmallScreens: 2,
+    tradeWebsitesEmphasizedIntro: '¿Y para tu oficio?',
+    tradeWebsitesText:
+      'Cada página muestra un ejemplo de web, lo que debe contener y su precio en Francia: 290 € en un solo pago sobre plantilla, desde 1500 € a medida.',
   },
   factors: {
     eyebrow: 'Lo que hace variar el precio',

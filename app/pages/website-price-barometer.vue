@@ -81,7 +81,17 @@
     :collapsedRowCount="page.threeYears.rowsShownOnSmallScreens"
     tone="offWhite"
     trackingLocation="website_price_barometer"
-  />
+  >
+    <template #footer>
+      <DibodevToolTeaserList
+        :teasers="PRICE_BAROMETER_TRADE_WEBSITE_TEASERS"
+        :emphasizedIntro="page.threeYears.tradeWebsitesEmphasizedIntro"
+        :text="page.threeYears.tradeWebsitesText"
+        trackingLocation="website_price_barometer"
+        tone="white"
+      />
+    </template>
+  </DibodevComparisonTableSection>
   <DibodevGuaranteesSection
     anchorId="factors"
     :eyebrow="page.factors.eyebrow"
@@ -132,6 +142,7 @@ import { computed } from 'vue'
 import BlogRelatedArticles from '~/components/blog/BlogRelatedArticles.vue'
 import DibodevLink from '~/components/core/DibodevLink.vue'
 import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
+import DibodevToolTeaserList from '~/components/data-displays/DibodevToolTeaserList.vue'
 import DibodevComparisonTableSection from '~/components/sections/DibodevComparisonTableSection.vue'
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
 import DibodevFaqSection from '~/components/sections/DibodevFaqSection.vue'
@@ -147,6 +158,7 @@ import { useBreadcrumbTrail } from '~/composables/useBreadcrumbTrail'
 import { usePageShareImage } from '~/composables/usePageShareImage'
 import { useTracking } from '~/composables/useTracking'
 import { TRACKING_EVENTS } from '~/core/constants/trackingEvents'
+import { PRICE_BAROMETER_TRADE_WEBSITE_TEASERS } from '~/core/constants/tradeWebsites/tradeWebsiteTeasers'
 import {
   DIBODEV_TEMPLATE_WEBSITE_PRICE,
   WEBSITE_PRICE_BAROMETER_BUILDER_KINDS,

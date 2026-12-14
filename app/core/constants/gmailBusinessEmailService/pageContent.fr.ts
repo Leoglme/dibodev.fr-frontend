@@ -3,7 +3,7 @@ import { NBSP } from '~/core/constants/typography'
 
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
-    title: `Adresse pro sur Gmail${NBSP}: configuration à distance dès 90${NBSP}€`,
+    title: `Adresse pro dans Gmail après janvier 2027${NBSP}: réglage dès 90${NBSP}€`,
     description: `Dès janvier 2027, Gmail gratuit n’enverra plus avec votre adresse professionnelle${NBSP}: qui peut vous aider${NBSP}? Léo Guillaume, freelance${NBSP}: réglage à distance, dès 90${NBSP}€.`,
     serviceName: 'Réglage de l’adresse mail professionnelle dans Gmail et passage à Google Workspace',
   },
@@ -104,14 +104,14 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
           'Une adresse contact@votre-entreprise.fr lue dans votre Gmail personnel, installée un jour par vous ou par votre webmaster.',
       },
       {
-        title: 'OVHcloud, o2switch, IONOS et les autres',
+        title: 'Associations et clubs',
         description:
-          'Infomaniak, Gandi, Hostinger, LWS, Plesk ou cPanel chez un petit hébergeur : le principe est le même partout.',
+          'L’adresse de l’association lue dans le Gmail personnel d’un bénévole. D’après Google, Google Workspace est gratuit pour les associations qui remplissent ses conditions : je m’occupe de la demande et de la bascule.',
       },
       {
-        title: 'Plusieurs adresses sur le même nom de domaine',
+        title: 'Petites entreprises et équipes',
         description:
-          'contact@, devis@, facturation@ : chacune est reprise, en boîte ou en alias, pour que rien ne se perde à la bascule.',
+          'contact@, devis@, facturation@, et les salariés qui lisent l’adresse de la société dans leur Gmail personnel : chaque adresse est reprise, en boîte ou en alias. Sur devis au-delà d’une adresse.',
       },
       {
         title: 'Mails du site qui arrivent en spam',
@@ -171,6 +171,18 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         question: `Qui peut configurer mon adresse mail professionnelle sur Gmail avant janvier 2027${NBSP}?`,
         answer: `Trois personnes peuvent le faire${NBSP}: vous-même, avec le guide de votre hébergeur (les guides OVHcloud, o2switch et IONOS sont sur ce site)${NBSP}; le webmaster qui a installé votre adresse${NBSP}; ou un développeur comme moi, qui regarde ce qui est en place, vous propose la solution la plus simple, fait les réglages chez l’hébergeur et teste l’envoi et la réception. Le diagnostic est gratuit, et vous avez le prix avant l’intervention${NBSP}: à partir de 90${NBSP}€ pour garder votre Gmail gratuit, à partir de 190${NBSP}€ pour le passer en Google Workspace.`,
+      },
+      {
+        question: `Vous occupez-vous de la messagerie d’une entreprise de plusieurs personnes${NBSP}?`,
+        answer: `Oui. Pour une petite entreprise dont les adresses sont lues dans des Gmail gratuits, je liste toutes les adresses du nom de domaine, je dis pour chacune s’il faut une boîte ou un simple alias, puis je fais la bascule à une heure convenue, avec des essais d’envoi et de réception pour chaque personne. Le diagnostic est gratuit et le prix est donné sur devis, avant toute modification${NBSP}: il dépend du nombre de boîtes. D’après Google, une entreprise déjà sur Google Workspace n’est pas concernée par le changement de janvier 2027, sauf si elle relève encore une ancienne boîte par «${NBSP}Consulter d’autres comptes de messagerie${NBSP}».`,
+      },
+      {
+        question: `Faites-vous la migration d’une messagerie OVH, o2switch ou IONOS vers Google Workspace${NBSP}?`,
+        answer: `Oui, c’est l’intervention à partir de 190${NBSP}€. Je valide votre nom de domaine chez Google, je recrée chaque adresse, je bascule la réception des mails de votre hébergeur vers Google, je règle l’authentification des envois (SPF, DKIM, DMARC) pour que vos mails n’arrivent pas en spam, puis je teste dans les deux sens. La boîte chez votre hébergeur est gardée le temps de vérifier que tout arrive.`,
+      },
+      {
+        question: `Et pour une association${NBSP}?`,
+        answer: `C’est le même travail, avec une bonne nouvelle${NBSP}: sur les pages de Google lues le 14 décembre 2026, Google Workspace pour les associations est à 0${NBSP}€ par utilisateur et par mois, pour une association publiée au Journal officiel et validée par l’organisme que Google mandate. Je fais la demande avec vous, puis la bascule de l’adresse de l’association, à partir de 190${NBSP}€. L’adresse ne dépend alors plus du Gmail personnel d’un bénévole, ce qui simplifie chaque passation.`,
       },
       {
         question: `Pourquoi deux prix${NBSP}?`,

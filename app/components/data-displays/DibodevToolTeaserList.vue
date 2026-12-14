@@ -1,8 +1,8 @@
 <template>
   <DibodevCallout
     icon="CheckCircle"
-    :emphasizedIntro="$t('toolTeaserList.emphasizedIntro')"
-    :text="$t('toolTeaserList.text')"
+    :emphasizedIntro="props.emphasizedIntro || $t('toolTeaserList.emphasizedIntro')"
+    :text="props.text || $t('toolTeaserList.text')"
     :tone="props.tone"
   >
     <ul class="grid gap-3 sm:gap-1.5">
@@ -42,6 +42,14 @@ const props: DibodevToolTeaserListProps = defineProps({
   teasers: {
     type: Array as PropType<DibodevToolTeaserContent[]>,
     required: true,
+  },
+  emphasizedIntro: {
+    type: String as PropType<string>,
+    default: '',
+  },
+  text: {
+    type: String as PropType<string>,
+    default: '',
   },
   trackingLocation: {
     type: String as PropType<string>,

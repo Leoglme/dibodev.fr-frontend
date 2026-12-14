@@ -211,6 +211,9 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
       },
     ],
     rowsShownOnSmallScreens: 2,
+    tradeWebsitesEmphasizedIntro: 'And for your trade?',
+    tradeWebsitesText:
+      'Each page shows an example website, what it should contain and its price in France: €290 paid once on a template, from €1,500 for a custom website.',
   },
   factors: {
     eyebrow: 'What makes the price vary',
