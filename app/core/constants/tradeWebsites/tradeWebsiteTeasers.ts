@@ -35,8 +35,8 @@ export const ELECTRICIAN_WEBSITE_TEASER: DibodevToolTeaserContent = {
     fr: {
       emphasizedIntro: `Et votre site internet${NBSP}?`,
       text: `Composez votre site d’électricien sur un vrai modèle, avec votre nom, vos couleurs et vos photos, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
-      linkLabel: `Site internet pour électricien${NBSP}: voir le vôtre en 2 minutes`,
-      listLabel: 'Site internet pour électricien',
+      linkLabel: `Création de site internet pour électricien${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour électricien',
     },
     en: {
       emphasizedIntro: 'What about your website?',
@@ -61,8 +61,8 @@ export const GARAGE_WEBSITE_TEASER: DibodevToolTeaserContent = {
     fr: {
       emphasizedIntro: `Et le site internet du garage${NBSP}?`,
       text: `Composez le site de votre garage sur un vrai modèle, avec votre nom, vos couleurs et vos photos, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
-      linkLabel: `Site internet pour garage${NBSP}: voir le vôtre en 2 minutes`,
-      listLabel: 'Site internet pour garage',
+      linkLabel: `Création de site internet pour garage${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour garage',
     },
     en: {
       emphasizedIntro: 'What about the website of your shop?',
@@ -87,8 +87,8 @@ export const LANDSCAPER_WEBSITE_TEASER: DibodevToolTeaserContent = {
     fr: {
       emphasizedIntro: `Et votre site internet${NBSP}?`,
       text: `Composez votre site de paysagiste sur un vrai modèle, avec votre nom, vos couleurs et vos photos de jardins, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
-      linkLabel: `Site internet pour paysagiste${NBSP}: voir le vôtre en 2 minutes`,
-      listLabel: 'Site internet pour paysagiste',
+      linkLabel: `Création de site internet pour paysagiste${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour paysagiste',
     },
     en: {
       emphasizedIntro: 'What about your website?',
@@ -113,8 +113,8 @@ export const CARPENTER_WEBSITE_TEASER: DibodevToolTeaserContent = {
     fr: {
       emphasizedIntro: `Et votre site internet${NBSP}?`,
       text: `Composez votre site de menuisier sur un vrai modèle, avec votre nom, vos couleurs et vos réalisations, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
-      linkLabel: `Site internet pour menuisier${NBSP}: voir le vôtre en 2 minutes`,
-      listLabel: 'Site internet pour menuisier',
+      linkLabel: `Création de site internet pour menuisier${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour menuisier',
     },
     en: {
       emphasizedIntro: 'What about your website?',
@@ -127,6 +127,32 @@ export const CARPENTER_WEBSITE_TEASER: DibodevToolTeaserContent = {
       text: 'Compón tu web de carpintero sobre una plantilla real, con tu nombre, tus colores y tus trabajos, y recibe la demo. Una web con plantilla cuesta 290 € en un solo pago en Francia, en línea en 48 h.',
       linkLabel: 'Página web para carpintero: mira la tuya en 2 minutos',
       listLabel: 'Página web para carpintero',
+    },
+  },
+}
+
+export const HAIR_SALON_WEBSITE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'trade-website-hair-salon',
+  routeName: 'trade-websites-hair-salon',
+  icon: 'Scissors',
+  wording: {
+    fr: {
+      emphasizedIntro: `Et votre site internet${NBSP}?`,
+      text: `Composez le site de votre salon de coiffure sur un vrai modèle, avec votre nom, vos couleurs et vos photos, puis recevez la démo. Site sur modèle à 290${NBSP}€ une seule fois, en ligne sous 48${NBSP}h.`,
+      linkLabel: `Création de site internet pour coiffeur${NBSP}: voir le vôtre en 2 minutes`,
+      listLabel: 'Création de site internet pour coiffeur',
+    },
+    en: {
+      emphasizedIntro: 'What about your website?',
+      text: 'Build your hair salon website on a real template, with your name, colours and photos, then get the demo. A template website costs €290 paid once in France, online within 48 hours.',
+      linkLabel: 'Website for hair salons: see yours in 2 minutes',
+      listLabel: 'Website for hair salons',
+    },
+    es: {
+      emphasizedIntro: '¿Y tu página web?',
+      text: 'Compón la web de tu peluquería sobre una plantilla real, con tu nombre, tus colores y tus fotos, y recibe la demo. Una web con plantilla cuesta 290 € en un solo pago en Francia, en línea en 48 h.',
+      linkLabel: 'Página web para peluquería: mira la tuya en 2 minutos',
+      listLabel: 'Página web para peluquería',
     },
   },
 }
