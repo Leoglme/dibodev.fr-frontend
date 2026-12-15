@@ -22,7 +22,23 @@
     :intro="t('method.subtitle')"
     :steps="methodSteps"
   />
-  <DibodevFounderSection />
+  <DibodevFounderSection
+    :eyebrow="t('home.founder.eyebrow')"
+    :title="t('home.founder.title', { years: YEARS_OF_EXPERIENCE })"
+    :facts="founderFacts"
+  >
+    <template #description>
+      <i18n-t keypath="home.founder.paragraph1" tag="p" scope="global">
+        <template #professionalYears>{{ YEARS_SINCE_FIRST_DEVELOPER_JOB }}</template>
+        <template #link>
+          <NuxtLink :to="localePath('custom-business-software')" class="text-primary font-medium hover:underline">
+            {{ t('home.founder.businessSoftwareLink') }}
+          </NuxtLink>
+        </template>
+      </i18n-t>
+      <p>{{ t('home.founder.paragraph2') }}</p>
+    </template>
+  </DibodevFounderSection>
   <DibodevLatestArticlesSection />
   <DibodevHomeFaqSection />
   <DibodevContactCtaSection />
@@ -30,6 +46,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { ComputedRef } from 'vue'
+import type { DibodevAboutKeyFact } from '~/core/types/DibodevAboutPage'
 import type { DibodevMethodStep } from '~/core/types/DibodevMethodSection'
 import DibodevHomeLandingSection from '~/components/sections/DibodevHomeLandingSection.vue'
 import DibodevClientLogosSection from '~/components/sections/DibodevClientLogosSection.vue'
@@ -43,11 +60,31 @@ import DibodevHomeFaqSection from '~/components/sections/DibodevHomeFaqSection.v
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
 import { MALT_PROFILE_URL } from '~/config/contact'
 import { usePageShareImage } from '~/composables/usePageShareImage'
+import { CareerUtils } from '~/core/utils/CareerUtils'
 
 const METHOD_STEP_KEYS: string[] = ['discovery', 'quote', 'build', 'support']
+/** Facts of the founder section (i18n `home.founder.facts.*`), each with its line icon. */
+const FOUNDER_FACT_ICONS: Record<string, string> = {
+  location: 'MapPin',
+  area: 'Monitor',
+  education: 'CheckCircle',
+}
+const YEARS_OF_EXPERIENCE: number = CareerUtils.getYearsOfExperience()
+const YEARS_SINCE_FIRST_DEVELOPER_JOB: number = CareerUtils.getYearsSinceFirstDeveloperJob()
 
 const { t } = useI18n()
+const localePath: ReturnType<typeof useLocalePath> = useLocalePath()
 usePageShareImage('home')
+
+const founderFacts: ComputedRef<DibodevAboutKeyFact[]> = computed((): DibodevAboutKeyFact[] =>
+  Object.entries(FOUNDER_FACT_ICONS).map(
+    ([key, icon]: [string, string]): DibodevAboutKeyFact => ({
+      label: t(`home.founder.facts.${key}.label`),
+      value: t(`home.founder.facts.${key}.value`),
+      icon,
+    }),
+  ),
+)
 
 const methodSteps: ComputedRef<DibodevMethodStep[]> = computed((): DibodevMethodStep[] =>
   METHOD_STEP_KEYS.map(

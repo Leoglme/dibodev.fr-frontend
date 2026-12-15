@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "points": [
     {
       "id": "S1",
@@ -2718,6 +2718,12 @@
           "title": "Huit pages de service, une par question d’acheteur",
           "detail": "WordPress en page blanche, erreur de connexion à la base de données, formulaire de contact qui n’envoie plus, changement d’hébergeur, PrestaShop 1.7, Drupal 7, vieux WordPress, base Access à remplacer. Dans les trois langues, avec les prix déjà publics. Au départ, ChatGPT ne nomme Dibodev sur aucune de ces huit questions.",
           "url": "https://dibodev.fr/site-wordpress-page-blanche"
+        },
+        {
+          "kind": "update",
+          "title": "Bloc « Qui s’en occupe ? » sur les 22 pages de service",
+          "detail": "Portrait de Léo, ce qu’il a construit et trois preuves à vérifier ailleurs que sur le site : sa fiche dans l’annuaire de l’État, un article de presse et un avis client 5/5. Les chiffres de sa carrière sont alignés partout : développeur depuis 9 ans, logiciels de gestion depuis 6 ans.",
+          "url": "https://dibodev.fr/depannage-site-internet"
         }
       ],
       "decisions": [
@@ -2740,7 +2746,8 @@
         "Reposer le 20 décembre à ChatGPT les huit questions des pages du 14 décembre : une réponse au moins doit nommer Dibodev.",
         "Vérifier le 20 décembre les versions anglaise et espagnole des huit guides Gmail, et l’indexation des pages du 13 et du 14 décembre.",
         "Relever le 20 décembre la position des six pages « site internet par métier » sur les recherches d’acheteur.",
-        "Déclencher l’alerte e-mail Gmail le jour où Google donne une date."
+        "Déclencher l’alerte e-mail Gmail le jour où Google donne une date.",
+        "Relever le 20 décembre les clics sur les preuves du bloc « Qui s’en occupe ? » des pages de service."
       ],
       "nextTargets": [
         {

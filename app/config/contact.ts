@@ -14,6 +14,8 @@ export const CONTACT_EMAIL: string = 'contact@dibodev.fr'
 
 /** Public Malt profile, which also hosts the client reviews. */
 export const MALT_PROFILE_URL: string = 'https://www.malt.fr/profile/leoguillaume2'
+/** Malt logo, shown beside the links to the profile and its reviews. */
+export const MALT_LOGO_SRC: string = '/images/about/profiles/malt.png'
 /** Google Business listing (map, opening hours and client reviews). */
 export const GOOGLE_BUSINESS_URL: string = 'https://www.google.com/maps?cid=6567115254526097431'
 /** Google Knowledge Graph entity of that listing (kgmid read on its Google panel on 27 October 2026). */

@@ -66,6 +66,8 @@
     tone="white"
   />
 
+  <DibodevServiceProviderSection :trackingLocation="`${props.trackingLocation}_provider`" />
+
   <DibodevFaqSection
     :eyebrow="props.page.faq.eyebrow"
     :title="props.page.faq.title"
@@ -116,6 +118,7 @@ import DibodevGuaranteesSection from '~/components/sections/DibodevGuaranteesSec
 import DibodevLandingSection from '~/components/sections/DibodevLandingSection.vue'
 import DibodevMethodSection from '~/components/sections/DibodevMethodSection.vue'
 import DibodevPricingSection from '~/components/sections/DibodevPricingSection.vue'
+import DibodevServiceProviderSection from '~/components/sections/DibodevServiceProviderSection.vue'
 import { useAllArticlesWithTranslations } from '~/composables/useArticlesWithTranslations'
 import { useBreadcrumbTrail } from '~/composables/useBreadcrumbTrail'
 import { buildServiceSchemaJson } from '~/config/serviceSchema'

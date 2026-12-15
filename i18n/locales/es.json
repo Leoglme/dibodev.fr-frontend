@@ -583,7 +583,7 @@
     "founder": {
       "eyebrow": "Quién está detrás de Dibodev",
       "title": "Léo Guillaume, desarrollador desde hace {years} años, cerca de Rennes",
-      "paragraph1": "Tras más de cuatro años en empresa creando software de gestión y plataformas, en Kodeva y después en Izidoor, fundé Dibodev en 2025 para acompañar directamente a pymes y autónomos: {link}, sitios web y automatizaciones con IA.",
+      "paragraph1": "Diseño software de gestión y plataformas desde hace {professionalYears} años, primero en Kodeva y después en Izidoor. En 2025, fundé Dibodev para acompañar directamente a pymes y autónomos: {link}, sitios web y automatizaciones con IA.",
       "businessSoftwareLink": "software de gestión a medida",
       "paragraph2": "Me encargo de todo, desde la definición hasta el mantenimiento, y te explico cada decisión con palabras sencillas, sin jerga.",
       "facts": {
@@ -1747,6 +1747,52 @@
       "quote": "«Muchas empresas todavía creen que la IA se reduce a ChatGPT.»"
     }
   },
+  "serviceProvider": {
+    "eyebrow": "¿Quién se encarga?",
+    "title": "Léo Guillaume, desarrollador desde hace {years} años, tu único interlocutor",
+    "description": "Soy yo quien lee tu mensaje, te responde y hace el trabajo, sin intermediarios. Desde hace {professionalYears} años, diseño software de gestión y plataformas, primero en Kodeva y después en Izidoor, y hoy en mi propia empresa, Dibodev.",
+    "facts": {
+      "company": {
+        "label": "Empresa",
+        "value": "Dibodev, empresa individual creada el 20 de junio de 2025 cerca de Rennes"
+      },
+      "software": {
+        "label": "Todavía en uso",
+        "value": "Tres aplicaciones de gestión creadas para empresas de 20 a 200 empleados"
+      },
+      "bookingPlatform": {
+        "label": "Plataforma de reservas",
+        "value": "Adoptada por una treintena de entidades de deporte y ocio"
+      },
+      "education": {
+        "label": "Formación",
+        "value": "Máster en inteligencia artificial y datos, Epitech Rennes"
+      }
+    }
+  },
+  "externalProofs": {
+    "title": "Compruébalo fuera de mi web",
+    "franceNum": {
+      "logoAlt": "Logo de Activateur France Num",
+      "text": "Referenciado en el directorio de Activateurs France Num, la iniciativa del Estado francés para la transformación digital de las pymes, desde octubre de 2026.",
+      "linkLabel": "Ver mi ficha",
+      "linkAriaLabel": "Ver mi ficha en francenum.gouv.fr"
+    },
+    "bretagneEconomique": {
+      "logoAlt": "Logo de Bretagne Économique",
+      "text": "Bretagne Économique, el medio de las cámaras de comercio de Bretaña, me dedicó un reportaje el 5 de noviembre de 2026.",
+      "linkLabel": "Leer el artículo (en francés)",
+      "linkAriaLabel": "Leer el artículo (en francés) de Bretagne Économique"
+    },
+    "maltReview": {
+      "logoAlt": "Logo de Malt",
+      "ratingLabel": "Valoración: 5 sobre 5",
+      "text": "«Lo recomiendo porque entendió muy rápido nuestra necesidad y trabajó con rapidez y eficacia.»",
+      "attribution": "Gilles, CTO de PrePeers · opinión verificada en Malt, mayo de 2026, traducida del francés",
+      "linkLabel": "Ver la opinión en Malt",
+      "linkAriaLabel": "Ver la opinión en Malt de Gilles"
+    }
+  },
   "aboutPage": {
     "hero": {
       "titlePart1": "Léo Guillaume, ",
@@ -1813,7 +1859,7 @@
     },
     "path": {
       "title": "Mi trayectoria",
-      "subtitle": "{years} años creando herramientas que se usan a diario, desde la alternancia hasta mis propios clientes.",
+      "subtitle": "{years} años de desarrollo, desde mis primeros programas como autodidacta hasta las herramientas que mis clientes usan cada día.",
       "experiencesTitle": "Experiencia",
       "educationTitle": "Formación",
       "currentStep": "En curso",

@@ -583,7 +583,7 @@
     "founder": {
       "eyebrow": "Who is behind Dibodev",
       "title": "Léo Guillaume, developer for {years} years, near Rennes",
-      "paragraph1": "After more than four years in-house building management software and platforms, at Kodeva then Izidoor, I founded Dibodev in 2025 to work directly with small and medium businesses: {link}, websites and AI automations.",
+      "paragraph1": "I have been building management software and platforms for {professionalYears} years, first at Kodeva then Izidoor. In 2025, I founded Dibodev to work directly with small and medium businesses: {link}, websites and AI automations.",
       "businessSoftwareLink": "custom business software",
       "paragraph2": "I take care of everything, from scoping to maintenance, and I explain every choice in plain language, without jargon.",
       "facts": {
@@ -1747,6 +1747,52 @@
       "quote": "“Many businesses still think AI comes down to ChatGPT.”"
     }
   },
+  "serviceProvider": {
+    "eyebrow": "Who does the work?",
+    "title": "Léo Guillaume, developer for {years} years, your only point of contact",
+    "description": "I read your message, I reply and I do the work myself, with no go-between. For {professionalYears} years, I have been building management software and platforms, first at Kodeva then Izidoor, and now in my own company, Dibodev.",
+    "facts": {
+      "company": {
+        "label": "Company",
+        "value": "Dibodev, sole proprietorship founded on June 20, 2025, near Rennes"
+      },
+      "software": {
+        "label": "Still in use",
+        "value": "Three business apps built for companies of 20 to 200 employees"
+      },
+      "bookingPlatform": {
+        "label": "Booking platform",
+        "value": "Adopted by around thirty sports and leisure organizations"
+      },
+      "education": {
+        "label": "Education",
+        "value": "Master's degree in AI and data, Epitech Rennes"
+      }
+    }
+  },
+  "externalProofs": {
+    "title": "Don't just take my word for it",
+    "franceNum": {
+      "logoAlt": "Activateur France Num logo",
+      "text": "Listed in the directory of Activateurs France Num, the French government's initiative to help small businesses go digital, since October 2026.",
+      "linkLabel": "See my listing",
+      "linkAriaLabel": "See my listing on francenum.gouv.fr"
+    },
+    "bretagneEconomique": {
+      "logoAlt": "Bretagne Économique logo",
+      "text": "Bretagne Économique, the news outlet of the Brittany chambers of commerce, published a profile of me on November 5, 2026.",
+      "linkLabel": "Read the article (in French)",
+      "linkAriaLabel": "Read the article (in French) from Bretagne Économique"
+    },
+    "maltReview": {
+      "logoAlt": "Malt logo",
+      "ratingLabel": "Rating: 5 out of 5",
+      "text": "“I recommend him because he understood our needs very quickly and worked fast and efficiently.”",
+      "attribution": "Gilles, CTO of PrePeers · verified review on Malt, May 2026, translated from French",
+      "linkLabel": "See the review on Malt",
+      "linkAriaLabel": "See the review on Malt from Gilles"
+    }
+  },
   "aboutPage": {
     "hero": {
       "titlePart1": "Léo Guillaume, full‑stack and AI ",
@@ -1813,7 +1859,7 @@
     },
     "path": {
       "title": "My background",
-      "subtitle": "{years} years building tools people use every day, from work-study positions to my own clients.",
+      "subtitle": "{years} years of development, from my first self-taught programs to the tools my clients use every day.",
       "experiencesTitle": "Experience",
       "educationTitle": "Education",
       "currentStep": "Current",

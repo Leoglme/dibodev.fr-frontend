@@ -583,7 +583,7 @@
     "founder": {
       "eyebrow": "Qui est derrière Dibodev",
       "title": "Léo Guillaume, développeur depuis {years} ans, près de Rennes",
-      "paragraph1": "Après plus de quatre ans en entreprise à concevoir des logiciels de gestion et des plateformes, chez Kodeva puis Izidoor, j'ai créé Dibodev en 2025 pour accompagner directement les TPE et PME : {link}, sites web et automatisations avec l'IA.",
+      "paragraph1": "Je conçois des logiciels de gestion et des plateformes depuis {professionalYears} ans, d'abord chez Kodeva puis Izidoor. En 2025, j'ai créé Dibodev pour accompagner directement les TPE et PME : {link}, sites web et automatisations avec l'IA.",
       "businessSoftwareLink": "application métier sur mesure",
       "paragraph2": "Je m'occupe de tout, du cadrage à la maintenance, et je vous explique chaque choix simplement, sans jargon.",
       "facts": {
@@ -1747,6 +1747,52 @@
       "quote": "« Beaucoup d'entreprises pensent encore que l'IA se résume à ChatGPT. »"
     }
   },
+  "serviceProvider": {
+    "eyebrow": "Qui s'en occupe ?",
+    "title": "Léo Guillaume, développeur depuis {years} ans, votre seul interlocuteur",
+    "description": "C'est moi qui lis votre message, qui vous réponds et qui fais le travail, sans intermédiaire. Depuis {professionalYears} ans, je conçois des logiciels de gestion et des plateformes, d'abord chez Kodeva puis Izidoor, aujourd'hui dans ma propre entreprise, Dibodev.",
+    "facts": {
+      "company": {
+        "label": "Entreprise",
+        "value": "Dibodev, entreprise individuelle créée le 20 juin 2025 près de Rennes"
+      },
+      "software": {
+        "label": "Toujours en service",
+        "value": "Trois applications métier construites pour des entreprises de 20 à 200 salariés"
+      },
+      "bookingPlatform": {
+        "label": "Plateforme de réservation",
+        "value": "Adoptée par une trentaine de structures de sport et de loisirs"
+      },
+      "education": {
+        "label": "Formation",
+        "value": "Bac+5 en intelligence artificielle et data, Epitech Rennes"
+      }
+    }
+  },
+  "externalProofs": {
+    "title": "À vérifier ailleurs que sur mon site",
+    "franceNum": {
+      "logoAlt": "Logo Activateur France Num",
+      "text": "Référencé dans l'annuaire des Activateurs France Num, l'initiative de l'État pour le numérique des TPE et PME, depuis octobre 2026.",
+      "linkLabel": "Voir ma fiche",
+      "linkAriaLabel": "Voir ma fiche sur francenum.gouv.fr"
+    },
+    "bretagneEconomique": {
+      "logoAlt": "Logo de Bretagne Économique",
+      "text": "Bretagne Économique, le média des CCI de Bretagne, m'a consacré un portrait le 5 novembre 2026.",
+      "linkLabel": "Lire l'article",
+      "linkAriaLabel": "Lire l'article de Bretagne Économique"
+    },
+    "maltReview": {
+      "logoAlt": "Logo de Malt",
+      "ratingLabel": "Note : 5 sur 5",
+      "text": "« Je le recommande car il a très vite compris notre besoin, et a travaillé rapidement et avec efficacité. »",
+      "attribution": "Gilles, CTO de PrePeers · avis vérifié sur Malt, mai 2026",
+      "linkLabel": "Voir l'avis sur Malt",
+      "linkAriaLabel": "Voir l'avis sur Malt de Gilles"
+    }
+  },
   "aboutPage": {
     "hero": {
       "titlePart1": "Léo Guillaume, ",
@@ -1813,7 +1859,7 @@
     },
     "path": {
       "title": "Mon parcours",
-      "subtitle": "{years} ans à construire des outils utilisés au quotidien, de l'alternance jusqu'à mes propres clients.",
+      "subtitle": "{years} ans de développement, de mes premiers programmes en autodidacte aux outils que mes clients utilisent chaque jour.",
       "experiencesTitle": "Expériences",
       "educationTitle": "Formation",
       "currentStep": "En cours",

@@ -1,5 +1,5 @@
 import type { DibodevAboutProfileLink } from '~/core/types/DibodevAboutPage'
-import { GOOGLE_BUSINESS_URL, MALT_PROFILE_URL } from '~/config/contact'
+import { GOOGLE_BUSINESS_URL, MALT_LOGO_SRC, MALT_PROFILE_URL } from '~/config/contact'
 
 const PROFILE_LOGOS_FOLDER: string = '/images/about/profiles'
 
@@ -8,7 +8,7 @@ export const ABOUT_PROFILE_LINKS: DibodevAboutProfileLink[] = [
   {
     label: 'Malt',
     href: MALT_PROFILE_URL,
-    logoSrc: `${PROFILE_LOGOS_FOLDER}/malt.png`,
+    logoSrc: MALT_LOGO_SRC,
   },
   {
     label: 'Codeur',

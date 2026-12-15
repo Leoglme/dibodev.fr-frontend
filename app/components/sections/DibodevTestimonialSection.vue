@@ -8,16 +8,12 @@
       >
         <div class="grid content-start gap-6 lg:order-last">
           <div class="flex flex-wrap items-center gap-4">
-            <div v-if="props.rating > 0" class="flex gap-0.5 text-amber-500" role="img" :aria-label="props.ratingLabel">
-              <DibodevIcon
-                v-for="starNumber in props.rating"
-                :key="starNumber"
-                name="Star"
-                :width="20"
-                :height="20"
-                aria-hidden="true"
-              />
-            </div>
+            <DibodevStarRating
+              v-if="props.rating > 0"
+              :rating="props.rating"
+              :ratingLabel="props.ratingLabel"
+              :starSize="20"
+            />
             <span
               v-if="props.verifiedLabel"
               class="bg-accent-tint text-primary rounded-md px-2.5 py-1 text-xs font-medium"
@@ -65,6 +61,7 @@ import type { DibodevSectionTone } from '~/core/types/DibodevSectionTone'
 import type { DibodevTestimonialSectionProps } from '~/core/types/DibodevTestimonialSection'
 import DibodevSectionHeading from '~/components/sections/DibodevSectionHeading.vue'
 import DibodevIcon from '~/components/ui/DibodevIcon.vue'
+import DibodevStarRating from '~/components/ui/DibodevStarRating.vue'
 import DibodevLink from '~/components/core/DibodevLink.vue'
 import { SECTION_TONE_CLASSES } from '~/core/constants/sectionTone'
 
