@@ -3,6 +3,7 @@ import {
   FRANCE_NUM_PROFILE_URL,
   GOOGLE_BUSINESS_URL,
   GOOGLE_KNOWLEDGE_GRAPH_URL,
+  JOOMLA_DIRECTORY_LISTING_URL,
   PERSON_GOOGLE_KNOWLEDGE_GRAPH_URL,
 } from '~/config/contact'
 import { PRESS_ARTICLES } from '~/core/constants/pressArticles'
@@ -273,6 +274,7 @@ const ORGANIZATION_SAME_AS: string[] = [
   'https://fr.kompass.com/c/m-leo-guillaume/fra0ddqgz/',
   'https://www.europages.fr/fr/company/leo-guillaume-22424130',
   FRANCE_NUM_PROFILE_URL,
+  JOOMLA_DIRECTORY_LISTING_URL,
   'https://www.data.gouv.fr/organizations/dibodev',
   'https://annuaire-entreprises.data.gouv.fr/entreprise/leo-guillaume-988307906',
   'https://www.pappers.fr/entreprise/guillaume-leo-988307906',

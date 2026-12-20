@@ -11,11 +11,11 @@ import type { DibodevGuarantee } from '~/core/types/DibodevGuaranteesSection'
 import type { DibodevMethodStep } from '~/core/types/DibodevMethodSection'
 import type { DibodevSourcedFact } from '~/core/types/DibodevSourcedFactsSection'
 import { NBSP } from '~/core/constants/typography'
+import { CareerUtils } from '~/core/utils/CareerUtils'
 import { HostingStatusUtils } from '~/core/utils/HostingStatusUtils'
 
 const AUTHOR_INTRO: string = 'Page maintained by'
-const AUTHOR_BIO: string =
-  'freelance developer near Rennes, France, who has been bringing websites and software hosted with these providers back online since 2019.'
+const AUTHOR_BIO: string = `developer for ${CareerUtils.getYearsOfExperience()} years, freelancing near Rennes, France, who brings websites and software hosted with these providers back online.`
 
 /** What the visitor can do while the host is down, the same on every page. */
 const COMMON_CHECKS: DibodevGuarantee[] = [
