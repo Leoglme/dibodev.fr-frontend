@@ -246,6 +246,14 @@
     "mcpConnector": "Connecteur MCP pour Claude ou ChatGPT",
     "internalDocumentsAiAssistant": "Assistant IA sur vos documents internes",
     "automaticReminders": "Rappels de rendez-vous par SMS ou WhatsApp",
+    "woocommercePhpUpdate": "Mise à jour PHP d’une boutique WooCommerce",
+    "legacyPhpSoftwareRepair": "Vieux logiciel PHP qui ne fonctionne plus",
+    "websiteSpeed": "Accélérer un site lent",
+    "wixMigration": "Quitter Wix et refaire son site",
+    "quoteSoftware": "Logiciel de devis sur mesure",
+    "customerPortal": "Espace client en ligne sur mesure",
+    "aiDocumentReading": "Bons de livraison et factures lus par l’IA",
+    "webAgencyPartner": "Webmasters et agences : sites de vos clients",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "pricing": "Tarifs",
     "about": "À propos",
@@ -864,6 +872,30 @@
       },
       "automaticReminders": {
         "message": "Bonjour,\nje voudrais envoyer automatiquement des rappels de rendez-vous à mes clients, par SMS ou WhatsApp.\nOù sont mes rendez-vous (Google Agenda, Outlook, logiciel, tableur) : \nNombre de rendez-vous par semaine : \nSMS, WhatsApp ou les deux : \nCe que le client doit pouvoir répondre (confirmer, annuler, déplacer) : "
+      },
+      "woocommercePhpUpdate": {
+        "message": "Bonjour,\nma boutique WooCommerce tourne sur une ancienne version de PHP (7.4, 8.0, 8.1 ou 8.2) et je cherche quelqu'un pour la passer en PHP 8.3.\nLe lien de ma boutique : \nMa version de PHP, si je la connais : \nMes extensions de paiement et de livraison, à peu près : \nLes accès que j'ai (administration WordPress, hébergement, FTP) : "
+      },
+      "legacyPhpSoftwareRepair": {
+        "message": "Bonjour,\nnotre logiciel interne écrit en PHP ne fonctionne plus et je cherche quelqu'un pour le remettre en route.\nCe que fait le logiciel, et depuis quand il existe à peu près : \nCe qui a changé (hébergeur, version de PHP) et le message d'erreur affiché : \nOù il tourne (hébergeur, serveur dans nos locaux) : \nLes accès que nous avons (serveur, base de données, code) : "
+      },
+      "websiteSpeed": {
+        "message": "Bonjour,\nmon site est très lent sur téléphone (ou Google le signale comme lent) et je cherche quelqu'un pour l'accélérer.\nLe lien de mon site : \nCe que je remarque (pages lentes, note PageSpeed, alerte de Search Console) et depuis quand : \nCe qui a changé juste avant (hébergeur, serveur, version de PHP, extension) : \nLes accès que j'ai (administration, hébergement, FTP) : "
+      },
+      "wixMigration": {
+        "message": "Bonjour,\nmon site Wix est trop limité et je cherche quelqu'un pour le refaire ailleurs sans perdre mon référencement.\nLe lien de mon site : \nCe qui me manque aujourd'hui (une fonction, l'affichage sur téléphone, autre chose) : \nCe que contient le site (nombre de pages, blog, boutique) : \nOù a été acheté mon nom de domaine (chez Wix ou ailleurs) : "
+      },
+      "quoteSoftware": {
+        "message": "Bonjour,\nnous calculons nos devis à la main ou dans un tableur, et je cherche quelqu'un pour développer un logiciel de devis qui applique nos propres règles de prix.\nCe que nous vendons, et comment nos prix se calculent (tarifs, quantités, options, remises, marges…) : \nLe nombre de devis par mois, et qui les fait : \nNotre logiciel de facturation (ou de gestion) : \nCe que l'IA pourrait préparer (lire les demandes reçues par e-mail, proposer les lignes…) : "
+      },
+      "customerPortal": {
+        "message": "Bonjour,\nje cherche quelqu'un pour créer un espace client en ligne où nos clients suivent leurs commandes et téléchargent leurs factures.\nNombre de clients qui auraient un compte, à peu près, et s'il s'agit de professionnels ou de particuliers : \nLe logiciel où sont nos commandes et nos factures (ERP, gestion commerciale, facturation) : \nCe que nos clients nous demandent le plus souvent (où en est ma commande, une facture, un document…) : \nCe qu'ils doivent pouvoir faire dans l'espace (suivre, télécharger, nous écrire…) : "
+      },
+      "aiDocumentReading": {
+        "message": "Bonjour,\nje voudrais qu'une IA lise nos bons de livraison et nos factures fournisseurs et prépare leur saisie dans notre logiciel.\nLes documents et leur forme (papier scanné, PDF, photo) : \nLe nombre de fournisseurs et de documents par semaine : \nLe logiciel où tout doit être saisi (gestion, stock, comptabilité) : \nCe qu'une personne doit toujours vérifier (quantités, prix, références) : "
+      },
+      "webAgencyPartner": {
+        "message": "Bonjour,\nje suis webmaster (ou agence web) et je cherche quelqu'un pour la partie technique des sites de mes clients.\nLe lien du ou des sites : \nCe qu'il faut faire (version de PHP, passage à Joomla 6, mises à jour de WordPress, site piraté) : \nLa personne à contacter chez mon client (nom, e-mail) : "
       },
       "dibodevReliability": {
         "message": "Bonjour,\nje vais peut-être vous confier un projet et j'ai quelques questions avant de me décider.\nMon projet (site, logiciel, automatisation, reprise d'un site existant) : \nCe que je voudrais vérifier (devis, propriété du code, suivi après la livraison) : \nMon échéance, s'il y en a une : "

@@ -3163,6 +3163,23 @@
           "url": "https://dibodev.fr/remplacer-fichier-excel-application-web"
         },
         {
+          "kind": "action",
+          "title": "Test auprès des IA : 125 questions de futurs clients en plus",
+          "detail": "Des questions jamais posées jusqu’ici, avec les mots des acheteurs. ChatGPT nomme Dibodev 4 fois et le cite en source 2 fois sur 71 questions nouvelles, puis s’arrête à sa limite de messages sans compte. Le Mode IA de Google ne le nomme jamais, mais le cite en source 4 fois sur 50 ; sur les 42 questions déjà posées le 14 décembre, c’était 1 fois."
+        },
+        {
+          "kind": "page",
+          "title": "Huit autres pages de service, une par question d’acheteur",
+          "detail": "Mise à jour de PHP d’une boutique WooCommerce, vieux logiciel PHP qui ne fonctionne plus, site lent sur téléphone, quitter Wix, logiciel de devis, espace client, IA qui lit les bons de livraison et les factures, et une page pour les webmasters et les agences web. Dans les trois langues, avec les prix déjà publics. Au départ, ChatGPT nomme Dibodev sur 2 de ces 11 questions, et le Mode IA de Google cite le site en source sur 2.",
+          "url": "https://dibodev.fr/webmaster-agence-mises-a-jour-sites-clients"
+        },
+        {
+          "kind": "update",
+          "title": "L’assurance RC Pro sur la page « Dibodev est-il fiable ? »",
+          "detail": "ChatGPT ne trouvait aucune trace d’assurance. La page et le fichier lu par les IA disent maintenant que Léo est assuré en responsabilité civile professionnelle et envoie l’attestation sur demande.",
+          "url": "https://dibodev.fr/dibodev-est-il-fiable"
+        },
+        {
           "kind": "update",
           "title": "Nouveaux titres pour les six guides « changer la version de PHP » par hébergeur",
           "detail": "Ils parlaient de la faille d’octobre ; ils annoncent maintenant la fin du support de PHP 8.2 le 31 décembre. Les versions anglaise et espagnole restent inchangées pour comparer.",
@@ -3186,10 +3203,11 @@
         "Pas d’article sur la mise à jour Google de décembre : celui de novembre n’a presque pas été lu. Seul l’outil est mis à jour.",
         "Rien de plus sur les pages « site internet par métier » avant le 3 janvier : les nouveaux titres sont affichés par Google, mais la position moyenne recule à cause de recherches avec une ville.",
         "Le test « pointage et planning » sera retiré le 27 décembre s’il n’a toujours aucune impression en France.",
-        "Moins de pages que la semaine d’avant (8 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA."
+        "Moins de pages que la semaine d’avant (16 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA."
       ],
       "followUps": [
         "Reposer le 27 décembre les huit questions du test n° 2 à ChatGPT, et « Dibodev est-il fiable ? » aux trois assistants.",
+        "Commencer le test du 27 décembre par les 50 questions du nouveau jeu que ChatGPT n’a pas eues, avant sa limite de messages sans compte, puis reposer les onze questions des huit pages du soir.",
         "Juger le 27 décembre les tests restaurant, coiffure et gîtes, les quatre modèles du 13 décembre et le test « pointage et planning ».",
         "Relever le 27 décembre le taux de clic des six guides PHP (jugé sur la semaine du 28 décembre au 3 janvier).",
         "Demander l’indexation des nouvelles pages qui ne seraient pas indexées seules, puis des guides Gmail en anglais et en espagnol.",
@@ -3288,6 +3306,19 @@
               "label": "Questions où ChatGPT nomme Dibodev, sur 8",
               "value": 0,
               "goal": 4
+            }
+          ]
+        },
+        {
+          "name": "Huit autres pages de service du 20 décembre, une par question d’acheteur",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Relevées le 27 décembre et le 3 janvier, jugées le 10 janvier",
+          "stopRule": "Onze questions posées à ChatGPT : Dibodev nommé 2 fois au départ (espace client et migration Joomla 6 pour une agence). Attendu : 4 le 27 décembre, 5 le 3 janvier, puis 6 le 10 janvier ou une demande venue d’une de ces pages. Le Mode IA de Google cite le site en source sur 2 de ces questions au départ. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 11",
+              "value": 2,
+              "goal": 6
             }
           ]
         },

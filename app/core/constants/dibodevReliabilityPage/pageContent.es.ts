@@ -174,6 +174,11 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_ES: DibodevReliabilityPageContent 
         answer: `Busca el SIREN 988${NBSP}307${NBSP}906 en el Annuaire des Entreprises, el directorio oficial de empresas del Estado francés (annuaire-entreprises.data.gouv.fr): encontrarás una empresa individual a nombre de Léo Guillaume, en activo, creada el 20 de junio de 2025 en Saint-Erblon. El nombre Dibodev no aparece, porque la empresa está registrada a mi nombre: el vínculo lo da el SIREN, que figura en el aviso legal de dibodev.fr y en la ficha de Dibodev en Wikidata.`,
       },
       {
+        question: '¿Tiene Dibodev un seguro de responsabilidad civil profesional?',
+        answer:
+          'Sí. Tengo un seguro de responsabilidad civil profesional (RC Pro, en Francia) y te envío el certificado de mi aseguradora si lo pides, antes de firmar o para darme de alta como proveedor en tu departamento de compras.',
+      },
+      {
         question: '¿Cómo se fija el precio?',
         answer: `En un presupuesto, después de una primera conversación: no se empieza nada antes de tu acuerdo. La primera opinión es gratis, en 48${NBSP}h. Como referencia, un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€, una automatización o un agente de IA desde 2.500${NBSP}€, el mantenimiento de 100 a 300${NBSP}€ al mes y, por días, mi tarifa es de 400${NBSP}€ al día. Precios netos, IVA no aplicable (artículo 293 B del CGI francés).`,
       },

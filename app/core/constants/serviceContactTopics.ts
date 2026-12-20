@@ -23,6 +23,14 @@ import { E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_CONTACT_TOPIC } from '~/core/co
 import { MCP_CONNECTOR_SERVICE_CONTACT_TOPIC } from '~/core/constants/mcpConnectorService/pageShared'
 import { INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_CONTACT_TOPIC } from '~/core/constants/internalDocumentsAiAssistantService/pageShared'
 import { AUTOMATIC_REMINDERS_SERVICE_CONTACT_TOPIC } from '~/core/constants/automaticRemindersService/pageShared'
+import { WOOCOMMERCE_PHP_UPDATE_SERVICE_CONTACT_TOPIC } from '~/core/constants/woocommercePhpUpdateService/pageShared'
+import { LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_CONTACT_TOPIC } from '~/core/constants/legacyPhpSoftwareRepairService/pageShared'
+import { WEBSITE_SPEED_SERVICE_CONTACT_TOPIC } from '~/core/constants/websiteSpeedService/pageShared'
+import { WIX_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/wixMigrationService/pageShared'
+import { QUOTE_SOFTWARE_SERVICE_CONTACT_TOPIC } from '~/core/constants/quoteSoftwareService/pageShared'
+import { CUSTOMER_PORTAL_SERVICE_CONTACT_TOPIC } from '~/core/constants/customerPortalService/pageShared'
+import { AI_DOCUMENT_READING_SERVICE_CONTACT_TOPIC } from '~/core/constants/aiDocumentReadingService/pageShared'
+import { WEB_AGENCY_PARTNER_SERVICE_CONTACT_TOPIC } from '~/core/constants/webAgencyPartnerService/pageShared'
 import { DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC } from '~/core/constants/dibodevReliabilityPage/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
@@ -53,6 +61,14 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [MCP_CONNECTOR_SERVICE_CONTACT_TOPIC]: 'contact.form.mcpConnector.message',
   [INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_CONTACT_TOPIC]: 'contact.form.internalDocumentsAiAssistant.message',
   [AUTOMATIC_REMINDERS_SERVICE_CONTACT_TOPIC]: 'contact.form.automaticReminders.message',
+  [WOOCOMMERCE_PHP_UPDATE_SERVICE_CONTACT_TOPIC]: 'contact.form.woocommercePhpUpdate.message',
+  [LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_CONTACT_TOPIC]: 'contact.form.legacyPhpSoftwareRepair.message',
+  [WEBSITE_SPEED_SERVICE_CONTACT_TOPIC]: 'contact.form.websiteSpeed.message',
+  [WIX_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.wixMigration.message',
+  [QUOTE_SOFTWARE_SERVICE_CONTACT_TOPIC]: 'contact.form.quoteSoftware.message',
+  [CUSTOMER_PORTAL_SERVICE_CONTACT_TOPIC]: 'contact.form.customerPortal.message',
+  [AI_DOCUMENT_READING_SERVICE_CONTACT_TOPIC]: 'contact.form.aiDocumentReading.message',
+  [WEB_AGENCY_PARTNER_SERVICE_CONTACT_TOPIC]: 'contact.form.webAgencyPartner.message',
   [DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC]: 'contact.form.dibodevReliability.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

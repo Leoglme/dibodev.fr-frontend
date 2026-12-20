@@ -245,6 +245,14 @@
     "mcpConnector": "MCP connector for Claude or ChatGPT",
     "internalDocumentsAiAssistant": "AI assistant on your internal documents",
     "automaticReminders": "Appointment reminders by SMS or WhatsApp",
+    "woocommercePhpUpdate": "WooCommerce store PHP update",
+    "legacyPhpSoftwareRepair": "Old PHP software not working",
+    "websiteSpeed": "Speed up a slow website",
+    "wixMigration": "Moving a website off Wix",
+    "quoteSoftware": "Custom quoting software",
+    "customerPortal": "Custom customer portal",
+    "aiDocumentReading": "Delivery notes and invoices read by AI",
+    "webAgencyPartner": "Webmasters and agencies: client site updates",
     "endOfLifeCalendar": "End of support calendar",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
@@ -864,6 +872,30 @@
       },
       "automaticReminders": {
         "message": "Hello,\nI would like to send automatic appointment reminders to my customers, by SMS or WhatsApp.\nWhere my appointments are (Google Calendar, Outlook, software, spreadsheet): \nNumber of appointments per week: \nSMS, WhatsApp or both: \nWhat the customer should be able to reply (confirm, cancel, reschedule): "
+      },
+      "woocommercePhpUpdate": {
+        "message": "Hello,\nmy WooCommerce store runs on an old PHP version (7.4, 8.0, 8.1 or 8.2) and I am looking for someone to move it to PHP 8.3.\nThe link to my store: \nMy PHP version, if I know it: \nMy payment and shipping plugins, roughly: \nThe access I have (WordPress admin, hosting, FTP): "
+      },
+      "legacyPhpSoftwareRepair": {
+        "message": "Hello,\nour in-house PHP software no longer works and I am looking for someone to get it running again.\nWhat the software does, and roughly how old it is: \nWhat changed (host, PHP version) and the error message shown: \nWhere it runs (host, server at our premises): \nThe access we have (server, database, code): "
+      },
+      "websiteSpeed": {
+        "message": "Hello,\nmy website is very slow on mobile (or Google flags it as slow) and I am looking for someone to speed it up.\nThe link to my website: \nWhat I notice (slow pages, PageSpeed score, Search Console alert) and since when: \nWhat changed just before (host, server, PHP version, plugin): \nThe access I have (admin, hosting, FTP): "
+      },
+      "wixMigration": {
+        "message": "Hello,\nmy Wix website is too limited and I am looking for someone to rebuild it elsewhere without losing my SEO.\nThe link to my website: \nWhat I am missing today (a feature, phone display, something else): \nWhat the site contains (number of pages, blog, shop): \nWhere my domain name was bought (from Wix or elsewhere): "
+      },
+      "quoteSoftware": {
+        "message": "Hello,\nwe work out our quotes by hand or in a spreadsheet, and I am looking for someone to build quoting software that applies our own pricing rules.\nWhat we sell, and how our prices are worked out (price lists, quantities, options, discounts, margins…): \nHow many quotes a month, and who writes them: \nOur invoicing (or management) software: \nWhat AI could prepare (reading requests received by email, suggesting the lines…): "
+      },
+      "customerPortal": {
+        "message": "Hello,\nI am looking for someone to build an online customer portal where our customers track their orders and download their invoices.\nHow many customers would have an account, roughly, and whether they are businesses or individuals: \nThe software that holds our orders and invoices (ERP, sales management, invoicing): \nWhat our customers ask us most often (where is my order, an invoice, a document…): \nWhat they should be able to do in the portal (track, download, write to us…): "
+      },
+      "aiDocumentReading": {
+        "message": "Hello,\nI would like AI to read our delivery notes and supplier invoices and prepare their entry into our software.\nThe documents and their form (scanned paper, PDF, photo): \nThe number of suppliers and documents per week: \nThe software where everything has to be entered (management, stock, accounting): \nWhat a person must always check (quantities, prices, references): "
+      },
+      "webAgencyPartner": {
+        "message": "Hello,\nI am a webmaster (or a web agency) and I am looking for someone to handle the technical side of my clients' sites.\nThe link to the site or sites: \nWhat needs doing (PHP version, moving to Joomla 6, WordPress updates, hacked site): \nThe person to contact at my client's (name, email): "
       },
       "dibodevReliability": {
         "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "

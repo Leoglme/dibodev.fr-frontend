@@ -175,6 +175,11 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_EN: DibodevReliabilityPageContent 
         answer: `Search for SIREN number 988${NBSP}307${NBSP}906 in the Annuaire des Entreprises, the French government's company directory (annuaire-entreprises.data.gouv.fr): you will find a sole proprietorship in the name of Léo Guillaume, active, founded on 20 June 2025 in Saint-Erblon. The name Dibodev does not appear there, because the company is registered under my own name: the SIREN number makes the link, and it is given in the legal notice of dibodev.fr and in Dibodev's Wikidata entry.`,
       },
       {
+        question: 'Does Dibodev have professional liability insurance?',
+        answer:
+          'Yes. I have professional liability insurance (RC Pro, in France), and I send you the certificate from my insurer on request, before you sign or for the supplier registration of your purchasing department.',
+      },
+      {
         question: 'How is the price set?',
         answer: `In a quote, after a first conversation: nothing starts before you agree. The first opinion is free, within 48 hours. As a guide, custom business software costs €5,000 to €15,000, an automation or an AI agent starts at €2,500, maintenance costs €100 to €300 per month, and on a daily rate, I charge €400 per day. Net prices, VAT not applicable (article 293 B of the French tax code).`,
       },

@@ -245,6 +245,14 @@
     "mcpConnector": "Conector MCP para Claude o ChatGPT",
     "internalDocumentsAiAssistant": "Asistente IA con tus documentos internos",
     "automaticReminders": "Recordatorios de citas por SMS o WhatsApp",
+    "woocommercePhpUpdate": "Actualizar PHP de una tienda WooCommerce",
+    "legacyPhpSoftwareRepair": "Software PHP antiguo que no funciona",
+    "websiteSpeed": "Acelerar una web lenta",
+    "wixMigration": "Dejar Wix y rehacer tu web",
+    "quoteSoftware": "Software de presupuestos a medida",
+    "customerPortal": "Área de clientes a medida",
+    "aiDocumentReading": "Albaranes y facturas leídos por la IA",
+    "webAgencyPartner": "Webmasters y agencias: webs de tus clientes",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
@@ -864,6 +872,30 @@
       },
       "automaticReminders": {
         "message": "Hola,\nme gustaría enviar automáticamente recordatorios de citas a mis clientes, por SMS o WhatsApp.\nDónde están mis citas (Google Calendar, Outlook, programa, hoja de cálculo): \nNúmero de citas por semana: \nSMS, WhatsApp o los dos: \nLo que el cliente debe poder responder (confirmar, cancelar, cambiar la cita): "
+      },
+      "woocommercePhpUpdate": {
+        "message": "Hola,\nmi tienda WooCommerce funciona con una versión antigua de PHP (7.4, 8.0, 8.1 u 8.2) y busco a alguien para pasarla a PHP 8.3.\nEl enlace de mi tienda: \nMi versión de PHP, si la sé: \nMis plugins de pago y de envío, más o menos: \nLos accesos que tengo (administración de WordPress, hosting, FTP): "
+      },
+      "legacyPhpSoftwareRepair": {
+        "message": "Hola,\nnuestro software interno escrito en PHP ya no funciona y busco a alguien para volver a ponerlo en marcha.\nLo que hace el software, y desde cuándo existe más o menos: \nLo que ha cambiado (hosting, versión de PHP) y el mensaje de error que aparece: \nDónde funciona (hosting, servidor en nuestras oficinas): \nLos accesos que tenemos (servidor, base de datos, código): "
+      },
+      "websiteSpeed": {
+        "message": "Hola,\nmi web va muy lenta en el móvil (o Google la señala como lenta) y busco a alguien que la acelere.\nEl enlace de mi web: \nLo que noto (páginas lentas, nota de PageSpeed, aviso de Search Console) y desde cuándo: \nLo que cambió justo antes (hosting, servidor, versión de PHP, plugin): \nLos accesos que tengo (administración, hosting, FTP): "
+      },
+      "wixMigration": {
+        "message": "Hola,\nmi web de Wix se queda corta y busco a alguien que la rehaga fuera de Wix sin perder mi posicionamiento.\nEl enlace de mi web: \nLo que me falta hoy (una función, cómo se ve en el móvil, otra cosa): \nLo que contiene la web (número de páginas, blog, tienda): \nDónde compré mi dominio (en Wix o en otro sitio): "
+      },
+      "quoteSoftware": {
+        "message": "Hola,\ncalculamos nuestros presupuestos a mano o en una hoja de cálculo, y busco a alguien que desarrolle un software de presupuestos que aplique nuestras propias reglas de precios.\nLo que vendemos, y cómo se calculan nuestros precios (tarifas, cantidades, opciones, descuentos, márgenes…): \nCuántos presupuestos al mes, y quién los hace: \nNuestro programa de facturación (o de gestión): \nLo que la IA podría preparar (leer las solicitudes recibidas por correo, proponer las líneas…): "
+      },
+      "customerPortal": {
+        "message": "Hola,\nbusco a alguien que cree un área de clientes en línea donde nuestros clientes sigan sus pedidos y descarguen sus facturas.\nCuántos clientes tendrían una cuenta, más o menos, y si son empresas o particulares: \nEl programa donde están nuestros pedidos y facturas (ERP, gestión comercial, facturación): \nLo que nuestros clientes nos piden más a menudo (dónde está mi pedido, una factura, un documento…): \nLo que deben poder hacer en el área (seguir, descargar, escribirnos…): "
+      },
+      "aiDocumentReading": {
+        "message": "Hola,\nme gustaría que una IA leyera nuestros albaranes y facturas de proveedores y preparara su registro en nuestro software.\nLos documentos y su forma (papel escaneado, PDF, foto): \nEl número de proveedores y de documentos por semana: \nEl software donde hay que registrarlo todo (gestión, stock, contabilidad): \nLo que una persona debe comprobar siempre (cantidades, precios, referencias): "
+      },
+      "webAgencyPartner": {
+        "message": "Hola,\nsoy webmaster (o agencia web) y busco a alguien para la parte técnica de las webs de mis clientes.\nEl enlace de la web o de las webs: \nLo que hay que hacer (versión de PHP, paso a Joomla 6, actualizaciones de WordPress, web hackeada): \nLa persona de contacto de mi cliente (nombre, correo): "
       },
       "dibodevReliability": {
         "message": "Hola,\nquizá te confíe un proyecto y tengo algunas preguntas antes de decidirme.\nMi proyecto (web, software, automatización, retomar una web existente): \nLo que me gustaría comprobar (presupuesto, propiedad del código, seguimiento después de la entrega): \nMi plazo, si lo hay: "

@@ -168,6 +168,11 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_FR: DibodevReliabilityPageContent 
         answer: `Cherchez le SIREN 988${NBSP}307${NBSP}906 dans l’Annuaire des Entreprises, le site de l’État (annuaire-entreprises.data.gouv.fr)${NBSP}: vous y trouvez une entreprise individuelle au nom de Léo Guillaume, en activité, créée le 20 juin 2025 à Saint-Erblon. Le nom Dibodev n’y apparaît pas, car l’entreprise est enregistrée à mon nom${NBSP}: le lien se fait par le SIREN, que donnent les mentions légales de dibodev.fr et la fiche Wikidata de Dibodev.`,
       },
       {
+        question: `Dibodev a-t-il une assurance responsabilité civile professionnelle${NBSP}?`,
+        answer:
+          'Oui. Je suis assuré en responsabilité civile professionnelle (RC Pro), et je vous envoie l’attestation de mon assureur sur simple demande, avant de signer ou pour le référencement fournisseur de votre service achats.',
+      },
+      {
         question: `Comment le prix est-il fixé${NBSP}?`,
         answer: `Dans un devis, après un premier échange${NBSP}: rien n’est commencé avant votre accord. Le premier avis est gratuit, sous 48${NBSP}h. Pour vous situer, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, une automatisation ou un agent IA à partir de 2${NBSP}500${NBSP}€, la maintenance de 100 à 300${NBSP}€ par mois, et en régie, mon tarif est de 400${NBSP}€ par jour. Prix nets, TVA non applicable (art. 293 B du CGI).`,
       },
