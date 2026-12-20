@@ -9,7 +9,7 @@ import rawDataset from '~~/content/data/e-invoicing-software-2026.json'
 export const E_INVOICING_DATASET: DibodevEInvoicingDataset = rawDataset as unknown as DibodevEInvoicingDataset
 
 /** Day the facts, the official list and the publishers' pages were last re-read: move it at each re-read. */
-export const E_INVOICING_CHECK_PAGE_UPDATED_AT: string = '2026-10-23'
+export const E_INVOICING_CHECK_PAGE_UPDATED_AT: string = '2026-12-20'
 
 export const E_INVOICING_CHECK_ROUTE_NAME: string = 'tools-e-invoicing-software-check'
 

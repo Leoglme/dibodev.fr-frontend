@@ -4,10 +4,26 @@ import type { DibodevGoogleSearchUpdate } from '~/core/types/DibodevGoogleUpdate
 export const GOOGLE_SEARCH_STATUS_DASHBOARD_URL: string = 'https://status.search.google.com/summary'
 
 /** Day the dashboard was last re-read for the list below: move it at each re-read. */
-export const GOOGLE_SEARCH_UPDATES_READ_AT: string = '2026-11-29'
+export const GOOGLE_SEARCH_UPDATES_READ_AT: string = '2026-12-20'
 
-/** Ranking updates of 2026 read on the dashboard, newest first. A new update is one more line here: the tool, the test and the calendar of the page follow. Set `endDate` the day Google announces the end. */
+/** Ranking updates of 2026 read on the dashboard, newest first by end date (an update still rolling out goes on top). A new update is one more line here: the tool, the test and the calendar of the page follow. Set `endDate` the day Google announces the end. */
 export const GOOGLE_SEARCH_UPDATES: DibodevGoogleSearchUpdate[] = [
+  {
+    id: 'december-2026-core',
+    name: 'December 2026 core update',
+    kind: 'core',
+    startDate: '2026-12-02',
+    endDate: '2026-12-18',
+    incidentUrl: 'https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X',
+  },
+  {
+    id: 'december-2026-spam',
+    name: 'December 2026 spam update',
+    kind: 'spam',
+    startDate: '2026-12-08',
+    endDate: '2026-12-09',
+    incidentUrl: 'https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z',
+  },
   {
     id: 'november-2026-core',
     name: 'November 2026 core update',

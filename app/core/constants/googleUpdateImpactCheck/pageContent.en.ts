@@ -9,9 +9,9 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
   meta: {
     title: 'Google update: is my site affected? Free test',
     description:
-      'Google updated its ranking from 10 to 24 November 2026. Search Console export or 5 questions: is your site affected?',
+      'Google updated its ranking from 2 to 18 December 2026. Search Console export or 5 questions: is your site affected?',
     inLanguage: 'en-GB',
-    schemaAbout: 'Google’s November 2026 core update and its effect on the visibility of a website',
+    schemaAbout: 'Google’s December 2026 core update and its effect on the visibility of a website',
   },
   breadcrumbLabel: 'Google update: is my site affected?',
   shareImage: {
@@ -25,10 +25,10 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
     titleBefore: 'Google update: is my site ',
     titleHighlight: 'affected',
     titleAfter: '?',
-    reassurances: ['Free, no sign-up', 'File read in your browser', 'Dates re-read on Google on 29 November 2026'],
-    briefTitle: 'In short, as of 29 November 2026',
+    reassurances: ['Free, no sign-up', 'File read in your browser', 'Dates re-read on Google on 20 December 2026'],
+    briefTitle: 'In short, as of 20 December 2026',
     brief:
-      'From 10 to 24 November 2026, Google rolled out a broad update of its ranking, the “November 2026 core update”. It is not a penalty: Google does not target any particular site or page. The rollout is over: from 1 December, compare a full week after it with a week before 10 November. Google has already announced another broad update for December 2026, without giving a day.',
+      'From 2 to 18 December 2026, Google rolled out a broad update of its ranking, the “December 2026 core update”, and a spam update on 8 and 9 December. It is not a penalty: Google does not target any particular site or page. The rollout is over: from 25 December, compare a full week after it with a week before 2 December. Google has already announced another broad update for January 2027, without giving a day.',
     authorIntro: 'Tool designed by',
     authorBio:
       'freelance developer near Rennes, France. I build and take over websites and business tools for small businesses.',
@@ -161,9 +161,9 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
         sourceUrl: GOOGLE_CORE_UPDATES_SOURCE.url,
       },
       {
-        contextLabel: 'Up to 2 weeks',
+        contextLabel: 'Up to 3 weeks',
         title: 'A rollout over several days',
-        text: 'The November 2026 update lasted 14 days, from 10 to 24 November. The March and May 2026 ones had lasted 12 days each. Google has already announced another one for December 2026.',
+        text: 'The December 2026 update lasted 16 days, from 2 to 18 December, for a rollout announced as taking up to 3 weeks. The November one had lasted 14 days, the March and May ones 12 days each. Google has already announced another one for January 2027.',
         sourceName: 'Google Search Status Dashboard',
         sourceUrl: GOOGLE_SEARCH_STATUS_DASHBOARD_URL,
       },
@@ -195,7 +195,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Calendar',
     title: 'Google’s updates in 2026',
     intro:
-      'The core and spam updates read on the official Google Search Status Dashboard on 29 November 2026. Dates in Pacific time.',
+      'The core and spam updates read on the official Google Search Status Dashboard on 20 December 2026. Dates in Pacific time.',
     nameColumnLabel: 'Update',
     detailColumnLabel: 'Dates',
     linkColumnLabel: 'Source',
@@ -343,7 +343,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_EN: DibodevGoogleUpdateImpactPageContent 
       {
         question: 'How long does a Google update last?',
         answer:
-          'Google usually announces a rollout that may take up to two weeks. In 2026, the March and May core updates lasted 12 days each, and the September spam update 14 days. The November 2026 one lasted 14 days, from 10 to 24 November. Google has already announced another one for December 2026: its start date will show on its dashboard.',
+          'Google usually announces a rollout that may take up to two weeks, and up to three for the December 2026 one. In 2026, the March and May core updates lasted 12 days each, the November one 14 days and the December one 16 days, from 2 to 18 December; the September spam update lasted 14 days. Google has already announced another one for January 2027: its start date will show on its dashboard.',
       },
       {
         question: 'What is a core update?',

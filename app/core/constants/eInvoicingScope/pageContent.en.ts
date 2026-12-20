@@ -76,10 +76,10 @@ export const E_INVOICING_SCOPE_PAGE_EN: DibodevEInvoicingScopePageContent = {
       },
       {
         contextLabel: '2026 tolerance',
-        title: 'No penalty in 2026, but neither postponement nor suspension',
-        text: 'The government announced that no penalty would be applied in 2026 to businesses in real, documented difficulty followed by corrective actions. The DGFiP’s start-up guide states that this tolerance "is neither a postponement nor a suspension of the obligation".',
-        sourceName: 'Compta Online, 5 October 2026, after the press release and the DGFiP guide',
-        sourceUrl: E_INVOICING_SCOPE_SOURCES.comptaOnlineTolerance,
+        title: 'No penalty for 2026, but no postponement',
+        text: 'The DGFiP practical start-up guide, updated in December 2026, says it: no penalty will be applied to businesses for breaches in 2026, even if they are found during a later tax audit. From 1 January 2027, penalties will not be automatic, but the administration will tell apart the businesses that act to solve their difficulties from those that have started nothing. This is neither a postponement of the legal deadlines nor permission to delay compliance.',
+        sourceName: 'DGFiP practical start-up guide to e-invoicing, updated December 2026 (question 30)',
+        sourceUrl: E_INVOICING_SCOPE_SOURCES.officialStarterGuide,
       },
     ],
     calloutEmphasizedIntro: 'What I do for you:',
@@ -138,7 +138,7 @@ export const E_INVOICING_SCOPE_PAGE_EN: DibodevEInvoicingScopePageContent = {
       {
         title: 'Until the end of 2026: tolerance on penalties',
         description:
-          'No penalty for a business in real difficulty that has started its compliance process. This is neither a postponement nor a suspension.',
+          'No penalty for breaches in 2026, even if found later. This is not a postponement of the deadlines.',
       },
       {
         title: '1 September 2027: issuing and e-reporting for micro-enterprises and SMEs',
@@ -230,7 +230,7 @@ export const E_INVOICING_SCOPE_PAGE_EN: DibodevEInvoicingScopePageContent = {
       {
         question: 'What does a business that has done nothing risk?',
         answer:
-          'For issuing: €50 per non-electronic invoice, capped at €15,000 per year. For reception outside an accredited platform: a formal notice, then €500 and €1,000 per new three-month period. For e-reporting not sent: €500 per transmission, capped at €15,000 per year. None of these penalties is applied in 2026 to a business in real difficulty that has started the process.',
+          'For issuing: €50 per non-electronic invoice, capped at €15,000 per year. For reception outside an accredited platform: a formal notice, then €500 and €1,000 per new three-month period. For e-reporting not sent: €500 per transmission, capped at €15,000 per year. None is applied for breaches in 2026, and from 2027 they will not be automatic for a business that acts (DGFiP practical guide, December 2026).',
       },
     ],
   },

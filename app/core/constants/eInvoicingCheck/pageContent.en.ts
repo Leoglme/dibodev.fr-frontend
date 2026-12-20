@@ -168,11 +168,11 @@ export const E_INVOICING_CHECK_PAGE_EN: DibodevEInvoicingCheckPageContent = {
         sourceUrl: E_INVOICING_SOURCES.servicePublicNews,
       },
       {
-        contextLabel: 'Communiqué of 1 September 2026',
-        title: 'No penalty in 2026, but neither postponement nor suspension',
-        text: 'The government announced that no penalty would be applied in 2026 to businesses facing a real, documented difficulty followed by corrective actions. The DGFiP starter guide (July 2026) spells it out: this tolerance “is neither a postponement nor a suspension of the obligation”. A business that has started nothing is not covered.',
-        sourceName: 'Compta Online, 5 October 2026, from the communiqué and the DGFiP guide',
-        sourceUrl: E_INVOICING_SOURCES.comptaOnlineTolerance,
+        contextLabel: 'DGFiP guide, December 2026',
+        title: 'No penalty for 2026, but no postponement',
+        text: 'The DGFiP practical start-up guide, updated in December 2026, says it: no penalty will be applied to businesses for breaches in 2026, even if they are found during a later tax audit. From 1 January 2027, penalties will not be automatic, but the administration will tell apart the businesses that act to solve their difficulties from those that have started nothing. This is neither a postponement of the legal deadlines nor permission to delay compliance.',
+        sourceName: 'DGFiP practical start-up guide to e-invoicing, updated December 2026 (question 30)',
+        sourceUrl: E_INVOICING_SOURCES.officialStarterGuide,
       },
       {
         contextLabel: '142 registered, 14 pending',
@@ -233,7 +233,8 @@ export const E_INVOICING_CHECK_PAGE_EN: DibodevEInvoicingCheckPageContent = {
       },
       {
         title: 'Until the end of 2026: tolerance on penalties',
-        description: 'No penalty for a business in real difficulty and engaged in a serious effort.',
+        description:
+          'No penalty for breaches in 2026, even if found later. This is not a postponement of the deadlines.',
       },
       {
         title: '1 September 2027: issuing and e-reporting for SMEs, small and micro-businesses',
@@ -385,7 +386,7 @@ export const E_INVOICING_CHECK_PAGE_EN: DibodevEInvoicingCheckPageContent = {
       {
         question: 'What does a business that has done nothing risk?',
         answer:
-          'In 2026, nothing: the government announced that no penalty would be applied to businesses in real difficulty and engaged in an effort. Afterwards, the law provides €50 per invoice not issued in the electronic format (capped at €15,000 a year), a formal notice then €500 and €1,000 per three-month period for reception outside a platform, and €500 per e-reporting failure. The most concrete risk remains commercial: customers who can no longer pay you on a non-compliant invoice.',
+          'For 2026, nothing: according to the DGFiP practical guide updated in December 2026, breaches in 2026 will not be penalised, even if found later. Afterwards, the law provides €50 per invoice not issued in the electronic format (capped at €15,000 a year), a formal notice then €500 and €1,000 per three-month period for reception outside a platform, and €500 per e-reporting failure; from 1 January 2027, these penalties will not be automatic, but the administration will tell apart the businesses that act from those that have started nothing. The most concrete risk remains commercial: customers who can no longer pay you on a non-compliant invoice.',
       },
       {
         question: 'What is the directory, and how do I check my address?',

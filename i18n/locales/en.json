@@ -238,10 +238,18 @@
     "drupalMigration": "Moving off Drupal 7",
     "outdatedWordpressUpdate": "Outdated WordPress site update",
     "accessMigration": "Replace an Access database",
+    "excelMigration": "Replace a shared Excel file",
+    "invoiceFollowUp": "Overdue invoice tracking",
+    "resellerPortal": "Custom reseller portal",
+    "eInvoicingSoftwareAdaptation": "E-invoicing: adapt in-house software",
+    "mcpConnector": "MCP connector for Claude or ChatGPT",
+    "internalDocumentsAiAssistant": "AI assistant on your internal documents",
+    "automaticReminders": "Appointment reminders by SMS or WhatsApp",
     "endOfLifeCalendar": "End of support calendar",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
+    "dibodevReliability": "Is Dibodev reliable?",
     "description": "Independent developer near Rennes. Management software, websites and AI-powered automations for small and medium businesses.",
     "franceNum": "Listed as an Activateur France Num",
     "pagesTitle": "Pages",
@@ -835,6 +843,30 @@
       },
       "accessMigration": {
         "message": "Hello,\nour business runs on an Access database (or an Excel macro workbook) and I am looking for someone to replace it with a web app.\nWhat the database does (customers, stock, quotes, scheduling…): \nHow many people use it: \nWhat bothers us today (remote access, slowness, nobody left to change it): \nWhat I can send (the file, screenshots): "
+      },
+      "excelMigration": {
+        "message": "Hello,\nour Excel macro workbook is shared across several teams and I am looking for someone to replace it with a web app.\nWhat the file does (tracking, calculations, reports…): \nThe teams and how many people use it: \nWhat gets in the way today (versions going around, locked file, macros, ERP exports copied by hand): \nWhat I can send (the file, a copy without the sensitive data): "
+      },
+      "invoiceFollowUp": {
+        "message": "Hello,\nI am looking for a tool that tells me every morning which invoices are overdue, without a spreadsheet.\nMy invoicing (or accounting) software and my bank: \nHow many invoices a month, and whether our customers are businesses: \nHow we track late payments and reminders today: \nWhat bothers us most (forgotten reminders, payments to match, a spreadsheet never up to date): "
+      },
+      "resellerPortal": {
+        "message": "Hello,\nour resellers order today by email, by phone or in an Excel file, and I am looking for someone to build a portal where they place orders and download our product images.\nNumber of resellers, roughly: \nHow they order today, and their terms (discounts, negotiated prices, free shipping…): \nOur software (ERP, online shop, sales management): \nWhat they need to download (product images, product sheets, point-of-sale material…): "
+      },
+      "eInvoicingSoftwareAdaptation": {
+        "message": "Hello,\nour invoices come out of software built for us (in-house tool, business software, intranet) and we have to move to e-invoicing.\nThe software (what it does, its programming language if known, PHP for example): \nNumber of invoices per month, roughly: \nWho we invoice (businesses, consumers, public sector, abroad): \nThe accredited platform we chose, if already done: "
+      },
+      "mcpConnector": {
+        "message": "Hello,\nI am looking for an MCP connector so that Claude or ChatGPT can read the data in my software.\nThe software concerned (and whether it has an API): \nThe questions the team wants to ask the AI: \nThe AI we use (Claude, ChatGPT) and the plan: \nRead-only, or actions too (create, update): "
+      },
+      "internalDocumentsAiAssistant": {
+        "message": "Hello,\nI am looking for an AI assistant that answers my employees' questions from our internal documents.\nThe documents concerned (procedures, technical sheets, standard contracts): \nWhere they are stored (shared folder, SharePoint, Google Drive, software): \nThe questions that come up most: \nWho should be able to read what: "
+      },
+      "automaticReminders": {
+        "message": "Hello,\nI would like to send automatic appointment reminders to my customers, by SMS or WhatsApp.\nWhere my appointments are (Google Calendar, Outlook, software, spreadsheet): \nNumber of appointments per week: \nSMS, WhatsApp or both: \nWhat the customer should be able to reply (confirm, cancel, reschedule): "
+      },
+      "dibodevReliability": {
+        "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "
       },
       "pricing": {
         "message": "Hello,\nI have seen your prices and I would like a quote.\nWhat I need (website, software, automation, work on an existing site): \nMy business and how many people are involved: \nWhat I already have (website, software, files): \nMy deadline, if there is one: "

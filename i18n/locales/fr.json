@@ -239,9 +239,17 @@
     "drupalMigration": "Sortir de Drupal 7",
     "outdatedWordpressUpdate": "Mise à jour d’un vieux site WordPress",
     "accessMigration": "Remplacer une base Access",
+    "excelMigration": "Remplacer un fichier Excel partagé",
+    "invoiceFollowUp": "Suivi des factures en retard",
+    "resellerPortal": "Portail revendeurs sur mesure",
+    "eInvoicingSoftwareAdaptation": "Facture électronique : adapter un logiciel maison",
+    "mcpConnector": "Connecteur MCP pour Claude ou ChatGPT",
+    "internalDocumentsAiAssistant": "Assistant IA sur vos documents internes",
+    "automaticReminders": "Rappels de rendez-vous par SMS ou WhatsApp",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "pricing": "Tarifs",
     "about": "À propos",
+    "dibodevReliability": "Dibodev est-il fiable ?",
     "description": "Développeur indépendant près de Rennes. Logiciels de gestion, sites web et automatisations avec l'IA pour les TPE et PME.",
     "franceNum": "Référencé Activateur France Num",
     "pagesTitle": "Pages",
@@ -835,6 +843,30 @@
       },
       "accessMigration": {
         "message": "Bonjour,\nnotre entreprise tourne sur une base Access (ou un fichier Excel à macros) et je cherche quelqu'un pour la remplacer par une application web.\nCe que fait la base (clients, stock, devis, planning…) : \nLe nombre de personnes qui s'en servent : \nCe qui nous gêne aujourd'hui (accès à distance, lenteurs, plus personne pour la modifier) : \nCe que je peux envoyer (le fichier, des captures d'écran) : "
+      },
+      "excelMigration": {
+        "message": "Bonjour,\nnotre fichier Excel à macros est partagé entre plusieurs équipes et je cherche quelqu'un pour le remplacer par une application web.\nCe que fait le fichier (suivi, calculs, rapports…) : \nLes équipes et le nombre de personnes qui s'en servent : \nCe qui coince aujourd'hui (versions qui circulent, fichier verrouillé, macros, exports de l'ERP recopiés) : \nCe que je peux envoyer (le fichier, une copie sans les données sensibles) : "
+      },
+      "invoiceFollowUp": {
+        "message": "Bonjour,\nje cherche un outil qui me dise chaque matin quelles factures sont en retard de paiement, sans tableur.\nMon logiciel de facturation (ou de comptabilité) et ma banque : \nLe nombre de factures par mois, et si nos clients sont des professionnels : \nComment nous suivons les retards et les relances aujourd'hui : \nCe qui nous gêne le plus (relances oubliées, paiements à rattacher, tableur jamais à jour) : "
+      },
+      "resellerPortal": {
+        "message": "Bonjour,\nnos revendeurs commandent aujourd'hui par e-mail, par téléphone ou dans un fichier Excel, et je cherche quelqu'un pour créer un portail où ils passent commande et téléchargent nos visuels.\nNombre de revendeurs, à peu près : \nComment ils commandent aujourd'hui, et leurs conditions (remises, prix négociés, franco…) : \nNos logiciels (ERP, boutique en ligne, gestion commerciale) : \nCe qu'ils doivent pouvoir télécharger (visuels, fiches produits, PLV…) : "
+      },
+      "eInvoicingSoftwareAdaptation": {
+        "message": "Bonjour,\nnos factures sortent d'un logiciel fait pour nous (outil maison, logiciel métier, intranet) et nous devons passer à la facture électronique.\nLe logiciel (ce qu'il fait, son langage s'il est connu, PHP par exemple) : \nLe nombre de factures par mois, à peu près : \nÀ qui nous facturons (entreprises, particuliers, secteur public, étranger) : \nLa plateforme agréée choisie, si c'est déjà fait : "
+      },
+      "mcpConnector": {
+        "message": "Bonjour,\nje cherche un connecteur MCP pour que Claude ou ChatGPT lisent les données de mon logiciel.\nLe logiciel concerné (et s'il a une API) : \nLes questions que l'équipe veut poser à l'IA : \nL'IA que nous utilisons (Claude, ChatGPT) et l'abonnement : \nLecture seule, ou aussi des actions (créer, modifier) : "
+      },
+      "internalDocumentsAiAssistant": {
+        "message": "Bonjour,\nje cherche un assistant IA qui réponde aux questions de mes salariés à partir de nos documents internes.\nLes documents concernés (procédures, fiches techniques, contrats types) : \nOù ils sont rangés (dossier partagé, SharePoint, Google Drive, logiciel) : \nLes questions qui reviennent le plus : \nQui doit pouvoir lire quoi : "
+      },
+      "automaticReminders": {
+        "message": "Bonjour,\nje voudrais envoyer automatiquement des rappels de rendez-vous à mes clients, par SMS ou WhatsApp.\nOù sont mes rendez-vous (Google Agenda, Outlook, logiciel, tableur) : \nNombre de rendez-vous par semaine : \nSMS, WhatsApp ou les deux : \nCe que le client doit pouvoir répondre (confirmer, annuler, déplacer) : "
+      },
+      "dibodevReliability": {
+        "message": "Bonjour,\nje vais peut-être vous confier un projet et j'ai quelques questions avant de me décider.\nMon projet (site, logiciel, automatisation, reprise d'un site existant) : \nCe que je voudrais vérifier (devis, propriété du code, suivi après la livraison) : \nMon échéance, s'il y en a une : "
       },
       "pricing": {
         "message": "Bonjour,\nj'ai vu vos tarifs et j'aimerais un devis.\nCe dont j'ai besoin (site, logiciel, automatisation, intervention sur un site existant) : \nMon activité et le nombre de personnes concernées : \nCe que j'ai déjà (site, logiciels, fichiers) : \nMon échéance, s'il y en a une : "

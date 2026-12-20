@@ -4,7 +4,7 @@ import type { DibodevToolTeaserContent } from '~/core/types/DibodevToolTeaser'
 import { NBSP } from '~/core/constants/typography'
 
 /** Day the dates and the sources of the page were last re-read: move it at each re-read. */
-export const GOOGLE_UPDATE_IMPACT_PAGE_UPDATED_AT: string = '2026-11-29'
+export const GOOGLE_UPDATE_IMPACT_PAGE_UPDATED_AT: string = '2026-12-20'
 
 export const GOOGLE_UPDATE_IMPACT_ROUTE_NAME: string = 'tools-google-update-impact-check'
 

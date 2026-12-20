@@ -152,7 +152,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_EN: DibodevEInvoicingScopeQuizWordin
     largeBusiness: {
       title: 'Concerned: everything is already in force',
       explanation:
-        'With 250 employees or more, or €50M of turnover and above, you are a mid-sized or large company: reception, issuing and e-reporting have been mandatory since 1 September 2026. In 2026, no penalty is applied to a company in real difficulty that has started the process, but this is neither a postponement nor a suspension.',
+        'With 250 employees or more, or €50M of turnover and above, you are a mid-sized or large company: reception, issuing and e-reporting have been mandatory since 1 September 2026. Breaches in 2026 will not be penalised, but this is not a postponement: from 2027, the administration will tell apart the businesses that act from those that have started nothing.',
       headline: 'Already in force',
       headlineSuffix: 'reception, issuing and e-reporting since 1 September 2026',
       receptionValue: 'since Sept. 2026',
@@ -170,7 +170,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_EN: DibodevEInvoicingScopeQuizWordin
   reportingLabel: 'E-reporting',
   platformLabel: 'Accredited platform',
   cardFootnote:
-    'Dates set by the French finance law for 2024 and confirmed without postponement. In 2026, no penalty is applied to a business that has started the process.',
+    'Dates set by the French finance law for 2024 and confirmed without postponement. Breaches in 2026 will not be penalised, even if found later.',
   cardFootnoteLinkLabel: 'See the timeline',
   cardFootnoteLinkHref: '#timeline',
   adviceTitle: 'What I would do in your shoes',

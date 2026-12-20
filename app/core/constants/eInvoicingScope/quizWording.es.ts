@@ -157,7 +157,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_ES: DibodevEInvoicingScopeQuizWordin
     largeBusiness: {
       title: 'Te afecta: todo está ya en vigor',
       explanation:
-        'Con 250 empleados o más, o 50 M€ de facturación o más, eres una empresa de tamaño intermedio o una gran empresa: recepción, emisión y e-reporting son obligatorios desde el 1 de septiembre de 2026. En 2026 no se aplica ninguna sanción a una empresa con dificultades reales que haya iniciado el proceso, pero no es ni un aplazamiento ni una suspensión.',
+        'Con 250 empleados o más, o 50 M€ de facturación o más, eres una empresa de tamaño intermedio o una gran empresa: recepción, emisión y e-reporting son obligatorios desde el 1 de septiembre de 2026. Los incumplimientos de 2026 no se sancionarán, pero no es un aplazamiento: a partir de 2027, la administración distinguirá a las empresas que actúan de las que no han iniciado nada.',
       headline: 'Ya en vigor',
       headlineSuffix: 'recepción, emisión y e-reporting desde el 1 de septiembre de 2026',
       receptionValue: 'desde sept. 2026',
@@ -175,7 +175,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_ES: DibodevEInvoicingScopeQuizWordin
   reportingLabel: 'E-reporting',
   platformLabel: 'Plataforma homologada',
   cardFootnote:
-    'Fechas fijadas por la ley de presupuestos francesa para 2024 y confirmadas sin aplazamiento. En 2026 no se aplica ninguna sanción a una empresa que haya iniciado el proceso.',
+    'Fechas fijadas por la ley de presupuestos francesa para 2024 y confirmadas sin aplazamiento. Los incumplimientos de 2026 no se sancionarán, aunque se detecten más tarde.',
   cardFootnoteLinkLabel: 'Ver el calendario',
   cardFootnoteLinkHref: '#calendario',
   adviceTitle: 'Lo que haría en tu lugar',

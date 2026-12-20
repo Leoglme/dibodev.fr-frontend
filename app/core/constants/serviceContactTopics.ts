@@ -16,6 +16,14 @@ import { PRESTASHOP_UPDATE_SERVICE_CONTACT_TOPIC } from '~/core/constants/presta
 import { DRUPAL_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/drupalMigrationService/pageShared'
 import { OUTDATED_WORDPRESS_UPDATE_SERVICE_CONTACT_TOPIC } from '~/core/constants/outdatedWordpressUpdateService/pageShared'
 import { ACCESS_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/accessMigrationService/pageShared'
+import { EXCEL_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/excelMigrationService/pageShared'
+import { INVOICE_FOLLOW_UP_SERVICE_CONTACT_TOPIC } from '~/core/constants/invoiceFollowUpService/pageShared'
+import { RESELLER_PORTAL_SERVICE_CONTACT_TOPIC } from '~/core/constants/resellerPortalService/pageShared'
+import { E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/eInvoicingSoftwareAdaptationService/pageShared'
+import { MCP_CONNECTOR_SERVICE_CONTACT_TOPIC } from '~/core/constants/mcpConnectorService/pageShared'
+import { INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_CONTACT_TOPIC } from '~/core/constants/internalDocumentsAiAssistantService/pageShared'
+import { AUTOMATIC_REMINDERS_SERVICE_CONTACT_TOPIC } from '~/core/constants/automaticRemindersService/pageShared'
+import { DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC } from '~/core/constants/dibodevReliabilityPage/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
 /** Translation key of the prefilled contact message, for each `?topic=` sent by a service page. */
@@ -38,5 +46,13 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [DRUPAL_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.drupalMigration.message',
   [OUTDATED_WORDPRESS_UPDATE_SERVICE_CONTACT_TOPIC]: 'contact.form.outdatedWordpressUpdate.message',
   [ACCESS_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.accessMigration.message',
+  [EXCEL_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.excelMigration.message',
+  [INVOICE_FOLLOW_UP_SERVICE_CONTACT_TOPIC]: 'contact.form.invoiceFollowUp.message',
+  [RESELLER_PORTAL_SERVICE_CONTACT_TOPIC]: 'contact.form.resellerPortal.message',
+  [E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_CONTACT_TOPIC]: 'contact.form.eInvoicingSoftwareAdaptation.message',
+  [MCP_CONNECTOR_SERVICE_CONTACT_TOPIC]: 'contact.form.mcpConnector.message',
+  [INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_CONTACT_TOPIC]: 'contact.form.internalDocumentsAiAssistant.message',
+  [AUTOMATIC_REMINDERS_SERVICE_CONTACT_TOPIC]: 'contact.form.automaticReminders.message',
+  [DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC]: 'contact.form.dibodevReliability.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

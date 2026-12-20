@@ -238,10 +238,18 @@
     "drupalMigration": "Salir de Drupal 7",
     "outdatedWordpressUpdate": "Actualizar un WordPress antiguo",
     "accessMigration": "Sustituir una base Access",
+    "excelMigration": "Sustituir un Excel compartido",
+    "invoiceFollowUp": "Seguimiento de facturas impagadas",
+    "resellerPortal": "Portal de distribuidores a medida",
+    "eInvoicingSoftwareAdaptation": "Factura electrónica: adaptar un software propio",
+    "mcpConnector": "Conector MCP para Claude o ChatGPT",
+    "internalDocumentsAiAssistant": "Asistente IA con tus documentos internos",
+    "automaticReminders": "Recordatorios de citas por SMS o WhatsApp",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
+    "dibodevReliability": "¿Es fiable Dibodev?",
     "description": "Desarrollador independiente cerca de Rennes. Software de gestión, sitios web y automatizaciones con IA para pymes y autónomos.",
     "franceNum": "Referenciado como Activateur France Num",
     "pagesTitle": "Páginas",
@@ -835,6 +843,30 @@
       },
       "accessMigration": {
         "message": "Hola,\nnuestra empresa funciona con una base Access (o un Excel con macros) y busco a alguien que la sustituya por una aplicación web.\nLo que hace la base (clientes, stock, presupuestos, planificación…): \nCuántas personas la usan: \nLo que nos molesta hoy (acceso a distancia, lentitud, nadie para modificarla): \nLo que puedo enviar (el archivo, capturas de pantalla): "
+      },
+      "excelMigration": {
+        "message": "Hola,\nnuestro Excel con macros está compartido entre varios equipos y busco a alguien que lo sustituya por una aplicación web.\nLo que hace el archivo (seguimiento, cálculos, informes…): \nLos equipos y cuántas personas lo usan: \nLo que no funciona hoy (versiones que circulan, archivo bloqueado, macros, exportaciones del ERP copiadas a mano): \nLo que puedo enviar (el archivo, una copia sin los datos sensibles): "
+      },
+      "invoiceFollowUp": {
+        "message": "Hola,\nbusco una herramienta que me diga cada mañana qué facturas están vencidas y sin cobrar, sin hoja de cálculo.\nMi programa de facturación (o de contabilidad) y mi banco: \nCuántas facturas al mes, y si nuestros clientes son empresas: \nCómo seguimos hoy los retrasos y los recordatorios: \nLo que más nos molesta (recordatorios olvidados, pagos que asignar, una hoja de cálculo nunca al día): "
+      },
+      "resellerPortal": {
+        "message": "Hola,\nnuestros distribuidores hacen hoy sus pedidos por correo, por teléfono o en un archivo Excel, y busco a alguien que cree un portal donde hagan sus pedidos y descarguen nuestras imágenes.\nNúmero de distribuidores, más o menos: \nCómo piden hoy, y sus condiciones (descuentos, precios negociados, portes pagados…): \nNuestros programas (ERP, tienda online, gestión comercial): \nLo que deben poder descargar (imágenes, fichas de producto, material de punto de venta…): "
+      },
+      "eInvoicingSoftwareAdaptation": {
+        "message": "Hola,\nnuestras facturas salen de un software hecho para nosotros (herramienta propia, software de gestión, intranet) y tenemos que pasar a la factura electrónica.\nEl software (lo que hace, su lenguaje si se conoce, PHP por ejemplo): \nNúmero de facturas al mes, más o menos: \nA quién facturamos (empresas, particulares, sector público, extranjero): \nLa plataforma homologada elegida, si ya está hecho: "
+      },
+      "mcpConnector": {
+        "message": "Hola,\nbusco un conector MCP para que Claude o ChatGPT lean los datos de mi programa.\nEl programa en cuestión (y si tiene API): \nLas preguntas que el equipo quiere hacer a la IA: \nLa IA que usamos (Claude, ChatGPT) y la suscripción: \nSolo lectura, o también acciones (crear, modificar): "
+      },
+      "internalDocumentsAiAssistant": {
+        "message": "Hola,\nbusco un asistente de IA que responda a las preguntas de mis empleados a partir de nuestros documentos internos.\nLos documentos en cuestión (procedimientos, fichas técnicas, contratos tipo): \nDónde están guardados (carpeta compartida, SharePoint, Google Drive, programa): \nLas preguntas más frecuentes: \nQuién debe poder leer qué: "
+      },
+      "automaticReminders": {
+        "message": "Hola,\nme gustaría enviar automáticamente recordatorios de citas a mis clientes, por SMS o WhatsApp.\nDónde están mis citas (Google Calendar, Outlook, programa, hoja de cálculo): \nNúmero de citas por semana: \nSMS, WhatsApp o los dos: \nLo que el cliente debe poder responder (confirmar, cancelar, cambiar la cita): "
+      },
+      "dibodevReliability": {
+        "message": "Hola,\nquizá te confíe un proyecto y tengo algunas preguntas antes de decidirme.\nMi proyecto (web, software, automatización, retomar una web existente): \nLo que me gustaría comprobar (presupuesto, propiedad del código, seguimiento después de la entrega): \nMi plazo, si lo hay: "
       },
       "pricing": {
         "message": "Hola,\nhe visto tus tarifas y me gustaría un presupuesto.\nLo que necesito (web, software, automatización, intervención en una web existente): \nMi actividad y cuántas personas participan: \nLo que ya tengo (web, programas, archivos): \nMi plazo, si lo hay: "

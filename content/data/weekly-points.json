@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-20",
   "points": [
     {
       "id": "S1",
@@ -2569,20 +2569,20 @@
       "headline": "Google bondit grâce à un article lu par des particuliers ; côté acheteurs la semaine recule, sans demande sérieuse",
       "metrics": {
         "googleClicks": {
-          "value": 247,
+          "value": 248,
           "origin": "rebuilt"
         },
         "googleImpressions": {
-          "value": 38299,
+          "value": 38395,
           "origin": "rebuilt",
           "note": "38 273 relevées le jour même"
         },
         "googleClicksExcludingSecurity": {
-          "value": 224,
+          "value": 225,
           "origin": "rebuilt"
         },
         "googleImpressionsExcludingSecurity": {
-          "value": 35970,
+          "value": 36070,
           "origin": "rebuilt",
           "note": "35 944 relevées le jour même"
         },
@@ -3067,6 +3067,387 @@
               "label": "Calculs de la semaine",
               "value": 1,
               "goal": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "number": 17,
+      "date": "2026-12-20",
+      "weekStart": "2026-12-13",
+      "weekEnd": "2026-12-19",
+      "headline": "Deux demandes sérieuses, dont la plus importante à ce jour, venue de ChatGPT ; le cœur du site grandit encore, moins vite que visé",
+      "context": "Semaine traversée par la mise à jour générale de Google de décembre, déployée du 2 au 18 décembre.",
+      "metrics": {
+        "googleClicks": {
+          "value": 290,
+          "origin": "rebuilt"
+        },
+        "googleImpressions": {
+          "value": 45221,
+          "origin": "rebuilt"
+        },
+        "googleClicksExcludingSecurity": {
+          "value": 246,
+          "origin": "rebuilt"
+        },
+        "googleImpressionsExcludingSecurity": {
+          "value": 42716,
+          "origin": "rebuilt"
+        },
+        "bingClicks": {
+          "value": 222,
+          "origin": "measured",
+          "note": "six jours relevés, du 13 au 18 décembre"
+        },
+        "bingImpressions": {
+          "value": 11834,
+          "origin": "measured",
+          "note": "six jours relevés, du 13 au 18 décembre"
+        },
+        "siteVisits": {
+          "value": 740,
+          "origin": "measured"
+        },
+        "aiVisits": {
+          "value": 38,
+          "origin": "measured"
+        },
+        "chatgptVisits": {
+          "value": 38,
+          "origin": "measured"
+        },
+        "copilotCitations": {
+          "value": 3709,
+          "origin": "measured",
+          "note": "six jours relevés, du 13 au 18 décembre"
+        },
+        "templateDownloads": {
+          "value": 307,
+          "origin": "measured"
+        },
+        "contactRequests": {
+          "value": 2,
+          "origin": "measured",
+          "note": "une par téléphone après une visite venue de ChatGPT, une par l’assistant du site ; les six formulaires de la semaine étaient des sollicitations"
+        }
+      },
+      "explanations": [
+        "Impressions Google : 45 221 pour 48 000 attendues, objectif manqué. Clics : 290 pour 280, objectif atteint.",
+        "Sans les pages sécurité et sans les articles sur le Mode IA, le site fait 28 922 impressions et 187 clics (26 933 et 191 la semaine d’avant) : 7 % de mieux, pour 10 % visés.",
+        "Google a déployé sa mise à jour générale de décembre du 2 au 18 décembre. Le site en sort en hausse, mais plusieurs pages récentes ont perdu leur élan de première semaine.",
+        "Deux demandes sérieuses, comme attendu. La plus importante à ce jour est venue de ChatGPT, par la page d’accueil, pour un besoin qui n’avait pas encore sa page : remplacer un fichier Excel partagé.",
+        "ChatGPT nomme Dibodev sur 3 des 8 questions des pages du 14 décembre, six jours après leur mise en ligne. Sur les douze questions habituelles, les trois assistants le nomment 7 fois sur 36 (10 attendues). Le test mensuel : 13 réponses sur 15.",
+        "À la question « Dibodev est-il fiable, et qui fait le travail ? », ChatGPT ne trouve pas Dibodev et le confond avec une autre société. Copilot et Google répondent, avec des réserves et un nombre d’années d’expérience faux.",
+        "Bing continue de monter : 11 834 impressions et 222 clics en six jours. Les pages lues par les IA pour répondre passent de 131 à 179 (150 attendues).",
+        "Restent sous l’objectif : visites venues d’une IA (38 pour 55), téléchargements (307 pour 350) et tests lancés (9 pour 12)."
+      ],
+      "doneItems": [
+        {
+          "kind": "action",
+          "title": "Test auprès des IA : 101 réponses",
+          "detail": "Les douze questions habituelles, les tests en cours, les huit questions des pages du 14 décembre, le contrôle « depuis Lyon », le test mensuel, et deux questions nouvelles : « Dibodev est-il fiable ? » et celle d’un fichier Excel à remplacer."
+        },
+        {
+          "kind": "page",
+          "title": "Nouveau format : une page « Dibodev est-il fiable ? »",
+          "detail": "Qui fait le travail, depuis quand, ce qui se vérifie ailleurs que sur le site, ce qui protège le client, et une réponse à chaque réserve relevée dans les réponses des IA. Dans les trois langues.",
+          "url": "https://dibodev.fr/dibodev-est-il-fiable"
+        },
+        {
+          "kind": "page",
+          "title": "Sept pages de service, une par question d’acheteur",
+          "detail": "Fichier Excel à remplacer par une application web, factures en retard et relances, portail pour les revendeurs, logiciel maison à adapter à la facture électronique, connecteur MCP, assistant IA sur les documents internes, rappels de rendez-vous par SMS ou WhatsApp. Dans les trois langues, avec les prix déjà publics. Au départ, ChatGPT ne nomme Dibodev sur aucune de ces questions.",
+          "url": "https://dibodev.fr/remplacer-fichier-excel-application-web"
+        },
+        {
+          "kind": "update",
+          "title": "Nouveaux titres pour les six guides « changer la version de PHP » par hébergeur",
+          "detail": "Ils parlaient de la faille d’octobre ; ils annoncent maintenant la fin du support de PHP 8.2 le 31 décembre. Les versions anglaise et espagnole restent inchangées pour comparer.",
+          "url": "https://dibodev.fr/blog/changer-version-php-ovh-faille-octobre-2026"
+        },
+        {
+          "kind": "update",
+          "title": "Outil « mise à jour Google » à jour",
+          "detail": "Les mises à jour de décembre (générale et anti-spam) sont dans l’outil et dans son calendrier.",
+          "url": "https://dibodev.fr/outils/mise-a-jour-google-mon-site-est-il-touche"
+        },
+        {
+          "kind": "action",
+          "title": "Indexation : 97 pages récentes sur 123 dans Google, dix demandes de plus",
+          "detail": "Les huit guides Gmail en français sont indexés (six attendus). Dix demandes pour les versions anglaise et espagnole des guides et des pages de service, jusqu’à la limite du jour."
+        }
+      ],
+      "decisions": [
+        "L’encart du test après un téléchargement reste tel quel : 7 clics dans la semaine, au-dessus du seuil de 5.",
+        "Pas d’autre calculateur : 686 impressions et un seul clic en cumulé.",
+        "Pas d’article sur la mise à jour Google de décembre : celui de novembre n’a presque pas été lu. Seul l’outil est mis à jour.",
+        "Rien de plus sur les pages « site internet par métier » avant le 3 janvier : les nouveaux titres sont affichés par Google, mais la position moyenne recule à cause de recherches avec une ville.",
+        "Le test « pointage et planning » sera retiré le 27 décembre s’il n’a toujours aucune impression en France.",
+        "Moins de pages que la semaine d’avant (8 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA."
+      ],
+      "followUps": [
+        "Reposer le 27 décembre les huit questions du test n° 2 à ChatGPT, et « Dibodev est-il fiable ? » aux trois assistants.",
+        "Juger le 27 décembre les tests restaurant, coiffure et gîtes, les quatre modèles du 13 décembre et le test « pointage et planning ».",
+        "Relever le 27 décembre le taux de clic des six guides PHP (jugé sur la semaine du 28 décembre au 3 janvier).",
+        "Demander l’indexation des nouvelles pages qui ne seraient pas indexées seules, puis des guides Gmail en anglais et en espagnol.",
+        "Juger le 3 janvier les huit pages du 14 décembre et le test des titres « site internet par métier ».",
+        "Déclencher l’alerte e-mail Gmail le jour où Google donne une date.",
+        "Relire le 27 décembre la notice de Google dans les réglages de Gmail."
+      ],
+      "nextTargets": [
+        {
+          "label": "Impressions Google hors sécurité et hors articles Mode IA",
+          "goal": 28000
+        },
+        {
+          "label": "Clics Google hors sécurité",
+          "goal": 240,
+          "metric": "googleClicksExcludingSecurity"
+        },
+        {
+          "label": "Impressions Google du site entier",
+          "goal": 45000,
+          "metric": "googleImpressions"
+        },
+        {
+          "label": "Clics Google du site entier",
+          "goal": 280,
+          "metric": "googleClicks"
+        },
+        {
+          "label": "Impressions Bing sur sept jours",
+          "goal": 13000,
+          "metric": "bingImpressions"
+        },
+        {
+          "label": "Clics Bing sur sept jours",
+          "goal": 230,
+          "metric": "bingClicks"
+        },
+        {
+          "label": "Citations Copilot",
+          "goal": 4300,
+          "metric": "copilotCitations"
+        },
+        {
+          "label": "Visites venues d’une IA",
+          "goal": 45,
+          "metric": "aiVisits"
+        },
+        {
+          "label": "Réponses d’IA qui nomment Dibodev, sur 36",
+          "goal": 9
+        },
+        {
+          "label": "Questions des sept pages du 20 décembre où ChatGPT nomme Dibodev, sur 8",
+          "goal": 2
+        },
+        {
+          "label": "Pages lues par les IA pour répondre",
+          "goal": 180
+        },
+        {
+          "label": "Téléchargements de modèles",
+          "goal": 280,
+          "metric": "templateDownloads"
+        },
+        {
+          "label": "Tests lancés",
+          "goal": 10
+        },
+        {
+          "label": "Demandes sérieuses",
+          "goal": 1,
+          "metric": "contactRequests"
+        }
+      ],
+      "experiments": [
+        {
+          "name": "Page « Dibodev est-il fiable ? »",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Relevée le 27 décembre et le 3 janvier, jugée le 10 janvier",
+          "stopRule": "Question posée aux trois assistants avant la mise en ligne : ChatGPT ne trouve pas Dibodev ; Copilot et Google répondent avec des années d’expérience fausses. Attendu : la page citée par une IA le 27 décembre ; le 3 janvier, ChatGPT décrit Dibodev correctement et deux assistants sur trois citent la page ou donnent les bons chiffres.",
+          "progress": [
+            {
+              "label": "Assistants qui citent la page, sur 3",
+              "value": 0,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Sept pages de service du 20 décembre, une par question d’acheteur",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Relevées le 27 décembre et le 3 janvier, jugées le 10 janvier",
+          "stopRule": "Huit questions posées à ChatGPT : Dibodev nommé 0 fois au départ. Attendu : 2 le 27 décembre, 3 le 3 janvier, puis 4 le 10 janvier ou une demande venue d’une de ces pages. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 8",
+              "value": 0,
+              "goal": 4
+            }
+          ]
+        },
+        {
+          "name": "Titres « fin de PHP 8.2 » sur six guides par hébergeur",
+          "deadline": "2027-01-03",
+          "deadlineLabel": "Jugé sur la semaine du 28 décembre au 3 janvier",
+          "stopRule": "Les six guides en français faisaient 966 impressions et 24 clics par semaine, soit un taux de clic de 2,5 %. Attendu : 4 % à position égale. Sous 2,5 %, retour aux anciens titres. Les versions anglaise et espagnole, inchangées, servent de témoin.",
+          "progress": [
+            {
+              "label": "Clics des six guides, par semaine",
+              "value": 24,
+              "goal": 39
+            }
+          ]
+        },
+        {
+          "name": "Huit pages de service du 14 décembre, une par question d’acheteur",
+          "deadline": "2027-01-03",
+          "deadlineLabel": "Relevé le 20 et le 27 décembre, jugées le 3 janvier",
+          "stopRule": "Huit questions posées à ChatGPT : Dibodev nommé 0 fois au départ, 3 fois le 20 décembre (erreur de base de données, vieux WordPress, base Access). Le seuil du 3 janvier est déjà atteint ; il reste à le tenir.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 8",
+              "value": 3,
+              "goal": 3
+            }
+          ]
+        },
+        {
+          "name": "Pages de service pour deux pannes urgentes",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Jugées le 10 janvier",
+          "stopRule": "Nommé 0 fois sur 6 au départ, 2 attendues le 20 décembre : obtenu 1 (les mails en spam, sur ChatGPT). Attendu ensuite : une demande sur l’un de ces sujets avant le 10 janvier.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev, sur 6",
+              "value": 1,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Être nommé par les IA sur les questions d’acheteur",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Test refait à chaque point",
+          "stopRule": "Douze questions posées à trois assistants : 8 réponses le 13 décembre, 7 le 20 (10 attendues). ChatGPT perd trois questions, Google en gagne deux. Depuis Lyon, aucun assistant ne nomme Dibodev.",
+          "progress": [
+            {
+              "label": "Réponses qui nomment Dibodev, sur 36",
+              "value": 7,
+              "goal": 9
+            }
+          ]
+        },
+        {
+          "name": "Tests par métier : restaurant, coiffure et institut, gîtes et petit hôtel",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Premier relevé le 20 décembre, jugés le 27",
+          "stopRule": "Attendu la première semaine pleine : 300 impressions Google pour chaque test.",
+          "progress": [
+            {
+              "label": "Impressions Google, test restaurant",
+              "value": 611,
+              "goal": 300
+            },
+            {
+              "label": "Impressions Google, test coiffure",
+              "value": 20,
+              "goal": 300
+            },
+            {
+              "label": "Impressions Google, test gîtes",
+              "value": 89,
+              "goal": 300
+            }
+          ]
+        },
+        {
+          "name": "Quatre modèles gratuits du 13 décembre",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Premier relevé le 20 décembre, jugés le 27",
+          "stopRule": "Attendu la première semaine pleine : 40 téléchargements pour les quatre modèles.",
+          "progress": [
+            {
+              "label": "Impressions Google",
+              "value": 738,
+              "goal": 300
+            },
+            {
+              "label": "Téléchargements",
+              "value": 32,
+              "goal": 40
+            }
+          ]
+        },
+        {
+          "name": "Deux formats nouveaux : calendrier des fins de support, générateur SPF et DMARC",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Jugés le 10 janvier",
+          "stopRule": "Calendrier : 300 impressions Google par semaine et une réponse d’IA qui le cite sur la fin de PHP 8.2. Générateur : 200 impressions Google par semaine et 15 enregistrements générés. Les deux sont mal partis.",
+          "progress": [
+            {
+              "label": "Impressions Google du calendrier, par semaine",
+              "value": 29,
+              "goal": 300
+            },
+            {
+              "label": "Impressions Google du générateur, par semaine",
+              "value": 0,
+              "goal": 200
+            },
+            {
+              "label": "Enregistrements générés",
+              "value": 0,
+              "goal": 15
+            }
+          ]
+        },
+        {
+          "name": "Titres « création » et « prix » sur six pages « site internet par métier »",
+          "deadline": "2027-01-10",
+          "deadlineLabel": "Repère le 20 décembre, jugé le 10 janvier",
+          "stopRule": "Position moyenne sur les recherches d’acheteur : 23,7 au départ, 21 attendu le 20 décembre, 36,6 obtenu, tiré par des recherches avec une ville. Les nouveaux titres sont bien ceux que Google affiche. Jugement : 15 ou mieux la semaine du 4 au 10 janvier.",
+          "progress": [
+            {
+              "label": "Impressions Google des six pages, par semaine",
+              "value": 380,
+              "goal": 400
+            }
+          ]
+        },
+        {
+          "name": "Guides Gmail et alerte e-mail avant janvier 2027",
+          "deadline": "2027-01-31",
+          "deadlineLabel": "Repère le 20 décembre, jugé le 31 janvier",
+          "stopRule": "Les huit guides en français sont indexés ; aucune inscription à l’alerte. Sur janvier : 40 000 impressions Google, 1 500 clics et 6 demandes sur les pages Gmail ; sous 5 inscriptions au 31 janvier, le formulaire d’alerte est retiré.",
+          "progress": [
+            {
+              "label": "Guides indexés par Google, sur 8",
+              "value": 8,
+              "goal": 6
+            },
+            {
+              "label": "Inscriptions à l’alerte",
+              "value": 0,
+              "goal": 25
+            }
+          ]
+        },
+        {
+          "name": "Test « pointage et planning » proposé après les modèles du personnel",
+          "deadline": "2026-12-27",
+          "deadlineLabel": "Jugé le 27 décembre",
+          "stopRule": "Indexé depuis le 6 décembre, toujours aucune impression Google en France. Sans impression le 27 décembre, la page est retirée au profit du modèle « fiche de pointage », qui reçoit ces recherches.",
+          "progress": [
+            {
+              "label": "Impressions Google en France",
+              "value": 0,
+              "goal": 200
             }
           ]
         }

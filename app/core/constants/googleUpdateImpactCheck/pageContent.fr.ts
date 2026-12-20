@@ -9,10 +9,10 @@ import { NBSP } from '~/core/constants/typography'
 export const GOOGLE_UPDATE_IMPACT_PAGE_FR: DibodevGoogleUpdateImpactPageContent = {
   meta: {
     title: `Mise à jour Google${NBSP}: mon site est-il touché${NBSP}? Test gratuit`,
-    description: `Google a mis à jour son classement du 10 au 24 novembre 2026. Export Search Console ou 5 questions${NBSP}: votre site est-il touché${NBSP}?`,
+    description: `Google a mis à jour son classement du 2 au 18 décembre 2026. Export Search Console ou 5 questions${NBSP}: votre site est-il touché${NBSP}?`,
     inLanguage: 'fr-FR',
     schemaAbout:
-      'Mise à jour principale de Google de novembre 2026 (November 2026 core update) et son effet sur la visibilité d’un site',
+      'Mise à jour principale de Google de décembre 2026 (December 2026 core update) et son effet sur la visibilité d’un site',
   },
   breadcrumbLabel: `Mise à jour Google${NBSP}: mon site est-il touché${NBSP}?`,
   shareImage: {
@@ -29,10 +29,10 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_FR: DibodevGoogleUpdateImpactPageContent 
     reassurances: [
       'Gratuit, sans inscription',
       'Fichier lu dans votre navigateur',
-      'Dates relues sur Google le 29 novembre 2026',
+      'Dates relues sur Google le 20 décembre 2026',
     ],
-    briefTitle: 'En bref, au 29 novembre 2026',
-    brief: `Google a déployé du 10 au 24 novembre 2026 une mise à jour générale de son classement, la «${NBSP}November 2026 core update${NBSP}». Ce n’est pas une sanction${NBSP}: Google ne vise ni un site ni une page en particulier. Le déploiement est terminé${NBSP}: à partir du 1er décembre, comparez une semaine complète d’après avec une semaine d’avant le 10 novembre. Google a déjà annoncé une autre mise à jour générale pour décembre 2026, sans donner de jour.`,
+    briefTitle: 'En bref, au 20 décembre 2026',
+    brief: `Google a déployé du 2 au 18 décembre 2026 une mise à jour générale de son classement, la «${NBSP}December 2026 core update${NBSP}», et une mise à jour antispam les 8 et 9 décembre. Ce n’est pas une sanction${NBSP}: Google ne vise ni un site ni une page en particulier. Le déploiement est terminé${NBSP}: à partir du 25 décembre, comparez une semaine complète d’après avec une semaine d’avant le 2 décembre. Google a déjà annoncé une autre mise à jour générale pour janvier 2027, sans donner de jour.`,
     authorIntro: 'Outil conçu par',
     authorBio:
       'développeur freelance près de Rennes. Je crée et je reprends des sites et des outils métier pour les TPE et les PME.',
@@ -159,9 +159,9 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_FR: DibodevGoogleUpdateImpactPageContent 
         sourceUrl: GOOGLE_CORE_UPDATES_SOURCE.url,
       },
       {
-        contextLabel: 'Jusqu’à 2 semaines',
+        contextLabel: 'Jusqu’à 3 semaines',
         title: 'Un déploiement en plusieurs jours',
-        text: `La mise à jour de novembre 2026 a duré 14${NBSP}jours, du 10 au 24 novembre. Celles de mars et de mai 2026 avaient duré 12${NBSP}jours chacune. Google en a déjà annoncé une autre pour décembre 2026.`,
+        text: `La mise à jour de décembre 2026 a duré 16${NBSP}jours, du 2 au 18 décembre, pour un déploiement annoncé jusqu’à 3${NBSP}semaines. Celle de novembre avait duré 14${NBSP}jours, celles de mars et de mai 12${NBSP}jours chacune. Google en a déjà annoncé une autre pour janvier 2027.`,
         sourceName: 'Tableau de bord de la recherche Google (Search Status Dashboard)',
         sourceUrl: GOOGLE_SEARCH_STATUS_DASHBOARD_URL,
       },
@@ -193,7 +193,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_FR: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Calendrier',
     title: 'Les mises à jour de Google en 2026',
     intro:
-      'Les mises à jour principales et antispam relevées sur le tableau de bord officiel de la recherche Google le 29 novembre 2026. Dates à l’heure du Pacifique.',
+      'Les mises à jour principales et antispam relevées sur le tableau de bord officiel de la recherche Google le 20 décembre 2026. Dates à l’heure du Pacifique.',
     nameColumnLabel: 'Mise à jour',
     detailColumnLabel: 'Dates',
     linkColumnLabel: 'Source',
@@ -331,7 +331,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_FR: DibodevGoogleUpdateImpactPageContent 
       },
       {
         question: `Combien de temps dure une mise à jour Google${NBSP}?`,
-        answer: `Google annonce en général un déploiement qui peut prendre jusqu’à deux semaines. En 2026, les mises à jour principales de mars et de mai ont duré 12${NBSP}jours chacune, et la mise à jour antispam de septembre 14${NBSP}jours. Celle de novembre 2026 a duré 14${NBSP}jours, du 10 au 24 novembre. Google en a déjà annoncé une autre pour décembre 2026${NBSP}: sa date de début s’affichera sur son tableau de bord.`,
+        answer: `Google annonce en général un déploiement qui peut prendre jusqu’à deux semaines, et jusqu’à trois pour celle de décembre 2026. En 2026, les mises à jour principales de mars et de mai ont duré 12${NBSP}jours chacune, celle de novembre 14${NBSP}jours et celle de décembre 16${NBSP}jours, du 2 au 18 décembre${NBSP}; la mise à jour antispam de septembre a duré 14${NBSP}jours. Google en a déjà annoncé une autre pour janvier 2027${NBSP}: sa date de début s’affichera sur son tableau de bord.`,
       },
       {
         question: `C’est quoi une core update${NBSP}?`,

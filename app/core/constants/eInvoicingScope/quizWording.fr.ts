@@ -154,7 +154,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_FR: DibodevEInvoicingScopeQuizWordin
     },
     largeBusiness: {
       title: `Concerné${NBSP}: tout est déjà en vigueur`,
-      explanation: `Avec 250 salariés ou plus, ou 50${NBSP}M€ de chiffre d’affaires et plus, vous êtes une ETI ou une grande entreprise${NBSP}: réception, émission et e-reporting sont obligatoires depuis le 1er septembre 2026. En 2026, aucune sanction n’est appliquée à une entreprise en difficulté réelle qui a engagé la démarche, mais ce n’est ni un report ni une suspension.`,
+      explanation: `Avec 250 salariés ou plus, ou 50${NBSP}M€ de chiffre d’affaires et plus, vous êtes une ETI ou une grande entreprise${NBSP}: réception, émission et e-reporting sont obligatoires depuis le 1er septembre 2026. Les manquements de 2026 ne seront pas sanctionnés, mais ce n’est pas un report${NBSP}: à partir de 2027, l’administration distinguera les entreprises qui agissent de celles qui n’ont rien engagé.`,
       headline: 'Déjà en vigueur',
       headlineSuffix: 'réception, émission et e-reporting depuis le 1er septembre 2026',
       receptionValue: 'depuis sept. 2026',
@@ -172,7 +172,7 @@ export const E_INVOICING_SCOPE_QUIZ_WORDING_FR: DibodevEInvoicingScopeQuizWordin
   reportingLabel: 'E-reporting',
   platformLabel: 'Plateforme agréée',
   cardFootnote:
-    'Dates fixées par la loi de finances pour 2024 et confirmées sans report. En 2026, aucune sanction n’est appliquée à une entreprise engagée dans la démarche.',
+    'Dates fixées par la loi de finances pour 2024 et confirmées sans report. Les manquements de 2026 ne seront pas sanctionnés, même constatés plus tard.',
   cardFootnoteLinkLabel: 'Voir le calendrier',
   cardFootnoteLinkHref: '#calendrier',
   adviceTitle: 'Ce que je ferais à votre place',

@@ -80,10 +80,11 @@ export const E_INVOICING_SCOPE_PAGE_ES: DibodevEInvoicingScopePageContent = {
       },
       {
         contextLabel: 'Tolerancia 2026',
-        title: 'Ninguna sanción en 2026, pero ni aplazamiento ni suspensión',
-        text: 'El gobierno anunció que no se aplicaría ninguna sanción en 2026 a las empresas con dificultades reales, documentadas y seguidas de acciones correctoras. La guía de inicio de la DGFiP precisa que esta tolerancia «no es ni un aplazamiento ni una suspensión de la obligación».',
-        sourceName: 'Compta Online, 5 de octubre de 2026, según el comunicado y la guía de la DGFiP',
-        sourceUrl: E_INVOICING_SCOPE_SOURCES.comptaOnlineTolerance,
+        title: 'Ninguna sanción por 2026, pero sin aplazamiento',
+        text: 'La guía práctica de inicio de la DGFiP, actualizada en diciembre de 2026, lo dice: no se aplicará ninguna sanción a las empresas por los incumplimientos de 2026, aunque se detecten en un control posterior. A partir del 1 de enero de 2027, las sanciones no serán automáticas, pero la administración distinguirá a las empresas que actúan para resolver sus dificultades de las que no han iniciado nada. No es un aplazamiento de los plazos legales ni una autorización para retrasar la puesta en conformidad.',
+        sourceName:
+          'Guía práctica de inicio de la facturación electrónica, DGFiP, actualizada en diciembre de 2026 (pregunta 30)',
+        sourceUrl: E_INVOICING_SCOPE_SOURCES.officialStarterGuide,
       },
     ],
     calloutEmphasizedIntro: 'Lo que hago por ti:',
@@ -142,7 +143,7 @@ export const E_INVOICING_SCOPE_PAGE_ES: DibodevEInvoicingScopePageContent = {
       {
         title: 'Hasta finales de 2026: tolerancia en las sanciones',
         description:
-          'Ninguna sanción para una empresa con dificultades reales que haya iniciado su puesta en conformidad. No es ni un aplazamiento ni una suspensión.',
+          'Ninguna sanción por los incumplimientos de 2026, aunque se detecten más tarde. No es un aplazamiento de los plazos.',
       },
       {
         title: '1 de septiembre de 2027: emisión y e-reporting para las microempresas y las pymes',
@@ -234,7 +235,7 @@ export const E_INVOICING_SCOPE_PAGE_ES: DibodevEInvoicingScopePageContent = {
       {
         question: '¿Qué se arriesga una empresa que no ha hecho nada?',
         answer:
-          'Por la emisión: 50 € por factura no electrónica, con un tope de 15 000 € al año. Por la recepción fuera de una plataforma homologada: requerimiento, y luego 500 € y 1000 € por cada nuevo periodo de tres meses. Por el e-reporting no enviado: 500 € por transmisión, con un tope de 15 000 € al año. Ninguna de estas sanciones se aplica en 2026 a una empresa con dificultades reales que haya iniciado el proceso.',
+          'Por la emisión: 50 € por factura no electrónica, con un tope de 15 000 € al año. Por la recepción fuera de una plataforma homologada: requerimiento, y luego 500 € y 1000 € por cada nuevo periodo de tres meses. Por el e-reporting no enviado: 500 € por transmisión, con un tope de 15 000 € al año. Ninguna se aplica por los incumplimientos de 2026, y a partir de 2027 no serán automáticas para una empresa que actúa (guía práctica de la DGFiP, diciembre de 2026).',
       },
     ],
   },

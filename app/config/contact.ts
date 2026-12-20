@@ -34,3 +34,16 @@ export const FRANCE_NUM_ACTIVATOR_INFO_URL: string =
   'https://www.francenum.gouv.fr/experts-du-numerique/pourquoi-faire-appel-un-expert-du-numerique-reference-par-france-num'
 /** Official "Activateur France Num" logo, shown as it is: the brand guide forbids any change to it. */
 export const FRANCE_NUM_ACTIVATOR_LOGO_SRC: string = '/images/badges/logo-activateur-france-num.jpg'
+
+/** Record of the company in the State's company directory: SIREN 988 307 906, registered under Léo Guillaume's name. */
+export const COMPANY_DIRECTORY_PROFILE_URL: string =
+  'https://annuaire-entreprises.data.gouv.fr/entreprise/leo-guillaume-988307906'
+/** Listing of Dibodev in the service providers directory of the official Joomla site (listing 572). */
+export const JOOMLA_DIRECTORY_LISTING_URL: string =
+  'https://community.joomla.org/service-providers-directory/listings/572:dibodev.html'
+/** Case study in which Storyblok, the CMS of the articles and projects of dibodev.fr, presents the site (in English). */
+export const STORYBLOK_CASE_STUDY_URL: string = 'https://www.storyblok.com/cs/dibodev'
+/** Wikidata item of Dibodev (Q141592139), with its SIREN, its founding date and its founder. */
+export const WIKIDATA_URL: string = 'https://www.wikidata.org/wiki/Q141592139'
+/** Léo Guillaume's GitHub profile, with his public code repositories. */
+export const GITHUB_PROFILE_URL: string = 'https://github.com/Leoglme'

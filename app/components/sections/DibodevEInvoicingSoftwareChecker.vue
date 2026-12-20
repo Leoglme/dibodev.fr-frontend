@@ -173,10 +173,10 @@ const localePath = useLocalePath()
 const { track } = useTracking()
 
 const MAX_SUGGESTIONS: number = 6
-const SERVICE_ROUTE_NAME: string = 'custom-business-software'
-const SERVICE_TOOL_ID: string = 'custom-business-software'
+const SERVICE_ROUTE_NAME: string = 'e-invoicing-software-adaptation-service'
+const SERVICE_TOOL_ID: string = 'e-invoicing-software-adaptation-service'
 const pageLocale: SupportedLocale = (locale.value as SupportedLocale) || 'fr'
-/** The custom business software page, linked under the contact button whatever the verdict. */
+/** The page on adapting in-house invoicing software to e-invoicing, linked under the contact button whatever the verdict. */
 const serviceRoute: string = localePath({ name: SERVICE_ROUTE_NAME })
 let hasTrackedStart: boolean = false
 
@@ -428,7 +428,7 @@ function trackContactClick(): void {
 }
 
 /**
- * Tracks the click on the link to the custom business software page, before or after a result.
+ * Tracks the click on the link to the in-house software adaptation page, before or after a result.
  * @returns {void}
  */
 function trackServiceClick(): void {

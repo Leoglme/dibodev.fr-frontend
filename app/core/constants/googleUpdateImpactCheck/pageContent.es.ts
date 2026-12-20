@@ -9,10 +9,10 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
   meta: {
     title: 'Actualización de Google: ¿mi web está afectada? Test',
     description:
-      'Google actualizó su clasificación del 10 al 24 de noviembre de 2026. Exportación de Search Console o 5 preguntas: ¿tu web está afectada?',
+      'Google actualizó su clasificación del 2 al 18 de diciembre de 2026. Exportación de Search Console o 5 preguntas: ¿tu web está afectada?',
     inLanguage: 'es-ES',
     schemaAbout:
-      'Actualización principal de Google de noviembre de 2026 (November 2026 core update) y su efecto en la visibilidad de una web',
+      'Actualización principal de Google de diciembre de 2026 (December 2026 core update) y su efecto en la visibilidad de una web',
   },
   breadcrumbLabel: 'Actualización de Google: ¿mi web está afectada?',
   shareImage: {
@@ -29,11 +29,11 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
     reassurances: [
       'Gratis, sin registro',
       'Archivo leído en tu navegador',
-      'Fechas revisadas en Google el 29 de noviembre de 2026',
+      'Fechas revisadas en Google el 20 de diciembre de 2026',
     ],
-    briefTitle: 'En resumen, a 29 de noviembre de 2026',
+    briefTitle: 'En resumen, a 20 de diciembre de 2026',
     brief:
-      'Del 10 al 24 de noviembre de 2026, Google desplegó una actualización general de su clasificación, la «November 2026 core update». No es una sanción: Google no apunta a ninguna web ni a ninguna página en concreto. El despliegue ha terminado: a partir del 1 de diciembre, compara una semana completa posterior con una semana anterior al 10 de noviembre. Google ya ha anunciado otra actualización general para diciembre de 2026, sin dar un día.',
+      'Del 2 al 18 de diciembre de 2026, Google desplegó una actualización general de su clasificación, la «December 2026 core update», y una actualización antispam el 8 y el 9 de diciembre. No es una sanción: Google no apunta a ninguna web ni a ninguna página en concreto. El despliegue ha terminado: a partir del 25 de diciembre, compara una semana completa posterior con una semana anterior al 2 de diciembre. Google ya ha anunciado otra actualización general para enero de 2027, sin dar un día.',
     authorIntro: 'Herramienta creada por',
     authorBio:
       'desarrollador freelance cerca de Rennes, Francia. Creo y retomo webs y herramientas de gestión para pequeñas empresas.',
@@ -170,9 +170,9 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
         sourceUrl: GOOGLE_CORE_UPDATES_SOURCE.url,
       },
       {
-        contextLabel: 'Hasta 2 semanas',
+        contextLabel: 'Hasta 3 semanas',
         title: 'Un despliegue de varios días',
-        text: 'La actualización de noviembre de 2026 duró 14 días, del 10 al 24 de noviembre. Las de marzo y mayo de 2026 habían durado 12 días cada una. Google ya ha anunciado otra para diciembre de 2026.',
+        text: 'La actualización de diciembre de 2026 duró 16 días, del 2 al 18 de diciembre, con un despliegue anunciado de hasta 3 semanas. La de noviembre había durado 14 días, las de marzo y mayo 12 días cada una. Google ya ha anunciado otra para enero de 2027.',
         sourceName: 'Panel de estado de la Búsqueda de Google (Search Status Dashboard)',
         sourceUrl: GOOGLE_SEARCH_STATUS_DASHBOARD_URL,
       },
@@ -204,7 +204,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
     eyebrow: 'Calendario',
     title: 'Las actualizaciones de Google en 2026',
     intro:
-      'Las actualizaciones principales y antispam leídas en el panel oficial de estado de la Búsqueda de Google el 29 de noviembre de 2026. Fechas en hora del Pacífico.',
+      'Las actualizaciones principales y antispam leídas en el panel oficial de estado de la Búsqueda de Google el 20 de diciembre de 2026. Fechas en hora del Pacífico.',
     nameColumnLabel: 'Actualización',
     detailColumnLabel: 'Fechas',
     linkColumnLabel: 'Fuente',
@@ -352,7 +352,7 @@ export const GOOGLE_UPDATE_IMPACT_PAGE_ES: DibodevGoogleUpdateImpactPageContent 
       {
         question: '¿Cuánto dura una actualización de Google?',
         answer:
-          'Google suele anunciar un despliegue que puede tardar hasta dos semanas. En 2026, las actualizaciones principales de marzo y mayo duraron 12 días cada una, y la actualización antispam de septiembre 14 días. La de noviembre de 2026 duró 14 días, del 10 al 24 de noviembre. Google ya ha anunciado otra para diciembre de 2026: su fecha de inicio aparecerá en su panel.',
+          'Google suele anunciar un despliegue que puede tardar hasta dos semanas, y hasta tres para la de diciembre de 2026. En 2026, las actualizaciones principales de marzo y mayo duraron 12 días cada una, la de noviembre 14 días y la de diciembre 16 días, del 2 al 18 de diciembre; la actualización antispam de septiembre duró 14 días. Google ya ha anunciado otra para enero de 2027: su fecha de inicio aparecerá en su panel.',
       },
       {
         question: '¿Qué es una core update?',

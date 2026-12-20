@@ -78,10 +78,11 @@ export const E_INVOICING_SCOPE_PAGE_FR: DibodevEInvoicingScopePageContent = {
       },
       {
         contextLabel: 'Tolérance 2026',
-        title: 'Aucune sanction en 2026, mais ni report ni suspension',
-        text: `Le gouvernement a annoncé qu’aucune sanction ne serait appliquée en 2026 aux entreprises en difficulté réelle, documentée et suivie d’actions de correction. Le guide de démarrage de la DGFiP précise que cette tolérance « n’est ni un report, ni une suspension de l’obligation ».`,
-        sourceName: 'Compta Online, 5 octobre 2026, d’après le communiqué et le guide de la DGFiP',
-        sourceUrl: E_INVOICING_SCOPE_SOURCES.comptaOnlineTolerance,
+        title: 'Aucune sanction pour 2026, mais pas de report',
+        text: `Le guide pratique de démarrage de la DGFiP, mis à jour en décembre 2026, l’écrit${NBSP}: aucune sanction ne sera appliquée aux entreprises pour les manquements de 2026, même constatés lors d’un contrôle ultérieur. À partir du 1er${NBSP}janvier 2027, les sanctions ne seront pas automatiques, mais l’administration distinguera les entreprises qui agissent pour résoudre leurs difficultés de celles qui n’ont rien engagé. Ce n’est ni un report des échéances légales, ni une autorisation de différer la mise en conformité.`,
+        sourceName:
+          'Guide pratique de démarrage de la facturation électronique, DGFiP, mis à jour en décembre 2026 (question 30)',
+        sourceUrl: E_INVOICING_SCOPE_SOURCES.officialStarterGuide,
       },
     ],
     calloutEmphasizedIntro: `Ce que je fais pour vous${NBSP}:`,
@@ -133,7 +134,7 @@ export const E_INVOICING_SCOPE_PAGE_FR: DibodevEInvoicingScopePageContent = {
       {
         title: 'Jusqu’à fin 2026 : tolérance sur les sanctions',
         description:
-          'Aucune sanction pour une entreprise en difficulté réelle, engagée dans une démarche de mise en conformité. Ce n’est ni un report ni une suspension.',
+          'Aucune sanction pour les manquements de 2026, même constatés plus tard. Ce n’est pas un report des échéances.',
       },
       {
         title: '1er septembre 2027 : émission et e-reporting pour les micro-entreprises, TPE et PME',
@@ -213,7 +214,7 @@ export const E_INVOICING_SCOPE_PAGE_FR: DibodevEInvoicingScopePageContent = {
       },
       {
         question: `Que risque une entreprise qui n’a rien fait${NBSP}?`,
-        answer: `Pour l’émission${NBSP}: 50${NBSP}€ par facture non électronique, plafonné à 15${NBSP}000${NBSP}€ par an. Pour la réception hors plateforme agréée${NBSP}: mise en demeure, puis 500${NBSP}€ et 1${NBSP}000${NBSP}€ par nouvelle période de trois mois. Pour l’e-reporting non transmis${NBSP}: 500${NBSP}€ par transmission, plafonné à 15${NBSP}000${NBSP}€ par an. Aucune de ces sanctions n’est appliquée en 2026 à une entreprise en difficulté réelle qui a engagé la démarche.`,
+        answer: `Pour l’émission${NBSP}: 50${NBSP}€ par facture non électronique, plafonné à 15${NBSP}000${NBSP}€ par an. Pour la réception hors plateforme agréée${NBSP}: mise en demeure, puis 500${NBSP}€ et 1${NBSP}000${NBSP}€ par nouvelle période de trois mois. Pour l’e-reporting non transmis${NBSP}: 500${NBSP}€ par transmission, plafonné à 15${NBSP}000${NBSP}€ par an. Aucune n’est appliquée pour les manquements de 2026, et à partir de 2027 elles ne seront pas automatiques pour une entreprise qui agit (guide pratique de la DGFiP, décembre 2026).`,
       },
     ],
   },
