@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "points": [
     {
       "id": "S1",
@@ -3165,7 +3165,7 @@
         {
           "kind": "action",
           "title": "Test auprès des IA : 125 questions de futurs clients en plus",
-          "detail": "Des questions jamais posées jusqu’ici, avec les mots des acheteurs. ChatGPT nomme Dibodev 4 fois et le cite en source 2 fois sur 71 questions nouvelles, puis s’arrête à sa limite de messages sans compte. Le Mode IA de Google ne le nomme jamais, mais le cite en source 4 fois sur 50 ; sur les 42 questions déjà posées le 14 décembre, c’était 1 fois."
+          "detail": "Des questions jamais posées jusqu’ici, avec les mots des acheteurs. ChatGPT nomme Dibodev 4 fois et le cite en source 2 fois sur 71 questions nouvelles, puis s’arrête à sa limite de messages sans compte. Le Mode IA de Google a reçu les 125 questions : hors questions sur la marque, il nomme Dibodev 3 fois sur 120, dont une fois en premier, et le cite en source 14 fois. Copilot s’arrête à sa limite après 68 questions ; il ne cite Dibodev sur aucune question d’acheteur."
         },
         {
           "kind": "page",
@@ -3178,6 +3178,12 @@
           "title": "L’assurance RC Pro sur la page « Dibodev est-il fiable ? »",
           "detail": "ChatGPT ne trouvait aucune trace d’assurance. La page et le fichier lu par les IA disent maintenant que Léo est assuré en responsabilité civile professionnelle et envoie l’attestation sur demande.",
           "url": "https://dibodev.fr/dibodev-est-il-fiable"
+        },
+        {
+          "kind": "update",
+          "title": "L’assurance RC Pro dans les mentions légales",
+          "detail": "Pour répondre sur l’assurance, le Mode IA de Google lit les mentions légales, qui n’en disaient rien. Elles le disent maintenant, dans les trois langues.",
+          "url": "https://dibodev.fr/legal"
         },
         {
           "kind": "update",
@@ -3207,7 +3213,7 @@
       ],
       "followUps": [
         "Reposer le 27 décembre les huit questions du test n° 2 à ChatGPT, et « Dibodev est-il fiable ? » aux trois assistants.",
-        "Commencer le test du 27 décembre par les 50 questions du nouveau jeu que ChatGPT n’a pas eues, avant sa limite de messages sans compte, puis reposer les onze questions des huit pages du soir.",
+        "Commencer le test du 27 décembre par les 50 questions du nouveau jeu que ChatGPT n’a pas eues, avant sa limite de messages sans compte, puis les 57 que Copilot n’a pas eues, puis reposer les onze questions des huit pages du soir et la question sur l’assurance.",
         "Juger le 27 décembre les tests restaurant, coiffure et gîtes, les quatre modèles du 13 décembre et le test « pointage et planning ».",
         "Relever le 27 décembre le taux de clic des six guides PHP (jugé sur la semaine du 28 décembre au 3 janvier).",
         "Demander l’indexation des nouvelles pages qui ne seraient pas indexées seules, puis des guides Gmail en anglais et en espagnol.",
@@ -3313,7 +3319,7 @@
           "name": "Huit autres pages de service du 20 décembre, une par question d’acheteur",
           "deadline": "2027-01-10",
           "deadlineLabel": "Relevées le 27 décembre et le 3 janvier, jugées le 10 janvier",
-          "stopRule": "Onze questions posées à ChatGPT : Dibodev nommé 2 fois au départ (espace client et migration Joomla 6 pour une agence). Attendu : 4 le 27 décembre, 5 le 3 janvier, puis 6 le 10 janvier ou une demande venue d’une de ces pages. Le Mode IA de Google cite le site en source sur 2 de ces questions au départ. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "stopRule": "Onze questions posées à ChatGPT : Dibodev nommé 2 fois au départ (espace client et migration Joomla 6 pour une agence). Attendu : 4 le 27 décembre, 5 le 3 janvier, puis 6 le 10 janvier ou une demande venue d’une de ces pages. Au départ, le Mode IA de Google cite le site en source sur 2 de ces questions et le nomme sur 1, par la page PHP générale. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
           "progress": [
             {
               "label": "Questions où ChatGPT nomme Dibodev, sur 11",
