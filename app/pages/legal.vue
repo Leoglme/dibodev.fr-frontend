@@ -54,6 +54,7 @@
         >
           <h2 class="text-xl font-medium text-gray-100">{{ $t('legal.activity.title') }}</h2>
           <p class="text-gray-200">{{ $t('legal.activity.description') }}</p>
+          <p class="text-gray-200">{{ $t('legal.activity.insurance') }}</p>
         </section>
       </div>
     </section>

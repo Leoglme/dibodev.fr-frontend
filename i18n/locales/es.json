@@ -1284,10 +1284,11 @@
       "addressLine3": "Francia"
     },
     "activity": {
-      "title": "Actividad",
-      "description": "Desarrollador full‑stack web, IA y móvil en freelance."
+      "title": "Actividad y seguro",
+      "description": "Desarrollador full‑stack web, IA y móvil en freelance.",
+      "insurance": "Léo Guillaume tiene un seguro de responsabilidad civil profesional (RC Pro, en Francia). El certificado de su aseguradora se envía si se solicita."
     },
-    "intro": "La información legal de dibodev.fr: editor, alojamiento y actividad."
+    "intro": "La información legal de dibodev.fr: editor, alojamiento, actividad y seguro."
   },
   "privacy": {
     "meta": {

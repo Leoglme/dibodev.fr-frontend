@@ -1284,10 +1284,11 @@
       "addressLine3": "France"
     },
     "activity": {
-      "title": "Activité",
-      "description": "Développeur full‑stack web, IA et mobile en freelance."
+      "title": "Activité et assurance",
+      "description": "Développeur full‑stack web, IA et mobile en freelance.",
+      "insurance": "Léo Guillaume est assuré en responsabilité civile professionnelle (RC Pro). L'attestation de son assureur est envoyée sur simple demande."
     },
-    "intro": "Les informations légales du site dibodev.fr : éditeur, hébergeur et activité."
+    "intro": "Les informations légales du site dibodev.fr : éditeur, hébergeur, activité et assurance."
   },
   "privacy": {
     "meta": {
