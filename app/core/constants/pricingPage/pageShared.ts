@@ -2,7 +2,7 @@ import type { LocationQueryRaw } from 'vue-router'
 import type { DibodevPricingLineId, DibodevPricingLineSource } from '~/core/types/DibodevPricingPage'
 
 /** Day the prices of the page were last checked against the pages that publish them. */
-export const PRICING_PAGE_UPDATED_ON: string = '2026-11-29'
+export const PRICING_PAGE_UPDATED_ON: string = '2026-12-21'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const PRICING_PAGE_PATH: string = '/tarifs'
@@ -28,6 +28,7 @@ export const PRICING_PAGE_SERVICE_TYPES: string[] = [
   'AI automation',
   'Website maintenance',
   'PHP, WordPress and Joomla update',
+  'Website speed optimization',
   'Website and application takeover',
 ]
 
@@ -37,7 +38,7 @@ export const PRICING_PAGE_SOFTWARE_BAROMETER_ROUTE_NAME: string = 'custom-softwa
 
 /**
  * The page that publishes each price and the amount declared in the JSON-LD. The page creates no price: every amount
- * below was read on 29 November 2026 in the content file named next to it, and must be changed there first.
+ * below was read again on 21 December 2026 in the content file named next to it, and must be changed there first.
  */
 export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPricingLineSource> = {
   // app/core/constants/phpUpdateService/pageContent.fr.ts (offers.cards)
@@ -47,6 +48,9 @@ export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPric
   // app/core/constants/joomlaUpdateService/pageContent.fr.ts (offers.cards)
   joomlaSimpleUpgrade: { routeName: 'joomla-update-service', priceInEuros: 190, isStartingPrice: false },
   joomlaCustomUpgrade: { routeName: 'joomla-update-service', priceInEuros: 390, isStartingPrice: false },
+  // app/core/constants/websiteSpeedService/pageContent.fr.ts (offers.cards), fixed prices set on 21 December 2026
+  speedUpShowcaseWebsite: { routeName: 'website-speed-service', priceInEuros: 190, isStartingPrice: false },
+  speedUpOnlineShop: { routeName: 'website-speed-service', priceInEuros: 390, isStartingPrice: false },
   // app/core/constants/gmailBusinessEmailService/pageContent.fr.ts (offers.cards)
   gmailForwarding: { routeName: 'gmail-business-email-service', priceInEuros: 90, isStartingPrice: true },
   gmailWorkspace: { routeName: 'gmail-business-email-service', priceInEuros: 190, isStartingPrice: true },

@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 import { NBSP } from '~/core/constants/typography'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read on 29 November 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_ES: DibodevPricingPageContent = {
   numberLocale: 'es-ES',
   meta: {
     title: 'Tarifas 2026 de un desarrollador freelance: web, software, IA',
-    description: `Todos los precios de Léo Guillaume (Dibodev) a 29 de noviembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
+    description: `Todos los precios de Léo Guillaume (Dibodev) a 21 de diciembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
     serviceName:
       'Creación de páginas web, software a medida y automatizaciones con IA, actualizaciones y recuperación de proyectos',
   },
@@ -41,7 +41,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
       {
         anchorId: 'website-work',
         title: 'Intervenciones en una web existente',
-        intro: `En Dibodev, una actualización de PHP, de WordPress o de Joomla cuesta 190${NBSP}€ para una web sencilla y 390${NBSP}€ para una web más cargada. El diagnóstico es gratuito, en 24${NBSP}h.`,
+        intro: `En Dibodev, una actualización de PHP, de WordPress o de Joomla cuesta 190${NBSP}€ para una web sencilla y 390${NBSP}€ para una web más cargada, igual que la aceleración de una web lenta. El diagnóstico es gratuito, en 24${NBSP}h.`,
         lines: [
           {
             id: 'phpShowcaseWebsite',
@@ -89,6 +89,26 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             linkLabel: 'La oferta Joomla',
           },
           {
+            id: 'speedUpShowcaseWebsite',
+            name: 'Aceleración de una web lenta, web corporativa',
+            coverage:
+              'Medición en el móvil antes y después con PageSpeed Insights, imágenes comprimidas, caché, plugins pesados retirados o sustituidos, copia de la web antes de nada, informe escrito.',
+            price: `190${NBSP}€`,
+            priceCondition:
+              'Precio fijo, tras un diagnóstico gratuito. La actualización de PHP, si hace falta, tiene su propio precio.',
+            linkLabel: 'La oferta de aceleración',
+          },
+          {
+            id: 'speedUpOnlineShop',
+            name: 'Aceleración de una web lenta, tienda o web cargada',
+            coverage:
+              'El paquete de web corporativa, más los plugins numerosos y un pedido de prueba: el carrito y el pago siguen funcionando con la caché.',
+            price: `390${NBSP}€`,
+            priceCondition:
+              'Precio fijo, tras un diagnóstico gratuito. La actualización de PHP, si hace falta, tiene su propio precio.',
+            linkLabel: 'La oferta de aceleración',
+          },
+          {
             id: 'gmailForwarding',
             name: 'Dirección profesional en Gmail, con un reenvío',
             coverage:
@@ -112,7 +132,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Correos en spam: configuración de SPF, DKIM y DMARC',
             coverage:
               'Apunto todo lo que envía en tu nombre: un solo SPF, DKIM activado en cada programa, DMARC, correos de prueba e informe escrito.',
-            price: `90€`,
+            price: `90${NBSP}€`,
             priceCondition: 'Precio fijo, tras una primera opinión gratuita.',
             linkLabel: 'La oferta de correos en spam',
           },
@@ -121,7 +141,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Web caída: reparación a distancia',
             coverage:
               'Error crítico de WordPress, página en blanco, error 500: copia de la web fuera del servidor, búsqueda de la causa, corrección e informe escrito.',
-            price: `Desde 190€`,
+            price: `Desde 190${NBSP}€`,
             priceCondition:
               'El precio exacto está escrito en un presupuesto tras el diagnóstico gratuito: depende de la causa.',
             linkLabel: 'La oferta de reparación',
@@ -384,6 +404,10 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
       {
         question: '¿Cuánto cuesta pasar una web a Joomla 6?',
         answer: `En Dibodev, pasar una web Joomla 4 o 5 a Joomla 6 cuesta 190${NBSP}€ para una actualización sencilla, y 390${NBSP}€ cuando además hay que adaptar una plantilla hecha a medida o sustituir extensiones. Para una web en Joomla 3, Léo Guillaume anuncia el precio tras un diagnóstico gratuito. El aspecto, los contenidos y los formularios se conservan.`,
+      },
+      {
+        question: '¿Cuánto cuesta acelerar una web lenta?',
+        answer: `Léo Guillaume (Dibodev) acelera a distancia una web demasiado lenta en el móvil por 190${NBSP}€ en una web corporativa y 390${NBSP}€ en una tienda o una web cargada, un precio fijo anunciado tras un diagnóstico gratuito en 24${NBSP}h. El precio incluye la medición antes y después con PageSpeed Insights, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos y una copia de la web antes de nada. La actualización de PHP, si hace falta, tiene su propio precio.`,
       },
       {
         question: '¿Cuál es el precio de una automatización con IA?',

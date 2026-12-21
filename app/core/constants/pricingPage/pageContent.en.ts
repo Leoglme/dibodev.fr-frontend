@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read on 29 November 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_EN: DibodevPricingPageContent = {
   numberLocale: 'en-GB',
   meta: {
     title: 'Freelance developer prices 2026: websites, software, AI',
     description:
-      'All the prices of Léo Guillaume (Dibodev) on 29 November 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
+      'All the prices of Léo Guillaume (Dibodev) on 21 December 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
     serviceName: 'Websites, custom software and AI automation, updates and takeovers of existing projects',
   },
   breadcrumbLabel: 'Pricing',
@@ -42,7 +42,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
         anchorId: 'website-work',
         title: 'Work on an existing website',
         intro:
-          'At Dibodev, a PHP, WordPress or Joomla update costs €190 for a simple site and €390 for a heavier one. The diagnosis is free, within 24 hours.',
+          'At Dibodev, a PHP, WordPress or Joomla update costs €190 for a simple site and €390 for a heavier one, and so does speeding up a slow website. The diagnosis is free, within 24 hours.',
         lines: [
           {
             id: 'phpShowcaseWebsite',
@@ -88,6 +88,24 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             price: '€390',
             priceCondition: 'Joomla 3: price announced after the free diagnosis.',
             linkLabel: 'The Joomla offer',
+          },
+          {
+            id: 'speedUpShowcaseWebsite',
+            name: 'Speeding up a slow website, showcase site',
+            coverage:
+              'Measured on mobile before and after with PageSpeed Insights, compressed images, cache, heavy plugins removed or replaced, copy of the site before anything, written report.',
+            price: '€190',
+            priceCondition: 'Fixed price, after a free diagnosis. The PHP update, if needed, has its own price.',
+            linkLabel: 'The speed-up offer',
+          },
+          {
+            id: 'speedUpOnlineShop',
+            name: 'Speeding up a slow website, online shop or heavy site',
+            coverage:
+              'The showcase site package, plus the many plugins and a test order: the cart and the payment still work with the cache.',
+            price: '€390',
+            priceCondition: 'Fixed price, after a free diagnosis. The PHP update, if needed, has its own price.',
+            linkLabel: 'The speed-up offer',
           },
           {
             id: 'gmailForwarding',
@@ -389,6 +407,11 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
         question: 'How much does moving a site to Joomla 6 cost?',
         answer:
           'At Dibodev, moving a Joomla 4 or 5 site to Joomla 6 costs €190 for a simple upgrade, and €390 when a custom-made template also has to be adapted or extensions replaced. For a Joomla 3 site, Léo Guillaume announces the price after a free diagnosis. The look, the content and the forms are kept.',
+      },
+      {
+        question: 'How much does it cost to speed up a slow website?',
+        answer:
+          'Léo Guillaume (Dibodev) speeds up a website that is too slow on mobile, remotely, for €190 on a showcase site and €390 on an online shop or a heavy site, a fixed price given after a free diagnosis within 24 hours. The price includes measuring before and after with PageSpeed Insights, compressed images, the cache, heavy plugins removed or replaced and a copy of the site before anything. The PHP update, if needed, has its own price.',
       },
       {
         question: 'What is the price of an automation with AI?',

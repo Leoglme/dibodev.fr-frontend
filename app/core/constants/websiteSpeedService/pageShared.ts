@@ -1,7 +1,7 @@
 import type { LocationQueryRaw } from 'vue-router'
 
 /** Day the page was last updated. */
-export const WEBSITE_SPEED_SERVICE_UPDATED_ON: string = '2026-12-20'
+export const WEBSITE_SPEED_SERVICE_UPDATED_ON: string = '2026-12-21'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const WEBSITE_SPEED_SERVICE_PAGE_PATH: string = '/site-internet-lent-accelerer'
@@ -9,11 +9,11 @@ export const WEBSITE_SPEED_SERVICE_PAGE_PATH: string = '/site-internet-lent-acce
 /** `topic` query value that makes the contact form open with the "my website is very slow on mobile" message. */
 export const WEBSITE_SPEED_SERVICE_CONTACT_TOPIC: string = 'website-speed'
 
-/** Query of the contact page opened by the buttons of the service page: the topic writes the message, the budget stays open. */
+/** Query of the contact page opened by the buttons of the service page: the topic writes the message, `type` and `budget` select a website under 2 000 €. */
 export const WEBSITE_SPEED_SERVICE_CONTACT_QUERY: LocationQueryRaw = {
   topic: WEBSITE_SPEED_SERVICE_CONTACT_TOPIC,
-  type: 'other',
-  budget: 'unknown',
+  type: 'website',
+  budget: 'under_2k',
 }
 
 /** Kinds of service declared in the JSON-LD, in English as schema.org readers expect. */

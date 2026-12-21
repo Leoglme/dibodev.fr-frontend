@@ -11,6 +11,8 @@ export type DibodevPricingLineId =
   | 'phpBusinessSoftware'
   | 'joomlaSimpleUpgrade'
   | 'joomlaCustomUpgrade'
+  | 'speedUpShowcaseWebsite'
+  | 'speedUpOnlineShop'
   | 'gmailForwarding'
   | 'gmailWorkspace'
   | 'emailAuthenticationSetup'

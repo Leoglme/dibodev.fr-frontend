@@ -1,11 +1,11 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 import { NBSP } from '~/core/constants/typography'
 
-// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the prices come from the PHP update, showcase website and maintenance offers of the site.
+// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the speed-up prices were set on 21 December 2026, the others come from the PHP update, showcase website and maintenance offers of the site.
 export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Mi web va muy lenta en el móvil: ¿quién puede acelerarla?',
-    description: `¿Web lenta en el móvil, señalada por Google? Léo Guillaume (Dibodev) la acelera a distancia. Diagnóstico gratis en 24${NBSP}h, luego un presupuesto escrito.`,
+    description: `¿Web lenta en el móvil? Léo Guillaume (Dibodev) la acelera a distancia: diagnóstico gratis en 24${NBSP}h, luego 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda.`,
     serviceName: 'Aceleración de webs demasiado lentas en el móvil (Core Web Vitals, PageSpeed Insights)',
   },
   breadcrumbLabel: 'Acelerar una web lenta',
@@ -20,16 +20,16 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     titlePart1: 'Mi web va muy lenta en el móvil y Google lo señala: ¿',
     titleHighlight1: 'quién puede acelerarla',
     titlePart2: ' y cuánto cuesta?',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y acelero a distancia, en toda Francia, las webs que van demasiado lentas en el móvil. Primero mido tus páginas con PageSpeed Insights, la herramienta de Google, busco lo que las frena (imágenes demasiado pesadas, plugins, hosting, una versión antigua de PHP, falta de caché), corrijo después de hacer una copia completa de la web y vuelvo a medir las mismas páginas. Empieza con un diagnóstico gratuito en 24${NBSP}h, por correo; el precio de la aceleración se escribe en un presupuesto después de ese diagnóstico, y cuando la lentitud viene de una versión antigua de PHP, la actualización cuesta 190${NBSP}€ o 390${NBSP}€.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y acelero a distancia, en toda Francia, las webs que van demasiado lentas en el móvil. Primero mido tus páginas con PageSpeed Insights, la herramienta de Google, busco lo que las frena (imágenes demasiado pesadas, plugins, hosting, una versión antigua de PHP, falta de caché), corrijo después de hacer una copia completa de la web y vuelvo a medir las mismas páginas. Empieza con un diagnóstico gratuito en 24${NBSP}h, por correo; la aceleración cuesta después 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada, un precio fijo anunciado antes de cualquier cambio.`,
     ctaText: 'Enviar el enlace de mi web',
-    secondaryCtaText: 'Ver los precios orientativos',
+    secondaryCtaText: 'Ver los precios',
     reassurances: [`Diagnóstico gratis en 24${NBSP}h`, 'Copia de la web antes de nada', 'Medición antes y después'],
   },
   offers: {
     anchorId: 'precios',
-    eyebrow: 'Precios orientativos',
-    title: 'La aceleración se presupuesta después del diagnóstico',
-    intro: `No puedo darte el precio exacto sin saber qué frena la web: comprimir imágenes no pide el mismo trabajo que sustituir un constructor de páginas o cambiar la versión de PHP. El diagnóstico es gratuito. La intervención tiene un presupuesto por opciones, después del diagnóstico. Para que te sitúes, estos son los precios que muestro para los casos más frecuentes.`,
+    eyebrow: 'Ofertas y precios',
+    title: `Un precio fijo: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda`,
+    intro: `El diagnóstico es gratuito. Después, la aceleración tiene un precio fijo, anunciado antes de cualquier cambio: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Lo que pide otro trabajo tiene su propio precio, indicado en el diagnóstico: una versión antigua de PHP, un tema o un constructor de páginas que sustituir, un cambio de hosting.`,
     cards: [
       {
         title: 'Diagnóstico',
@@ -38,11 +38,11 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
         isHighlighted: true,
       },
       {
-        title: 'Actualización de PHP',
-        price: `De 190 a 390${NBSP}€`,
-        description: `Cuando la lentitud viene de una versión antigua de PHP: WordPress, el tema, los plugins y la versión de PHP, 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Copia de seguridad fuera del servidor, prueba en una copia e informe escrito incluidos.`,
+        title: 'Aceleración',
+        price: `190 o 390${NBSP}€`,
+        description: `190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada, precio fijo anunciado después del diagnóstico. Incluido: la medición antes y después, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos, una copia de la web y el informe escrito. La actualización de PHP, si hace falta, tiene su propio precio.`,
         isHighlighted: false,
-        link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
+        link: { label: 'La actualización de PHP y sus precios', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Web corporativa que rehacer',
@@ -61,8 +61,8 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      `Aceleración de una web lenta: se presupuesta después del diagnóstico gratuito, porque depende de lo que frena la web (imágenes, plugins, caché, ajustes del hosting).`,
-      `Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio.`,
+      `Aceleración: precio fijo, anunciado después del diagnóstico gratuito y antes de cualquier cambio. Una licencia de pago, por ejemplo para un plugin de caché, corre a tu cargo.`,
+      `Aparte, con un precio indicado en el diagnóstico: la actualización de PHP (190 o 390${NBSP}€), y con presupuesto un tema o un constructor de páginas que sustituir, código a medida o un cambio de hosting.`,
       'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
@@ -170,10 +170,9 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
           'Me envías el enlace. Paso tus páginas principales por PageSpeed Insights, versión móvil, y miro con qué está hecha la web. Te respondo por correo: lo que más pesa, por dónde empezar.',
       },
       {
-        label: 'Copia y presupuesto',
+        label: 'Copia y precio',
         title: 'Una copia fuera del servidor, y después las causas',
-        description:
-          'Con tus accesos, copio los archivos y la base de datos. Después reviso los plugins, el hosting, la versión de PHP y la caché. Recibes un presupuesto por opciones.',
+        description: `Con tus accesos, copio los archivos y la base de datos. Después reviso los plugins, el hosting, la versión de PHP y la caché. Recibes el precio fijo, 190 o 390${NBSP}€, y aparte el de lo que pide otro trabajo.`,
       },
       {
         label: 'Aceleración',
@@ -194,11 +193,11 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: 'Mi web va muy lenta en el móvil: ¿quién puede acelerarla?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, acelera webs lentas a distancia, en toda Francia: WordPress, Joomla y webs en PHP. Mido tus páginas con PageSpeed Insights, busco lo que las frena (imágenes, plugins, hosting, versión de PHP, caché), corrijo después de una copia completa de la web y vuelvo a medir las mismas páginas. El diagnóstico es gratuito, en 24${NBSP}h, por correo.`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, acelera webs lentas a distancia, en toda Francia: WordPress, Joomla y webs en PHP. Mido tus páginas con PageSpeed Insights, busco lo que las frena (imágenes, plugins, hosting, versión de PHP, caché), corrijo después de una copia completa de la web y vuelvo a medir las mismas páginas. El diagnóstico es gratuito, en 24${NBSP}h, por correo, y después la aceleración cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada.`,
       },
       {
         question: '¿Cuánto cuesta acelerar una web lenta?',
-        answer: `El diagnóstico es gratuito. El precio de la aceleración se escribe en un presupuesto después de ese diagnóstico, porque depende de lo que frena la web. Cuando la lentitud viene de una versión antigua de PHP, la actualización cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta después de 100 a 300${NBSP}€ al mes, si quieres. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La aceleración cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada: un precio fijo, anunciado después del diagnóstico gratuito y antes de cualquier cambio. Incluye la medición antes y después, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos, una copia de la web antes de nada y el informe escrito. Si la lentitud viene también de una versión antigua de PHP, la actualización tiene su propio precio, 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta después de 100 a 300${NBSP}€ al mes, si quieres. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
       },
       {
         question: 'Mi web va muy lenta desde que mi hosting cambió de servidor. ¿Quién puede mirarla?',
@@ -234,7 +233,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   },
   contactCta: {
     title: 'Envíame el enlace de tu web',
-    description: `Diagnóstico gratuito en 24${NBSP}h, por correo. Después, un presupuesto por opciones, y no se modifica nada antes de que aceptes un precio.`,
+    description: `Diagnóstico gratuito en 24${NBSP}h, por correo. Después, 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda, y no se modifica nada antes de que aceptes.`,
     button: 'Enviar el enlace de mi web',
   },
   mobileContactBar: {

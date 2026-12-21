@@ -3201,6 +3201,12 @@
           "kind": "action",
           "title": "Indexation : 97 pages récentes sur 123 dans Google, dix demandes de plus",
           "detail": "Les huit guides Gmail en français sont indexés (six attendus). Dix demandes pour les versions anglaise et espagnole des guides et des pages de service, jusqu’à la limite du jour."
+        },
+        {
+          "kind": "update",
+          "title": "Prix de l’accélération d’un site lent : 190 € et 390 €",
+          "detail": "La page « site lent », la page des tarifs et llms.txt donnent maintenant un prix fixe après le diagnostic gratuit, à la place de « sur devis », dans les trois langues.",
+          "url": "https://dibodev.fr/site-internet-lent-accelerer"
         }
       ],
       "decisions": [
@@ -3209,7 +3215,8 @@
         "Pas d’article sur la mise à jour Google de décembre : celui de novembre n’a presque pas été lu. Seul l’outil est mis à jour.",
         "Rien de plus sur les pages « site internet par métier » avant le 3 janvier : les nouveaux titres sont affichés par Google, mais la position moyenne recule à cause de recherches avec une ville.",
         "Le test « pointage et planning » sera retiré le 27 décembre s’il n’a toujours aucune impression en France.",
-        "Moins de pages que la semaine d’avant (16 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA."
+        "Moins de pages que la semaine d’avant (16 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA.",
+        "Accélération d’un site lent : 190 € pour un site vitrine, 390 € pour une boutique ou un site chargé, prix fixe après le diagnostic gratuit. La mise à jour de PHP, un thème à remplacer ou un changement d’hébergeur restent à part."
       ],
       "followUps": [
         "Reposer le 27 décembre les huit questions du test n° 2 à ChatGPT, et « Dibodev est-il fiable ? » aux trois assistants.",

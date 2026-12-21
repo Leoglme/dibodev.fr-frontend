@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 import { NBSP } from '~/core/constants/typography'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read on 29 November 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_FR: DibodevPricingPageContent = {
   numberLocale: 'fr-FR',
   meta: {
     title: `Tarifs 2026 d’un développeur freelance${NBSP}: site, logiciel, IA`,
-    description: `Tous les prix de Léo Guillaume (Dibodev) au 29 novembre 2026${NBSP}: de 90${NBSP}€ pour une adresse Gmail à 15${NBSP}000${NBSP}€ pour une application métier. Devis gratuit.`,
+    description: `Tous les prix de Léo Guillaume (Dibodev) au 21 décembre 2026${NBSP}: de 90${NBSP}€ pour une adresse Gmail à 15${NBSP}000${NBSP}€ pour une application métier. Devis gratuit.`,
     serviceName: 'Création de sites, de logiciels et d’automatisations IA, mises à jour et reprises de projets',
   },
   breadcrumbLabel: 'Tarifs',
@@ -44,7 +44,7 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
       {
         anchorId: 'website-work',
         title: 'Interventions sur un site existant',
-        intro: `Chez Dibodev, une mise à jour de PHP, de WordPress ou de Joomla coûte 190${NBSP}€ pour un site simple et 390${NBSP}€ pour un site plus chargé. Le diagnostic est gratuit, sous 24${NBSP}h.`,
+        intro: `Chez Dibodev, une mise à jour de PHP, de WordPress ou de Joomla coûte 190${NBSP}€ pour un site simple et 390${NBSP}€ pour un site plus chargé, tout comme l’accélération d’un site lent. Le diagnostic est gratuit, sous 24${NBSP}h.`,
         lines: [
           {
             id: 'phpShowcaseWebsite',
@@ -91,6 +91,25 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
             linkLabel: 'L’offre Joomla',
           },
           {
+            id: 'speedUpShowcaseWebsite',
+            name: 'Accélération d’un site lent, site vitrine',
+            coverage:
+              'Mesure sur téléphone avant et après avec PageSpeed Insights, images compressées, cache, extensions lourdes retirées ou remplacées, copie du site avant tout, compte rendu écrit.',
+            price: `190${NBSP}€`,
+            priceCondition:
+              'Prix fixe, après un diagnostic gratuit. La mise à jour de PHP, si elle est nécessaire, a son propre prix.',
+            linkLabel: 'L’offre accélération',
+          },
+          {
+            id: 'speedUpOnlineShop',
+            name: 'Accélération d’un site lent, boutique ou site chargé',
+            coverage: `Le forfait site vitrine, plus les extensions nombreuses et le test d’une commande${NBSP}: le panier et le paiement fonctionnent toujours avec le cache.`,
+            price: `390${NBSP}€`,
+            priceCondition:
+              'Prix fixe, après un diagnostic gratuit. La mise à jour de PHP, si elle est nécessaire, a son propre prix.',
+            linkLabel: 'L’offre accélération',
+          },
+          {
             id: 'gmailForwarding',
             name: 'Adresse professionnelle dans Gmail, avec un transfert',
             coverage: `Le Gmail reste gratuit${NBSP}: transfert créé chez l’hébergeur, essais d’envoi et de réception, contrôle des lignes SPF, DKIM et DMARC, compte rendu écrit.`,
@@ -108,18 +127,18 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
           },
           {
             id: 'emailAuthenticationSetup',
-            name: `Mails en spam: réglage de SPF, DKIM et DMARC`,
-            coverage: `Tout ce qui envoie en votre nom est listé: un seul SPF, DKIM activé dans chaque logiciel, DMARC, mails de test et compte rendu écrit.`,
-            price: `90€`,
+            name: `Mails en spam${NBSP}: réglage de SPF, DKIM et DMARC`,
+            coverage: `Tout ce qui envoie en votre nom est listé${NBSP}: un seul SPF, DKIM activé dans chaque logiciel, DMARC, mails de test et compte rendu écrit.`,
+            price: `90${NBSP}€`,
             priceCondition: `Prix fixe, après un premier avis gratuit.`,
             linkLabel: `L’offre mails en spam`,
           },
           {
             id: 'websiteRepair',
-            name: `Site en panne: dépannage à distance`,
-            coverage: `Erreur critique WordPress, page blanche, erreur 500: copie du site hors du serveur, recherche de la cause, correction et compte rendu écrit.`,
-            price: `À partir de 190€`,
-            priceCondition: `Le prix exact est écrit dans un devis après le diagnostic gratuit: il dépend de la cause.`,
+            name: `Site en panne${NBSP}: dépannage à distance`,
+            coverage: `Erreur critique WordPress, page blanche, erreur 500${NBSP}: copie du site hors du serveur, recherche de la cause, correction et compte rendu écrit.`,
+            price: `À partir de 190${NBSP}€`,
+            priceCondition: `Le prix exact est écrit dans un devis après le diagnostic gratuit${NBSP}: il dépend de la cause.`,
             linkLabel: `L’offre de dépannage`,
           },
           {
@@ -373,6 +392,10 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
       {
         question: `Combien coûte le passage d’un site à Joomla 6${NBSP}?`,
         answer: `Chez Dibodev, le passage d’un site Joomla 4 ou 5 à Joomla 6 coûte 190${NBSP}€ pour une montée de version simple, et 390${NBSP}€ quand il faut aussi adapter un modèle fait sur mesure ou remplacer des extensions. Pour un site en Joomla 3, Léo Guillaume annonce le prix après un diagnostic gratuit. La présentation, les contenus et les formulaires sont conservés.`,
+      },
+      {
+        question: `Combien coûte l’accélération d’un site lent${NBSP}?`,
+        answer: `Léo Guillaume (Dibodev) accélère à distance un site trop lent sur téléphone pour 190${NBSP}€ sur un site vitrine et 390${NBSP}€ sur une boutique ou un site chargé, un prix fixe annoncé après un diagnostic gratuit sous 24${NBSP}h. Le prix comprend la mesure avant et après avec PageSpeed Insights, les images compressées, le cache, les extensions lourdes retirées ou remplacées et une copie du site avant tout. La mise à jour de PHP, si elle est nécessaire, a son propre prix.`,
       },
       {
         question: `Quel est le prix d’une automatisation avec l’IA${NBSP}?`,

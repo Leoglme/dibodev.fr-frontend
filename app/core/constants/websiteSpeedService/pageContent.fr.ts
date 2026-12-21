@@ -1,11 +1,11 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 import { NBSP } from '~/core/constants/typography'
 
-// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the prices come from the PHP update, showcase website and maintenance offers of the site.
+// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the speed-up prices were set on 21 December 2026, the others come from the PHP update, showcase website and maintenance offers of the site.
 export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Site très lent sur téléphone${NBSP}: qui peut l’accélérer${NBSP}?`,
-    description: `Site lent sur téléphone, signalé par Google${NBSP}? Léo Guillaume (Dibodev) l’accélère à distance. Diagnostic gratuit sous 24${NBSP}h, puis prix écrit dans un devis.`,
+    description: `Site lent sur téléphone${NBSP}? Léo Guillaume (Dibodev) l’accélère à distance${NBSP}: diagnostic gratuit sous 24${NBSP}h, puis 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique.`,
     serviceName: 'Accélération des sites internet trop lents sur téléphone (Core Web Vitals, PageSpeed Insights)',
   },
   breadcrumbLabel: 'Accélérer un site lent',
@@ -20,16 +20,16 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     titlePart1: `Mon site est très lent sur téléphone et Google le signale${NBSP}: `,
     titleHighlight1: 'qui peut l’accélérer',
     titlePart2: `, et combien ça coûte${NBSP}?`,
-    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et j’accélère à distance, partout en France, les sites trop lents sur téléphone. Je mesure d’abord vos pages avec PageSpeed Insights, l’outil de Google, je cherche ce qui les ralentit (images trop lourdes, extensions, hébergement, vieille version de PHP, absence de cache), je corrige après une copie complète du site, puis je mesure à nouveau les mêmes pages. Ça commence par un diagnostic gratuit sous 24${NBSP}h, par e-mail${NBSP}; le prix de l’accélération est écrit dans un devis après ce diagnostic, et quand la lenteur vient d’une vieille version de PHP, la mise à jour coûte 190${NBSP}€ ou 390${NBSP}€.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et j’accélère à distance, partout en France, les sites trop lents sur téléphone. Je mesure d’abord vos pages avec PageSpeed Insights, l’outil de Google, je cherche ce qui les ralentit (images trop lourdes, extensions, hébergement, vieille version de PHP, absence de cache), je corrige après une copie complète du site, puis je mesure à nouveau les mêmes pages. Ça commence par un diagnostic gratuit sous 24${NBSP}h, par e-mail${NBSP}; l’accélération coûte ensuite 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé, un prix fixe annoncé avant toute modification.`,
     ctaText: 'Envoyer le lien de mon site',
-    secondaryCtaText: 'Voir les repères de prix',
+    secondaryCtaText: 'Voir les prix',
     reassurances: [`Diagnostic gratuit sous 24${NBSP}h`, 'Copie du site avant tout', 'Mesure avant et après'],
   },
   offers: {
     anchorId: 'prix',
-    eyebrow: 'Repères de prix',
-    title: 'L’accélération se chiffre après le diagnostic',
-    intro: `Je ne peux pas donner le prix exact sans savoir ce qui ralentit le site${NBSP}: compresser des images ne demande pas le même travail que remplacer un constructeur de pages ou changer de version de PHP. Le diagnostic est gratuit. L’intervention fait l’objet d’un devis par options, après le diagnostic. Pour vous situer, voici les prix que j’affiche pour les cas les plus fréquents.`,
+    eyebrow: 'Offres et prix',
+    title: `Un prix fixe${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique`,
+    intro: `Le diagnostic est gratuit. Ensuite, l’accélération a un prix fixe, annoncé avant toute modification${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé. Ce qui demande un autre travail a son propre prix, annoncé dès le diagnostic${NBSP}: une vieille version de PHP, un thème ou un constructeur de pages à remplacer, un changement d’hébergeur.`,
     cards: [
       {
         title: 'Diagnostic',
@@ -38,11 +38,11 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         isHighlighted: true,
       },
       {
-        title: 'Mise à jour de PHP',
-        price: `De 190 à 390${NBSP}€`,
-        description: `Quand la lenteur vient d’une vieille version de PHP${NBSP}: WordPress, le thème, les extensions et la version de PHP, 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé. Sauvegarde hors du serveur, test sur une copie et compte rendu écrit compris.`,
+        title: 'Accélération',
+        price: `190 ou 390${NBSP}€`,
+        description: `190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé, prix fixe annoncé après le diagnostic. Compris${NBSP}: la mesure avant et après, les images compressées, le cache, les extensions lourdes retirées ou remplacées, une copie du site et le compte rendu écrit. La mise à jour de PHP, si elle est nécessaire, a son propre prix.`,
         isHighlighted: false,
-        link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
+        link: { label: 'La mise à jour de PHP et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Site vitrine à refaire',
@@ -60,8 +60,8 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      `Accélération d’un site lent${NBSP}: sur devis, après le diagnostic gratuit, parce que le prix dépend de ce qui ralentit le site (images, extensions, cache, réglages de l’hébergement).`,
-      `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
+      `Accélération${NBSP}: prix fixe, annoncé après le diagnostic gratuit et avant toute modification. Une licence payante, par exemple pour une extension de cache, reste à votre charge.`,
+      `À part, avec un prix annoncé dès le diagnostic${NBSP}: la mise à jour de PHP (190 ou 390${NBSP}€), et sur devis un thème ou un constructeur de pages à remplacer, du code sur mesure ou un changement d’hébergeur.`,
       'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
     ],
     ctaLabel: 'Envoyer le lien de mon site',
@@ -164,10 +164,9 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
         description: `Vous m’envoyez le lien. Je passe vos pages principales dans PageSpeed Insights, version téléphone, et je regarde avec quoi le site est fait. Je vous réponds par e-mail${NBSP}: ce qui pèse le plus, par où commencer.`,
       },
       {
-        label: 'Copie et devis',
+        label: 'Copie et prix',
         title: 'Une copie hors du serveur, puis les causes',
-        description:
-          'Avec vos accès, je copie les fichiers et la base de données. Ensuite je regarde les extensions, l’hébergement, la version de PHP et le cache. Vous recevez un devis par options.',
+        description: `Avec vos accès, je copie les fichiers et la base de données. Ensuite je regarde les extensions, l’hébergement, la version de PHP et le cache. Vous recevez le prix fixe, 190 ou 390${NBSP}€, et à part celui de ce qui demande un autre travail.`,
       },
       {
         label: 'Accélération',
@@ -188,11 +187,11 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: `Mon site est très lent sur téléphone${NBSP}: qui peut l’accélérer${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, accélère les sites trop lents à distance, partout en France${NBSP}: WordPress, Joomla et sites en PHP. Je mesure vos pages avec PageSpeed Insights, je cherche ce qui les ralentit (images, extensions, hébergement, version de PHP, cache), je corrige après une copie complète du site, puis je mesure à nouveau les mêmes pages. Le diagnostic est gratuit, sous 24${NBSP}h, par e-mail.`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, accélère les sites trop lents à distance, partout en France${NBSP}: WordPress, Joomla et sites en PHP. Je mesure vos pages avec PageSpeed Insights, je cherche ce qui les ralentit (images, extensions, hébergement, version de PHP, cache), je corrige après une copie complète du site, puis je mesure à nouveau les mêmes pages. Le diagnostic est gratuit, sous 24${NBSP}h, par e-mail, puis l’accélération coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé.`,
       },
       {
         question: `Combien coûte l’accélération d’un site lent${NBSP}?`,
-        answer: `Le diagnostic est gratuit. Le prix de l’accélération est écrit dans un devis après ce diagnostic, parce qu’il dépend de ce qui ralentit le site. Quand la lenteur vient d’une vieille version de PHP, la mise à jour coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte ensuite de 100 à 300${NBSP}€ par mois, si vous le souhaitez. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `L’accélération coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}: un prix fixe, annoncé après le diagnostic gratuit et avant toute modification. Il comprend la mesure avant et après, les images compressées, le cache, les extensions lourdes retirées ou remplacées, une copie du site avant tout et le compte rendu écrit. Si la lenteur vient aussi d’une vieille version de PHP, la mise à jour a son propre prix, 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte ensuite de 100 à 300${NBSP}€ par mois, si vous le souhaitez. Prix nets, TVA non applicable (art. 293 B du CGI).`,
       },
       {
         question: `Mon site est devenu très lent depuis que mon hébergeur a changé de serveur. Qui peut regarder${NBSP}?`,
@@ -226,7 +225,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   },
   contactCta: {
     title: 'Envoyez-moi le lien de votre site',
-    description: `Diagnostic gratuit sous 24${NBSP}h, par e-mail. Ensuite un devis par options, et rien n’est modifié avant votre accord sur un prix.`,
+    description: `Diagnostic gratuit sous 24${NBSP}h, par e-mail. Ensuite 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique, et rien n’est modifié avant votre accord.`,
     button: 'Envoyer le lien de mon site',
   },
   mobileContactBar: {

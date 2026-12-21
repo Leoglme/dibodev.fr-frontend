@@ -1,12 +1,12 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 import { NBSP } from '~/core/constants/typography'
 
-// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the prices come from the PHP update, showcase website and maintenance offers of the site.
+// Facts read on 20 December 2026: web.dev "Web Vitals", the Search Console help on the Core Web Vitals report, Google Search Central on page experience and Core Web Vitals, the PageSpeed Insights documentation, wordpress.org "Update PHP" (see `WEBSITE_SPEED_SERVICE_OFFICIAL_SOURCES`); the speed-up prices were set on 21 December 2026, the others come from the PHP update, showcase website and maintenance offers of the site.
 export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'My website is very slow on mobile: who can speed it up?',
     description:
-      'Website slow on mobile, flagged by Google? Léo Guillaume (Dibodev) speeds it up remotely. Free diagnosis within 24 hours, then a written quote.',
+      'Website slow on mobile? Léo Guillaume (Dibodev) speeds it up remotely: free diagnosis within 24 hours, then €190 for a brochure website, €390 for an online shop.',
     serviceName: 'Speeding up websites that are too slow on mobile (Core Web Vitals, PageSpeed Insights)',
   },
   breadcrumbLabel: 'Speed up a slow website',
@@ -22,17 +22,17 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     titleHighlight1: 'who can speed it up',
     titlePart2: ', and how much does it cost?',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, and I speed up websites that are too slow on mobile, remotely, anywhere in France. I first measure your pages with PageSpeed Insights, Google’s tool, look for what slows them down (oversized images, plugins, hosting, an old PHP version, no cache), fix it after a full copy of the site, then measure the same pages again. It starts with a free diagnosis within 24 hours, by email; the price of the speed-up is written in a quote after that diagnosis, and when the slowness comes from an old PHP version, the update costs €190 or €390.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I speed up websites that are too slow on mobile, remotely, anywhere in France. I first measure your pages with PageSpeed Insights, Google’s tool, look for what slows them down (oversized images, plugins, hosting, an old PHP version, no cache), fix it after a full copy of the site, then measure the same pages again. It starts with a free diagnosis within 24 hours, by email; the speed-up then costs €190 for a brochure website and €390 for an online shop or a heavy site, a fixed price given before any change.',
     ctaText: 'Send my website link',
-    secondaryCtaText: 'See the price guide',
+    secondaryCtaText: 'See the prices',
     reassurances: ['Free diagnosis within 24 h', 'Copy of the site before anything', 'Measured before and after'],
   },
   offers: {
     anchorId: 'prices',
-    eyebrow: 'Price guide',
-    title: 'The speed-up is priced after the diagnosis',
+    eyebrow: 'Offers and prices',
+    title: 'A fixed price: €190 for a brochure website, €390 for an online shop',
     intro:
-      'I cannot give the exact price without knowing what slows the site down: compressing images is not the same work as replacing a page builder or changing the PHP version. The diagnosis is free. The work gets a quote by options, after the diagnosis. To give you an idea, here are the prices I show for the most common cases.',
+      'The diagnosis is free. The speed-up then has a fixed price, given before any change: €190 for a brochure website, €390 for an online shop or a heavy site. Other work has its own price, stated at the diagnosis: an old PHP version, a theme or page builder to replace, a change of host.',
     cards: [
       {
         title: 'Diagnosis',
@@ -42,12 +42,12 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         isHighlighted: true,
       },
       {
-        title: 'PHP update',
-        price: '€190 to €390',
+        title: 'Speed-up',
+        price: '€190 or €390',
         description:
-          'When the slowness comes from an old PHP version: WordPress, the theme, the plugins and the PHP version, €190 for a brochure website, €390 for an online shop or a busy site. Off-server backup, test on a copy and written report included.',
+          '€190 for a brochure website, €390 for an online shop or a heavy site, a fixed price given after the diagnosis. Included: measuring before and after, compressed images, the cache, heavy plugins removed or replaced, a copy of the site and the written report. The PHP update, if needed, has its own price.',
         isHighlighted: false,
-        link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
+        link: { label: 'The PHP update and its prices', to: '/en/php-update-website-software' },
       },
       {
         title: 'Brochure website to rebuild',
@@ -66,8 +66,8 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
     ],
     notes: [
-      'Speeding up a slow website: priced in a quote after the free diagnosis, because it depends on what slows the site down (images, plugins, cache, hosting settings).',
-      'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
+      'Speed-up: fixed price, given after the free diagnosis and before any change. A paid licence, for example for a cache plugin, is at your expense.',
+      'Separate, with a price stated at the diagnosis: the PHP update (€190 or €390), and on quote a theme or page builder to replace, custom code or a change of host.',
       'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
@@ -142,7 +142,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'An old PHP version',
-        description: `According to WordPress.org (page read on 20 December 2026), a website may be faster with a recent PHP version, and the version recommended for WordPress is currently PHP${NBSP}8.3 or higher. The update costs €190 for a brochure website, €390 for an online shop or a busy site.`,
+        description: `According to WordPress.org (page read on 20 December 2026), a website may be faster with a recent PHP version, and the version recommended for WordPress is currently PHP${NBSP}8.3 or higher. The update costs €190 for a brochure website, €390 for an online shop or a heavy site.`,
         link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
       },
       {
@@ -177,10 +177,10 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
           'You send me the link. I run your main pages through PageSpeed Insights, mobile version, and look at what the site is built with. I reply by email: what weighs the most, where to start.',
       },
       {
-        label: 'Copy and quote',
+        label: 'Copy and price',
         title: 'A copy off the server, then the causes',
         description:
-          'With your access, I copy the files and the database. Then I look at the plugins, the hosting, the PHP version and the cache. You receive a quote by options.',
+          'With your access, I copy the files and the database. Then I look at the plugins, the hosting, the PHP version and the cache. You receive the fixed price, €190 or €390, and separately the price of any other work.',
       },
       {
         label: 'Speeding up',
@@ -203,12 +203,12 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'My website is very slow on mobile: who can speed it up?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, speeds up slow websites remotely, anywhere in France: WordPress, Joomla and PHP websites. I measure your pages with PageSpeed Insights, look for what slows them down (images, plugins, hosting, PHP version, cache), fix it after a full copy of the site, then measure the same pages again. The diagnosis is free, within 24 hours, by email.',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, speeds up slow websites remotely, anywhere in France: WordPress, Joomla and PHP websites. I measure your pages with PageSpeed Insights, look for what slows them down (images, plugins, hosting, PHP version, cache), fix it after a full copy of the site, then measure the same pages again. The diagnosis is free, within 24 hours, by email, then the speed-up costs €190 for a brochure website and €390 for an online shop or a heavy site.',
       },
       {
         question: 'How much does it cost to speed up a slow website?',
         answer:
-          'The diagnosis is free. The price of the speed-up is written in a quote after that diagnosis, because it depends on what slows the site down. When the slowness comes from an old PHP version, the update costs €190 for a brochure website and €390 for an online shop or a busy site; a rebuilt brochure website starts at €1,500, and maintenance then costs €100 to €300 per month, if you wish. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The speed-up costs €190 for a brochure website and €390 for an online shop or a heavy site: a fixed price, given after the free diagnosis and before any change. It includes measuring before and after, compressed images, the cache, heavy plugins removed or replaced, a copy of the site before anything and the written report. If the slowness also comes from an old PHP version, the update has its own price, €190 for a brochure website and €390 for an online shop or a heavy site; a rebuilt brochure website starts at €1,500, and maintenance then costs €100 to €300 per month, if you wish. Prices net, VAT not applicable (art. 293 B of the French tax code).',
       },
       {
         question: 'My website became very slow after my host changed servers. Who can look at it?',
@@ -250,7 +250,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   contactCta: {
     title: 'Send me the link to your website',
     description:
-      'Free diagnosis within 24 hours, by email. Then a quote by options, and nothing is changed before you agree on a price.',
+      'Free diagnosis within 24 hours, by email. Then €190 for a brochure website, €390 for an online shop, and nothing is changed before you agree.',
     button: 'Send my website link',
   },
   mobileContactBar: {
