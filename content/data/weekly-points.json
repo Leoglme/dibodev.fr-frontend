@@ -3207,6 +3207,12 @@
           "title": "Prix de l’accélération d’un site lent : 190 € et 390 €",
           "detail": "La page « site lent », la page des tarifs et llms.txt donnent maintenant un prix fixe après le diagnostic gratuit, à la place de « sur devis », dans les trois langues.",
           "url": "https://dibodev.fr/site-internet-lent-accelerer"
+        },
+        {
+          "kind": "page",
+          "title": "Modèle « calendrier 2027 » en Excel et PDF",
+          "detail": "Jours fériés, numéros de semaine, 254 jours ouvrés, vacances scolaires des zones A, B et C et planning des congés de l’équipe, dates relevées sur Service-Public, en français, anglais et espagnol. Il vise les recherches de fin d’année : « calendrier 2027 » compte 328 600 impressions Bing en trois mois.",
+          "url": "https://dibodev.fr/outils/modeles-gratuits/calendrier-2027"
         }
       ],
       "decisions": [
@@ -3216,7 +3222,9 @@
         "Rien de plus sur les pages « site internet par métier » avant le 3 janvier : les nouveaux titres sont affichés par Google, mais la position moyenne recule à cause de recherches avec une ville.",
         "Le test « pointage et planning » sera retiré le 27 décembre s’il n’a toujours aucune impression en France.",
         "Moins de pages que la semaine d’avant (16 contre 28) : la semaine de Noël, et les pages des 13 et 14 décembre sont encore en cours de jugement. Chacune vise une question précise posée aux IA.",
-        "Accélération d’un site lent : 190 € pour un site vitrine, 390 € pour une boutique ou un site chargé, prix fixe après le diagnostic gratuit. La mise à jour de PHP, un thème à remplacer ou un changement d’hébergeur restent à part."
+        "Accélération d’un site lent : 190 € pour un site vitrine, 390 € pour une boutique ou un site chargé, prix fixe après le diagnostic gratuit. La mise à jour de PHP, un thème à remplacer ou un changement d’hébergeur restent à part.",
+        "Objectifs du S18 relevés le 21 décembre : environ 8 % au-dessus des résultats du S17 sur chaque chiffre, pour continuer la montée des dernières semaines malgré Noël. Les premiers objectifs visaient seulement à tenir.",
+        "Un seul nouveau modèle malgré la décision du 13 décembre (pas de série 7) : le calendrier 2027, parce que ses recherches culminent entre fin décembre et début janvier."
       ],
       "followUps": [
         "Reposer le 27 décembre les huit questions du test n° 2 à ChatGPT, et « Dibodev est-il fiable ? » aux trois assistants.",
@@ -3231,36 +3239,45 @@
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité et hors articles Mode IA",
-          "goal": 28000
+          "goal": 31000
+        },
+        {
+          "label": "Clics Google hors sécurité et hors articles Mode IA",
+          "goal": 200
+        },
+        {
+          "label": "Impressions Google hors sécurité",
+          "goal": 46000,
+          "metric": "googleImpressionsExcludingSecurity"
         },
         {
           "label": "Clics Google hors sécurité",
-          "goal": 240,
+          "goal": 265,
           "metric": "googleClicksExcludingSecurity"
         },
         {
           "label": "Impressions Google du site entier",
-          "goal": 45000,
+          "goal": 49000,
           "metric": "googleImpressions"
         },
         {
           "label": "Clics Google du site entier",
-          "goal": 280,
+          "goal": 310,
           "metric": "googleClicks"
         },
         {
           "label": "Impressions Bing sur sept jours",
-          "goal": 13000,
+          "goal": 15000,
           "metric": "bingImpressions"
         },
         {
           "label": "Clics Bing sur sept jours",
-          "goal": 230,
+          "goal": 280,
           "metric": "bingClicks"
         },
         {
           "label": "Citations Copilot",
-          "goal": 4300,
+          "goal": 4700,
           "metric": "copilotCitations"
         },
         {
@@ -3277,21 +3294,25 @@
           "goal": 2
         },
         {
+          "label": "Questions des huit pages du 20 décembre au soir où ChatGPT nomme Dibodev, sur 11",
+          "goal": 4
+        },
+        {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 180
+          "goal": 195
         },
         {
           "label": "Téléchargements de modèles",
-          "goal": 280,
+          "goal": 330,
           "metric": "templateDownloads"
         },
         {
           "label": "Tests lancés",
-          "goal": 10
+          "goal": 12
         },
         {
           "label": "Demandes sérieuses",
-          "goal": 1,
+          "goal": 2,
           "metric": "contactRequests"
         }
       ],
@@ -3492,6 +3513,29 @@
               "label": "Impressions Google en France",
               "value": 0,
               "goal": 200
+            }
+          ]
+        },
+        {
+          "name": "Modèle « calendrier 2027 », premier contenu de saison",
+          "deadline": "2027-01-17",
+          "deadlineLabel": "Premier relevé le 27 décembre, jugé le 17 janvier",
+          "stopRule": "Les recherches « calendrier 2027 » culminent entre fin décembre et début janvier. Attendu la première semaine pleine (27 décembre au 2 janvier) : 800 impressions Bing, 300 impressions Google et 30 téléchargements. Sous la moitié le 17 janvier, pas d’autre contenu « 2027 » de ce genre.",
+          "progress": [
+            {
+              "label": "Impressions Bing",
+              "value": 0,
+              "goal": 800
+            },
+            {
+              "label": "Impressions Google",
+              "value": 0,
+              "goal": 300
+            },
+            {
+              "label": "Téléchargements",
+              "value": 0,
+              "goal": 30
             }
           ]
         }

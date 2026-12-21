@@ -4,23 +4,23 @@ import { NBSP } from '~/core/constants/typography'
 export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = {
   meta: {
     title: `Modèles gratuits par métier${NBSP}: devis, bons, plannings`,
-    description: `41 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
+    description: `42 modèles gratuits sans inscription${NBSP}: devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception. PDF + Excel.`,
     inLanguage: 'fr-FR',
   },
   breadcrumbLabel: 'Modèles gratuits',
   shareImage: {
-    titleLines: ['41 modèles gratuits', 'pour votre métier'],
+    titleLines: ['42 modèles gratuits', 'pour votre métier'],
     highlight: 'gratuits',
     subtitle: 'Devis, bons d’intervention, plannings, feuilles d’émargement : PDF à imprimer et Excel à adapter',
     badge: 'Sans inscription ni e-mail',
     icon: 'download',
-    alt: `41 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
+    alt: `42 modèles gratuits par métier${NBSP}: devis, contrats, bons de commande et de livraison, attestations et plannings en PDF et Excel, sans inscription, sur dibodev.fr`,
   },
   hero: {
     titlePart1: 'Des modèles ',
     titleHighlight1: 'gratuits',
     titlePart2: ' pour votre métier, en PDF et en Excel',
-    description: `Devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception, bon d’intervention${NBSP}: trente-six modèles préparés pour les métiers des tests de ce site et pour les documents de tous les jours d’une petite entreprise, avec les mentions que la règle impose. Le PDF s’imprime, l’Excel calcule les totaux. Aucun formulaire, aucune adresse e-mail à laisser.`,
+    description: `Devis, bon de commande, bon de livraison, fiche de pointage, note de frais, PV de réception, bon d’intervention${NBSP}: quarante-deux modèles préparés pour les métiers des tests de ce site et pour les documents de tous les jours d’une petite entreprise, avec les mentions que la règle impose. Le PDF s’imprime, l’Excel calcule les totaux. Aucun formulaire, aucune adresse e-mail à laisser.`,
     cta: 'Choisir un modèle',
     templatesCountLabel: 'modèles par métier',
     formatsValue: '2',
@@ -365,6 +365,14 @@ export const FREE_TEMPLATES_HUB_CONTENT_FR: DibodevFreeTemplateHubPageContent = 
         description:
           'Trois messages prêts à copier pour prévenir clients et proches, une réponse automatique, et la liste à cocher des comptes où changer son adresse.',
         formats: 'PDF 2 pages · Word · Excel 3 feuilles',
+      },
+      {
+        key: 'calendar-2027',
+        tradeLabel: 'Calendrier et jours fériés',
+        title: 'Calendrier 2027 + planning des congés',
+        description:
+          'L’année sur une page avec jours fériés, numéros de semaine et vacances scolaires des zones A, B et C, jours ouvrés calculés pour chaque mois et planning des congés.',
+        formats: 'PDF 2 pages · Excel 4 feuilles',
       },
     ],
   },
