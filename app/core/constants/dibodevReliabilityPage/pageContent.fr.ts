@@ -170,7 +170,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_FR: DibodevReliabilityPageContent 
       {
         question: `Dibodev a-t-il une assurance responsabilité civile professionnelle${NBSP}?`,
         answer:
-          'Oui. Je suis assuré en responsabilité civile professionnelle (RC Pro), et je vous envoie l’attestation de mon assureur sur simple demande, avant de signer ou pour le référencement fournisseur de votre service achats.',
+          'Oui. Je suis assuré en responsabilité civile professionnelle (RC Pro), par un contrat souscrit chez Orus, et je vous envoie l’attestation d’assurance sur simple demande, avant de signer ou pour le référencement fournisseur de votre service achats.',
       },
       {
         question: `Comment le prix est-il fixé${NBSP}?`,

@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="carpentry_software"
-    :tradeWebsiteTeaser="CARPENTER_WEBSITE_TEASER"
+    :relatedServiceTeaser="CARPENTER_WEBSITE_TEASER"
   />
 </template>
 

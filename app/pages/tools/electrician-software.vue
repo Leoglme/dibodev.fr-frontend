@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="electrician_software"
-    :tradeWebsiteTeaser="ELECTRICIAN_WEBSITE_TEASER"
+    :relatedServiceTeaser="ELECTRICIAN_WEBSITE_TEASER"
   />
 </template>
 

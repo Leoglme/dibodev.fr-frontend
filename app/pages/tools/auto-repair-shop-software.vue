@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="auto_repair_shop_software"
-    :tradeWebsiteTeaser="GARAGE_WEBSITE_TEASER"
+    :relatedServiceTeaser="GARAGE_WEBSITE_TEASER"
   />
 </template>
 

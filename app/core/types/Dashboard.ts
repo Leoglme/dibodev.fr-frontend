@@ -19,6 +19,7 @@ export type DashboardChartColors = Record<DashboardScoreLevel, string>
 export type DashboardSectionKey =
   | 'overview'
   | 'weeklyPoints'
+  | 'weeklyStats'
   | 'articles'
   | 'siteEditor'
   | 'translations'

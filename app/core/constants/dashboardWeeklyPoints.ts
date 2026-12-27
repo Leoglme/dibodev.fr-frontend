@@ -8,10 +8,17 @@ import type {
 } from '~/core/types/DashboardWeeklyPointsPage'
 
 /** Figures small enough to compare by their difference ("+1") instead of a percentage. */
-export const DASHBOARD_WEEKLY_DIFFERENCE_METRICS: DashboardWeeklyMetricKey[] = ['aiTestCitations', 'contactRequests']
+export const DASHBOARD_WEEKLY_DIFFERENCE_METRICS: DashboardWeeklyMetricKey[] = [
+  'aiTestCitations',
+  'aiNamedAnswers',
+  'contactRequests',
+]
 
 /** Number of answers checked by the monthly AI test: `aiTestCitations` reads "19 sur 20". */
 export const DASHBOARD_WEEKLY_AI_TEST_ANSWER_COUNT: number = 20
+
+/** Number of answers checked at each weekly point (twelve buyer questions, three assistants): `aiNamedAnswers` reads "10 sur 36". */
+export const DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT: number = 36
 
 /** Share of a goal from which its ring turns green; it stays orange down to 50 %. */
 export const DASHBOARD_WEEKLY_GOAL_REACHED_PERCENT: number = 80
@@ -30,6 +37,16 @@ export const DASHBOARD_WEEKLY_METRICS: Record<DashboardWeeklyMetricKey, Dashboar
     channelLabel: 'Impressions hors pages sécurité',
     hint: null,
   },
+  googleCoreClicks: {
+    label: 'Clics Google du cœur du site',
+    channelLabel: 'Clics du cœur du site',
+    hint: 'hors pages sécurité et hors articles Mode IA',
+  },
+  googleCoreImpressions: {
+    label: 'Impressions Google du cœur du site',
+    channelLabel: 'Impressions du cœur du site',
+    hint: 'hors pages sécurité et hors articles Mode IA',
+  },
   bingClicks: { label: 'Clics Bing', channelLabel: 'Clics', hint: null },
   bingImpressions: { label: 'Impressions Bing', channelLabel: 'Impressions', hint: null },
   aiVisits: { label: 'Visites venues d’une IA', channelLabel: 'Visites venues d’une IA', hint: null },
@@ -40,12 +57,23 @@ export const DASHBOARD_WEEKLY_METRICS: Record<DashboardWeeklyMetricKey, Dashboar
     channelLabel: 'Réponses qui citent Dibodev',
     hint: 'Test mensuel',
   },
+  aiNamedAnswers: {
+    label: 'Réponses d’IA qui nomment Dibodev',
+    channelLabel: 'Réponses qui nomment Dibodev',
+    hint: 'douze questions d’acheteur posées à trois assistants',
+  },
+  aiPagesRead: {
+    label: 'Pages lues par les IA pour répondre',
+    channelLabel: 'Pages lues pour répondre',
+    hint: null,
+  },
   siteVisits: { label: 'Visites du site', channelLabel: 'Visites', hint: null },
   templateDownloads: {
     label: 'Téléchargements de modèles',
     channelLabel: 'Téléchargements de modèles',
     hint: null,
   },
+  toolTestsStarted: { label: 'Tests par métier lancés', channelLabel: 'Tests par métier lancés', hint: null },
   contactRequests: {
     label: 'Demandes sérieuses',
     channelLabel: 'Demandes sérieuses',
@@ -69,13 +97,15 @@ export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
       'googleImpressions',
       'googleClicksExcludingSecurity',
       'googleImpressionsExcludingSecurity',
+      'googleCoreClicks',
+      'googleCoreImpressions',
     ],
   },
   {
     key: 'bing',
     label: 'Bing',
     sourceLabel: 'Bing Webmaster Tools',
-    color: '#0c8484',
+    color: '#00908f',
     tintColor: '#c5e6e6',
     headlineMetric: 'bingClicks',
     headlineUnitSingular: 'clic',
@@ -91,7 +121,7 @@ export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
     headlineMetric: 'aiVisits',
     headlineUnitSingular: 'visite',
     headlineUnitPlural: 'visites',
-    metrics: ['aiVisits', 'chatgptVisits', 'copilotCitations', 'aiTestCitations'],
+    metrics: ['aiVisits', 'chatgptVisits', 'copilotCitations', 'aiPagesRead', 'aiNamedAnswers', 'aiTestCitations'],
   },
   {
     key: 'site',
@@ -102,7 +132,7 @@ export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
     headlineMetric: 'templateDownloads',
     headlineUnitSingular: 'téléchargement',
     headlineUnitPlural: 'téléchargements',
-    metrics: ['siteVisits', 'templateDownloads', 'contactRequests'],
+    metrics: ['siteVisits', 'templateDownloads', 'toolTestsStarted', 'contactRequests'],
   },
 ]
 

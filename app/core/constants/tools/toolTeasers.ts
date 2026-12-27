@@ -637,6 +637,40 @@ export const TIME_TRACKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
+const BUSINESS_AI_ASSISTANT_TEASER: DibodevToolTeaserContent = {
+  toolId: 'business-ai-assistant',
+  routeName: 'tools-business-ai-assistant',
+  icon: 'MessageCircle',
+  wording: {
+    fr: {
+      emphasizedIntro: `Vous cherchez une IA pour votre entreprise${NBSP}?`,
+      text: 'En 7 questions, le test vous dit quel assistant regarder en premier entre ChatGPT, Copilot, Gemini, Claude et Mistral, et si un abonnement suffit ou s’il faut le relier à vos logiciels, avec les prix relevés en décembre 2026.',
+      linkLabel: `Faire le test${NBSP}: quelle IA pour mon entreprise${NBSP}?`,
+      listLabel: `Quelle IA pour mon entreprise${NBSP}?`,
+      hubDescription: `ChatGPT, Copilot, Gemini, Claude ou Mistral${NBSP}: l’assistant à regarder en premier selon vos outils et vos données, son prix, et quand un abonnement ne suffit plus.`,
+      hubMeta: '7 questions · 2 minutes',
+    },
+    en: {
+      emphasizedIntro: 'Looking for an AI for your business?',
+      text: 'In 7 questions, the test tells you which assistant to look at first among ChatGPT, Copilot, Gemini, Claude and Mistral, and whether a subscription is enough or has to be connected to your software, with the prices read in December 2026.',
+      linkLabel: 'Take the test: which AI for my business?',
+      listLabel: 'Which AI for my business?',
+      hubDescription:
+        'ChatGPT, Copilot, Gemini, Claude or Mistral: the assistant to look at first based on your tools and your data, its price, and when a subscription is no longer enough.',
+      hubMeta: '7 questions · 2 minutes',
+    },
+    es: {
+      emphasizedIntro: '¿Busca una IA para su empresa?',
+      text: 'En 7 preguntas, el test le dice qué asistente mirar primero entre ChatGPT, Copilot, Gemini, Claude y Mistral, y si basta con una suscripción o hay que conectarla con sus programas, con los precios consultados en diciembre de 2026.',
+      linkLabel: 'Hacer el test: ¿qué IA para mi empresa?',
+      listLabel: '¿Qué IA para mi empresa?',
+      hubDescription:
+        'ChatGPT, Copilot, Gemini, Claude o Mistral: el asistente que mirar primero según sus herramientas y sus datos, su precio, y cuándo ya no basta con una suscripción.',
+      hubMeta: '7 preguntas · 2 minutos',
+    },
+  },
+}
+
 const AI_APP_CHECK_TEASER: DibodevToolTeaserContent = {
   toolId: AI_APP_CHECK_QUIZ_ID,
   routeName: 'ai-app-takeover',
@@ -986,6 +1020,10 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'mail-bbox-bouygues-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'boite-mail-partagee-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'adresse-mail-pro-telephone-application-gmail-janvier-2027': GMAIL_SEND_AS_CHECK_TEASER,
+  'gmail-ne-recupere-plus-les-mails-de-mon-autre-adresse-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'consulter-d-autres-comptes-de-messagerie-gmail-disparait-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'mail-yahoo-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
+  'adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire': GMAIL_SEND_AS_CHECK_TEASER,
   'alternative-kizeo-forms-logiciel-interventions': FIELD_SERVICE_SOFTWARE_TEASER,
   'alternative-organilog-logiciel-gestion-interventions': FIELD_SERVICE_SOFTWARE_TEASER,
   'alternative-praxedo-logiciel-gestion-interventions': FIELD_SERVICE_SOFTWARE_TEASER,
@@ -1113,6 +1151,7 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   HAIR_SALON_SOFTWARE_TEASER,
   LODGING_SOFTWARE_TEASER,
   TIME_TRACKING_SOFTWARE_TEASER,
+  BUSINESS_AI_ASSISTANT_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,
   PHP_VULNERABILITY_CHECK_TEASER,

@@ -19,6 +19,8 @@
         "websitePriceBarometer": "Precio de una página web",
         "townHallWebsitesStudy": "Webs de ayuntamientos: estudio 2026",
         "softwareEndOfLifeCalendar": "Calendario de fin de soporte",
+        "publicHolidays2027": "Festivos en Francia 2027",
+        "schoolHolidays2027": "Vacaciones escolares Francia 2027",
         "publicAid": "Ayudas para tu web o software",
         "freelanceRennes": "Desarrollador web freelance en Rennes"
       }
@@ -254,6 +256,8 @@
     "aiDocumentReading": "Albaranes y facturas leídos por la IA",
     "webAgencyPartner": "Webmasters y agencias: webs de tus clientes",
     "endOfLifeCalendar": "Calendario de fin de soporte",
+    "publicHolidays2027": "Festivos en Francia 2027",
+    "schoolHolidays2027": "Vacaciones escolares Francia 2027",
     "pricing": "Tarifas",
     "freelanceRennes": "Desarrollador freelance en Rennes",
     "about": "Sobre mí",
@@ -285,6 +289,7 @@
       "hairSalonSoftware": "Software para peluquerías",
       "lodgingSoftware": "Software para alojamiento turístico",
       "timeTrackingSoftware": "Software de control horario y planificación",
+      "businessAiAssistant": "¿Qué IA para mi empresa?",
       "bodyShopSoftware": "Software para taller de carrocería",
       "inventoryManagementSoftware": "Software de gestión de stock",
       "eInvoicingScope": "Factura electrónica: ¿me afecta?",
@@ -1286,7 +1291,7 @@
     "activity": {
       "title": "Actividad y seguro",
       "description": "Desarrollador full‑stack web, IA y móvil en freelance.",
-      "insurance": "Léo Guillaume tiene un seguro de responsabilidad civil profesional (RC Pro, en Francia). El certificado de su aseguradora se envía si se solicita."
+      "insurance": "Léo Guillaume tiene un seguro de responsabilidad civil profesional (RC Pro, en Francia), con una póliza contratada en Orus. El certificado del seguro se envía si se solicita."
     },
     "intro": "La información legal de dibodev.fr: editor, alojamiento, actividad y seguro."
   },
@@ -1366,7 +1371,9 @@
       "panelLine": "El back office de dibodev.fr: artículos, posicionamiento y rendimiento en un solo lugar.",
       "panelModules": {
         "weeklyPoints": "Puntos semanales",
+        "weeklyStats": "Estadísticas",
         "articles": "Artículos",
+        "siteEditor": "Editor del sitio",
         "translations": "Traducciones",
         "search": "Consultas de Google",
         "indexing": "Indexación",

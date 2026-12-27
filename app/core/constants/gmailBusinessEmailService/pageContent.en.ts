@@ -45,14 +45,14 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         price: 'From €90',
         description:
           'I set up, with your host, the forwarding of your business address to your Gmail, I check that emails arrive and do not go to spam, and I show you where to write with your business address. No subscription. You receive as before, and you keep writing with your business address from Gmail: “Send mail as” stays.',
-        isHighlighted: false,
+        isHighlighted: true,
       },
       {
         title: 'Move your Gmail to Google Workspace',
         price: 'From €190',
         description:
           'Your Gmail becomes a business account: same mailbox, same emails, and you keep writing with your business address. I verify your domain name, I recreate your addresses, I switch receiving over to Google, I set up sending authentication and I test. The Google subscription (€6.80 to €8.10 excl. VAT per month and per mailbox) is paid to Google, in your name.',
-        isHighlighted: true,
+        isHighlighted: false,
       },
     ],
     notes: [

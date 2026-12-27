@@ -20,6 +20,7 @@ import type {
   DashboardWeeklyTargetProgress,
 } from '~/core/types/DashboardWeeklyPointsPage'
 import {
+  DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT,
   DASHBOARD_WEEKLY_AI_TEST_ANSWER_COUNT,
   DASHBOARD_WEEKLY_DIFFERENCE_METRICS,
   DASHBOARD_WEEKLY_CHANNELS,
@@ -80,7 +81,17 @@ export class WeeklyPointUtils {
   }
 
   /**
-   * Formats a figure: French number, "19 sur 20" for the monthly AI test.
+   * Formats a number that may not have been measured.
+   *
+   * @param {number | null} value - The number, null when it was not measured.
+   * @returns {string} The French number, or a dash.
+   */
+  public static formatOptionalNumber(value: number | null): string {
+    return value === null ? WeeklyPointUtils.MISSING_VALUE_LABEL : DashboardFormatUtils.formatNumber(value)
+  }
+
+  /**
+   * Formats a figure: French number, "19 sur 20" for the monthly AI test, "10 sur 36" for the weekly one.
    *
    * @param {DashboardWeeklyMetricKey} metricKey - The figure.
    * @param {number} value - Its value.
@@ -91,6 +102,9 @@ export class WeeklyPointUtils {
 
     if (metricKey === 'aiTestCitations') {
       return `${formattedValue} sur ${DASHBOARD_WEEKLY_AI_TEST_ANSWER_COUNT}`
+    }
+    if (metricKey === 'aiNamedAnswers') {
+      return `${formattedValue} sur ${DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT}`
     }
     return formattedValue
   }

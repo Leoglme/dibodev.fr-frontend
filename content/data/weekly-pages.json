@@ -1,0 +1,2600 @@
+{
+  "updatedAt": "2026-12-27",
+  "points": {
+    "S5": [
+      {
+        "url": "https://dibodev.fr/application-metier-sur-mesure-rennes",
+        "title": "Application métier sur mesure à Rennes",
+        "kind": "page",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-business-software-rennes",
+          "https://dibodev.fr/es/software-de-gestion-a-medida-rennes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog",
+        "title": "Blog",
+        "kind": "page",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/blog", "https://dibodev.fr/es/blog"]
+      },
+      {
+        "url": "https://dibodev.fr/contact",
+        "title": "Formulaire de contact",
+        "kind": "page",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/contact", "https://dibodev.fr/es/contact"]
+      },
+      {
+        "url": "https://dibodev.fr/a-propos",
+        "title": "Qui est Léo Guillaume ?",
+        "kind": "page",
+        "publishedAt": "2026-09-27",
+        "alternateUrls": ["https://dibodev.fr/en/about", "https://dibodev.fr/es/sobre-mi"]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-auto-ecole",
+        "title": "Quel logiciel pour votre auto-école ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/driving-school-software",
+          "https://dibodev.fr/es/herramientas/software-autoescuela"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-location-materiel-evenementiel",
+        "title": "Quel logiciel pour votre location de matériel événementiel ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/event-rental-software",
+          "https://dibodev.fr/es/herramientas/software-alquiler-material-eventos"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-atelier-velo",
+        "title": "Quel logiciel pour votre atelier vélo ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/bike-shop-software",
+          "https://dibodev.fr/es/herramientas/software-taller-bicicletas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-garage-automobile",
+        "title": "Quel logiciel pour votre garage ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/auto-repair-shop-software",
+          "https://dibodev.fr/es/herramientas/software-taller-mecanico"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils",
+        "title": "Tous les outils gratuits",
+        "kind": "page",
+        "publishedAt": "2026-10-01",
+        "alternateUrls": ["https://dibodev.fr/en/tools", "https://dibodev.fr/es/herramientas"]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-coach-sportif",
+        "title": "Quel logiciel pour un coach sportif ou une salle de musculation ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/personal-trainer-software",
+          "https://dibodev.fr/es/herramientas/software-entrenador-personal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-plombier-chauffagiste",
+        "title": "Quel logiciel pour un plombier-chauffagiste ?",
+        "kind": "tool",
+        "publishedAt": "2026-09-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/plumbing-heating-software",
+          "https://dibodev.fr/es/herramientas/software-fontaneria-calefaccion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/developpeur-nuxt-freelance-rennes",
+        "title": "Développeur Nuxt freelance à Rennes : ce que je fais concrètement sur vos projets",
+        "kind": "article",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/developpeur-nuxt-freelance-rennes",
+          "https://dibodev.fr/es/blog/developpeur-nuxt-freelance-rennes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/facture-electronique-artisan-ce-qui-change",
+        "title": "Facture électronique : ce qui change pour les artisans, même avec des clients particuliers",
+        "kind": "article",
+        "publishedAt": "2026-09-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/facture-electronique-artisan-ce-qui-change",
+          "https://dibodev.fr/es/blog/facture-electronique-artisan-ce-qui-change"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/pass-commerce-artisanat-rennes-site-internet",
+        "title": "Pass Commerce et Artisanat à Rennes Métropole : faire financer votre site internet",
+        "kind": "article",
+        "publishedAt": "2026-09-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/pass-commerce-artisanat-rennes-site-internet",
+          "https://dibodev.fr/es/blog/pass-commerce-artisanat-rennes-site-internet"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/project/devleadhunter",
+        "title": "DevLeadHunter — Prospection automatisée pour vendre des sites web aux artisans",
+        "kind": "project",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/project/devleadhunter", "https://dibodev.fr/es/project/devleadhunter"]
+      },
+      {
+        "url": "https://dibodev.fr/project/goupixdex",
+        "title": "GoupixDex — Scanner, estimer et vendre ses cartes Pokémon sur Vinted et eBay",
+        "kind": "project",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/project/goupixdex", "https://dibodev.fr/es/project/goupixdex"]
+      },
+      {
+        "url": "https://dibodev.fr/project/nightforge",
+        "title": "NightForge — Faire travailler Claude Code et Cursor en autonomie la nuit",
+        "kind": "project",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/project/nightforge", "https://dibodev.fr/es/project/nightforge"]
+      },
+      {
+        "url": "https://dibodev.fr/project/signdex",
+        "title": "SignDex — Générateur de signatures e-mail HTML et de supports de marque",
+        "kind": "project",
+        "publishedAt": "2026-09-26",
+        "alternateUrls": ["https://dibodev.fr/en/project/signdex", "https://dibodev.fr/es/project/signdex"]
+      }
+    ],
+    "S7": [
+      {
+        "url": "https://dibodev.fr/developpeur-web-freelance-rennes",
+        "title": "Développeur web freelance à Rennes",
+        "kind": "page",
+        "publishedAt": "2026-10-11",
+        "alternateUrls": [
+          "https://dibodev.fr/en/freelance-web-developer-rennes",
+          "https://dibodev.fr/es/desarrollador-web-freelance-rennes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/reprendre-application-lovable-bolt",
+        "title": "Reprendre une application faite avec Lovable, Bolt ou Cursor",
+        "kind": "page",
+        "publishedAt": "2026-10-11",
+        "alternateUrls": [
+          "https://dibodev.fr/en/take-over-lovable-bolt-app",
+          "https://dibodev.fr/es/recuperar-aplicacion-lovable-bolt"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/prix-logiciel-sur-mesure",
+        "title": "Prix d’un logiciel sur mesure en 2026 : baromètre",
+        "kind": "page",
+        "publishedAt": "2026-10-11",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-software-price-barometer",
+          "https://dibodev.fr/es/precio-software-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/aides-site-internet-logiciel",
+        "title": "Aides pour financer votre site ou votre logiciel : simulateur",
+        "kind": "tool",
+        "publishedAt": "2026-10-11",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/public-aid-website-software",
+          "https://dibodev.fr/es/herramientas/ayudas-web-software"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-autoprogestion-logiciel-garage",
+        "title": "Alternative à AutoProGestion : quel logiciel de garage choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-12",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-autoprogestion-logiciel-garage",
+          "https://dibodev.fr/es/blog/alternative-autoprogestion-logiciel-garage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-drivup-logiciel-auto-ecole",
+        "title": "Alternative à Drivup : quel logiciel d'auto-école choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-drivup-logiciel-auto-ecole",
+          "https://dibodev.fr/es/blog/alternative-drivup-logiciel-auto-ecole"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-klaxo-logiciel-auto-ecole",
+        "title": "Alternative à Klaxo : quel logiciel d'auto-école choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-11",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-klaxo-logiciel-auto-ecole",
+          "https://dibodev.fr/es/blog/alternative-klaxo-logiciel-auto-ecole"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-rentman-logiciel-location-materiel",
+        "title": "Alternative à Rentman : quel logiciel de location de matériel choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-rentman-logiciel-location-materiel",
+          "https://dibodev.fr/es/blog/alternative-rentman-logiciel-location-materiel"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/aides-creation-site-internet-logiciel-2026",
+        "title": "Aides pour créer un site internet ou un logiciel en 2026 : ce qui existe vraiment, et ce qui n’existe plus",
+        "kind": "article",
+        "publishedAt": "2026-10-12",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/aides-creation-site-internet-logiciel-2026",
+          "https://dibodev.fr/es/blog/aides-creation-site-internet-logiciel-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/exporter-projet-lovable-github-faire-reprendre-developpeur",
+        "title": "Exporter son projet Lovable vers GitHub et le faire reprendre par un développeur : mode d’emploi",
+        "kind": "article",
+        "publishedAt": "2026-10-17",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/exporter-projet-lovable-github-faire-reprendre-developpeur",
+          "https://dibodev.fr/es/blog/exporter-projet-lovable-github-faire-reprendre-developpeur"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-gestion-de-stock-sur-mesure-pme-inventaire",
+        "title": "Logiciel de gestion de stock sur mesure : inventaire, QR codes et plusieurs dépôts",
+        "kind": "article",
+        "publishedAt": "2026-10-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-gestion-de-stock-sur-mesure-pme-inventaire",
+          "https://dibodev.fr/es/blog/logiciel-gestion-de-stock-sur-mesure-pme-inventaire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/lovable-supabase-base-de-donnees-ouverte-verifier-rls",
+        "title": "Lovable et Supabase : vérifier en dix minutes si votre base de données est ouverte à tous",
+        "kind": "article",
+        "publishedAt": "2026-10-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/lovable-supabase-base-de-donnees-ouverte-verifier-rls",
+          "https://dibodev.fr/es/blog/lovable-supabase-base-de-donnees-ouverte-verifier-rls"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/prix-lovable-credits-quand-passer-a-un-developpeur",
+        "title": "Combien coûtent vraiment les crédits Lovable, et quand passer à un développeur",
+        "kind": "article",
+        "publishedAt": "2026-10-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/prix-lovable-credits-quand-passer-a-un-developpeur",
+          "https://dibodev.fr/es/blog/prix-lovable-credits-quand-passer-a-un-developpeur"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/reprendre-application-vibe-coding",
+        "title": "Reprendre une application faite en vibe coding : sauver, consolider ou repartir de zéro",
+        "kind": "article",
+        "publishedAt": "2026-10-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/reprendre-application-vibe-coding",
+          "https://dibodev.fr/es/blog/reprendre-application-vibe-coding"
+        ]
+      }
+    ],
+    "S8": [
+      {
+        "url": "https://dibodev.fr/outils/faille-php-verifier-mon-site",
+        "title": "Faille PHP d'octobre 2026 : votre site est-il concerné ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/php-vulnerability-check",
+          "https://dibodev.fr/es/herramientas/vulnerabilidad-php-comprobar-mi-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/mise-a-jour-php-site-logiciel",
+        "title": "Mise à jour PHP de votre site, boutique ou logiciel : intervention à distance sous 24 h",
+        "kind": "page",
+        "publishedAt": "2026-10-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/php-update-website-software",
+          "https://dibodev.fr/es/actualizacion-php-web-software"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/facture-electronique-logiciel-agree",
+        "title": "Facture électronique : votre logiciel est-il agréé ou raccordé ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-23",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/e-invoicing-software-check",
+          "https://dibodev.fr/es/herramientas/factura-electronica-software-homologado"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/facture-electronique-suis-je-concerne",
+        "title": "Facture électronique : suis-je concerné, et quand ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/e-invoicing-am-i-concerned",
+          "https://dibodev.fr/es/herramientas/factura-electronica-me-afecta"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/site-wordpress-pirate-verifier",
+        "title": "Mon site WordPress est-il piraté ? Vérification gratuite",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/wordpress-hacked-check",
+          "https://dibodev.fr/es/herramientas/wordpress-hackeado-comprobar"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/demarchage-telephonique-interdit-puis-je-appeler",
+        "title": "Démarchage téléphonique interdit : puis-je encore appeler ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/cold-calling-ban-france-check",
+          "https://dibodev.fr/es/herramientas/prospeccion-telefonica-prohibida-francia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/hebergeur-en-panne",
+        "title": "Votre hébergeur est-il en panne ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/web-host-down",
+          "https://dibodev.fr/es/herramientas/hosting-caido"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/mes-mails-arrivent-en-spam",
+        "title": "Mes e-mails arrivent-ils en spam ? Vérifier SPF, DKIM et DMARC",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/email-spam-check-spf-dkim-dmarc",
+          "https://dibodev.fr/es/herramientas/correos-llegan-a-spam"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/tester-mon-site",
+        "title": "Tester mon site internet : 8 vérifications gratuites",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/test-my-website",
+          "https://dibodev.fr/es/herramientas/probar-mi-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/accessibilite-site-internet-suis-je-concerne",
+        "title": "Accessibilité numérique : mon site est-il concerné, et depuis quand ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/web-accessibility-am-i-concerned",
+          "https://dibodev.fr/es/herramientas/accesibilidad-web-me-afecta"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-gad-garage-logiciel-garage",
+        "title": "Alternative à GAD Garage : quel logiciel de garage choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-gad-garage-logiciel-garage",
+          "https://dibodev.fr/es/blog/alternative-gad-garage-logiciel-garage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-gestgarage-logiciel-garage",
+        "title": "Alternative à Gest'Garage : quel logiciel de garage choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-gestgarage-logiciel-garage",
+          "https://dibodev.fr/es/blog/alternative-gestgarage-logiciel-garage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-organilog-logiciel-gestion-interventions",
+        "title": "Alternative à Organilog : quel logiciel de gestion d'interventions choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-organilog-logiciel-gestion-interventions",
+          "https://dibodev.fr/es/blog/alternative-organilog-logiciel-gestion-interventions"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-tolteck-logiciel-devis-artisan",
+        "title": "Alternative à Tolteck : quel logiciel de devis choisir pour un électricien ou un plombier en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-24",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-tolteck-logiciel-devis-artisan",
+          "https://dibodev.fr/es/blog/alternative-tolteck-logiciel-devis-artisan"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-electricien",
+        "title": "Quel logiciel pour un électricien ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/electrician-software",
+          "https://dibodev.fr/es/herramientas/software-electricista"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-gestion-interventions",
+        "title": "Quel logiciel de gestion d’interventions pour vos techniciens ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/field-service-software",
+          "https://dibodev.fr/es/herramientas/software-gestion-intervenciones"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-hostinger-faille-octobre-2026",
+        "title": "Changer la version de PHP chez Hostinger avant la fin de PHP 8.2 (31 décembre 2026) : hPanel, pas à pas",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-hostinger-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-hostinger-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-infomaniak-faille-octobre-2026",
+        "title": "Changer la version de PHP chez Infomaniak avant la fin de PHP 8.2 (31 décembre 2026) : Manager, pas à pas",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-infomaniak-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-infomaniak-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-ionos-faille-octobre-2026",
+        "title": "Changer la version de PHP chez IONOS avant la fin de PHP 8.2 (31 décembre 2026) : espace client et PHP Extended Support",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-ionos-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-ionos-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-o2switch-faille-octobre-2026",
+        "title": "Changer la version de PHP chez o2switch avant la fin de PHP 8.2 (31 décembre 2026) : cPanel, pas à pas",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-o2switch-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-o2switch-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-ovh-faille-octobre-2026",
+        "title": "Changer la version de PHP chez OVH avant la fin de PHP 8.2 (31 décembre 2026) : où cliquer, quelle version choisir",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-ovh-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-ovh-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/changer-version-php-planethoster-faille-octobre-2026",
+        "title": "Changer la version de PHP chez PlanetHoster avant la fin de PHP 8.2 (31 décembre 2026) : N0C, cPanel et WHM",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/changer-version-php-planethoster-faille-octobre-2026",
+          "https://dibodev.fr/es/blog/changer-version-php-planethoster-faille-octobre-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/faille-php-octobre-2026-site-boutique-logiciel-que-faire",
+        "title": "Faille PHP d’octobre 2026 : votre site, votre boutique ou votre logiciel est-il concerné, et que faire ?",
+        "kind": "article",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/faille-php-octobre-2026-site-boutique-logiciel-que-faire",
+          "https://dibodev.fr/es/blog/faille-php-octobre-2026-site-boutique-logiciel-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-facturation-garage-devis-ordre-de-reparation-facture",
+        "title": "Logiciel de facturation pour garage automobile : ce qu’il doit faire, et ce que ça coûte",
+        "kind": "article",
+        "publishedAt": "2026-10-23",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-facturation-garage-devis-ordre-de-reparation-facture",
+          "https://dibodev.fr/es/blog/logiciel-facturation-garage-devis-ordre-de-reparation-facture"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-reservation-en-ligne-sur-mesure-loisirs",
+        "title": "Logiciel de réservation en ligne sur mesure : ce que j’ai appris avec Izidoor",
+        "kind": "article",
+        "publishedAt": "2026-10-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-reservation-en-ligne-sur-mesure-loisirs",
+          "https://dibodev.fr/es/blog/logiciel-reservation-en-ligne-sur-mesure-loisirs"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/version-joomla-verifier-mon-site",
+        "title": "Mon site Joomla est-il prêt pour Joomla 6 ? Vérifier sa version",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/joomla-version-check",
+          "https://dibodev.fr/es/herramientas/version-joomla-comprobar-mi-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/generateur-spf-dmarc",
+        "title": "Générateur SPF et DMARC",
+        "kind": "tool",
+        "publishedAt": "2026-10-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/spf-dmarc-record-generator",
+          "https://dibodev.fr/es/herramientas/generador-spf-dmarc"
+        ]
+      }
+    ],
+    "S9": [
+      {
+        "url": "https://dibodev.fr/outils/logiciel-paysagiste",
+        "title": "Quel logiciel pour votre entreprise de paysage ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/landscaping-software",
+          "https://dibodev.fr/es/herramientas/software-paisajismo"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-entreprise-de-nettoyage",
+        "title": "Quel logiciel pour votre entreprise de nettoyage ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/cleaning-business-software",
+          "https://dibodev.fr/es/herramientas/software-empresa-limpieza"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-carrosserie",
+        "title": "Quel logiciel pour votre carrosserie ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/auto-body-shop-software",
+          "https://dibodev.fr/es/herramientas/software-taller-carroceria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-gestion-de-stock",
+        "title": "Quel logiciel pour gérer votre stock ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/inventory-management-software",
+          "https://dibodev.fr/es/herramientas/software-gestion-de-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-menuisier",
+        "title": "Quel logiciel pour votre menuiserie ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/carpentry-software",
+          "https://dibodev.fr/es/herramientas/software-carpinteria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-organisme-de-formation",
+        "title": "Quel logiciel pour votre organisme de formation ou votre centre de cours ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/training-center-software",
+          "https://dibodev.fr/es/herramientas/software-centro-de-formacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-reservation-activites-loisirs",
+        "title": "Quel logiciel de réservation pour votre activité de loisirs ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/leisure-activity-booking-software",
+          "https://dibodev.fr/es/herramientas/software-reservas-actividades-ocio"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-harbiz-logiciel-coach-sportif",
+        "title": "Alternative à Harbiz : quel logiciel pour coach sportif choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-25",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-harbiz-logiciel-coach-sportif",
+          "https://dibodev.fr/es/blog/alternative-harbiz-logiciel-coach-sportif"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-hexfit-logiciel-coach-sportif",
+        "title": "Alternative à Hexfit : quel logiciel pour coach sportif choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-hexfit-logiciel-coach-sportif",
+          "https://dibodev.fr/es/blog/alternative-hexfit-logiciel-coach-sportif"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-obat-logiciel-devis-batiment",
+        "title": "Alternative à Obat : quel logiciel de devis et de factures choisir pour un artisan du bâtiment en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-obat-logiciel-devis-batiment",
+          "https://dibodev.fr/es/blog/alternative-obat-logiciel-devis-batiment"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/application-metier-no-code-ia-limites",
+        "title": "Application métier en no-code ou avec l’IA : jusqu’où ça tient ?",
+        "kind": "article",
+        "publishedAt": "2026-10-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/application-metier-no-code-ia-limites",
+          "https://dibodev.fr/es/blog/application-metier-no-code-ia-limites"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/creer-application-mobile-rennes-etapes-prix",
+        "title": "Créer une application mobile à Rennes : étapes, délais et prix",
+        "kind": "article",
+        "publishedAt": "2026-10-30",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/creer-application-mobile-rennes-etapes-prix",
+          "https://dibodev.fr/es/blog/creer-application-mobile-rennes-etapes-prix"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/meilleur-logiciel-garage-automobile-comparatif-2026",
+        "title": "Meilleur logiciel de garage 2026 : comparatif des prix, versions gratuites et points à vérifier",
+        "kind": "article",
+        "publishedAt": "2026-10-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/meilleur-logiciel-garage-automobile-comparatif-2026",
+          "https://dibodev.fr/es/blog/meilleur-logiciel-garage-automobile-comparatif-2026"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/php-82-fin-de-vie-31-decembre-2026-que-faire",
+        "title": "PHP 8.2 : fin de vie le 31 décembre 2026, que faire avant ?",
+        "kind": "article",
+        "publishedAt": "2026-10-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/php-82-fin-de-vie-31-decembre-2026-que-faire",
+          "https://dibodev.fr/es/blog/php-82-fin-de-vie-31-decembre-2026-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/restaurer-site-wordpress-apres-piratage",
+        "title": "Restaurer un site WordPress après un piratage, sans ramener le problème",
+        "kind": "article",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/restaurer-site-wordpress-apres-piratage",
+          "https://dibodev.fr/es/blog/restaurer-site-wordpress-apres-piratage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/site-wordpress-pirate-verifications-a-faire-aujourd-hui",
+        "title": "Site WordPress piraté : les vérifications à faire aujourd’hui, dans l’ordre",
+        "kind": "article",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/site-wordpress-pirate-verifications-a-faire-aujourd-hui",
+          "https://dibodev.fr/es/blog/site-wordpress-pirate-verifications-a-faire-aujourd-hui"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/updraftplus-revoquer-updraftcentral-verifier-sauvegardes",
+        "title": "UpdraftPlus : révoquer UpdraftCentral, changer les clés et vérifier ses sauvegardes après la fuite d’octobre 2026",
+        "kind": "article",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/updraftplus-revoquer-updraftcentral-verifier-sauvegardes",
+          "https://dibodev.fr/es/blog/updraftplus-revoquer-updraftcentral-verifier-sauvegardes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-batiment",
+        "title": "Quel logiciel pour votre entreprise du bâtiment ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/construction-company-software",
+          "https://dibodev.fr/es/herramientas/software-empresa-construccion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-pointage-planning",
+        "title": "Quel logiciel de pointage et de planning pour votre équipe ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/time-tracking-software",
+          "https://dibodev.fr/es/herramientas/software-control-horario"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-restaurant",
+        "title": "Quel logiciel pour votre restaurant ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/restaurant-software",
+          "https://dibodev.fr/es/herramientas/software-restaurante"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-salon-de-coiffure",
+        "title": "Quel logiciel pour votre salon de coiffure ou votre institut ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/hair-salon-software",
+          "https://dibodev.fr/es/herramientas/software-peluqueria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-gite-chambre-hotes-hotel",
+        "title": "Quel logiciel pour vos gîtes, vos chambres d'hôtes ou votre petit hôtel ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/holiday-rental-hotel-software",
+          "https://dibodev.fr/es/herramientas/software-alojamiento-turistico"
+        ]
+      }
+    ],
+    "S10": [
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits",
+        "title": "Modèles gratuits par métier",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/devis-plombier",
+        "title": "Devis plombier chauffagiste + bon d'intervention",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/plumber-quote",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/presupuesto-fontanero"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-d-intervention",
+        "title": "Bon d'intervention + feuille de tournée",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/intervention-slip",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/parte-de-intervencion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-de-reparation-garage",
+        "title": "Ordre de réparation garage + devis",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/garage-repair-order",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-de-reparacion-taller"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/pv-mise-en-service-electricien",
+        "title": "PV de mise en service électricien + devis",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/electrician-commissioning-report",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-puesta-en-servicio-electricista"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bilan-client-coach-sportif",
+        "title": "Bilan client coach sportif + carnet de séances",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/personal-trainer-client-assessment",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/evaluacion-cliente-entrenador-personal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-entretien-espaces-verts",
+        "title": "Contrat d'entretien espaces verts + devis paysagiste",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/landscaping-maintenance-contract",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-mantenimiento-espacios-verdes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/planning-nettoyage",
+        "title": "Planning de passages nettoyage + fiche de contrôle qualité",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/cleaning-schedule",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/planning-limpieza"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-d-inventaire",
+        "title": "Fiche d'inventaire + bon de réception",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/inventory-sheet",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-inventario"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/suivi-sinistre-carrosserie",
+        "title": "Suivi de sinistre carrosserie + devis",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/body-shop-claim-tracking",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/seguimiento-siniestro-carroceria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-debit-menuiserie",
+        "title": "Fiche de débit menuiserie + devis avec métré",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/joinery-cutting-list",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/lista-de-corte-carpinteria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/feuille-d-emargement-formation",
+        "title": "Feuille d'émargement formation + suivi des heures",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/training-attendance-sheet",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-firmas-formacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/planning-de-reservation",
+        "title": "Planning de réservations loisirs + fiche d'inscription",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/booking-schedule",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/planning-de-reservas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/prix-site-internet",
+        "title": "Prix d’un site internet en 2026 : baromètre de 20 sources",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": ["https://dibodev.fr/en/website-price-barometer", "https://dibodev.fr/es/precio-pagina-web"]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-par-metier",
+        "title": "Sites internet par métier",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": ["https://dibodev.fr/en/websites-by-trade", "https://dibodev.fr/es/pagina-web-por-oficio"]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-plombier",
+        "title": "Site internet pour plombier chauffagiste",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": ["https://dibodev.fr/en/website-for-plumbers", "https://dibodev.fr/es/pagina-web-fontanero"]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-electricien",
+        "title": "Site internet pour électricien",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-for-electricians",
+          "https://dibodev.fr/es/pagina-web-electricista"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-garage",
+        "title": "Site internet pour garage automobile",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-for-auto-repair-shops",
+          "https://dibodev.fr/es/pagina-web-taller-mecanico"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-paysagiste",
+        "title": "Site internet pour paysagiste",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-for-landscapers",
+          "https://dibodev.fr/es/pagina-web-paisajista"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-menuisier",
+        "title": "Site internet pour menuisier et agenceur",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": ["https://dibodev.fr/en/website-for-carpenters", "https://dibodev.fr/es/pagina-web-carpintero"]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-restaurant",
+        "title": "Site internet pour restaurant",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-for-restaurants",
+          "https://dibodev.fr/es/pagina-web-restaurante"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-coiffeur",
+        "title": "Site internet pour coiffeur et barbier",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-for-hair-salons",
+          "https://dibodev.fr/es/pagina-web-peluqueria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-dentiste",
+        "title": "Site internet pour cabinet dentaire",
+        "kind": "page",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": ["https://dibodev.fr/en/website-for-dentists", "https://dibodev.fr/es/pagina-web-dentista"]
+      },
+      {
+        "url": "https://dibodev.fr/outils/cahier-des-charges",
+        "title": "Générateur de cahier des charges",
+        "kind": "template",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/project-brief",
+          "https://dibodev.fr/es/herramientas/pliego-de-condiciones"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/cahier-des-charges/site-vitrine",
+        "title": "Cahier des charges site vitrine : modèle Word et exemple rempli",
+        "kind": "template",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/project-brief/showcase-website",
+          "https://dibodev.fr/es/herramientas/pliego-de-condiciones/web-corporativa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/cahier-des-charges/e-commerce",
+        "title": "Cahier des charges e-commerce : modèle Word et exemple rempli",
+        "kind": "template",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/project-brief/online-store",
+          "https://dibodev.fr/es/herramientas/pliego-de-condiciones/tienda-online"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/cahier-des-charges/application-metier",
+        "title": "Cahier des charges application métier : modèle Word et exemple rempli",
+        "kind": "template",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/project-brief/business-software",
+          "https://dibodev.fr/es/herramientas/pliego-de-condiciones/software-de-gestion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/cahier-des-charges/application-mobile",
+        "title": "Cahier des charges application mobile : modèle Word et exemple rempli",
+        "kind": "template",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/project-brief/mobile-app",
+          "https://dibodev.fr/es/herramientas/pliego-de-condiciones/app-movil"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-de-materiel",
+        "title": "Contrat de location de matériel + état des lieux",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/equipment-rental-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-de-material"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-formation-auto-ecole",
+        "title": "Contrat de formation auto-école + fiche de suivi de l'élève",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/driving-school-contract",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-formacion-autoescuela"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-reparation-velo",
+        "title": "Fiche de dépôt et de réparation vélo",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/bike-repair-ticket",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-reparacion-de-bicicleta"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-entretien-chaudiere",
+        "title": "Attestation d'entretien de chaudière + carnet des visites",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/boiler-service-certificate",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-mantenimiento-de-caldera"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/pv-de-reception-de-travaux",
+        "title": "PV de réception de travaux + PV de levée des réserves",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/works-acceptance-report",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-recepcion-de-obra"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-batappli-logiciel-batiment",
+        "title": "Alternative à Batappli : quel logiciel de devis et de facturation bâtiment choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-batappli-logiciel-batiment",
+          "https://dibodev.fr/es/blog/alternative-batappli-logiciel-batiment"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-erplain-logiciel-gestion-de-stock",
+        "title": "Alternative à Erplain : quel logiciel de gestion de stock choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-07",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-erplain-logiciel-gestion-de-stock",
+          "https://dibodev.fr/es/blog/alternative-erplain-logiciel-gestion-de-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-eversports-manager-logiciel-salle-de-sport",
+        "title": "Alternative à Eversports Manager : quel logiciel pour votre salle de sport ou votre activité de coach en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-05",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-eversports-manager-logiciel-salle-de-sport",
+          "https://dibodev.fr/es/blog/alternative-eversports-manager-logiciel-salle-de-sport"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-extrabat-logiciel-paysagiste",
+        "title": "Alternative à Extrabat Paysage : quel logiciel pour paysagiste choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-extrabat-logiciel-paysagiste",
+          "https://dibodev.fr/es/blog/alternative-extrabat-logiciel-paysagiste"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-kizeo-forms-logiciel-interventions",
+        "title": "Alternative à Kizeo Forms : quel logiciel de gestion d'interventions choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-10-31",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-kizeo-forms-logiciel-interventions",
+          "https://dibodev.fr/es/blog/alternative-kizeo-forms-logiciel-interventions"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-kwixeo-logiciel-garage",
+        "title": "Alternative à Kwixéo : quel logiciel de garage choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-kwixeo-logiciel-garage",
+          "https://dibodev.fr/es/blog/alternative-kwixeo-logiciel-garage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-praxedo-logiciel-gestion-interventions",
+        "title": "Alternative à Praxedo : quel logiciel de gestion d'interventions choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-praxedo-logiciel-gestion-interventions",
+          "https://dibodev.fr/es/blog/alternative-praxedo-logiciel-gestion-interventions"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-progesti-logiciel-nettoyage",
+        "title": "Alternative à PROGESTI : quel logiciel pour entreprise de nettoyage choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-progesti-logiciel-nettoyage",
+          "https://dibodev.fr/es/blog/alternative-progesti-logiciel-nettoyage"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-robbin-logiciel-paysagiste",
+        "title": "Alternative à Robbin : quel logiciel pour paysagiste choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-robbin-logiciel-paysagiste",
+          "https://dibodev.fr/es/blog/alternative-robbin-logiciel-paysagiste"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-synchroteam-logiciel-gestion-interventions",
+        "title": "Alternative à Synchroteam : quel logiciel de gestion d'interventions choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-05",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-synchroteam-logiciel-gestion-interventions",
+          "https://dibodev.fr/es/blog/alternative-synchroteam-logiciel-gestion-interventions"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-commande",
+        "title": "Bon de commande + suivi des commandes",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/purchase-order",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-pedido"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-livraison",
+        "title": "Bon de livraison + fiche de réserves à la livraison",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/delivery-note",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/albaran-de-entrega"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-pointage",
+        "title": "Fiche de pointage des heures + récapitulatif du mois",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/timesheet",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-fichaje"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/feuille-de-presence",
+        "title": "Feuille de présence + liste de présence du mois",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/attendance-list",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-asistencia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-frais",
+        "title": "Note de frais + relevé des trajets en véhicule personnel",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/expense-report",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/nota-de-gastos"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/compte-rendu-de-reunion",
+        "title": "Compte rendu de réunion + relevé de décisions et plan d'actions",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/meeting-minutes",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-reunion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-du-jour-reunion",
+        "title": "Ordre du jour de réunion + convocation",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/meeting-agenda",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-del-dia-reunion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/planning-hebdomadaire",
+        "title": "Planning hebdomadaire d'équipe + semainier à imprimer",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/weekly-schedule",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/planning-semanal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/recu-de-paiement",
+        "title": "Reçu de paiement + reçu d'acompte",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/payment-receipt",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/recibo-de-pago"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/registre-unique-du-personnel",
+        "title": "Registre unique du personnel",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/staff-register",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/registro-de-personal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-facture",
+        "title": "Modèle de facture + facture d'acompte",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/invoice-template",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-factura"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/lettre-de-relance-facture-impayee",
+        "title": "Lettres de relance de facture impayée + suivi des règlements",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/payment-reminder-letter",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/carta-de-reclamacion-de-factura"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-sortie",
+        "title": "Bon de sortie de stock + bon de sortie de matériel",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/stock-issue-slip",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/vale-de-salida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-poste",
+        "title": "Fiche de poste + profil de poste",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/job-description",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/descripcion-de-puesto"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-renseignements",
+        "title": "Fiche de renseignements : salarié, client, adhérent ou élève",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/information-form",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-datos"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/demande-de-conge",
+        "title": "Demande de congé + planning des congés",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/leave-request",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/solicitud-de-vacaciones"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-de-mission",
+        "title": "Ordre de mission + état de fin de mission",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/mission-order",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-de-mision"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/facture-proforma",
+        "title": "Facture pro forma + version export",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/proforma-invoice",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/factura-proforma"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-service",
+        "title": "Note de service + 3 exemples",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/internal-memo",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/comunicado-interno"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-devis",
+        "title": "Modèle de devis + suivi des devis",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/quote-template",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-presupuesto"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-prestation-de-services",
+        "title": "Contrat de prestation de services",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/service-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-prestacion-de-servicios"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-saisonniere",
+        "title": "Contrat de location saisonnière + état descriptif des lieux",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/seasonal-rental-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-vacacional"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-de-presence",
+        "title": "Attestation de présence + attestation de stage",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/attendance-certificate",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-asistencia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/changement-adresse-mail",
+        "title": "Changement d'adresse mail : messages + liste des comptes à mettre à jour",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/email-address-change",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/cambio-de-direccion-de-correo"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/calendrier-2027",
+        "title": "Calendrier 2027 Excel et PDF : jours fériés, numéros de semaine, jours ouvrés, vacances scolaires et planning des congés",
+        "kind": "template",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/france-public-holidays-2027",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/festivos-francia-2027"
+        ]
+      }
+    ],
+    "S11": [
+      {
+        "url": "https://dibodev.fr/outils/site-conforme-rgpd-cookies",
+        "title": "Mon site est-il conforme au RGPD ? Test gratuit des cookies et traceurs",
+        "kind": "tool",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/gdpr-cookie-check",
+          "https://dibodev.fr/es/herramientas/web-cumple-rgpd-cookies"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/mentions-legales-generateur",
+        "title": "Générateur de mentions légales et de politique de confidentialité",
+        "kind": "tool",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/legal-notice-generator",
+          "https://dibodev.fr/es/herramientas/generador-aviso-legal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-current-rms-logiciel-location-materiel",
+        "title": "Alternative à Current RMS : quel logiciel de location de matériel choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-current-rms-logiciel-location-materiel",
+          "https://dibodev.fr/es/blog/alternative-current-rms-logiciel-location-materiel"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mettre-a-jour-site-joomla-vers-joomla-6",
+        "title": "Mettre à jour un vieux site Joomla (3, 4 ou 5) vers Joomla 6 : ce qui casse, dans quel ordre, et à quel prix",
+        "kind": "article",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mettre-a-jour-site-joomla-vers-joomla-6",
+          "https://dibodev.fr/es/blog/mettre-a-jour-site-joomla-vers-joomla-6"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/hebergeur-arrete-anciennes-versions-php-que-faire",
+        "title": "Votre hébergeur arrête PHP 7.4, 8.0 ou 8.1 : que faire pour votre site WordPress ou Joomla avant la coupure ?",
+        "kind": "article",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/hebergeur-arrete-anciennes-versions-php-que-faire",
+          "https://dibodev.fr/es/blog/hebergeur-arrete-anciennes-versions-php-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/mise-a-jour-site-joomla",
+        "title": "Mise à jour Joomla : votre site passe à Joomla 6 et PHP 8.3, sans changer d’apparence",
+        "kind": "page",
+        "publishedAt": "2026-11-09",
+        "alternateUrls": [
+          "https://dibodev.fr/en/joomla-website-update",
+          "https://dibodev.fr/es/actualizacion-web-joomla"
+        ]
+      }
+    ],
+    "S2": [
+      {
+        "url": "https://dibodev.fr/blog/application-metier-sur-mesure-guide-tpe-pme",
+        "title": "Application métier sur mesure : le guide complet pour une TPE ou une PME",
+        "kind": "article",
+        "publishedAt": "2026-08-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/application-metier-sur-mesure-guide-tpe-pme",
+          "https://dibodev.fr/es/blog/application-metier-sur-mesure-guide-tpe-pme"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/chauffagiste-contrats-entretien-outil-sur-mesure",
+        "title": "Chauffagiste : ne plus jamais oublier une visite d’entretien",
+        "kind": "article",
+        "publishedAt": "2026-08-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/chauffagiste-contrats-entretien-outil-sur-mesure",
+          "https://dibodev.fr/es/blog/chauffagiste-contrats-entretien-outil-sur-mesure"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/serrurier-rennes-depannage-outil-sur-mesure",
+        "title": "Serrurier à Rennes : ne plus rater un dépannage entre deux interventions",
+        "kind": "article",
+        "publishedAt": "2026-08-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/serrurier-rennes-depannage-outil-sur-mesure",
+          "https://dibodev.fr/es/blog/serrurier-rennes-depannage-outil-sur-mesure"
+        ]
+      }
+    ],
+    "S4": [
+      {
+        "url": "https://dibodev.fr/blog/developpement-logiciel-b2b-sur-mesure-prix",
+        "title": "Prix d’un logiciel sur mesure en 2026 : combien ça coûte et ce qui fait varier le devis",
+        "kind": "article",
+        "publishedAt": "2026-09-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/developpement-logiciel-b2b-sur-mesure-prix",
+          "https://dibodev.fr/es/blog/developpement-logiciel-b2b-sur-mesure-prix"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/ia-pour-pme-sur-mesure-agents-rag",
+        "title": "L’IA sur mesure pour une PME : ce qu’elle peut vraiment faire sur vos données",
+        "kind": "article",
+        "publishedAt": "2026-09-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/ia-pour-pme-sur-mesure-agents-rag",
+          "https://dibodev.fr/es/blog/ia-pour-pme-sur-mesure-agents-rag"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-gestion-des-temps-feuilles-heures-excel",
+        "title": "Logiciel de gestion des temps : en finir avec les feuilles d’heures Excel",
+        "kind": "article",
+        "publishedAt": "2026-09-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-gestion-des-temps-feuilles-heures-excel",
+          "https://dibodev.fr/es/blog/logiciel-gestion-des-temps-feuilles-heures-excel"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-metier-saas-etagere-ou-sur-mesure",
+        "title": "Logiciel métier : SaaS sur étagère ou développement sur mesure ?",
+        "kind": "article",
+        "publishedAt": "2026-09-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-metier-saas-etagere-ou-sur-mesure",
+          "https://dibodev.fr/es/blog/logiciel-metier-saas-etagere-ou-sur-mesure"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-rdv-auto-ecole-reservation-en-ligne",
+        "title": "Application de réservation pour auto-école : en finir avec le téléphone qui sonne",
+        "kind": "article",
+        "publishedAt": "2026-09-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-rdv-auto-ecole-reservation-en-ligne",
+          "https://dibodev.fr/es/blog/logiciel-rdv-auto-ecole-reservation-en-ligne"
+        ]
+      }
+    ],
+    "S3": [
+      {
+        "url": "https://dibodev.fr/blog/developpeur-application-metier-rennes-freelance-local",
+        "title": "Développeur d’application métier à Rennes : pourquoi la proximité change tout",
+        "kind": "article",
+        "publishedAt": "2026-09-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/developpeur-application-metier-rennes-freelance-local",
+          "https://dibodev.fr/es/blog/developpeur-application-metier-rennes-freelance-local"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/freelance-ou-agence-rennes-outil-metier-sur-mesure",
+        "title": "Freelance ou agence à Rennes : qui choisir pour votre outil métier ?",
+        "kind": "article",
+        "publishedAt": "2026-09-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/freelance-ou-agence-rennes-outil-metier-sur-mesure",
+          "https://dibodev.fr/es/blog/freelance-ou-agence-rennes-outil-metier-sur-mesure"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-gestion-auto-ecole-planning-eleves-heures",
+        "title": "Logiciel de gestion pour auto-école : en finir avec le planning mural",
+        "kind": "article",
+        "publishedAt": "2026-09-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-gestion-auto-ecole-planning-eleves-heures",
+          "https://dibodev.fr/es/blog/logiciel-gestion-auto-ecole-planning-eleves-heures"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/logiciel-metier-b2b-quitter-excel-signes",
+        "title": "Logiciel métier B2B : 5 signes qu’il est temps de quitter Excel",
+        "kind": "article",
+        "publishedAt": "2026-09-03",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-metier-b2b-quitter-excel-signes",
+          "https://dibodev.fr/es/blog/logiciel-metier-b2b-quitter-excel-signes"
+        ]
+      }
+    ],
+    "S6": [
+      {
+        "url": "https://dibodev.fr/blog/logiciel-gestion-interventions-techniciens-hors-ligne",
+        "title": "Application mobile pour techniciens : vos interventions suivies, même sans réseau",
+        "kind": "article",
+        "publishedAt": "2026-10-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/logiciel-gestion-interventions-techniciens-hors-ligne",
+          "https://dibodev.fr/es/blog/logiciel-gestion-interventions-techniciens-hors-ligne"
+        ]
+      }
+    ],
+    "S1": [
+      {
+        "url": "https://dibodev.fr/blog/site-vitrine-ou-outil-metier-sur-mesure-que-choisir",
+        "title": "Site vitrine ou outil métier sur mesure : lequel choisir pour votre activité ?",
+        "kind": "article",
+        "publishedAt": "2026-08-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/site-vitrine-ou-outil-metier-sur-mesure-que-choisir",
+          "https://dibodev.fr/es/blog/site-vitrine-ou-outil-metier-sur-mesure-que-choisir"
+        ]
+      }
+    ],
+    "S12": [
+      {
+        "url": "https://dibodev.fr/etude-sites-internet-mairies",
+        "title": "Les sites internet des mairies françaises sont-ils à jour ? Étude 2026",
+        "kind": "page",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/french-town-hall-websites-study",
+          "https://dibodev.fr/es/estudio-webs-ayuntamientos-franceses"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-axonaut-logiciel-gestion-tpe-stock",
+        "title": "Alternative à Axonaut : quel logiciel de gestion choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-axonaut-logiciel-gestion-tpe-stock",
+          "https://dibodev.fr/es/blog/alternative-axonaut-logiciel-gestion-tpe-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-booqable-logiciel-location-materiel",
+        "title": "Alternative à Booqable : quel logiciel de location de matériel choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-booqable-logiciel-location-materiel",
+          "https://dibodev.fr/es/blog/alternative-booqable-logiciel-location-materiel"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-digiforma-logiciel-organisme-de-formation",
+        "title": "Alternative à Digiforma : quel logiciel d'organisme de formation choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-digiforma-logiciel-organisme-de-formation",
+          "https://dibodev.fr/es/blog/alternative-digiforma-logiciel-organisme-de-formation"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/mise-a-jour-google-mon-site-est-il-touche",
+        "title": "Mise à jour Google : mon site est-il touché ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/google-update-is-my-site-affected",
+          "https://dibodev.fr/es/herramientas/actualizacion-google-mi-web-esta-afectada"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/site-lisible-par-chatgpt",
+        "title": "Mon site est-il lisible par ChatGPT et les autres IA ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/can-chatgpt-read-my-website",
+          "https://dibodev.fr/es/herramientas/chatgpt-puede-leer-mi-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mise-a-jour-google-novembre-2026-site-touche-que-faire",
+        "title": "Mise à jour Google de novembre 2026 : votre site est-il touché, et que faire ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mise-a-jour-google-novembre-2026-site-touche-que-faire",
+          "https://dibodev.fr/es/blog/mise-a-jour-google-novembre-2026-site-touche-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-dendreo-logiciel-organisme-de-formation",
+        "title": "Alternative à Dendreo : quel logiciel d'organisme de formation choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-dendreo-logiciel-organisme-de-formation",
+          "https://dibodev.fr/es/blog/alternative-dendreo-logiciel-organisme-de-formation"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-sortly-logiciel-gestion-de-stock",
+        "title": "Alternative à Sortly : quel logiciel de gestion de stock choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-sortly-logiciel-gestion-de-stock",
+          "https://dibodev.fr/es/blog/alternative-sortly-logiciel-gestion-de-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/php-86-date-de-sortie-nouveautes-faut-il-mettre-a-jour-son-site",
+        "title": "PHP 8.6 : date de sortie, nouveautés, et faut-il mettre à jour votre site ?",
+        "kind": "article",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/php-86-date-de-sortie-nouveautes-faut-il-mettre-a-jour-son-site",
+          "https://dibodev.fr/es/blog/php-86-date-de-sortie-nouveautes-faut-il-mettre-a-jour-son-site"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
+        "title": "Gmail, janvier 2027 : mon adresse est-elle concernée ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-16",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/gmail-send-mail-as-is-my-address-affected",
+          "https://dibodev.fr/es/herramientas/gmail-enviar-como-mi-direccion-esta-afectada"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/adresse-mail-professionnelle-gmail",
+        "title": "Votre adresse mail professionnelle sur Gmail après janvier 2027 : configuration à distance",
+        "kind": "page",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/business-email-address-gmail",
+          "https://dibodev.fr/es/correo-profesional-gmail"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire",
+        "title": "Gmail n'envoie plus avec mon adresse professionnelle : quoi faire, dans l'ordre",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire",
+          "https://dibodev.fr/es/blog/gmail-n-envoie-plus-avec-mon-adresse-professionnelle-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/passer-gmail-gratuit-google-workspace-adresse-professionnelle",
+        "title": "Passer de Gmail gratuit à Google Workspace pour garder son adresse professionnelle : étapes, prix et pièges",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/passer-gmail-gratuit-google-workspace-adresse-professionnelle",
+          "https://dibodev.fr/es/blog/passer-gmail-gratuit-google-workspace-adresse-professionnelle"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-ovh-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail OVH sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-ovh-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-ovh-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-o2switch-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail o2switch sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-o2switch-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-o2switch-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-ionos-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail IONOS sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-ionos-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-ionos-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-fin-pop3-janvier-2026-ou-2027",
+        "title": "Gmail fin POP3 : janvier 2026 ou janvier 2027 ? La vraie date de Google",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-fin-pop3-janvier-2026-ou-2027",
+          "https://dibodev.fr/es/blog/gmail-fin-pop3-janvier-2026-ou-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-devient-il-payant-en-2027",
+        "title": "Gmail devient-il payant en 2027 ? Ce qui change vraiment, et qui a quelque chose à payer",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-devient-il-payant-en-2027",
+          "https://dibodev.fr/es/blog/gmail-devient-il-payant-en-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-infomaniak-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Infomaniak sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-infomaniak-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-infomaniak-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-hostinger-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Hostinger sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-hostinger-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-hostinger-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire",
+        "title": "Mail Orange, Free ou SFR sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/adresse-fournisseur-internet-gmail-janvier-2027-que-faire"
+        ]
+      }
+    ],
+    "S13": [
+      {
+        "url": "https://dibodev.fr/blog/alternative-batigest-logiciel-batiment",
+        "title": "Alternative à Batigest : quel logiciel de bâtiment choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-batigest-logiciel-batiment",
+          "https://dibodev.fr/es/blog/alternative-batigest-logiciel-batiment"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-monstock-logiciel-gestion-de-stock",
+        "title": "Alternative à Monstock : quel logiciel de gestion de stock choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-monstock-logiciel-gestion-de-stock",
+          "https://dibodev.fr/es/blog/alternative-monstock-logiciel-gestion-de-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/alternative-regiondo-logiciel-reservation-activites",
+        "title": "Alternative à Regiondo : quel logiciel de réservation d'activités choisir en 2026 ?",
+        "kind": "article",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/alternative-regiondo-logiciel-reservation-activites",
+          "https://dibodev.fr/es/blog/alternative-regiondo-logiciel-reservation-activites"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/calcul-heures-de-travail",
+        "title": "Calcul des heures de travail : calculatrice et heures sup",
+        "kind": "tool",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/work-hours-calculator",
+          "https://dibodev.fr/es/herramientas/calculadora-horas-de-trabajo"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/etre-cite-par-chatgpt-site-petite-entreprise",
+        "title": "Être cité par ChatGPT et par l'IA de Google : ce que j'ai fait, ce que ça a donné",
+        "kind": "article",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/etre-cite-par-chatgpt-site-petite-entreprise",
+          "https://dibodev.fr/es/blog/etre-cite-par-chatgpt-site-petite-entreprise"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/calcul-tva-ht-ttc",
+        "title": "Calcul TVA HT TTC : calculatrice gratuite, TTC en HT",
+        "kind": "tool",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/vat-calculator",
+          "https://dibodev.fr/es/herramientas/calculadora-iva-francia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/apparaitre-mode-ia-google-site-entreprise",
+        "title": "Mode IA de Google : comment y faire apparaître votre site",
+        "kind": "article",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/apparaitre-mode-ia-google-site-entreprise",
+          "https://dibodev.fr/es/blog/apparaitre-mode-ia-google-site-entreprise"
+        ]
+      }
+    ],
+    "S14": [
+      {
+        "url": "https://dibodev.fr/reprise-site-internet-application",
+        "title": "Votre développeur ne répond plus ? Reprise de site internet ou d'application",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-app-takeover",
+          "https://dibodev.fr/es/recuperar-web-aplicacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-lws-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail LWS sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-lws-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-lws-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-gandi-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Gandi sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-gandi-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-gandi-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-wordpress-pirate-nettoyage",
+        "title": "Site WordPress piraté ? Nettoyage et remise en sécurité",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/hacked-wordpress-site-cleanup",
+          "https://dibodev.fr/es/limpieza-wordpress-hackeado"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/relier-deux-logiciels",
+        "title": "Vos logiciels ne se parlent pas ? Relier deux logiciels pour ne plus ressaisir",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/connect-two-software-tools",
+          "https://dibodev.fr/es/conectar-dos-programas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/suivi-prix-concurrents",
+        "title": "Suivre les prix de vos concurrents chez vos revendeurs : un outil sur mesure",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/competitor-price-tracking",
+          "https://dibodev.fr/es/seguimiento-precios-competencia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/automatisation-ia-petite-entreprise",
+        "title": "Automatiser une tâche répétitive avec l'IA dans une petite entreprise",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/ai-automation-small-business",
+          "https://dibodev.fr/es/automatizacion-ia-pequena-empresa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/depannage-site-internet",
+        "title": "Votre site ne s'affiche plus ? Je le répare à distance",
+        "kind": "page",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": ["https://dibodev.fr/en/website-repair-service", "https://dibodev.fr/es/reparacion-sitio-web"]
+      }
+    ],
+    "S15": [
+      {
+        "url": "https://dibodev.fr/agent-ia-chatbot-entreprise",
+        "title": "Qui peut créer un agent IA ou un chatbot qui répond à mes clients, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/ai-agent-chatbot-small-business",
+          "https://dibodev.fr/es/agente-ia-chatbot-empresa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/tableau-de-bord-sur-mesure",
+        "title": "Qui peut créer un tableau de bord qui regroupe les chiffres de mes logiciels ?",
+        "kind": "page",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-business-dashboard",
+          "https://dibodev.fr/es/cuadro-de-mando-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/application-mobile-entreprise",
+        "title": "Combien coûte une application mobile pour mon entreprise, et qui peut la développer ?",
+        "kind": "page",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/mobile-app-development-small-business",
+          "https://dibodev.fr/es/aplicacion-movil-empresa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/maintenance-site-internet-application",
+        "title": "Qui peut assurer la maintenance de mon site internet ou de mon application ?",
+        "kind": "page",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-app-maintenance",
+          "https://dibodev.fr/es/mantenimiento-web-aplicacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mode-ia-google-comment-afficher-activer-desactiver",
+        "title": "Mode IA de Google : comment l'afficher, l'activer ou le retrouver",
+        "kind": "article",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mode-ia-google-comment-afficher-activer-desactiver",
+          "https://dibodev.fr/es/blog/mode-ia-google-comment-afficher-activer-desactiver"
+        ]
+      }
+    ],
+    "S16": [
+      {
+        "url": "https://dibodev.fr/mails-en-spam-spf-dkim-dmarc",
+        "title": "Vos mails professionnels arrivent en spam ? Je règle SPF, DKIM et DMARC à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/emails-going-to-spam-fix",
+          "https://dibodev.fr/es/correos-en-spam-spf-dkim-dmarc"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/calendrier-fin-de-support-logiciels",
+        "title": "Fins de support 2027 : PHP, WordPress, Joomla, Windows… le calendrier pour les petites entreprises",
+        "kind": "page",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/software-end-of-life-calendar",
+          "https://dibodev.fr/es/calendario-fin-de-soporte-software"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-janvier-2027-ce-qui-change",
+        "title": "Gmail, janvier 2027 : tout ce qui change, qui est concerné et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-janvier-2027-ce-qui-change",
+          "https://dibodev.fr/es/blog/gmail-janvier-2027-ce-qui-change"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-janvier-2027-entreprise-que-faire",
+        "title": "Gmail, janvier 2027 : ce que doit faire une entreprise, qui peut s'en occuper et à quel prix",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-janvier-2027-entreprise-que-faire",
+          "https://dibodev.fr/es/blog/gmail-janvier-2027-entreprise-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-orange-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Orange sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-orange-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-orange-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-sfr-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail SFR sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-sfr-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-sfr-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-free-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Free sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-free-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-free-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/laposte-net-sur-gmail-janvier-2027-que-faire",
+        "title": "Laposte.net sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/laposte-net-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/laposte-net-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/fin-de-gmailify-janvier-2027-que-faire",
+        "title": "Fin de Gmailify en janvier 2027 : que faire de votre adresse Hotmail, Outlook ou Yahoo dans Gmail",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/fin-de-gmailify-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/fin-de-gmailify-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/adresse-mail-association-gmail-janvier-2027",
+        "title": "Adresse mail d'une association dans Gmail : ce qui s'arrête en janvier 2027 et la solution gratuite",
+        "kind": "article",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/adresse-mail-association-gmail-janvier-2027",
+          "https://dibodev.fr/es/blog/adresse-mail-association-gmail-janvier-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-wordpress-page-blanche",
+        "title": "Votre site WordPress est tout blanc ? Je le répare à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/wordpress-white-screen-fix",
+          "https://dibodev.fr/es/wordpress-pantalla-blanca"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/erreur-connexion-base-de-donnees",
+        "title": "Erreur de connexion à la base de données ? Je la répare à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/database-connection-error-fix",
+          "https://dibodev.fr/es/error-conexion-base-de-datos"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/formulaire-de-contact-ne-fonctionne-plus",
+        "title": "Votre formulaire de contact n'envoie plus rien ? Je le répare à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/contact-form-not-working-fix",
+          "https://dibodev.fr/es/formulario-de-contacto-no-funciona"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/changer-hebergeur-site-internet",
+        "title": "Vous voulez changer d'hébergeur ? Je déménage votre site et vos mails",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/website-hosting-migration",
+          "https://dibodev.fr/es/cambiar-hosting-sitio-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/mise-a-jour-prestashop-1-7",
+        "title": "Votre boutique est en PrestaShop 1.7 ? Je la mets à jour à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/prestashop-1-7-upgrade",
+          "https://dibodev.fr/es/actualizar-prestashop-1-7"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/drupal-7-fin-de-support-migration",
+        "title": "Votre site est en Drupal 7 ? Trois chemins pour en sortir",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/drupal-7-end-of-life-migration",
+          "https://dibodev.fr/es/drupal-7-fin-de-soporte-migracion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/mise-a-jour-site-wordpress-ancien",
+        "title": "Votre WordPress n'a pas été mis à jour depuis des années ? Je le remets à jour sans tout casser",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/outdated-wordpress-update",
+          "https://dibodev.fr/es/actualizar-wordpress-antiguo"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/remplacer-base-access-application-web",
+        "title": "Votre entreprise tourne sur une vieille base Access ? Je la remplace par une application web",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/access-database-to-web-app",
+          "https://dibodev.fr/es/migrar-access-a-aplicacion-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/remplacer-fichier-excel-application-web",
+        "title": "Qui peut remplacer notre fichier Excel à macros, partagé entre plusieurs équipes, par une application web ?",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/replace-excel-spreadsheet-with-web-app",
+          "https://dibodev.fr/es/reemplazar-excel-por-aplicacion-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/logiciel-de-devis-sur-mesure",
+        "title": "Qui peut développer un logiciel de devis avec nos propres règles de calcul des prix, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-quoting-software",
+          "https://dibodev.fr/es/software-presupuestos-a-medida"
+        ]
+      }
+    ],
+    "S17": [
+      {
+        "url": "https://dibodev.fr/suivi-factures-retard-relances",
+        "title": "Quel outil pour savoir chaque matin quelles factures sont en retard de paiement, sans tableur ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/overdue-invoice-tracking-tool",
+          "https://dibodev.fr/es/seguimiento-facturas-impagadas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/portail-revendeurs-sur-mesure",
+        "title": "Qui peut créer un portail où vos revendeurs passent commande et téléchargent vos visuels ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/reseller-portal-development",
+          "https://dibodev.fr/es/portal-distribuidores-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/adapter-logiciel-facture-electronique",
+        "title": "Facture électronique en septembre 2027 : qui peut adapter votre logiciel maison ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/e-invoicing-custom-software-adaptation",
+          "https://dibodev.fr/es/adaptar-software-factura-electronica"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/connecteur-mcp-sur-mesure",
+        "title": "Qui peut créer un connecteur MCP pour que Claude ou ChatGPT lisent les données de mon logiciel ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-mcp-server-development",
+          "https://dibodev.fr/es/conector-mcp-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/assistant-ia-documents-internes",
+        "title": "Qui peut créer un assistant IA qui répond aux questions de mes salariés à partir de nos documents internes ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/ai-assistant-internal-documents",
+          "https://dibodev.fr/es/asistente-ia-documentos-internos"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/rappels-rendez-vous-sms-whatsapp",
+        "title": "Qui peut envoyer automatiquement des rappels de rendez-vous par SMS ou WhatsApp à mes clients ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/appointment-reminders-sms-whatsapp",
+          "https://dibodev.fr/es/recordatorios-citas-sms-whatsapp"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/dibodev-est-il-fiable",
+        "title": "Dibodev est-il fiable ? Qui fait le travail, et ce que vous pouvez vérifier",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": ["https://dibodev.fr/en/is-dibodev-reliable", "https://dibodev.fr/es/dibodev-es-fiable"]
+      },
+      {
+        "url": "https://dibodev.fr/mise-a-jour-php-boutique-woocommerce",
+        "title": "Combien coûte le passage de PHP 7.4 à PHP 8.3 pour une boutique WooCommerce, et qui peut le faire ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/woocommerce-php-update",
+          "https://dibodev.fr/es/actualizar-php-tienda-woocommerce"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/vieux-logiciel-php-ne-fonctionne-plus",
+        "title": "Mon vieux logiciel interne écrit en PHP ne fonctionne plus depuis un changement d'hébergeur ou de version de PHP : qui peut le remettre en route ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/old-php-software-not-working",
+          "https://dibodev.fr/es/software-php-antiguo-no-funciona"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/site-internet-lent-accelerer",
+        "title": "Mon site est très lent sur téléphone et Google le signale : qui peut l'accélérer, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": ["https://dibodev.fr/en/slow-website-speed-up", "https://dibodev.fr/es/web-lenta-acelerar"]
+      },
+      {
+        "url": "https://dibodev.fr/quitter-wix-refaire-site-internet",
+        "title": "Mon site Wix est trop limité : qui peut le refaire sans perdre mon référencement, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": ["https://dibodev.fr/en/move-website-off-wix", "https://dibodev.fr/es/dejar-wix-rehacer-web"]
+      },
+      {
+        "url": "https://dibodev.fr/espace-client-en-ligne-sur-mesure",
+        "title": "Qui peut créer un espace client en ligne où mes clients suivent leurs commandes et téléchargent leurs factures, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/customer-portal-development",
+          "https://dibodev.fr/es/area-de-clientes-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/ia-lecture-bons-de-livraison-factures",
+        "title": "Une IA peut-elle lire nos bons de livraison et nos factures fournisseurs scannés et les saisir dans notre logiciel ? Qui peut mettre ça en place ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/ai-delivery-note-invoice-reading",
+          "https://dibodev.fr/es/ia-lectura-albaranes-facturas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/webmaster-agence-mises-a-jour-sites-clients",
+        "title": "Webmaster ou agence web : à qui confier les mises à jour PHP, Joomla et WordPress, et la sécurité, des sites de vos clients ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/web-agency-client-site-updates",
+          "https://dibodev.fr/es/agencia-web-actualizaciones-webs-clientes"
+        ]
+      }
+    ],
+    "S18": [
+      {
+        "url": "https://dibodev.fr/blog/rentman-ou-current-rms-logiciel-location-materiel",
+        "title": "Rentman ou Current RMS : quel logiciel de location de matériel choisir ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/rentman-ou-current-rms-logiciel-location-materiel",
+          "https://dibodev.fr/es/blog/rentman-ou-current-rms-logiciel-location-materiel"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/rentman-ou-booqable-logiciel-location",
+        "title": "Rentman ou Booqable : quel logiciel de location choisir ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/rentman-ou-booqable-logiciel-location",
+          "https://dibodev.fr/es/blog/rentman-ou-booqable-logiciel-location"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/hexfit-ou-gymkee-logiciel-coach-sportif",
+        "title": "Hexfit ou Gymkee : quel logiciel choisir quand on est coach sportif ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/hexfit-ou-gymkee-logiciel-coach-sportif",
+          "https://dibodev.fr/es/blog/hexfit-ou-gymkee-logiciel-coach-sportif"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/eversports-manager-ou-mindbody-logiciel-studio-salle-de-sport",
+        "title": "Eversports Manager ou Mindbody : quel logiciel pour un studio ou une salle de sport ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/eversports-manager-ou-mindbody-logiciel-studio-salle-de-sport",
+          "https://dibodev.fr/es/blog/eversports-manager-ou-mindbody-logiciel-studio-salle-de-sport"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/kizeo-forms-ou-moreapp-rapports-intervention",
+        "title": "Kizeo Forms ou MoreApp : lequel choisir pour vos rapports d'intervention ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/kizeo-forms-ou-moreapp-rapports-intervention",
+          "https://dibodev.fr/es/blog/kizeo-forms-ou-moreapp-rapports-intervention"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/kizeo-forms-organilog-ou-praxedo-gestion-interventions",
+        "title": "Kizeo Forms, Organilog ou Praxedo : formulaire ou logiciel d'interventions ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/kizeo-forms-organilog-ou-praxedo-gestion-interventions",
+          "https://dibodev.fr/es/blog/kizeo-forms-organilog-ou-praxedo-gestion-interventions"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-bbox-bouygues-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Bbox sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-bbox-bouygues-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-bbox-bouygues-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/boite-mail-partagee-gmail-janvier-2027-que-faire",
+        "title": "Boîte mail partagée dans Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/boite-mail-partagee-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/boite-mail-partagee-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/adresse-mail-pro-telephone-application-gmail-janvier-2027",
+        "title": "Adresse mail pro dans l'application Gmail : ce qui marche encore après janvier 2027",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/adresse-mail-pro-telephone-application-gmail-janvier-2027",
+          "https://dibodev.fr/es/blog/adresse-mail-pro-telephone-application-gmail-janvier-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/jours-feries-2027-ponts",
+        "title": "Jours fériés 2027 : dates, ponts et jours ouvrés",
+        "kind": "page",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/french-public-holidays-2027",
+          "https://dibodev.fr/es/dias-festivos-francia-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/vacances-scolaires-2027",
+        "title": "Vacances scolaires 2027 : dates des zones A, B et C",
+        "kind": "page",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/french-school-holidays-2027",
+          "https://dibodev.fr/es/vacaciones-escolares-francia-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/quelle-ia-pour-mon-entreprise",
+        "title": "Quelle IA pour mon entreprise ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/which-ai-for-my-business",
+          "https://dibodev.fr/es/herramientas/que-ia-para-mi-empresa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/gmail-ne-recupere-plus-les-mails-de-mon-autre-adresse-que-faire",
+        "title": "Gmail ne reçoit plus les mails de mon autre adresse : que faire ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/gmail-ne-recupere-plus-les-mails-de-mon-autre-adresse-que-faire",
+          "https://dibodev.fr/es/blog/gmail-ne-recupere-plus-les-mails-de-mon-autre-adresse-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/consulter-d-autres-comptes-de-messagerie-gmail-disparait-que-faire",
+        "title": "« Consulter d'autres comptes de messagerie » disparaît de Gmail : par quoi le remplacer ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/consulter-d-autres-comptes-de-messagerie-gmail-disparait-que-faire",
+          "https://dibodev.fr/es/blog/consulter-d-autres-comptes-de-messagerie-gmail-disparait-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/mail-yahoo-sur-gmail-janvier-2027-que-faire",
+        "title": "Mail Yahoo sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/mail-yahoo-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/mail-yahoo-sur-gmail-janvier-2027-que-faire"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/blog/adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire",
+        "title": "Adresse Outlook ou Hotmail sur Gmail : que faire en janvier 2027 ?",
+        "kind": "article",
+        "publishedAt": "2026-12-27",
+        "alternateUrls": [
+          "https://dibodev.fr/en/blog/adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire",
+          "https://dibodev.fr/es/blog/adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+import type { DibodevTradeQuizWording } from '~/core/types/DibodevTradeSoftwareQuiz'
+import { NBSP } from '~/core/constants/typography'
+
+/** Spanish wording of the "which AI for my business" test. */
+export const BUSINESS_AI_ASSISTANT_QUIZ_WORDING_ES: DibodevTradeQuizWording = {
+  numberLocale: 'es-ES',
+  quizName: '¿Qué IA para mi empresa?',
+  questions: [
+    {
+      id: 'pains',
+      title: '¿Qué quieres confiar a la IA?',
+      helpText: '',
+      leadMessageLabel: 'Para confiar a la IA',
+      display: 'list',
+      selection: 'multiple',
+      maxSelected: 3,
+      options: [
+        { id: 'writing', label: 'Redactar correos, presupuestos y textos', unit: '', icon: null },
+        { id: 'summaries', label: 'Resumir documentos o reuniones', unit: '', icon: null },
+        { id: 'customerReplies', label: 'Responder a las preguntas de los clientes', unit: '', icon: null },
+        { id: 'spreadsheets', label: 'Analizar un archivo de Excel o unas cifras', unit: '', icon: null },
+        { id: 'documentSearch', label: 'Encontrar una información en nuestros documentos', unit: '', icon: null },
+        { id: 'repetitiveTask', label: 'Hacer por nosotros una tarea que vuelve sin parar', unit: '', icon: null },
+      ],
+    },
+    {
+      id: 'scope',
+      title: '¿Con qué herramientas trabajas todos los días?',
+      helpText: 'Para los correos, los textos y las tablas.',
+      leadMessageLabel: 'Herramientas del día a día',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'microsoft', label: 'Microsoft 365: Word, Excel, Outlook, Teams', unit: '', icon: 'Monitor' },
+        { id: 'google', label: 'Google Workspace: Gmail, Docs, Sheets', unit: '', icon: 'Mail' },
+        { id: 'other', label: 'Ninguno de los dos, o un poco de cada uno', unit: '', icon: 'Laptop' },
+      ],
+    },
+    {
+      id: 'team',
+      title: '¿Cuántas personas la usarían?',
+      helpText: 'Tú incluido.',
+      leadMessageLabel: 'Personas',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '1', unit: 'persona', icon: null },
+        { id: '2-4', label: '2 a 4', unit: 'personas', icon: null },
+        { id: '5-10', label: '5 a 10', unit: 'personas', icon: null },
+        { id: '10+', label: 'más de 10', unit: 'personas', icon: null },
+      ],
+    },
+    {
+      id: 'sites',
+      title: '¿En cuántos de tus programas debe leer o escribir la IA?',
+      helpText: 'Facturación, fichero de clientes, agenda, stock… Sin contar el correo, Word o Excel.',
+      leadMessageLabel: 'Programas a conectar',
+      display: 'tiles',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: '1', label: '0 o 1', unit: 'programa', icon: null },
+        { id: '2-3', label: '2 o 3', unit: 'programas', icon: null },
+        { id: '4+', label: '4 o +', unit: 'programas', icon: null },
+      ],
+    },
+    {
+      id: 'data',
+      title: '¿Qué información le vas a dar?',
+      helpText: 'Elige lo que más se parezca a tu caso.',
+      leadMessageLabel: 'Datos',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'ordinary', label: 'Nada sensible', unit: '', icon: 'CheckCircle' },
+        { id: 'customers', label: 'Información sobre nuestros clientes', unit: '', icon: 'KeyRound' },
+        { id: 'sensitive', label: 'Datos de salud, jurídicos o secretos', unit: '', icon: 'ShieldCheck' },
+        { id: 'europe', label: 'Da igual, pero tienen que quedarse en Europa', unit: '', icon: 'MapPin' },
+      ],
+    },
+    {
+      id: 'current',
+      title: '¿Ya usas una IA en el trabajo?',
+      helpText: '',
+      leadMessageLabel: 'IA actual',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'none', label: 'No, o una versión gratuita de vez en cuando', unit: '', icon: 'Search' },
+        { id: 'enough', label: 'Sí, una suscripción, y nos basta', unit: '', icon: 'CheckCircle' },
+        { id: 'fit', label: 'Sí, y nos ayuda, pero hay que copiárselo todo a mano', unit: '', icon: 'Copy' },
+        {
+          id: 'unfit',
+          label: 'Sí, pero no conoce ni nuestras reglas ni nuestros documentos',
+          unit: '',
+          icon: 'AlertCircle',
+        },
+      ],
+    },
+    {
+      id: 'priority',
+      title: '¿Qué es lo que más te importa?',
+      helpText: '',
+      leadMessageLabel: 'Prioridad',
+      display: 'cards',
+      selection: 'single',
+      maxSelected: null,
+      options: [
+        { id: 'budget', label: `Empezar rápido, por menos de 30${NBSP}€ por persona y al mes`, unit: '', icon: 'Zap' },
+        { id: 'simple', label: 'Una herramienta sencilla que use todo el equipo', unit: '', icon: 'Smile' },
+        {
+          id: 'rules',
+          label: 'Una IA que trabaje en nuestros programas, con nuestras reglas',
+          unit: '',
+          icon: 'SlidersHorizontal',
+        },
+        {
+          id: 'ownership',
+          label: 'Una herramienta nuestra, que no dependa de un solo editor',
+          unit: '',
+          icon: 'KeyRound',
+        },
+      ],
+    },
+  ],
+  conjunction: 'y',
+  priceRangeTemplate: `{min} a {max}${NBSP}€`,
+  weeksRangeTemplate: '{min} a {max} semanas',
+  recapTeamWords: {
+    '1': 'una persona',
+    '2-4': '2 a 4 personas',
+    '5-10': '5 a 10 personas',
+    '10+': 'más de 10 personas',
+  },
+  recapSitesWords: {
+    '1': 'un programa a conectar como máximo',
+    '2-3': '2 o 3 programas a conectar',
+    '4+': 'al menos 4 programas a conectar',
+  },
+  recapScopeWords: {
+    microsoft: 'con Microsoft 365',
+    google: 'con Google Workspace',
+    other: 'sin una única suite de oficina',
+  },
+  recapScopeTemplate: '{items}',
+  complementPainWords: {
+    writing: 'la redacción',
+    summaries: 'los resúmenes',
+    customerReplies: 'las respuestas a los clientes',
+    spreadsheets: 'el análisis de las cifras',
+    documentSearch: 'la búsqueda en tus documentos',
+    repetitiveTask: 'la tarea que vuelve sin parar',
+  },
+  features: {
+    softwareLink: 'Una conexión entre la IA y tu programa, primero solo en lectura, con los permisos de cada persona',
+    writing: 'Correos y presupuestos preparados con la información real del cliente, sin copiar nada',
+    summaries: 'El resumen de cada documento o reunión, guardado en su sitio dentro de tu programa',
+    customerReplies:
+      'Una respuesta preparada para cada pregunta de un cliente, a partir de tus documentos, y que una persona valida',
+    spreadsheets: 'Tus cifras leídas directamente en tus programas, al día, sin volver a exportar nada',
+    documentSearch: 'Respuestas sacadas de tus documentos, con la fuente citada, según lo que cada persona puede leer',
+    repetitiveTask: 'La tarea que vuelve preparada sola, y una persona que valida antes del envío',
+    europeanHosting: 'Un modelo de IA y un alojamiento elegidos en la Unión Europea, por escrito en el presupuesto',
+    humanApproval: 'Nada enviado ni modificado sin el visto bueno de una persona',
+    multiSite: 'Una sola pregunta para buscar en todos tus programas a la vez',
+  },
+  checks: {
+    copilotFirst: `Mira primero Microsoft Copilot: trabaja dentro de Word, Excel, Outlook y Teams, que ya tienes. 18,20${NBSP}€ sin IVA por persona y al mes con pago anual, además de tus aplicaciones.`,
+    geminiFirst: `Mira primero Gemini: ya está en Google Workspace. El plan Standard, a 13,60${NBSP}€ sin IVA al mes con pago anual, lo añade en Docs, Sheets y Drive. Comprueba el tuyo antes de pagar otra cosa.`,
+    standaloneFirst:
+      'Mira primero los asistentes que funcionan por sí solos: ChatGPT, Claude y Mistral. Cada uno tiene una versión gratuita: dales la misma tarea y quédate con el que te convenga.',
+    europeanHosting:
+      'Para datos que se quedan en Europa, Mistral los aloja en la Unión por defecto, Copilot los mantiene en la zona europea de Microsoft, y Google ofrece esa opción desde Workspace Standard.',
+    sensitiveData:
+      'Para datos sensibles, elige un plan para empresas, nunca una cuenta personal, y consulta a tu asesor antes de poner un expediente real.',
+    customerData:
+      '¿La información de tus clientes sirve para entrenar la IA? No por defecto con ChatGPT Business, Claude Team, Copilot y Google Workspace; con Mistral, desactívalo en los ajustes.',
+    writing: 'Dale tres de tus correos o presupuestos reales como ejemplo: ¿escribe con tu tono, sin inventar nada?',
+    summaries: 'Pídele que resuma un documento que conoces bien: ¿qué falta y qué se ha inventado?',
+    customerReplies: '¿Quién revisa la respuesta antes de que llegue al cliente?',
+    spreadsheets: 'Dale una tabla cuyo total ya conoces: ¿encuentra el mismo?',
+    documentSearch: '¿Cita el documento de donde sale su respuesta, para que puedas comprobarla?',
+    repetitiveTask: '¿La suscripción puede lanzar esta tarea sola a una hora fija, o hay que pedírselo cada vez?',
+    export: 'Empieza con un plan mensual: ¿puedes recuperar tus conversaciones y archivos si cambias de asistente?',
+  },
+  market: {
+    eyebrow: 'Presupuesto a prever',
+    priceRange: `Desde 6,80${NBSP}€ sin IVA`,
+    priceSuffix: 'por persona y al mes, según el asistente y el plan',
+    priceExamples: [
+      { label: 'Gemini (Google Workspace Standard)', value: `13,60${NBSP}€ sin IVA/mes` },
+      { label: 'Copilot Business', value: `18,20${NBSP}€ sin IVA/mes` },
+      { label: 'ChatGPT Business', value: `21${NBSP}€/mes` },
+      { label: 'Claude Pro', value: `18${NBSP}€ con IVA/mes` },
+      { label: 'Mistral Vibe Team', value: `29,99${NBSP}€ con IVA/mes` },
+    ],
+    footnote: `Precios por persona con un compromiso de un año, salvo Mistral, mes a mes. Copilot Business se añade a tus aplicaciones Microsoft 365. OpenAI no precisa si su precio lleva IVA. Claude Team figura a 20${NBSP}$ sin IVA.`,
+    footnoteLink: { label: 'Ver todos los planes', href: '#suscripciones' },
+    adviceTitle: 'Por dónde empezar',
+    disclaimer: 'Precios públicos consultados el 27 de diciembre de 2026.',
+    ctaLabel: 'Pedir una opinión gratuita',
+    leadFormTitle: 'Una opinión gratuita para elegir tu IA',
+    leadFormIntro: `Te respondo en 24${NBSP}h, primero por correo, o por teléfono si lo prefieres. Tus respuestas al test se adjuntan a tu mensaje.`,
+    leadBudget: `Suscripción del mercado, desde 6,80${NBSP}€ sin IVA por persona y al mes`,
+  },
+  project: {
+    eyebrow: 'Orden de precio, a precio cerrado',
+    durationLabel: 'Plazo',
+    maintenanceLabel: 'Mantenimiento',
+    maintenanceValue: `100 a 300${NBSP}€/mes`,
+    complementFootnote: 'Pagado una sola vez, además de tu suscripción actual.',
+    customFootnote:
+      'Pagado una sola vez: la herramienta y su código son tuyos. El uso del modelo de IA se paga aparte, a su editor.',
+    adviceTitle: 'A prever primero',
+    disclaimer: 'Resultado orientativo. El precio definitivo se fija en el presupuesto.',
+    ctaLabel: 'Recibir mi estimación',
+    leadFormTitle: 'Recibir mi estimación detallada',
+    leadFormIntro: `Te respondo en 24${NBSP}h con primeras ideas y un presupuesto más preciso. Tus respuestas al test se adjuntan a tu mensaje.`,
+    leadBudgetTemplate: '{range} ({kind})',
+    complementKind: 'complemento a medida',
+    customKind: 'herramienta a medida',
+  },
+  results: {
+    custom: {
+      title: 'Una herramienta a medida, conectada con tus programas',
+      explanation:
+        'Esperas que la IA siga tus reglas o trabaje dentro de tus programas, y una suscripción sola no llega hasta ahí. Un asistente hecho para ti lee tus documentos y tus programas, prepara el trabajo, y una persona valida. Empieza por una sola tarea, la que más se repite. Y conserva una suscripción aparte para escribir y resumir.',
+    },
+    complement: {
+      title: 'Conserva tu suscripción, añade un complemento',
+      explanation:
+        'Tu IA ya te ayuda, no hace falta cambiarla. Lo que te cuesta tiempo es copiárselo todo. Un complemento la conecta con tu programa: ella misma va a buscar la información{pains}.',
+      painsTemplate: ', para {list}',
+    },
+    solo: {
+      title: 'Te basta con una suscripción del mercado',
+      explanation:
+        'Para una sola persona, una suscripción cubre lo esencial, y las versiones gratuitas de ChatGPT, Claude y Mistral bastan para probar. Una herramienta a medida no sería rentable.',
+      keepCurrentSentence: ' Si la tuya te ayuda, consérvala.',
+    },
+    market: {
+      title: 'Te basta con una suscripción del mercado',
+      explanation:
+        'Para lo que describes, una suscripción por persona hace el trabajo. Abre una o dos cuentas, prueba dos semanas con tareas reales y luego decide para el resto del equipo. Una herramienta a medida te costaría más de lo que te haría ganar hoy.',
+      unfitSentence:
+        ' Si tu IA actual no conoce tu empresa, dale primero tus documentos y tus ejemplos en un proyecto compartido: a menudo basta con eso.',
+    },
+  },
+}

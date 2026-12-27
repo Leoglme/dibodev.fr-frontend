@@ -9,6 +9,8 @@ export type ShareImagePage =
   | 'websitePriceBarometer'
   | 'townHallWebsitesStudy'
   | 'softwareEndOfLifeCalendar'
+  | 'publicHolidays2027'
+  | 'schoolHolidays2027'
   | 'publicAid'
   | 'projects'
   | 'blog'

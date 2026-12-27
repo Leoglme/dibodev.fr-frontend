@@ -111,5 +111,6 @@ export type DibodevSoftwareToolPageSectionsProps = {
   page: DibodevSoftwareToolPageContent
   quiz: DibodevQuizDefinition
   trackingLocation: string
-  tradeWebsiteTeaser: DibodevToolTeaserContent | null
+  /** Dibodev service shown under the comparison: the website for that trade, or another offer the test leads to. */
+  relatedServiceTeaser: DibodevToolTeaserContent | null
 }

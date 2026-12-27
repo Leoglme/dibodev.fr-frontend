@@ -86,8 +86,8 @@
     <template #footer>
       <div class="grid gap-4">
         <DibodevToolTeaser
-          v-if="props.tradeWebsiteTeaser"
-          :teaser="props.tradeWebsiteTeaser"
+          v-if="props.relatedServiceTeaser"
+          :teaser="props.relatedServiceTeaser"
           :trackingLocation="props.trackingLocation"
           tone="white"
         />
@@ -190,7 +190,7 @@ const props: DibodevSoftwareToolPageSectionsProps = defineProps({
     type: String as PropType<string>,
     required: true,
   },
-  tradeWebsiteTeaser: {
+  relatedServiceTeaser: {
     type: Object as PropType<DibodevToolTeaserContent | null>,
     default: null,
   },

@@ -19,6 +19,8 @@
         "websitePriceBarometer": "Prix d’un site internet",
         "townHallWebsitesStudy": "Sites des mairies : l’étude 2026",
         "softwareEndOfLifeCalendar": "Calendrier des fins de support",
+        "publicHolidays2027": "Jours fériés et ponts 2027",
+        "schoolHolidays2027": "Vacances scolaires 2027",
         "publicAid": "Aides pour votre site ou logiciel",
         "blog": "Le blog : web, IA et outils métier"
       }
@@ -255,6 +257,8 @@
     "aiDocumentReading": "Bons de livraison et factures lus par l’IA",
     "webAgencyPartner": "Webmasters et agences : sites de vos clients",
     "endOfLifeCalendar": "Calendrier des fins de support",
+    "publicHolidays2027": "Jours fériés et ponts 2027",
+    "schoolHolidays2027": "Vacances scolaires 2027",
     "pricing": "Tarifs",
     "about": "À propos",
     "dibodevReliability": "Dibodev est-il fiable ?",
@@ -285,6 +289,7 @@
       "hairSalonSoftware": "Logiciel pour salon de coiffure",
       "lodgingSoftware": "Logiciel pour gîte et hôtel",
       "timeTrackingSoftware": "Logiciel de pointage et de planning",
+      "businessAiAssistant": "Quelle IA pour mon entreprise ?",
       "bodyShopSoftware": "Logiciel pour carrosserie",
       "inventoryManagementSoftware": "Logiciel de gestion de stock",
       "eInvoicingScope": "Facture électronique : suis-je concerné ?",
@@ -1286,7 +1291,7 @@
     "activity": {
       "title": "Activité et assurance",
       "description": "Développeur full‑stack web, IA et mobile en freelance.",
-      "insurance": "Léo Guillaume est assuré en responsabilité civile professionnelle (RC Pro). L'attestation de son assureur est envoyée sur simple demande."
+      "insurance": "Léo Guillaume est assuré en responsabilité civile professionnelle (RC Pro), par un contrat souscrit chez Orus. L'attestation d'assurance est envoyée sur simple demande."
     },
     "intro": "Les informations légales du site dibodev.fr : éditeur, hébergeur, activité et assurance."
   },
@@ -1366,7 +1371,9 @@
       "panelLine": "Le back-office de dibodev.fr : articles, référencement et performances au même endroit.",
       "panelModules": {
         "weeklyPoints": "Points hebdo",
+        "weeklyStats": "Statistiques",
         "articles": "Articles",
+        "siteEditor": "Éditeur du site",
         "translations": "Traductions",
         "search": "Requêtes Google",
         "indexing": "Indexation",

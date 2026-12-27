@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="plumbing_heating_software"
-    :tradeWebsiteTeaser="PLUMBER_WEBSITE_TEASER"
+    :relatedServiceTeaser="PLUMBER_WEBSITE_TEASER"
   />
 </template>
 

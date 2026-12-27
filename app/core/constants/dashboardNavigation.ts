@@ -20,6 +20,16 @@ export const DASHBOARD_WEEKLY_POINTS_ITEM: DashboardNavItem = {
   matches: [],
 }
 
+/** Weekly statistics entry: every figure charted from the first point to the latest, and the pages each point put online. */
+export const DASHBOARD_WEEKLY_STATS_ITEM: DashboardNavItem = {
+  key: 'weeklyStats',
+  label: 'Statistiques',
+  path: '/dashboard/weekly-stats',
+  icon: 'chart-column',
+  tone: 'green',
+  matches: [],
+}
+
 /** Articles entry: the list, the editor and the legacy publication page. */
 export const DASHBOARD_ARTICLES_ITEM: DashboardNavItem = {
   key: 'articles',
@@ -82,7 +92,10 @@ export const DASHBOARD_AUDIT_ITEM: DashboardNavItem = {
 
 /** Sidebar groups, in display order (same order as the weekly review: measure, content, Google). */
 export const DASHBOARD_NAV_GROUPS: DashboardNavGroup[] = [
-  { label: 'Pilotage', items: [DASHBOARD_OVERVIEW_ITEM, DASHBOARD_WEEKLY_POINTS_ITEM] },
+  {
+    label: 'Pilotage',
+    items: [DASHBOARD_OVERVIEW_ITEM, DASHBOARD_WEEKLY_POINTS_ITEM, DASHBOARD_WEEKLY_STATS_ITEM],
+  },
   { label: 'Contenu', items: [DASHBOARD_ARTICLES_ITEM, DASHBOARD_SITE_EDITOR_ITEM, DASHBOARD_TRANSLATIONS_ITEM] },
   { label: 'Google', items: [DASHBOARD_SEARCH_ITEM, DASHBOARD_INDEXING_ITEM, DASHBOARD_AUDIT_ITEM] },
 ]

@@ -12,8 +12,8 @@ export type DibodevTradeAnswerRule = {
 }
 
 /**
- * What a trade test does with the answers, the same in every language. The questions always use the ids `team`,
- * `sites`, `scope`, `pains`, `current` and `priority`.
+ * What a trade test does with the answers, the same in every language. Every test asks `team`, `sites`, `scope`,
+ * `pains`, `current` and `priority`; a test may add questions of its own, read only by its rules.
  */
 export type DibodevTradeQuizConfig = {
   id: string
@@ -39,8 +39,8 @@ export type DibodevTradeResultFollowUp = {
 }
 
 /**
- * Every text of a trade test in one language. `features` and `checks` also hold the `multiSite`, `primary` and
- * `export` entries; templates hold `{min}`, `{max}`, `{items}`, `{list}`, `{pains}`, `{range}` or `{kind}` placeholders.
+ * Every text of a trade test in one language. `features` and `checks` also hold the `multiSite` and `export`
+ * entries, and `primary` when the test has one first check for everybody; templates hold `{min}`, `{max}`, `{items}`, `{list}`, `{pains}`, `{range}` or `{kind}` placeholders.
  */
 export type DibodevTradeQuizWording = {
   numberLocale: string

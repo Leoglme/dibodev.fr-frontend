@@ -177,7 +177,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_EN: DibodevReliabilityPageContent 
       {
         question: 'Does Dibodev have professional liability insurance?',
         answer:
-          'Yes. I have professional liability insurance (RC Pro, in France), and I send you the certificate from my insurer on request, before you sign or for the supplier registration of your purchasing department.',
+          'Yes. I have professional liability insurance (RC Pro, in France), under a policy taken out with Orus, and I send you the insurance certificate on request, before you sign or for the supplier registration of your purchasing department.',
       },
       {
         question: 'How is the price set?',

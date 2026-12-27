@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "points": [
     {
       "id": "S1",
@@ -1914,6 +1914,10 @@
         "contactRequests": {
           "value": 3,
           "origin": "measured"
+        },
+        "aiNamedAnswers": {
+          "value": 4,
+          "origin": "measured"
         }
       },
       "explanations": [
@@ -2059,7 +2063,8 @@
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 6
+          "goal": 6,
+          "metric": "aiNamedAnswers"
         },
         {
           "label": "Téléchargements de modèles",
@@ -2253,6 +2258,18 @@
         "contactRequests": {
           "value": 2,
           "origin": "measured"
+        },
+        "aiPagesRead": {
+          "value": 112,
+          "origin": "measured"
+        },
+        "aiNamedAnswers": {
+          "value": 9,
+          "origin": "measured"
+        },
+        "toolTestsStarted": {
+          "value": 19,
+          "origin": "measured"
         }
       },
       "explanations": [
@@ -2386,11 +2403,13 @@
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 12
+          "goal": 12,
+          "metric": "aiNamedAnswers"
         },
         {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 150
+          "goal": 150,
+          "metric": "aiPagesRead"
         },
         {
           "label": "Téléchargements de modèles",
@@ -2399,7 +2418,8 @@
         },
         {
           "label": "Tests lancés",
-          "goal": 30
+          "goal": 30,
+          "metric": "toolTestsStarted"
         },
         {
           "label": "Demandes sérieuses",
@@ -2621,6 +2641,26 @@
           "value": 1,
           "origin": "measured",
           "note": "un formulaire envoyé par une personne qui essayait un test, sans projet : aucune demande sérieuse"
+        },
+        "googleCoreImpressions": {
+          "value": 26896,
+          "origin": "measured"
+        },
+        "googleCoreClicks": {
+          "value": 190,
+          "origin": "measured"
+        },
+        "aiPagesRead": {
+          "value": 131,
+          "origin": "measured"
+        },
+        "aiNamedAnswers": {
+          "value": 8,
+          "origin": "measured"
+        },
+        "toolTestsStarted": {
+          "value": 6,
+          "origin": "measured"
         }
       },
       "explanations": [
@@ -2752,7 +2792,8 @@
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité et hors articles Mode IA",
-          "goal": 29500
+          "goal": 29500,
+          "metric": "googleCoreImpressions"
         },
         {
           "label": "Impressions Google hors sécurité",
@@ -2796,11 +2837,13 @@
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 10
+          "goal": 10,
+          "metric": "aiNamedAnswers"
         },
         {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 150
+          "goal": 150,
+          "metric": "aiPagesRead"
         },
         {
           "label": "Téléchargements de modèles",
@@ -2809,7 +2852,8 @@
         },
         {
           "label": "Tests lancés",
-          "goal": 12
+          "goal": 12,
+          "metric": "toolTestsStarted"
         },
         {
           "label": "Demandes sérieuses",
@@ -3132,6 +3176,26 @@
           "value": 2,
           "origin": "measured",
           "note": "une par téléphone après une visite venue de ChatGPT, une par l’assistant du site ; les six formulaires de la semaine étaient des sollicitations"
+        },
+        "googleCoreImpressions": {
+          "value": 28922,
+          "origin": "measured"
+        },
+        "googleCoreClicks": {
+          "value": 187,
+          "origin": "measured"
+        },
+        "aiPagesRead": {
+          "value": 179,
+          "origin": "measured"
+        },
+        "aiNamedAnswers": {
+          "value": 7,
+          "origin": "measured"
+        },
+        "toolTestsStarted": {
+          "value": 9,
+          "origin": "measured"
         }
       },
       "explanations": [
@@ -3239,11 +3303,13 @@
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité et hors articles Mode IA",
-          "goal": 31000
+          "goal": 31000,
+          "metric": "googleCoreImpressions"
         },
         {
           "label": "Clics Google hors sécurité et hors articles Mode IA",
-          "goal": 200
+          "goal": 200,
+          "metric": "googleCoreClicks"
         },
         {
           "label": "Impressions Google hors sécurité",
@@ -3287,7 +3353,8 @@
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 9
+          "goal": 9,
+          "metric": "aiNamedAnswers"
         },
         {
           "label": "Questions des sept pages du 20 décembre où ChatGPT nomme Dibodev, sur 8",
@@ -3299,7 +3366,8 @@
         },
         {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 195
+          "goal": 195,
+          "metric": "aiPagesRead"
         },
         {
           "label": "Téléchargements de modèles",
@@ -3308,7 +3376,8 @@
         },
         {
           "label": "Tests lancés",
-          "goal": 12
+          "goal": 12,
+          "metric": "toolTestsStarted"
         },
         {
           "label": "Demandes sérieuses",
@@ -3601,6 +3670,26 @@
           "value": 3,
           "origin": "measured",
           "note": "deux venues d’un test par métier (une par Bing, une par ChatGPT, encore à qualifier), une venue des guides Gmail"
+        },
+        "googleCoreImpressions": {
+          "value": 34965,
+          "origin": "measured"
+        },
+        "googleCoreClicks": {
+          "value": 231,
+          "origin": "measured"
+        },
+        "aiPagesRead": {
+          "value": 454,
+          "origin": "measured"
+        },
+        "aiNamedAnswers": {
+          "value": 10,
+          "origin": "measured"
+        },
+        "toolTestsStarted": {
+          "value": 9,
+          "origin": "measured"
         }
       },
       "explanations": [
@@ -3657,13 +3746,42 @@
         {
           "kind": "update",
           "title": "Gmail : Google a changé d’avis, toute la série est corrigée",
-          "detail": "La page d’aide de Google, mise à jour le 16 décembre, dit que « Envoyer en tant que » reste : seule la relève des mails et Gmailify s’arrêtent en janvier 2027. Le test, la page de service, l’alerte e-mail et le guide de référence sont réécrits dans les trois langues ; les 19 autres guides portent une note de mise à jour datée en tête.",
+          "detail": "La page d’aide de Google, mise à jour le 16 décembre, dit que « Envoyer en tant que » reste : seule la relève des mails et Gmailify s’arrêtent en janvier 2027. Le test, la page de service, l’alerte e-mail et le guide de référence sont réécrits dans les trois langues ; les 19 autres guides sont réécrits un par un dans les trois langues.",
           "url": "https://dibodev.fr/blog/gmail-janvier-2027-ce-qui-change"
         },
         {
           "kind": "update",
           "title": "Le test gratuit affiché en tête de 39 articles",
           "detail": "Vingt-deux comparatifs « alternative à » et les huit guides Gmail du 14 décembre n’affichaient aucun encart vers leur test. Ajouté pour eux et pour les neuf articles du jour."
+        },
+        {
+          "kind": "page",
+          "title": "Guides Gmail, quatrième série",
+          "detail": "Gmail ne reçoit plus les mails de mon autre adresse, « Consulter d’autres comptes de messagerie » disparaît, adresse Yahoo, adresse Outlook ou Hotmail : quatre guides écrits à partir des pages d’aide de Google, de Yahoo et de Microsoft. Dans les trois langues.",
+          "url": "https://dibodev.fr/blog/gmail-ne-recupere-plus-les-mails-de-mon-autre-adresse-que-faire"
+        },
+        {
+          "kind": "page",
+          "title": "Nouveau type de page : les dates de 2027",
+          "detail": "Jours fériés, ponts et jours ouvrés de chaque mois, puis vacances scolaires des trois zones avec les semaines où tout le monde demande ses congés. Dates reprises des pages officielles, modèles gratuits et test de planning au bas de chaque page. Dans les trois langues.",
+          "url": "https://dibodev.fr/jours-feries-2027-ponts"
+        },
+        {
+          "kind": "page",
+          "title": "Nouveau test : « Quelle IA pour mon entreprise ? »",
+          "detail": "Sept questions, puis un des trois avis : un abonnement suffit, un complément relié à vos logiciels, ou un outil sur mesure. Avec les prix publics de ChatGPT, Copilot, Gemini, Claude et Mistral relevés chez les éditeurs, et où vont les données. Dans les trois langues.",
+          "url": "https://dibodev.fr/outils/quelle-ia-pour-mon-entreprise"
+        },
+        {
+          "kind": "update",
+          "title": "Assurance professionnelle et offre Gmail",
+          "detail": "Le contrat d’assurance est nommé dans les mentions légales, sur la page de confiance et dans le fichier lu par les IA. Sur la page de service Gmail, l’offre mise en avant est celle qui garde le Gmail gratuit.",
+          "url": "https://dibodev.fr/dibodev-est-il-fiable"
+        },
+        {
+          "kind": "action",
+          "title": "Tableau de bord : une page de statistiques des points hebdo",
+          "detail": "Le tableau du point avec chaque objectif, douze graphiques du premier au dernier point avec l’objectif suivant, et la liste des pages créées à chaque point avec leurs impressions et leurs clics dans Google."
         }
       ],
       "decisions": [
@@ -3674,55 +3792,60 @@
         "Neuf articles cette semaine au lieu de seize pages : les seize pages du 20 décembre n’ont donné ni trafic ni demande en une semaine, alors que les articles portent la hausse et sont ce que les IA lisent.",
         "Pas de nouveau test par métier : les trois derniers (bâtiment, coiffure, gîtes) sont indexés sans être montrés.",
         "Aucun changement sur la page de l’outil « mise à jour Google » : celle de janvier n’a pas commencé.",
-        "Gmail : les 19 guides qui annonçaient la fin de l’envoi gardent leur adresse et reçoivent une note datée plutôt qu’une réécriture à la hâte ; ils seront réécrits un par un. Les prix de l’intervention ne changent pas."
+        "Gmail : les 19 guides qui annonçaient la fin de l’envoi gardent leur adresse et sont réécrits un par un, dans les trois langues, dès le 27 décembre. Les prix de l’intervention ne changent pas.",
+        "Objectifs Google du prochain point relevés de 8 à 12 % au-dessus du résultat : le programme du 27 décembre a doublé dans la soirée, et les deux dernières semaines ont fait plus de 15 %.",
+        "Titres anglais et espagnols du modèle « calendrier 2027 » laissés tels quels malgré la nouvelle page des jours fériés : ce modèle est jugé le 17 janvier, on ne change pas son titre en cours de test."
       ],
       "followUps": [
         "Reposer le 3 janvier les douze questions, les questions des pages du 14 et du 20 décembre, et relever le départ des six questions « face-à-face ».",
         "Commencer le test par les 14 questions que ChatGPT n’a pas eues le 27 décembre.",
         "Juger le 3 janvier les huit pages du 14 décembre, les titres des guides PHP et les tests coiffure et gîtes.",
         "Relire l’indexation des deux pages vues comme doublons et des neuf articles du jour ; demander ensuite les pages en anglais et en espagnol restées inconnues de Google.",
-        "Écrire le nom de l’assureur dans les mentions légales et sur la page de confiance, dès qu’il est connu.",
-        "Réécrire un par un les 19 guides Gmail qui portent la note de mise à jour, en commençant par les plus lus.",
         "Relire la page d’aide de Google sur Gmail au début de chaque point, et déclencher l’alerte e-mail le jour où Google donne une date.",
         "Mettre à jour les comparatifs « alternative à » dont les prix ont changé chez l’éditeur, et relire le face-à-face Kizeo Forms ou MoreApp après la hausse du 1er janvier.",
-        "Ajouter une ligne à l’outil « mise à jour Google » le jour où celle de janvier commence."
+        "Ajouter une ligne à l’outil « mise à jour Google » le jour où celle de janvier commence.",
+        "Relier entre eux les quatre guides Gmail du 28 décembre, et les deux derniers depuis le guide sur Gmailify.",
+        "Ajouter depuis le modèle « calendrier 2027 » un lien vers les pages des jours fériés et des vacances scolaires.",
+        "Relever les prix du test « Quelle IA pour mon entreprise ? » au premier point de chaque mois : ces formules changent souvent."
       ],
       "nextTargets": [
         {
           "label": "Impressions Google hors sécurité et hors articles Mode IA",
-          "goal": 37800
+          "goal": 39200,
+          "metric": "googleCoreImpressions"
         },
         {
           "label": "Clics Google hors sécurité et hors articles Mode IA",
-          "goal": 250
+          "goal": 259,
+          "metric": "googleCoreClicks"
         },
         {
           "label": "Impressions Google en français, hors sécurité et hors articles Mode IA",
-          "goal": 26300
+          "goal": 27300
         },
         {
           "label": "Impressions Google hors sécurité",
-          "goal": 56700,
+          "goal": 58800,
           "metric": "googleImpressionsExcludingSecurity"
         },
         {
           "label": "Clics Google hors sécurité",
-          "goal": 328,
+          "goal": 341,
           "metric": "googleClicksExcludingSecurity"
         },
         {
           "label": "Impressions Google du site entier",
-          "goal": 56900,
+          "goal": 59100,
           "metric": "googleImpressions"
         },
         {
           "label": "Clics Google du site entier",
-          "goal": 351,
+          "goal": 364,
           "metric": "googleClicks"
         },
         {
           "label": "Impressions Bing sur sept jours",
-          "goal": 19400,
+          "goal": 20100,
           "metric": "bingImpressions"
         },
         {
@@ -3742,7 +3865,8 @@
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",
-          "goal": 11
+          "goal": 11,
+          "metric": "aiNamedAnswers"
         },
         {
           "label": "Questions des sept pages du 20 décembre où ChatGPT nomme Dibodev, sur 8",
@@ -3754,7 +3878,8 @@
         },
         {
           "label": "Pages lues par les IA pour répondre",
-          "goal": 490
+          "goal": 490,
+          "metric": "aiPagesRead"
         },
         {
           "label": "Impressions Google des pages Gmail",
@@ -3771,11 +3896,12 @@
         },
         {
           "label": "Tests lancés",
-          "goal": 12
+          "goal": 12,
+          "metric": "toolTestsStarted"
         },
         {
           "label": "Demandes sérieuses",
-          "goal": 3,
+          "goal": 4,
           "metric": "contactRequests"
         }
       ],
@@ -4012,6 +4138,42 @@
               "label": "Téléchargements",
               "value": 55,
               "goal": 30
+            }
+          ]
+        },
+        {
+          "name": "Deux pages de dates pour 2027 : jours fériés et vacances scolaires",
+          "deadline": "2027-01-24",
+          "deadlineLabel": "Départ relevé le 3 janvier, jugées le 24 janvier",
+          "stopRule": "Premier essai d’une page de dates de référence, là où la demande se compte en dizaines de milliers de recherches. Attendu le 24 janvier : 2 000 impressions cumulées dans Google et Bing pour les deux pages, et 20 clics vers un modèle ou vers le test de planning. Seuil manqué : pages retirées et redirigées vers le modèle « calendrier 2027 ».",
+          "progress": [
+            {
+              "label": "Impressions cumulées, Google et Bing",
+              "value": 0,
+              "goal": 2000
+            },
+            {
+              "label": "Clics vers un modèle ou le test de planning",
+              "value": 0,
+              "goal": 20
+            }
+          ]
+        },
+        {
+          "name": "Test « Quelle IA pour mon entreprise ? »",
+          "deadline": "2027-01-24",
+          "deadlineLabel": "Départ relevé le 3 janvier, jugé le 24 janvier",
+          "stopRule": "Premier test qui ne part pas d’un métier mais d’une question que tout patron se pose. Attendu le 24 janvier : 300 impressions Google cumulées et 10 tests lancés, ou la page citée par un assistant sur la question « quelle IA pour mon entreprise ». Seuil manqué : test retiré et redirigé vers la page sur les agents IA.",
+          "progress": [
+            {
+              "label": "Impressions Google cumulées",
+              "value": 0,
+              "goal": 300
+            },
+            {
+              "label": "Tests lancés",
+              "value": 0,
+              "goal": 10
             }
           ]
         }

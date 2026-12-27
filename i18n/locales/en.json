@@ -19,6 +19,8 @@
         "websitePriceBarometer": "Website prices in France",
         "townHallWebsitesStudy": "French town hall websites: 2026 study",
         "softwareEndOfLifeCalendar": "End of support calendar",
+        "publicHolidays2027": "French public holidays 2027",
+        "schoolHolidays2027": "French school holidays 2027",
         "publicAid": "Aid for your website or software",
         "freelanceRennes": "Freelance web developer in Rennes"
       }
@@ -254,6 +256,8 @@
     "aiDocumentReading": "Delivery notes and invoices read by AI",
     "webAgencyPartner": "Webmasters and agencies: client site updates",
     "endOfLifeCalendar": "End of support calendar",
+    "publicHolidays2027": "French public holidays 2027",
+    "schoolHolidays2027": "French school holidays 2027",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",
@@ -285,6 +289,7 @@
       "hairSalonSoftware": "Hair salon software",
       "lodgingSoftware": "Holiday rental and hotel software",
       "timeTrackingSoftware": "Time tracking and scheduling software",
+      "businessAiAssistant": "Which AI for my business?",
       "bodyShopSoftware": "Auto body shop software",
       "inventoryManagementSoftware": "Inventory management software",
       "eInvoicingScope": "E-invoicing: does it apply to me?",
@@ -1286,7 +1291,7 @@
     "activity": {
       "title": "Activity and insurance",
       "description": "Full-stack web, AI and mobile developer (freelance).",
-      "insurance": "Léo Guillaume has professional liability insurance (RC Pro, in France). His insurer's certificate is sent on request."
+      "insurance": "Léo Guillaume has professional liability insurance (RC Pro, in France), under a policy taken out with Orus. The insurance certificate is sent on request."
     },
     "intro": "The legal information of dibodev.fr: publisher, host, activity and insurance."
   },
@@ -1366,7 +1371,9 @@
       "panelLine": "The dibodev.fr back office: articles, search and performance in one place.",
       "panelModules": {
         "weeklyPoints": "Weekly reviews",
+        "weeklyStats": "Statistics",
         "articles": "Articles",
+        "siteEditor": "Site editor",
         "translations": "Translations",
         "search": "Google queries",
         "indexing": "Indexing",

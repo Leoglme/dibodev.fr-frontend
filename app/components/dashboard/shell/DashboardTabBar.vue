@@ -73,6 +73,7 @@ import {
   DASHBOARD_SITE_EDITOR_ITEM,
   DASHBOARD_TRANSLATIONS_ITEM,
   DASHBOARD_WEEKLY_POINTS_ITEM,
+  DASHBOARD_WEEKLY_STATS_ITEM,
 } from '~/core/constants/dashboardNavigation'
 import { useDashboardIndexing } from '~/composables/useDashboardIndexing'
 import { useDashboardShell } from '~/composables/useDashboardShell'
@@ -92,6 +93,7 @@ const searchTab: DashboardTabBarEntry = { ...DASHBOARD_SEARCH_ITEM, shortLabel: 
 const isMoreTabActive: ComputedRef<boolean> = computed((): boolean =>
   [
     DASHBOARD_WEEKLY_POINTS_ITEM,
+    DASHBOARD_WEEKLY_STATS_ITEM,
     DASHBOARD_SITE_EDITOR_ITEM,
     DASHBOARD_TRANSLATIONS_ITEM,
     DASHBOARD_INDEXING_ITEM,

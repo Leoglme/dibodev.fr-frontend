@@ -4,4 +4,5 @@ export type DashboardEmptyStateProps = {
   icon: DashboardIconName
   title: string
   text: string
+  isError: boolean
 }

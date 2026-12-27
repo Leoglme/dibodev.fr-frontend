@@ -280,6 +280,8 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.aiDocumentReading'), to: localePath('ai-document-reading-service') },
   { title: t('footer.webAgencyPartner'), to: localePath('web-agency-partner-service') },
   { title: t('footer.endOfLifeCalendar'), to: localePath('software-end-of-life-calendar') },
+  { title: t('footer.publicHolidays2027'), to: localePath('french-public-holidays-2027') },
+  { title: t('footer.schoolHolidays2027'), to: localePath('french-school-holidays-2027') },
   { title: t('footer.eInvoicingCheck'), to: localePath('tools-e-invoicing-software-check') },
   { title: t('footer.myProjects'), to: localePath('projects') },
   { title: t('footer.blog'), to: localePath('/blog') },
@@ -389,6 +391,11 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     key: 'timeTrackingSoftware',
     title: t('footer.tools.timeTrackingSoftware'),
     to: localePath('tools-time-tracking-software'),
+  },
+  {
+    key: 'businessAiAssistant',
+    title: t('footer.tools.businessAiAssistant'),
+    to: localePath('tools-business-ai-assistant'),
   },
   {
     key: 'eInvoicingScope',

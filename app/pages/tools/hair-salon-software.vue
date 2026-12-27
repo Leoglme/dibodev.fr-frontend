@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="hair_salon_software"
-    :tradeWebsiteTeaser="HAIR_SALON_WEBSITE_TEASER"
+    :relatedServiceTeaser="HAIR_SALON_WEBSITE_TEASER"
   />
 </template>
 

@@ -35,6 +35,7 @@ export const DASHBOARD_TOOL_PAGES: Record<string, DashboardToolPage> = {
   'tools-restaurant-software': { label: 'Logiciel restaurant', onlineSince: '2026-12-13' },
   'tools-hair-salon-software': { label: 'Logiciel coiffure', onlineSince: '2026-12-13' },
   'tools-lodging-software': { label: 'Logiciel gîte et hôtel', onlineSince: '2026-12-13' },
+  'tools-business-ai-assistant': { label: 'Quelle IA pour mon entreprise ?', onlineSince: '2026-12-28' },
   'tools-email-deliverability-check': { label: 'E-mails en spam : SPF, DKIM, DMARC', onlineSince: '2026-11-01' },
   'tools-website-health-check': { label: 'Tester mon site : 8 vérifications', onlineSince: '2026-11-02' },
   'tools-gdpr-cookie-check': { label: 'Site conforme RGPD : test des cookies', onlineSince: '2026-11-09' },

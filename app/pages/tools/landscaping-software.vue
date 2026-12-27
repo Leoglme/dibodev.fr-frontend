@@ -3,7 +3,7 @@
     :page="page"
     :quiz="quiz"
     trackingLocation="landscaping_software"
-    :tradeWebsiteTeaser="LANDSCAPER_WEBSITE_TEASER"
+    :relatedServiceTeaser="LANDSCAPER_WEBSITE_TEASER"
   />
 </template>
 

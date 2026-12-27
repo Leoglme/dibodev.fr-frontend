@@ -22,6 +22,18 @@ export class DashboardFormatUtils {
   }
 
   /**
+   * Shortens a number for a chart axis: "35 k" or "1,25 k" from one thousand, the plain number below.
+   *
+   * @param {number} value - The number to shorten.
+   * @returns {string} The short label.
+   */
+  public static formatCompactNumber(value: number): string {
+    return value < 1000
+      ? value.toLocaleString('fr-FR', { maximumFractionDigits: 1 })
+      : `${(value / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 2 })} k`
+  }
+
+  /**
    * Formats a 0-1 ratio as a French percentage number (without the % sign).
    *
    * @param {number} ratio - The ratio between 0 and 1.

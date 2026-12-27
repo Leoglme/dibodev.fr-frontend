@@ -40,13 +40,13 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
         title: 'Garder votre Gmail gratuit',
         price: `À partir de 90${NBSP}€`,
         description: `Je crée chez votre hébergeur le transfert de votre adresse professionnelle vers votre Gmail, je vérifie que les mails arrivent et ne partent pas en spam, et je vous montre où écrire avec votre adresse professionnelle. Aucun abonnement. Vous recevez comme avant, et vous continuez d’écrire avec votre adresse professionnelle depuis Gmail${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste.`,
-        isHighlighted: false,
+        isHighlighted: true,
       },
       {
         title: 'Passer votre Gmail en Google Workspace',
         price: `À partir de 190${NBSP}€`,
         description: `Votre Gmail devient professionnel${NBSP}: même boîte, mêmes mails, et vous continuez d’écrire avec votre adresse professionnelle. Je valide votre nom de domaine, je recrée vos adresses, je bascule la réception chez Google, je règle l’authentification des envois et je teste. L’abonnement Google (6,80 à 8,10${NBSP}€ HT par mois et par boîte) se paie à Google, à votre nom.`,
-        isHighlighted: true,
+        isHighlighted: false,
       },
     ],
     notes: [

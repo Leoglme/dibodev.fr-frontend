@@ -176,7 +176,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_ES: DibodevReliabilityPageContent 
       {
         question: '¿Tiene Dibodev un seguro de responsabilidad civil profesional?',
         answer:
-          'Sí. Tengo un seguro de responsabilidad civil profesional (RC Pro, en Francia) y te envío el certificado de mi aseguradora si lo pides, antes de firmar o para darme de alta como proveedor en tu departamento de compras.',
+          'Sí. Tengo un seguro de responsabilidad civil profesional (RC Pro, en Francia), con una póliza contratada en Orus, y te envío el certificado del seguro si lo pides, antes de firmar o para darme de alta como proveedor en tu departamento de compras.',
       },
       {
         question: '¿Cómo se fija el precio?',

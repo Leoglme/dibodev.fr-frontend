@@ -53,6 +53,23 @@ export class DashboardChartUtils {
   }
 
   /**
+   * Round middle graduation of an axis drawn with three graduations: zero, the middle and twice the middle.
+   *
+   * @param {number} value - Largest value the axis must hold.
+   * @returns {number} The middle graduation: a whole number under ten, a round step of a power of ten above.
+   */
+  public static roundAxisMiddle(value: number): number {
+    const half: number = value / 2
+
+    if (half <= 1) return 1
+    const magnitude: number = Math.pow(10, Math.floor(Math.log10(half)))
+    const roundSteps: number[] =
+      magnitude === 1 ? [1, 2, 3, 4, 5, 6, 8, 10] : [1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 7.5, 10]
+
+    return (roundSteps.find((step: number): boolean => step * magnitude >= half) ?? 10) * magnitude
+  }
+
+  /**
    * Round axis ceiling above a value (1, 2, 2.5, 5 or 10 times a power of ten).
    *
    * @param {number} value - Largest value to show.

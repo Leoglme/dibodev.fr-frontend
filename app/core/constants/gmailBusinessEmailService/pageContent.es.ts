@@ -43,13 +43,13 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         price: `Desde 90${NBSP}€`,
         description:
           'Creo en tu proveedor de hosting el reenvío de tu dirección profesional a tu Gmail, compruebo que los correos llegan y no acaban en spam, y te enseño desde dónde escribir con tu dirección profesional. Sin suscripción. Recibes como antes, y sigues escribiendo con tu dirección profesional desde Gmail: «Enviar como» se mantiene.',
-        isHighlighted: false,
+        isHighlighted: true,
       },
       {
         title: 'Pasar tu Gmail a Google Workspace',
         price: `Desde 190${NBSP}€`,
         description: `Tu Gmail pasa a ser profesional: mismo buzón, mismos correos, y sigues escribiendo con tu dirección profesional. Valido tu nombre de dominio, vuelvo a crear tus direcciones, paso la recepción a Google, configuro la autenticación de los envíos y hago las pruebas. La suscripción de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón) se paga a Google, a tu nombre.`,
-        isHighlighted: true,
+        isHighlighted: false,
       },
     ],
     notes: [

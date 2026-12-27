@@ -32,6 +32,8 @@ export type GscSearchAnalyticsQuery = {
   dimensions?: string[]
   rowLimit?: number
   dimensionFilterGroups?: GscDimensionFilterGroup[]
+  /** `all` adds the last two or three days, still provisional; the API default kept here is `final`. */
+  dataState?: 'final' | 'all'
 }
 
 export type GscSearchAnalyticsRunner = (query: GscSearchAnalyticsQuery) => Promise<GscSearchAnalyticsRow[]>

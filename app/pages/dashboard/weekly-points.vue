@@ -61,16 +61,17 @@
     </div>
 
     <div v-else class="flex-1 px-4 pt-5 pb-8 md:min-h-0 md:overflow-y-auto md:px-6 md:pt-6">
-      <div v-if="weeklyPointsError" class="flex flex-col items-center gap-2 px-6 py-12 text-center" role="alert">
-        <span class="mb-1 grid h-11 w-11 place-items-center rounded-full bg-(--dash-red-tint) text-(--dash-red)">
-          <DashboardIcon name="circle-alert" :size="20" />
-        </span>
-        <p class="text-[15px] font-medium text-gray-100">{{ weeklyPointsError }}</p>
-        <p class="text-muted max-w-sm text-sm">Le serveur n’a pas répondu. Les points eux-mêmes ne sont pas perdus.</p>
-        <DashboardButton variant="outline" icon="rotate-cw" class="mt-3 max-md:h-11" @click="reloadWeeklyPoints">
+      <DashboardEmptyState
+        v-if="weeklyPointsError"
+        icon="circle-alert"
+        :title="weeklyPointsError"
+        text="Le serveur n’a pas répondu. Les points eux-mêmes ne sont pas perdus."
+        is-error
+      >
+        <DashboardButton variant="outline" icon="rotate-cw" class="max-md:h-11" @click="reloadWeeklyPoints">
           Réessayer
         </DashboardButton>
-      </div>
+      </DashboardEmptyState>
       <div
         v-else-if="isLoadingWeeklyPoints || !weeklyPointsFile"
         class="flex flex-col gap-5 md:gap-6"
@@ -120,7 +121,6 @@ import DashboardWeeklySummaryPanel from '~/components/dashboard/panels/Dashboard
 import DashboardPage from '~/components/dashboard/shell/DashboardPage.vue'
 import DashboardButton from '~/components/dashboard/ui/DashboardButton.vue'
 import DashboardEmptyState from '~/components/dashboard/ui/DashboardEmptyState.vue'
-import DashboardIcon from '~/components/dashboard/ui/DashboardIcon.vue'
 import DashboardPointTimeline from '~/components/dashboard/ui/DashboardPointTimeline.vue'
 import DashboardTabs from '~/components/dashboard/ui/DashboardTabs.vue'
 import { useDashboardToast } from '~/composables/useDashboardToast'
