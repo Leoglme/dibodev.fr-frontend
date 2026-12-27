@@ -711,8 +711,8 @@
         "messageWithDomain": "Hola:\nacabo de probar mi dirección de {domain} con la herramienta «Gmail, enero de 2027: ¿mi dirección está afectada?». Resultado: «{verdict}».\n¿Puedes decirme qué solución me conviene?\nNúmero de direcciones en este dominio: ",
         "messageWithoutDomain": "Hola:\nleo mi dirección profesional en Gmail y me gustaría saber qué cambia para mí en enero de 2027 y qué hacer.\nMi dirección profesional: \nMi proveedor de correo, si lo conozco: ",
         "verdicts": {
-          "bothAffected": "el envío y la recepción en Gmail dejan de funcionar",
-          "sendingAffected": "el envío con esta dirección desde Gmail deja de funcionar",
+          "bothAffected": "la recepción en Gmail deja de funcionar, el envío con mi dirección sigue",
+          "sendingAffected": "no afectada, escribo con esta dirección desde Gmail y ese ajuste se mantiene",
           "receivingAffected": "la recepción en Gmail deja de funcionar",
           "notAffected": "no afectada con mis ajustes actuales",
           "toCheck": "por comprobar en Gmail",
@@ -1321,7 +1321,7 @@
     },
     "securityAlerts": {
       "title": "Alertas por correo: vulnerabilidades, caídas de hosting y corte de Gmail",
-      "paragraph1": "Cuando pides una alerta desde una herramienta del sitio (nueva vulnerabilidad PHP o WordPress, caída de tu hosting, día en que Google corte el envío y la recogida de otras direcciones en Gmail gratuito), guardo tu dirección de correo, el tema de la alerta, el nombre de dominio que hayas indicado si procede, el idioma y la fecha, en un archivo en mi servidor, únicamente para enviar esa alerta y avisarme de tu solicitud en un resumen diario. La alerta solo se activa tras tu clic en el enlace de confirmación recibido por correo; sin ese clic no se envía nada.",
+      "paragraph1": "Cuando pides una alerta desde una herramienta del sitio (nueva vulnerabilidad PHP o WordPress, caída de tu hosting, día en que Google corte la recogida del correo de otras direcciones en Gmail), guardo tu dirección de correo, el tema de la alerta, el nombre de dominio que hayas indicado si procede, el idioma y la fecha, en un archivo en mi servidor, únicamente para enviar esa alerta y avisarme de tu solicitud en un resumen diario. La alerta solo se activa tras tu clic en el enlace de confirmación recibido por correo; sin ese clic no se envía nada.",
       "paragraph2": "Cada mensaje lleva un enlace de baja que detiene el envío de inmediato. Las direcciones no confirmadas en treinta días y las direcciones dadas de baja desde hace más de treinta días se borran. Los correos salen por el proveedor Mailjet (servidores en la Unión Europea). Ninguna dirección se transmite a terceros ni se usa para publicidad."
     },
     "siteChecks": {

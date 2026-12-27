@@ -1,7 +1,7 @@
 import type { HostingProviderKey } from '~~/server/types/tools/hostingStatus'
 import type { MailLocale } from '~~/server/types/mail/contact'
 
-/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day free Gmail drops other addresses. */
+/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day Gmail stops fetching the mail of other addresses. */
 export type SecurityAlertTopic = 'security' | 'gmail' | `hosting:${HostingProviderKey}`
 
 export type SecurityAlertSubscription = {

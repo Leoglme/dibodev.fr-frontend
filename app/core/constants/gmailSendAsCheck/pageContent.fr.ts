@@ -3,32 +3,30 @@ import { GMAIL_HELP_PAGE_URLS } from '~/core/constants/gmailSendAsCheck/pageShar
 import { NBSP } from '~/core/constants/typography'
 
 const THIRD_PARTY_CHANGES_URL: string = `${GMAIL_HELP_PAGE_URLS.thirdPartyChanges}?hl=fr`
-const GMAILIFY_AND_POP_URL: string = `${GMAIL_HELP_PAGE_URLS.gmailifyAndPop}?hl=fr`
 const THIRD_PARTY_CHANGES_SOURCE_NAME: string = 'Aide Gmail, comptes de messagerie tiers'
-const GMAILIFY_AND_POP_SOURCE_NAME: string = 'Aide Gmail, Gmailify et accès POP'
 
 export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
   meta: {
-    title: `Gmail «${NBSP}Envoyer en tant que${NBSP}»${NBSP}: fin en 2027, test gratuit`,
-    description: `Gmail gratuit arrête «${NBSP}Envoyer en tant que${NBSP}» et la relève POP3 d’une autre adresse à partir de janvier 2027. Entrez votre adresse${NBSP}: verdict et solutions.`,
+    title: `Gmail 2027${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste, test gratuit`,
+    description: `Google a changé d’avis${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste dans Gmail. Seule la relève POP3 d’une autre adresse s’arrête en janvier 2027. Testez votre adresse.`,
     inLanguage: 'fr-FR',
     schemaAbout:
-      'Fin de « Envoyer en tant que », de « Consulter d’autres comptes de messagerie » et de Gmailify dans Gmail en janvier 2027',
+      'Maintien de « Envoyer en tant que », fin de « Consulter d’autres comptes de messagerie » et de Gmailify dans Gmail en janvier 2027',
   },
   breadcrumbLabel: `Gmail, janvier 2027${NBSP}: mon adresse est-elle concernée${NBSP}?`,
   shareImage: {
     titleLines: ['Gmail 2027 : mon adresse', 'est-elle concernée ?'],
     highlight: 'concernée',
-    subtitle: 'Fin de « Envoyer en tant que » : test gratuit, verdict et solutions',
+    subtitle: '« Envoyer en tant que » reste, la relève s’arrête : test gratuit',
     badge: 'Test gratuit',
     alt: 'Gmail, janvier 2027 : mon adresse est-elle concernée ? Test gratuit par Dibodev',
   },
   hero: {
-    titleBefore: `Fin de «${NBSP}Envoyer en tant que${NBSP}» dans Gmail${NBSP}: votre adresse est-elle `,
+    titleBefore: `«${NBSP}Envoyer en tant que${NBSP}» reste dans Gmail, la relève s’arrête${NBSP}: votre adresse est-elle `,
     titleHighlight: 'concernée',
     titleAfter: `${NBSP}?`,
-    reassurances: ['Gratuit, sans inscription', 'Résultat en une minute', 'Pages de Google relues le 19 novembre 2026'],
-    description: `À partir de janvier 2027, d’après Google, un compte Gmail gratuit ne pourra plus envoyer de mails avec une adresse hébergée ailleurs (réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}») ni aller chercher les mails de cette adresse (réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Sont concernées les adresses professionnelles à votre nom de domaine hébergées chez OVHcloud, o2switch, IONOS ou un autre hébergeur, et les adresses Orange, Free, SFR, Outlook ou Yahoo lues dans Gmail. Entrez votre adresse${NBSP}: l’outil lit où elle est hébergée, vous pose trois questions, et vous dit ce qui s’arrête pour vous et quoi faire.`,
+    reassurances: ['Gratuit, sans inscription', 'Résultat en une minute', 'Page de Google relue le 27 décembre 2026'],
+    description: `Google est revenu sur sa décision. Le 14 décembre 2026, sa page d’aide annonçait encore la fin du réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» pour les adresses hébergées ailleurs. Depuis sa mise à jour du 16 décembre 2026, elle écrit le contraire${NBSP}: ce réglage reste. Ce qui s’arrête à partir de janvier 2027, c’est la relève${NBSP}: Gmail n’ira plus chercher les mails d’une autre adresse (réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Sont concernées les adresses professionnelles à votre nom de domaine hébergées chez OVHcloud, o2switch, IONOS ou un autre hébergeur, et les adresses Orange, Free, SFR, Outlook ou Yahoo, quand Gmail va chercher leurs mails. Entrez votre adresse${NBSP}: l’outil lit où elle est hébergée, vous pose trois questions, et vous dit ce qui s’arrête pour vous et quoi faire.`,
     authorIntro: 'Outil réalisé par',
     authorBio: `développeur freelance près de Rennes. Mon adresse professionnelle est elle-même hébergée chez o2switch et lue dans un Gmail gratuit${NBSP}: j’ai testé les solutions le 19 novembre 2026. Je règle la messagerie des TPE et des PME à distance et je réponds sous 24${NBSP}h.`,
   },
@@ -70,7 +68,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
     },
     resultLabel: 'Votre résultat',
     idleTitle: 'Entrez votre adresse pour commencer',
-    idleText: `L’outil dit où vos mails sont hébergés, chez Google ou ailleurs, puis, après trois questions, ce qui s’arrête pour vous à partir de janvier 2027${NBSP}: l’envoi, la réception, les deux, ou rien.`,
+    idleText: `L’outil dit où vos mails sont hébergés, chez Google ou ailleurs, puis, après trois questions, ce qui s’arrête pour vous à partir de janvier 2027${NBSP}: la réception dans Gmail, ou rien. L’envoi avec votre adresse, lui, continue.`,
     loadingTitle: 'Lecture du domaine…',
     loadingText: 'Je lis les serveurs de messagerie de ce nom de domaine. Quelques secondes.',
     errorTitles: {
@@ -96,10 +94,10 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
     },
     unknownHostName: 'un hébergeur que l’outil ne reconnaît pas (serveur {mxHost})',
     pendingTitle: 'Adresse hébergée hors de Google',
-    pendingText: `Elle peut être concernée, selon la façon dont vous l’utilisez. Répondez aux trois questions${NBSP}: le verdict s’affiche ici.`,
+    pendingText: `Elle peut être concernée, selon la façon dont ses mails arrivent dans Gmail. Répondez aux trois questions${NBSP}: le verdict s’affiche ici.`,
     verdictTitles: {
-      bothAffected: `Concernée${NBSP}: l’envoi et la réception s’arrêtent`,
-      sendingAffected: `Concernée${NBSP}: l’envoi avec cette adresse s’arrête`,
+      bothAffected: `Concernée${NBSP}: la réception s’arrête, l’envoi continue`,
+      sendingAffected: `Pas concernée${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste`,
       receivingAffected: `Concernée${NBSP}: la réception dans Gmail s’arrête`,
       notAffected: 'Pas concernée, avec vos réglages actuels',
       toCheck: `À vérifier dans Gmail${NBSP}: une minute`,
@@ -110,30 +108,23 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
       invalidDomain: 'Domaine introuvable',
     },
     verdictTexts: {
-      bothAffected: `À partir de janvier 2027, d’après Google, votre Gmail gratuit ne pourra plus envoyer avec votre adresse @{domain} («${NBSP}Envoyer des e-mails en tant que${NBSP}») ni aller chercher ses mails chez {host} («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Les mails déjà arrivés restent dans Gmail. Il faut choisir une solution avant, pour ne perdre aucun message.`,
-      sendingAffected: `À partir de janvier 2027, d’après Google, votre Gmail gratuit ne pourra plus envoyer avec votre adresse @{domain}${NBSP}: le réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» s’arrête pour les adresses hébergées hors de Google. La réception n’est pas touchée si vos mails arrivent par un transfert automatique.`,
-      receivingAffected: `À partir de janvier 2027, d’après Google, Gmail n’ira plus chercher les mails de votre adresse @{domain} chez {host}${NBSP}: le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» s’arrête. Les nouveaux mails resteront chez {host}, sans arriver dans Gmail. Les mails déjà arrivés restent.`,
-      notAffected: `Vos mails arrivent dans Gmail par un transfert automatique réglé chez {host}, et vous écrivez avec votre adresse @gmail.com${NBSP}: Google ne touche ni à l’un ni à l’autre. Rien à faire, sauf si vous voulez écrire à vos clients avec votre adresse @{domain}.`,
-      toCheck: `Votre adresse est hébergée chez {host}${NBSP}: elle est concernée si elle apparaît dans les réglages de Gmail. Ouvrez Gmail sur un ordinateur, la roue dentée, «${NBSP}Afficher tous les paramètres${NBSP}», onglet «${NBSP}Comptes et importation${NBSP}», et lisez les deux lignes ci-dessous.`,
+      bothAffected: `À partir de janvier 2027, d’après Google, Gmail n’ira plus chercher les mails de votre adresse @{domain} chez {host}${NBSP}: le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» s’arrête. Les nouveaux mails resteront chez {host}, sans arriver dans Gmail. Les mails déjà arrivés restent. L’envoi avec @{domain}, lui, continue${NBSP}: le réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» reste, d’après la page d’aide de Google mise à jour le 16 décembre 2026.`,
+      sendingAffected: `Bonne nouvelle${NBSP}: vous pouvez continuer à écrire depuis Gmail avec votre adresse @{domain}. Google avait annoncé la fin du réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}». Sa page d’aide, mise à jour le 16 décembre 2026, écrit maintenant qu’il reste. Et Gmail ne va pas chercher vos mails chez {host}${NBSP}: s’ils arrivent dans Gmail, c’est par un transfert, qui continue. Rien à faire.`,
+      receivingAffected: `À partir de janvier 2027, d’après Google, Gmail n’ira plus chercher les mails de votre adresse @{domain} chez {host}${NBSP}: le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» s’arrête. Les nouveaux mails resteront chez {host}, sans arriver dans Gmail. Les mails déjà arrivés restent. Et si vous voulez écrire avec votre adresse @{domain} depuis Gmail, le réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» reste disponible.`,
+      notAffected: `Votre adresse n’est pas à la ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: si vos mails @{domain} arrivent dans Gmail, c’est par un transfert automatique réglé chez {host}, auquel Google ne touche pas. Rien à faire. Et si vous voulez un jour écrire à vos clients avec votre adresse @{domain} depuis Gmail, le réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» reste disponible.`,
+      toCheck: `Votre adresse est hébergée chez {host}${NBSP}: elle est concernée si Gmail va chercher ses mails. Ouvrez Gmail sur un ordinateur, la roue dentée, «${NBSP}Afficher tous les paramètres${NBSP}», onglet «${NBSP}Comptes et importation${NBSP}», et lisez la ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}».`,
       notInGmail: `Le changement de janvier 2027 ne touche que Gmail. Si vous lisez et envoyez vos mails @{domain} dans le webmail de votre hébergeur, dans Outlook, Thunderbird ou Apple Mail, rien ne change pour vous.`,
-      googleHosted: `Google l’écrit${NBSP}: la fin de «${NBSP}Envoyer en tant que${NBSP}» ne concerne ni les adresses hébergées par Google ni les alias Google Workspace. Rien à faire pour {domain}.`,
-      gmailAddress: `Google l’écrit${NBSP}: envoyer avec une autre adresse Gmail reste possible. Le changement de janvier 2027 concerne les adresses hébergées ailleurs. Si vous avez aussi une adresse à votre nom de domaine, testez celle-là.`,
+      googleHosted: `Les mails de {domain} sont déjà chez Google${NBSP}: Gmail n’a pas à aller les chercher ailleurs, et la relève qui s’arrête en janvier 2027 ne vous concerne pas. Google écrit aussi que «${NBSP}Envoyer en tant que${NBSP}» reste disponible pour les comptes Google Workspace. Rien à faire pour {domain}.`,
+      gmailAddress: `Google l’écrit${NBSP}: envoyer avec une autre adresse Gmail reste possible. Le changement de janvier 2027 concerne la relève des adresses hébergées ailleurs. Si vous avez aussi une adresse à votre nom de domaine, testez celle-là.`,
       noMailSetup: `Aucune adresse en @{domain} ne peut recevoir de mail. Vérifiez ce qui suit le @ dans votre adresse professionnelle et relancez le test.`,
       invalidDomain: `Aucun serveur ne répond pour {domain}${NBSP}: le nom est mal écrit, expiré, ou pas encore enregistré. Vérifiez ce qui suit le @ dans votre adresse.`,
     },
-    checkSendingNote: `Envoi à vérifier${NBSP}: si votre adresse est à la ligne «${NBSP}Envoyer des e-mails en tant que${NBSP}», l’envoi avec cette adresse s’arrête.`,
-    checkReceivingNote: `Réception à vérifier${NBSP}: si votre adresse est à la ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}», la réception s’arrête. Si elle n’y est pas et que vos mails arrivent, c’est un transfert${NBSP}: il continue.`,
     stepsTitle: 'Quoi faire, dans l’ordre',
     verdictSteps: {
       bothAffected: [
-        `Avant janvier${NBSP}: créez chez {host} un transfert automatique de votre adresse vers votre Gmail, pour continuer à recevoir.`,
-        `Pour continuer à écrire avec @{domain} depuis Gmail${NBSP}: passez ce Gmail en Google Workspace (6,80 à 8,10${NBSP}€ HT par mois), ou écrivez depuis le webmail de votre hébergeur ou un logiciel de messagerie (gratuit).`,
-        'Après tout changement, envoyez-vous un mail d’essai et vérifiez qu’il n’arrive pas en spam.',
-      ],
-      sendingAffected: [
-        `Pour garder Gmail tel quel${NBSP}: passez-le en Google Workspace (6,80 à 8,10${NBSP}€ HT par mois et par boîte), l’adresse @{domain} devient une adresse Google.`,
-        `Ou restez en Gmail gratuit et écrivez avec @{domain} depuis le webmail de votre hébergeur, un logiciel de messagerie ou l’application Gmail du téléphone.`,
-        `Ou écrivez avec votre adresse @gmail.com${NBSP}: gratuit, mais vos clients voient une adresse Gmail.`,
+        `Avant janvier${NBSP}: créez chez {host} un transfert automatique de votre adresse @{domain} vers votre adresse Gmail, pour continuer à recevoir.`,
+        `Ne changez rien à la ligne «${NBSP}Envoyer des e-mails en tant que${NBSP}»${NBSP}: vous continuez d’écrire avec @{domain} depuis Gmail.`,
+        'Envoyez-vous un mail d’essai depuis une autre adresse, et regardez aussi le dossier Spam de Gmail.',
       ],
       receivingAffected: [
         `Créez chez {host} un transfert automatique de votre adresse @{domain} vers votre adresse Gmail${NBSP}: Google confirme que le transfert continue de fonctionner.`,
@@ -141,13 +132,12 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
         `Gardez l’accès au webmail de votre hébergeur${NBSP}: c’est là que restent les mails si le transfert s’arrête un jour.`,
       ],
       toCheck: [
-        `Ligne «${NBSP}Envoyer des e-mails en tant que${NBSP}»${NBSP}: si votre adresse @{domain} y figure, l’envoi s’arrête.`,
-        `Ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: si elle y figure, la réception s’arrête.`,
-        `Revenez ici et changez vos deux réponses${NBSP}: l’outil vous donne la marche à suivre.`,
+        `Ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: si votre adresse @{domain} y figure, la réception s’arrête en janvier 2027. Si elle n’y est pas et que vos mails arrivent, c’est un transfert${NBSP}: il continue.`,
+        `Revenez ici et changez votre réponse à la troisième question${NBSP}: l’outil vous donne la marche à suivre.`,
       ],
     },
     hostGuideTitle: 'Le guide pour votre messagerie',
-    disclaimer: `L’outil lit où le domaine est hébergé${NBSP}; il ne voit pas les réglages de votre Gmail. Le verdict repose sur vos réponses et sur les pages d’aide de Google lues le 19 novembre 2026. Google n’a pas donné de jour précis.`,
+    disclaimer: `L’outil lit où le domaine est hébergé${NBSP}; il ne voit pas les réglages de votre Gmail. Le verdict repose sur vos réponses et sur la page d’aide de Google relue le 27 décembre 2026. Google n’a pas donné de jour précis.`,
     idleCtaIntro: `Vous préférez que je regarde${NBSP}? Envoyez-moi votre adresse${NBSP}: je vous dis sous 24${NBSP}h ce qui est touché et quelle solution vous convient.`,
     idleCtaLabel: 'Demander un avis gratuit',
     ctaIntro: `Je peux m’en occuper à distance${NBSP}: transfert, réglages du nom de domaine, passage à Google Workspace, essais d’envoi. Premier avis gratuit sous 24${NBSP}h, et si un réglage gratuit vous suffit, je vous le dis.`,
@@ -159,90 +149,90 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
   },
   summary: {
     eyebrow: 'En bref',
-    text: `À partir de janvier 2027, d’après Google, un compte Gmail gratuit ne peut plus envoyer de mails avec une adresse hébergée hors de Google («${NBSP}Envoyer en tant que${NBSP}»), ni aller chercher les mails d’une autre boîte («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»), et Gmailify s’arrête. Le transfert automatique vers Gmail, l’application Gmail du téléphone et Google Workspace continuent de fonctionner. Une adresse professionnelle hébergée chez OVHcloud, o2switch ou IONOS et lue dans un Gmail gratuit est donc concernée${NBSP}; une adresse Google Workspace ne l’est pas.`,
-    dateLabel: 'Pages d’aide de Google relues le 19 novembre 2026. Google ne donne pas de jour précis.',
+    text: `Google est revenu sur sa décision${NBSP}: sa page d’aide, mise à jour le 16 décembre 2026, écrit que «${NBSP}Envoyer en tant que${NBSP}» reste disponible dans Gmail pour les adresses hébergées ailleurs. Ce qui s’arrête en janvier 2027, c’est la relève${NBSP}: Gmail n’ira plus chercher les mails d’une autre boîte («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»), et Gmailify s’arrête. Une adresse professionnelle hébergée chez OVHcloud, o2switch ou IONOS et relevée par un Gmail gratuit est donc concernée pour la réception seulement. Un transfert automatique créé chez l’hébergeur suffit${NBSP}: vous recevez dans Gmail et vous continuez d’y répondre avec votre adresse.`,
+    dateLabel: 'Page d’aide de Google relue le 27 décembre 2026. Google ne donne pas de jour précis.',
   },
   facts: {
     anchorId: 'ce-qui-s-arrete',
     eyebrow: 'Ce que dit Google',
-    title: 'Ce qui s’arrête dans Gmail à partir de janvier 2027',
-    intro: 'Six faits, chacun lu le 19 novembre 2026 sur une page d’aide de Google.',
+    title: 'Ce qui s’arrête dans Gmail en janvier 2027, et ce qui reste',
+    intro: 'Six faits, chacun lu le 27 décembre 2026 sur la page d’aide de Google, mise à jour le 16 décembre 2026.',
     facts: [
       {
-        contextLabel: 'Janvier 2027',
-        title: `«${NBSP}Envoyer en tant que${NBSP}» s’arrête pour les adresses hébergées ailleurs`,
-        text: `Google écrit${NBSP}: «${NBSP}Vous ne pourrez plus envoyer d’e-mails depuis des comptes de messagerie tiers dans Gmail sur le Web ni dans les applications mobiles Gmail.${NBSP}» Le réglage s’appelle «${NBSP}Envoyer des e-mails en tant que${NBSP}», dans l’onglet «${NBSP}Comptes et importation${NBSP}».`,
+        contextLabel: 'Depuis le 16 décembre 2026',
+        title: `«${NBSP}Envoyer en tant que${NBSP}» reste pour les adresses hébergées ailleurs`,
+        text: `Google écrit${NBSP}: «${NBSP}la fonctionnalité “Envoyer en tant que” restera finalement disponible pour les adresses autres que Gmail${NBSP}». Le 14 décembre 2026, la même page annonçait encore la fin de ce réglage. Dans Gmail, il s’appelle «${NBSP}Envoyer des e-mails en tant que${NBSP}», dans l’onglet «${NBSP}Comptes et importation${NBSP}».`,
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
+      },
+      {
+        contextLabel: 'Envoi',
+        title: 'Rien à modifier si vous écrivez déjà avec votre adresse',
+        text: `«${NBSP}Si vous envoyez actuellement des e-mails depuis une autre adresse dans Gmail, vous n’avez pas besoin de modifier votre configuration existante.${NBSP}» Google précise que cela vaut aussi pour les «${NBSP}domaines personnalisés qui utilisent un serveur de courrier sortant (SMTP) externe${NBSP}»${NBSP}: c’est le cas d’une adresse à votre nom de domaine qui envoie par le serveur de son hébergeur.`,
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'Janvier 2027',
-        title: `«${NBSP}Consulter d’autres comptes de messagerie${NBSP}» (relève POP3) s’arrête aussi`,
-        text: `Gmail n’ira plus chercher les mails d’une autre boîte. Google écrit que «${NBSP}l’extraction d’e-mails depuis des comptes tiers dans votre compte Gmail via l’accès POP ne sera plus prise en charge${NBSP}». L’option disparaît de Gmail sur ordinateur, et Gmailify s’arrête en même temps.`,
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        title: `«${NBSP}Consulter d’autres comptes de messagerie${NBSP}» (relève POP3) s’arrête`,
+        text: `Google écrit${NBSP}: «${NBSP}Gmail sur le Web ne récupérera plus les e-mails de comptes tiers avec l’accès POP.${NBSP}» Gmail n’ira donc plus chercher les mails d’une autre boîte. Gmailify s’arrête en même temps.`,
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Depuis 2026',
+        contextLabel: 'Depuis janvier 2026',
         title: 'Les nouveaux réglages sont déjà fermés',
-        text: `«${NBSP}Après le premier trimestre 2026, cette fonctionnalité n’acceptera plus les nouveaux utilisateurs. Les utilisateurs existants pourront continuer à utiliser cette fonctionnalité jusqu’en janvier 2027.${NBSP}» Un réglage qui marche aujourd’hui marche donc jusqu’à cette date.`,
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        text: `D’après le calendrier de Google, depuis janvier 2026, on ne peut plus créer de relève POP ni activer Gmailify, mais «${NBSP}les configurations existantes continuent de fonctionner${NBSP}». Une relève qui marche aujourd’hui marche donc jusqu’à sa suppression, en janvier 2027.`,
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'Calendrier',
         title: 'Aucun jour précis n’est annoncé',
-        text: `Google donne trois étapes${NBSP}: annonce et notification dans Gmail au troisième trimestre 2026, période de transition jusqu’à la fin de 2026, puis suppression complète «${NBSP}en janvier 2027${NBSP}». Aucune page ne donne le jour.`,
+        text: `Le calendrier de Google a quatre étapes${NBSP}: annonce en septembre 2025, fermeture des nouveaux réglages en janvier 2026, confirmation en décembre 2026 que «${NBSP}Envoyer en tant que${NBSP}» reste, puis suppression de Gmailify et de la relève POP en janvier 2027. La page ne donne aucun jour.`,
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Entreprises',
-        title: 'Google renvoie les professionnels vers trois solutions',
-        text: `À la question «${NBSP}Que faire si j’utilise la fonctionnalité “Envoyer en tant que” pour mon entreprise${NBSP}?${NBSP}», Google répond${NBSP}: un logiciel de messagerie pour ordinateur, l’interface de votre fournisseur, ou «${NBSP}utiliser Google Workspace pour un domaine personnalisé${NBSP}».`,
-        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
-        sourceUrl: THIRD_PARTY_CHANGES_URL,
-      },
-      {
-        contextLabel: 'Mise en garde',
-        title: 'Google déconseille les outils qui promettent de recréer la fonction',
-        text: `Les services tiers et les extensions de navigateur qui proposent de reproduire «${NBSP}Envoyer en tant que${NBSP}» «${NBSP}nécessitent souvent d’accéder à vos identifiants de messagerie${NBSP}», écrit Google, qui ne garantit ni leur sécurité ni leur fiabilité.`,
+        contextLabel: 'Solutions',
+        title: 'Google recommande quatre solutions, dont le transfert',
+        text: `À qui lit une autre adresse dans Gmail sur ordinateur, Google recommande${NBSP}: le site ou l’application de son fournisseur de messagerie, une application de messagerie pour ordinateur, l’application Gmail du téléphone, ou le transfert automatique des e-mails vers Gmail. Et comme «${NBSP}Envoyer en tant que${NBSP}» reste, on continue de répondre depuis Gmail avec son adresse.`,
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
     ],
     calloutEmphasizedIntro: 'Ce que Google n’écrit pas.',
-    calloutText: `Les exemples de Google sont des adresses Yahoo et Hotmail. L’adresse d’un nom de domaine hébergé chez un hébergeur n’est pas citée mot pour mot. Mais Google écrit que «${NBSP}seuls les comptes de messagerie tiers autres que Google sont concernés${NBSP}» et répond «${NBSP}Google Workspace pour un domaine personnalisé${NBSP}» aux entreprises${NBSP}: je la considère donc comme concernée, et je corrigerai cette page si Google précise.`,
+    calloutText: `Google ne donne aucun jour précis de janvier 2027, et ne dit pas si tous les comptes seront coupés le même jour. Je corrigerai cette page si Google précise.`,
   },
   unchanged: {
     anchorId: 'ce-qui-continue',
     eyebrow: 'Ce qui continue',
     title: 'Ce qui ne change pas en janvier 2027',
-    intro: 'Écrit par Google sur les mêmes pages d’aide, lues le 19 novembre 2026.',
+    intro: 'Écrit par Google sur la même page d’aide, relue le 27 décembre 2026.',
     items: [
       {
-        title: 'Le transfert automatique vers Gmail',
-        description: `Un transfert réglé chez votre hébergeur continue d’apporter vos mails dans Gmail. Google${NBSP}: «${NBSP}Vous pouvez configurer votre fournisseur tiers pour qu’il transfère automatiquement les messages vers votre adresse Gmail.${NBSP}»`,
+        title: `«${NBSP}Envoyer en tant que${NBSP}», pour toutes vos adresses`,
+        description: `Dans Gmail sur ordinateur et dans l’application Gmail, vous continuez d’écrire avec une autre adresse Gmail, un alias, ou une adresse hébergée ailleurs. Google cite les «${NBSP}domaines personnalisés, y compris pour les adresses configurées avec un serveur de courrier sortant (SMTP) externe${NBSP}».`,
       },
       {
-        title: 'Les adresses hébergées par Google',
-        description: `Une adresse Google Workspace, un alias Google Workspace ou une autre adresse Gmail restent utilisables dans «${NBSP}Envoyer en tant que${NBSP}».`,
+        title: 'Le transfert automatique vers Gmail',
+        description: `Un transfert réglé chez votre hébergeur continue d’apporter vos mails dans Gmail. Google${NBSP}: «${NBSP}Vous pouvez configurer votre fournisseur de messagerie tiers pour qu’il transfère automatiquement les messages entrants vers votre adresse Gmail.${NBSP}»`,
       },
       {
         title: 'L’application Gmail du téléphone',
-        description: `Sur Android, iPhone et iPad, vous pouvez toujours ajouter l’adresse d’un autre fournisseur comme un compte à part, la lire et écrire avec elle. L’application se connecte alors directement à votre hébergeur${NBSP}: ce n’est pas le réglage «${NBSP}Envoyer en tant que${NBSP}».`,
+        description: `Sur Android, iPhone et iPad, vous pouvez toujours ajouter l’adresse d’un autre fournisseur comme un compte à part, la lire et écrire avec elle. Seules les fonctions de Gmailify, comme la protection antispam de Gmail, ne s’appliquent plus à ces comptes.`,
       },
       {
         title: 'Les mails déjà arrivés',
-        description: `«${NBSP}Tous les messages que vous avez déjà importés dans Gmail depuis un compte tiers resteront dans votre boîte aux lettres.${NBSP}»`,
+        description: `«${NBSP}Tous les messages déjà importés dans Gmail depuis un compte tiers resteront dans votre boîte de réception.${NBSP}»`,
       },
       {
         title: 'Gmail dans Outlook, Thunderbird ou Apple Mail',
-        description: 'Lire son adresse Gmail dans un logiciel de messagerie reste possible, comme aujourd’hui.',
+        description: `Si vous lisez votre adresse Gmail dans un logiciel de messagerie, Google l’écrit${NBSP}: «${NBSP}rien ne change${NBSP}».`,
       },
       {
-        title: 'L’import ponctuel',
-        description: `«${NBSP}Importer le courrier et les contacts${NBSP}» reste disponible pour reprendre d’anciens mails une seule fois, sans synchronisation continue.`,
+        title: 'La relève POP dans l’application Gmail pour Android',
+        description: `Google écrit que «${NBSP}vous pouvez continuer à consulter des comptes de messagerie tiers avec l’accès POP dans l’application Gmail pour Android${NBSP}». C’est dans Gmail sur le Web, celui du navigateur, que la relève s’arrête.`,
       },
     ],
   },
@@ -265,12 +255,12 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
         label: 'Envoi',
         title: `Lisez la ligne «${NBSP}Envoyer des e-mails en tant que${NBSP}»`,
         description:
-          'Si votre adresse professionnelle y figure, sous votre adresse Gmail, l’envoi avec cette adresse s’arrête à partir de janvier 2027.',
+          'Si votre adresse professionnelle y figure, sous votre adresse Gmail, vous écrivez avec elle depuis Gmail. Ce réglage reste : rien à changer sur cette ligne.',
       },
       {
         label: 'Réception',
         title: `Lisez la ligne «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»`,
-        description: `Si votre adresse y figure, Gmail va chercher vos mails chez l’hébergeur${NBSP}: cette réception s’arrête. Si la ligne est vide et que vos mails arrivent quand même, ils viennent d’un transfert, qui continue.`,
+        description: `Si votre adresse y figure, Gmail va chercher vos mails chez l’hébergeur${NBSP}: cette réception s’arrête en janvier 2027. Si la ligne est vide et que vos mails arrivent quand même, ils viennent d’un transfert, qui continue.`,
       },
       {
         label: 'Résultat',
@@ -282,7 +272,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
   solutions: {
     anchorId: 'solutions',
     eyebrow: 'Les solutions',
-    title: `Cinq alternatives à «${NBSP}Envoyer en tant que${NBSP}», de gratuite à 8,10${NBSP}€ par mois`,
+    title: `Cinq façons de continuer à recevoir vos mails, de gratuite à 8,10${NBSP}€ par mois`,
     intro: 'Ce que chacune garde, ce qu’elle coûte, et pour qui elle convient. Prix de Google lus le 19 novembre 2026.',
     solutionColumnLabel: 'Solution',
     coverageColumnLabel: 'Ce que vous gardez',
@@ -290,14 +280,14 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
     rows: [
       {
         name: 'Transfert automatique vers Gmail',
-        coverage: `Vous recevez toujours dans Gmail. Vous répondez avec votre adresse @gmail.com${NBSP}: vos clients ne voient plus votre adresse professionnelle.`,
+        coverage: `Vous recevez toujours dans Gmail, et vous y répondez avec votre adresse professionnelle grâce à «${NBSP}Envoyer en tant que${NBSP}», qui reste. C’est la solution gratuite complète.`,
         price: `0${NBSP}€`,
-        priceCondition: 'Réglage chez l’hébergeur, réception seulement',
+        priceCondition: 'Réglage chez l’hébergeur, à faire avant janvier',
       },
       {
-        name: 'Transfert et webmail de l’hébergeur',
+        name: 'Webmail de l’hébergeur',
         coverage:
-          'Vous recevez dans Gmail et vous écrivez avec votre adresse professionnelle depuis le site de votre hébergeur. Deux endroits à ouvrir.',
+          'Vous lisez et vous écrivez avec votre adresse professionnelle sur le site de votre hébergeur. Rien ne passe par Gmail, et rien ne dépend de Google.',
         price: `0${NBSP}€`,
         priceCondition: 'Compris dans votre hébergement',
       },
@@ -316,13 +306,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
       },
       {
         name: 'Google Workspace',
-        coverage: `Votre Gmail devient professionnel${NBSP}: même écran, mêmes mails, envoi et réception avec votre adresse professionnelle, sur ordinateur et sur téléphone.`,
+        coverage: `Votre adresse professionnelle devient une boîte hébergée par Google${NBSP}: même écran que Gmail, aucun transfert à surveiller, et des adresses pour une équipe.`,
         price: `6,80 à 8,10${NBSP}€ HT par mois`,
         priceCondition: `Par boîte${NBSP}: 6,80${NBSP}€ avec un an d’engagement, 8,10${NBSP}€ sans. Essai de 14 jours`,
       },
     ],
     calloutEmphasizedIntro: 'Mon avis.',
-    calloutText: `Si vos clients ne voient jamais votre adresse, parce que vous recevez surtout, le transfert gratuit suffit. Si vous écrivez tous les jours à des clients depuis Gmail avec votre adresse professionnelle, Google Workspace est la seule solution qui ne change rien à vos habitudes, pour 81,60 à 97,20${NBSP}€ HT par an et par boîte.`,
+    calloutText: `Pour une personne seule, le transfert gratuit suffit${NBSP}: vous recevez dans Gmail et vous continuez d’y écrire avec votre adresse professionnelle. Google Workspace n’est plus un passage obligé. C’est un choix, utile si vous voulez une boîte hébergée par Google, sans transfert à surveiller, ou des adresses pour une équipe, pour 81,60 à 97,20${NBSP}€ HT par an et par boîte.`,
   },
   hosts: {
     anchorId: 'hebergeurs',
@@ -410,7 +400,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
       },
       {
         title: 'Les outils qui demandent votre mot de passe',
-        text: `Des extensions et des services promettent de recréer «${NBSP}Envoyer en tant que${NBSP}». Google met en garde${NBSP}: ils demandent souvent les identifiants de votre boîte. Aucune des cinq solutions de cette page n’en a besoin.`,
+        text: `Des extensions et des services promettent de relever votre boîte à la place de Gmail. Mon conseil${NBSP}: méfiez-vous de ceux qui demandent le mot de passe de votre messagerie. Aucune des cinq solutions de cette page n’en a besoin.`,
         pitfall: 'Donner le mot de passe de sa messagerie à un service inconnu pour gagner dix minutes.',
       },
     ],
@@ -419,7 +409,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
     eyebrow: 'Vécu',
     title: 'Ce que j’ai testé le 19 novembre 2026',
     emphasizedIntro: 'Je suis concerné moi aussi.',
-    text: `Mon adresse professionnelle est hébergée chez o2switch et je la lis dans un Gmail gratuit, avec les deux réglages qui s’arrêtent. J’ai donc fait le passage sur un compte Gmail de test${NBSP}: le bouton «${NBSP}Mettre à niveau ce compte${NBSP}» de Google Workspace a gardé la même boîte, le même mot de passe et les 1${NBSP}799 conversations, avec l’ancienne adresse et la nouvelle dans la même boîte. Du premier écran à «${NBSP}Gmail est activé${NBSP}», environ 40 minutes, réglages du nom de domaine compris. Ce que je n’ai pas vérifié${NBSP}: le retour en arrière.`,
+    text: `Mon adresse professionnelle est hébergée chez o2switch et je la lis dans un Gmail gratuit, avec les deux réglages, dont un seul s’arrête finalement${NBSP}: la relève. Le 19 novembre 2026, quand Google annonçait encore la fin des deux, j’ai fait le passage à Google Workspace sur un compte Gmail de test${NBSP}: le bouton «${NBSP}Mettre à niveau ce compte${NBSP}» de Google Workspace a gardé la même boîte, le même mot de passe et les 1${NBSP}799 conversations, avec l’ancienne adresse et la nouvelle dans la même boîte. Du premier écran à «${NBSP}Gmail est activé${NBSP}», environ 40 minutes, réglages du nom de domaine compris. Ce que je n’ai pas vérifié${NBSP}: le retour en arrière.`,
   },
   faq: {
     eyebrow: 'Questions fréquentes',
@@ -427,43 +417,43 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
     questions: [
       {
         question: `Gmail supprime-t-il «${NBSP}Envoyer en tant que${NBSP}»${NBSP}?`,
-        answer: `Oui, pour les adresses hébergées ailleurs que chez Google. D’après la page d’aide de Google lue le 19 novembre 2026, à partir de janvier 2027, un compte Gmail ne peut plus envoyer de mails depuis un compte de messagerie tiers, ni sur le Web ni dans les applications mobiles. «${NBSP}Envoyer en tant que${NBSP}» reste possible avec une autre adresse Gmail ou un alias Google Workspace.`,
+        answer: `Non. Le 14 décembre 2026, la page d’aide de Google annonçait encore la fin de ce réglage pour les adresses hébergées ailleurs. Depuis sa mise à jour du 16 décembre 2026, elle écrit le contraire${NBSP}: «${NBSP}la fonctionnalité “Envoyer en tant que” restera finalement disponible pour les adresses autres que Gmail${NBSP}». Si vous écrivez déjà avec votre adresse professionnelle depuis Gmail, vous n’avez rien à modifier.`,
       },
       {
-        question: `À quelle date exacte Gmail arrête-t-il «${NBSP}Envoyer en tant que${NBSP}» et la récupération des autres comptes${NBSP}?`,
-        answer: `Google écrit «${NBSP}à partir de janvier 2027${NBSP}», sans donner de jour. Le calendrier publié prévoit une notification dans Gmail au troisième trimestre 2026, une période de transition jusqu’à la fin de 2026, puis la suppression complète en janvier 2027. Cette page est mise à jour si Google précise ou déplace la date.`,
+        question: `À quelle date Gmail arrête-t-il «${NBSP}Envoyer en tant que${NBSP}» et la récupération des autres comptes${NBSP}?`,
+        answer: `«${NBSP}Envoyer en tant que${NBSP}» ne s’arrête plus${NBSP}: la page d’aide de Google, mise à jour le 16 décembre 2026, écrit qu’il reste. Pour la récupération des autres comptes, Google écrit «${NBSP}à partir de janvier 2027${NBSP}», sans donner de jour, et ne dit pas si tous les comptes seront coupés le même jour. Cette page est mise à jour si Google précise ou déplace la date.`,
       },
       {
         question: `Gmail arrête-t-il le POP3 en 2027${NBSP}?`,
-        answer: `Oui pour la relève${NBSP}: à partir de janvier 2027, d’après Google, Gmail n’ira plus récupérer par POP3 les mails d’une adresse hébergée ailleurs (réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Lire son adresse Gmail dans Outlook ou Thunderbird ne change pas, et l’application Gmail du téléphone peut toujours lire une autre adresse, ajoutée comme un compte à part.`,
+        answer: `Oui pour la relève${NBSP}: à partir de janvier 2027, d’après Google, Gmail sur le Web n’ira plus récupérer par POP3 les mails d’une adresse hébergée ailleurs (réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Lire son adresse Gmail dans Outlook ou Thunderbird ne change pas, et l’application Gmail du téléphone peut toujours lire une autre adresse, ajoutée comme un compte à part. L’envoi avec «${NBSP}Envoyer en tant que${NBSP}» n’est pas touché.`,
       },
       {
         question: `La fin était annoncée pour janvier 2026${NBSP}: pourquoi ma relève marche-t-elle encore${NBSP}?`,
-        answer: `Plusieurs articles avaient annoncé janvier 2026. La page d’aide de Google, lue le 19 novembre 2026, écrit que la fonction n’accepte plus de nouveaux utilisateurs après le premier trimestre 2026 et que les utilisateurs existants la gardent jusqu’en janvier 2027. Une relève déjà réglée marche donc jusqu’à cette date.`,
+        answer: `Plusieurs articles avaient annoncé janvier 2026. D’après le calendrier de Google, relu le 27 décembre 2026, janvier 2026 est le moment où les nouveaux réglages ont été fermés${NBSP}: «${NBSP}les configurations existantes continuent de fonctionner${NBSP}». Une relève déjà réglée marche donc jusqu’à sa suppression, en janvier 2027.`,
       },
       {
         question: `Mon adresse professionnelle OVH, o2switch ou IONOS est-elle concernée${NBSP}?`,
-        answer: `Oui, si vous la lisez ou si vous écrivez avec elle dans un compte Gmail gratuit. Une adresse à votre nom de domaine hébergée chez OVHcloud, o2switch, IONOS ou un autre hébergeur est, pour Gmail, un compte de messagerie tiers. Elle n’est pas concernée si vous l’utilisez dans le webmail de l’hébergeur, dans Outlook ou Thunderbird, ou si les mails du domaine sont chez Google Workspace.`,
+        answer: `Oui, si Gmail va chercher ses mails par le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: cette réception s’arrête en janvier 2027. Non, si ses mails arrivent dans Gmail par un transfert, si vous l’utilisez dans le webmail de l’hébergeur, dans Outlook ou Thunderbird, ou si les mails du domaine sont chez Google Workspace. Dans tous les cas, vous pouvez continuer d’écrire avec elle depuis Gmail${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste.`,
       },
       {
         question: `Vais-je perdre les mails déjà reçus dans Gmail${NBSP}?`,
-        answer: `Non. Google écrit que tous les messages déjà importés dans Gmail depuis un compte tiers restent dans la boîte. Ce qui s’arrête, c’est l’arrivée des nouveaux mails par «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» et l’envoi avec l’adresse tierce.`,
+        answer: `Non. Google l’écrit${NBSP}: «${NBSP}Tous les messages déjà importés dans Gmail depuis un compte tiers resteront dans votre boîte de réception.${NBSP}» Ce qui s’arrête, c’est l’arrivée des nouveaux mails par «${NBSP}Consulter d’autres comptes de messagerie${NBSP}».`,
       },
       {
         question: `Comment continuer à recevoir les mails de mon adresse professionnelle dans Gmail${NBSP}?`,
-        answer: `En créant un transfert automatique chez votre hébergeur, de votre adresse professionnelle vers votre adresse Gmail. Google confirme que cette solution reste possible et qu’elle ne dépend pas de «${NBSP}Envoyer en tant que${NBSP}». Gardez la boîte chez l’hébergeur${NBSP}: un transfert peut être refusé ou classé en spam.`,
+        answer: `En créant un transfert automatique chez votre hébergeur, de votre adresse professionnelle vers votre adresse Gmail. C’est l’une des quatre solutions que Google recommande. Gardez la boîte chez l’hébergeur${NBSP}: d’après Google, un mail transféré peut être classé en spam. Google conseille aussi d’ajouter l’adresse d’origine au réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}».`,
       },
       {
         question: `Comment continuer à envoyer avec mon adresse professionnelle depuis Gmail${NBSP}?`,
-        answer: `Dans Gmail sur ordinateur, une seule solution garde vos habitudes${NBSP}: passer le compte en Google Workspace, où l’adresse de votre nom de domaine devient une adresse Google (6,80 à 8,10${NBSP}€ HT par mois et par boîte, prix lus le 19 novembre 2026). Gratuitement, vous pouvez envoyer depuis le webmail de votre hébergeur, depuis un logiciel comme Thunderbird, ou depuis l’application Gmail du téléphone, où l’adresse est ajoutée comme un compte à part.`,
+        answer: `Vous n’avez rien à faire${NBSP}: le réglage «${NBSP}Envoyer des e-mails en tant que${NBSP}» reste, y compris pour une adresse à votre nom de domaine qui envoie par le serveur de son hébergeur. Google Workspace (6,80 à 8,10${NBSP}€ HT par mois et par boîte, prix lus le 19 novembre 2026) n’est plus nécessaire pour cela${NBSP}: c’est un choix, si vous voulez une boîte hébergée par Google.`,
       },
       {
         question: `L’application Gmail du téléphone est-elle concernée${NBSP}?`,
-        answer: `Le réglage «${NBSP}Envoyer en tant que${NBSP}» s’arrête aussi dans les applications mobiles. En revanche, Google écrit que l’accès aux comptes tiers depuis l’application Gmail pour Android, iPhone et iPad ne change pas${NBSP}: on peut y ajouter l’adresse d’un autre fournisseur comme un compte à part, la lire et écrire avec elle.`,
+        answer: `Non pour l’envoi${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste aussi dans l’application mobile Gmail. Et Google écrit qu’on peut toujours y ajouter l’adresse d’un autre fournisseur comme un compte à part, la lire et écrire avec elle. Seules les fonctions de Gmailify, comme la protection antispam de Gmail, ne s’appliquent plus à ces comptes.`,
       },
       {
         question: `Mon adresse Orange, Free, SFR ou laposte.net lue dans Gmail est-elle concernée${NBSP}?`,
-        answer: `Oui, si Gmail va chercher ses mails par le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: cette réception s’arrête en janvier 2027. Les mails déjà arrivés restent. Pour la suite${NBSP}: un transfert automatique quand le fournisseur le propose (Orange le propose, laposte.net écrit que non), son webmail, ou l’application Gmail du téléphone.`,
+        answer: `Oui, si Gmail va chercher ses mails par le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}»${NBSP}: cette réception s’arrête en janvier 2027. Les mails déjà arrivés restent. Pour la suite${NBSP}: un transfert automatique quand le fournisseur le propose (Orange le propose, laposte.net écrit que non), son webmail, ou l’application Gmail du téléphone. Et vous pouvez toujours écrire avec cette adresse depuis Gmail.`,
       },
       {
         question: `Gmailify, c’est quoi, et qu’est-ce qui change${NBSP}?`,
@@ -471,7 +461,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_FR: DibodevGmailSendAsCheckPageContent = {
       },
       {
         question: `Gmail devient-il payant en janvier 2027${NBSP}?`,
-        answer: `Non. Le Gmail gratuit reste gratuit${NBSP}: seuls s’arrêtent «${NBSP}Envoyer en tant que${NBSP}» pour les adresses hébergées ailleurs, «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» et Gmailify. Google Workspace (6,80${NBSP}€ HT par mois avec un an d’engagement) n’est qu’une des cinq solutions, et les quatre autres sont gratuites.`,
+        answer: `Non. Le Gmail gratuit reste gratuit${NBSP}: seuls s’arrêtent «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» et Gmailify. «${NBSP}Envoyer en tant que${NBSP}» reste. Google Workspace (6,80${NBSP}€ HT par mois avec un an d’engagement) n’est qu’une des cinq solutions, et les quatre autres sont gratuites.`,
       },
       {
         question: `Combien coûte Google Workspace pour une seule adresse${NBSP}?`,

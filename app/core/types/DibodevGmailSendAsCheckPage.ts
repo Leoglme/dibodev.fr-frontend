@@ -50,8 +50,6 @@ export type DibodevGmailSendAsCheckerWording = {
   pendingText: string
   verdictTitles: Record<DibodevGmailSendAsVerdict, string>
   verdictTexts: Record<DibodevGmailSendAsVerdict, string>
-  checkSendingNote: string
-  checkReceivingNote: string
   stepsTitle: string
   verdictSteps: Partial<Record<DibodevGmailSendAsVerdict, string[]>>
   hostGuideTitle: string

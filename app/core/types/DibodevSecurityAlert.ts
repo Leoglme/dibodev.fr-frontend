@@ -1,6 +1,6 @@
 import type { DibodevHostingProviderKey } from '~/core/types/DibodevHostingStatus'
 
-/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day free Gmail drops other addresses. */
+/** `security` = new PHP or WordPress vulnerabilities; `hosting:<provider>` = an outage of that provider; `gmail` = the day Gmail stops fetching the mail of other addresses. */
 export type DibodevSecurityAlertTopic = 'security' | 'gmail' | `hosting:${DibodevHostingProviderKey}`
 
 /** What a topic is about, whatever the provider: it picks the texts of the form and of the landing pages. */

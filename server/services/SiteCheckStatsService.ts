@@ -202,7 +202,7 @@ const SHARE_DEFINITIONS: SiteCheckStatsShareDefinition[] = [
     key: 'gmailSendAsHostedOutsideGoogle',
     tool: 'gmailSendAs',
     label:
-      'Domaines dont les mails sont hébergés ailleurs que chez Google (concernés s’ils sont lus dans un Gmail gratuit)',
+      'Domaines dont les mails sont hébergés ailleurs que chez Google (concernés si Gmail va chercher leurs mails)',
     isInTotal: (entry: SiteCheckStatsEntry): boolean =>
       entry.verdict === 'thirdParty' || entry.verdict === 'googleHosted',
     isInShare: (entry: SiteCheckStatsEntry): boolean => entry.verdict === 'thirdParty',

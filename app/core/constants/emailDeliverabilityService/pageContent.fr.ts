@@ -118,7 +118,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         title: 'Votre adresse professionnelle est lue dans Gmail',
-        description: `D’après Google, un Gmail gratuit ne pourra plus envoyer avec une adresse hébergée ailleurs à partir de janvier 2027. Le transfert ou le passage à Google Workspace ont leur propre page.`,
+        description: `D’après Google, un Gmail gratuit n’ira plus chercher les mails d’une adresse hébergée ailleurs à partir de janvier 2027${NBSP}; l’envoi avec cette adresse continue. Le transfert ou le passage à Google Workspace ont leur propre page.`,
         link: { label: 'L’offre adresse pro dans Gmail', to: '/adresse-mail-professionnelle-gmail' },
       },
       {

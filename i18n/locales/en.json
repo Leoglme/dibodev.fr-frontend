@@ -711,8 +711,8 @@
         "messageWithDomain": "Hello,\nI have just tested my address at {domain} with the tool “Gmail, January 2027: is my address affected?”. Result: “{verdict}”.\nCan you tell me which way out suits me?\nNumber of addresses on this domain name: ",
         "messageWithoutDomain": "Hello,\nI read my business address in Gmail and I would like to know what changes for me in January 2027, and what to do.\nMy business address: \nMy mail host, if I know it: ",
         "verdicts": {
-          "bothAffected": "sending and receiving in Gmail both stop",
-          "sendingAffected": "sending with this address from Gmail stops",
+          "bothAffected": "receiving in Gmail stops, sending with my address carries on",
+          "sendingAffected": "not affected, I write with this address from Gmail and that setting stays",
           "receivingAffected": "receiving in Gmail stops",
           "notAffected": "not affected with my current settings",
           "toCheck": "to check in Gmail",
@@ -1321,7 +1321,7 @@
     },
     "securityAlerts": {
       "title": "E-mail alerts: vulnerabilities, web host outages and the Gmail switch-off",
-      "paragraph1": "When you ask for an alert from a tool of the site (a new PHP or WordPress vulnerability, an outage of your web host, the day Google stops sending from, and fetching mail from, other addresses in free Gmail), I keep your e-mail address, the subject of the alert, the domain name you gave when there is one, the language and the date, in a file on my server, only to send that alert and to tell me about your request in a daily summary. The alert is active only after you click the confirmation link received by e-mail; without that click, nothing is sent.",
+      "paragraph1": "When you ask for an alert from a tool of the site (a new PHP or WordPress vulnerability, an outage of your web host, the day Google stops fetching mail from other addresses in Gmail), I keep your e-mail address, the subject of the alert, the domain name you gave when there is one, the language and the date, in a file on my server, only to send that alert and to tell me about your request in a daily summary. The alert is active only after you click the confirmation link received by e-mail; without that click, nothing is sent.",
       "paragraph2": "Every message carries an unsubscribe link that stops the sending at once. Addresses not confirmed within thirty days and addresses unsubscribed for more than thirty days are deleted. The e-mails leave through the provider Mailjet (servers in the European Union). No address is passed on to a third party or used for advertising."
     },
     "siteChecks": {

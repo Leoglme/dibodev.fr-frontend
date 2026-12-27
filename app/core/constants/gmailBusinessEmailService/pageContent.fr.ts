@@ -4,7 +4,7 @@ import { NBSP } from '~/core/constants/typography'
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
   meta: {
     title: `Adresse pro dans Gmail après janvier 2027${NBSP}: réglage dès 90${NBSP}€`,
-    description: `Dès janvier 2027, Gmail gratuit n’enverra plus avec votre adresse professionnelle${NBSP}: qui peut vous aider${NBSP}? Léo Guillaume, freelance${NBSP}: réglage à distance, dès 90${NBSP}€.`,
+    description: `Dès janvier 2027, Gmail ne relèvera plus votre adresse professionnelle${NBSP}: qui peut vous aider${NBSP}? Léo Guillaume, freelance${NBSP}: réglage à distance, dès 90${NBSP}€.`,
     serviceName: 'Réglage de l’adresse mail professionnelle dans Gmail et passage à Google Workspace',
   },
   breadcrumbLabel: 'Adresse mail professionnelle dans Gmail',
@@ -19,7 +19,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     titlePart1: `Votre adresse mail professionnelle dans Gmail après janvier 2027${NBSP}: `,
     titleHighlight1: 'je fais les réglages',
     titlePart2: ' à distance',
-    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je travaille à distance partout en France. Je m’occupe du réglage à faire si vous lisez votre adresse professionnelle dans Gmail${NBSP}: à partir de janvier 2027, d’après Google, un Gmail gratuit ne pourra plus envoyer avec une adresse hébergée ailleurs («${NBSP}Envoyer en tant que${NBSP}») ni aller chercher ses mails («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). Diagnostic gratuit sous 24${NBSP}h, puis soit un transfert vers votre Gmail, soit le passage de votre Gmail en Google Workspace, avec les essais d’envoi et de réception. Le prix est annoncé avant de commencer.`,
+    description: `Je suis Léo Guillaume, développeur freelance près de Rennes, et je travaille à distance partout en France. Je m’occupe du réglage à faire si vous lisez votre adresse professionnelle dans Gmail${NBSP}: à partir de janvier 2027, d’après Google, Gmail n’ira plus chercher les mails d’une adresse hébergée ailleurs («${NBSP}Consulter d’autres comptes de messagerie${NBSP}»). L’envoi avec votre adresse, lui, continue${NBSP}: le 14 décembre 2026, la page d’aide de Google annonçait encore la fin de «${NBSP}Envoyer en tant que${NBSP}»${NBSP}; depuis sa mise à jour du 16 décembre 2026, elle écrit le contraire. Diagnostic gratuit sous 24${NBSP}h, puis soit un transfert vers votre Gmail, soit le passage de votre Gmail en Google Workspace, avec les essais d’envoi et de réception. Le prix est annoncé avant de commencer.`,
     ctaText: 'Envoyer mon adresse',
     secondaryCtaText: 'Voir les prix',
     reassurances: ['Réponse sous 24 h', 'Aucun mail perdu', 'Prix annoncé avant de commencer'],
@@ -39,7 +39,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         title: 'Garder votre Gmail gratuit',
         price: `À partir de 90${NBSP}€`,
-        description: `Je crée chez votre hébergeur le transfert de votre adresse professionnelle vers votre Gmail, je vérifie que les mails arrivent et ne partent pas en spam, et je vous montre où écrire avec votre adresse professionnelle. Aucun abonnement. Vous recevez comme avant${NBSP}; depuis Gmail, vous écrivez avec votre adresse @gmail.com.`,
+        description: `Je crée chez votre hébergeur le transfert de votre adresse professionnelle vers votre Gmail, je vérifie que les mails arrivent et ne partent pas en spam, et je vous montre où écrire avec votre adresse professionnelle. Aucun abonnement. Vous recevez comme avant, et vous continuez d’écrire avec votre adresse professionnelle depuis Gmail${NBSP}: «${NBSP}Envoyer en tant que${NBSP}» reste.`,
         isHighlighted: false,
       },
       {
@@ -96,7 +96,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     anchorId: 'pour-qui',
     eyebrow: 'Pour qui',
     title: 'Adresses, hébergeurs et situations concernés',
-    intro: 'Toute adresse hébergée ailleurs que chez Google et utilisée dans un Gmail gratuit.',
+    intro: 'Toute adresse hébergée ailleurs que chez Google dont un Gmail gratuit va chercher les mails.',
     items: [
       {
         title: 'Artisans, indépendants, professions libérales',
@@ -186,7 +186,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         question: `Pourquoi deux prix${NBSP}?`,
-        answer: `Parce que ce sont deux interventions différentes. À partir de 90${NBSP}€, votre Gmail reste gratuit${NBSP}: je crée un transfert de votre adresse professionnelle vers Gmail, vous recevez comme avant, mais depuis Gmail vous écrivez avec votre adresse @gmail.com. À partir de 190${NBSP}€, votre Gmail devient un compte Google Workspace${NBSP}: vous continuez de recevoir et d’écrire avec votre adresse professionnelle, comme aujourd’hui, et vous payez à Google un abonnement de 6,80 à 8,10${NBSP}€ HT par mois et par boîte (prix lus le 19 novembre 2026).`,
+        answer: `Parce que ce sont deux interventions différentes. À partir de 90${NBSP}€, votre Gmail reste gratuit${NBSP}: je crée un transfert de votre adresse professionnelle vers Gmail, vous recevez comme avant, et vous continuez d’écrire avec votre adresse professionnelle depuis Gmail, puisque «${NBSP}Envoyer en tant que${NBSP}» reste. À partir de 190${NBSP}€, votre Gmail devient un compte Google Workspace${NBSP}: votre adresse professionnelle devient une boîte hébergée par Google, sans transfert à surveiller, et vous payez à Google un abonnement de 6,80 à 8,10${NBSP}€ HT par mois et par boîte (prix lus le 19 novembre 2026).`,
       },
       {
         question: `Pourquoi «${NBSP}à partir de${NBSP}»${NBSP}?`,
@@ -198,7 +198,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         question: `Faut-il le faire avant janvier 2027${NBSP}?`,
-        answer: `C’est plus confortable. Google écrit que les réglages actuels marchent jusqu’en janvier 2027 et ne donne pas de jour précis. Faire le changement avant, c’est le faire à une heure choisie, avec des essais, plutôt qu’un matin où les mails ne partent plus. Si c’est déjà le cas, rien n’est perdu${NBSP}: les mails attendent chez votre hébergeur, et je commence par là.`,
+        answer: `C’est plus confortable. Google écrit que les réglages actuels continuent de fonctionner, annonce la fin de la relève pour janvier 2027 et ne donne pas de jour précis. Faire le changement avant, c’est le faire à une heure choisie, avec des essais, plutôt qu’un matin où les mails n’arrivent plus. Si c’est déjà le cas, rien n’est perdu${NBSP}: les mails attendent chez votre hébergeur, et je commence par là.`,
       },
       {
         question: `Vais-je perdre des mails pendant le changement${NBSP}?`,
@@ -214,7 +214,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         question: `Et si un réglage gratuit me suffit${NBSP}?`,
-        answer: `Je vous le dis au diagnostic. Si vous recevez surtout et que vos clients ne voient jamais votre adresse, un transfert que vous pouvez créer vous-même chez votre hébergeur suffit, et les guides de ce site montrent où cliquer.`,
+        answer: `Je vous le dis au diagnostic. Un transfert que vous pouvez créer vous-même chez votre hébergeur suffit souvent${NBSP}: vous recevez dans Gmail et vous continuez d’y écrire avec votre adresse professionnelle. Les guides de ce site montrent où cliquer.`,
       },
       {
         question: `Travaillez-vous avec les webmasters et les agences${NBSP}?`,

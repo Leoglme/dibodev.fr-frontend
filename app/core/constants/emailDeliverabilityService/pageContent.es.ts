@@ -129,7 +129,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         title: 'Lees tu dirección profesional en Gmail',
         description:
-          'Según Google, a partir de enero de 2027 un Gmail gratuito ya no podrá enviar con una dirección alojada en otro sitio. El reenvío o el paso a Google Workspace tienen su propia página.',
+          'Según Google, a partir de enero de 2027 un Gmail gratuito ya no recogerá el correo de una dirección alojada en otro sitio; el envío con esa dirección continúa. El reenvío o el paso a Google Workspace tienen su propia página.',
         link: { label: 'La oferta de correo profesional en Gmail', to: '/es/correo-profesional-gmail' },
       },
       {

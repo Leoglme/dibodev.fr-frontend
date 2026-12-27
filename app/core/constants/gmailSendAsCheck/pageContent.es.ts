@@ -3,38 +3,36 @@ import { GMAIL_HELP_PAGE_URLS } from '~/core/constants/gmailSendAsCheck/pageShar
 import { NBSP } from '~/core/constants/typography'
 
 const THIRD_PARTY_CHANGES_URL: string = `${GMAIL_HELP_PAGE_URLS.thirdPartyChanges}?hl=es`
-const GMAILIFY_AND_POP_URL: string = `${GMAIL_HELP_PAGE_URLS.gmailifyAndPop}?hl=es`
 const THIRD_PARTY_CHANGES_SOURCE_NAME: string = 'Ayuda de Gmail, cuentas de correo de terceros'
-const GMAILIFY_AND_POP_SOURCE_NAME: string = 'Ayuda de Gmail, Gmailify y POP'
 
 export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
   meta: {
-    title: 'Gmail «Enviar como»: fin en 2027, prueba gratuita',
+    title: 'Gmail 2027: «Enviar como» se mantiene, prueba gratuita',
     description:
-      'Gmail gratuito retira «Enviar como» y la recogida por POP3 de una dirección alojada en otro proveedor desde enero de 2027. Escribe tu dirección: veredicto.',
+      'Google cambió de opinión: «Enviar como» se mantiene en Gmail. Solo la recogida por POP3 de otra dirección se retira en enero de 2027. Prueba tu dirección.',
     inLanguage: 'es',
     schemaAbout:
-      'Fin de «Enviar como», de «Consultar el correo de otras cuentas» y de Gmailify en Gmail en enero de 2027',
+      'Mantenimiento de «Enviar como», fin de «Consultar el correo de otras cuentas» y de Gmailify en Gmail en enero de 2027',
   },
   breadcrumbLabel: 'Gmail, enero de 2027: ¿mi dirección está afectada?',
   shareImage: {
     titleLines: ['Gmail 2027: ¿mi dirección', 'está afectada?'],
     highlight: 'afectada',
-    subtitle: 'Fin de «Enviar como»: prueba gratuita, veredicto y soluciones',
+    subtitle: '«Enviar como» se mantiene, la recogida se retira: prueba gratuita',
     badge: 'Prueba gratuita',
     alt: 'Gmail, enero de 2027: ¿mi dirección está afectada? Prueba gratuita de Dibodev',
   },
   hero: {
-    titleBefore: 'Fin de «Enviar como» en Gmail: ¿tu dirección está ',
+    titleBefore: '«Enviar como» se mantiene en Gmail, la recogida de correo se retira: ¿tu dirección está ',
     titleHighlight: 'afectada',
     titleAfter: '?',
     reassurances: [
       'Gratis, sin registro',
       'Resultado en un minuto',
-      'Páginas de Google revisadas el 19 de noviembre de 2026',
+      'Página de Google revisada el 27 de diciembre de 2026',
     ],
     description:
-      'A partir de enero de 2027, según Google, una cuenta de Gmail gratuita ya no podrá enviar correos con una dirección alojada en otro proveedor (ajuste «Enviar como») ni recoger los correos de esa dirección (ajuste «Consultar el correo de otras cuentas»). Están afectadas las direcciones profesionales con tu nombre de dominio alojadas en OVHcloud, o2switch, IONOS u otro proveedor de hosting, y las direcciones de los operadores franceses Orange, Free y SFR, de Outlook o de Yahoo leídas en Gmail. Escribe tu dirección: la herramienta lee dónde está alojada, te hace tres preguntas y te dice qué deja de funcionar para ti y qué hacer.',
+      'Google ha dado marcha atrás. El 14 de diciembre de 2026, su página de ayuda todavía anunciaba el fin del ajuste «Enviar como» para las direcciones alojadas en otros proveedores. Desde su actualización del 16 de diciembre de 2026, dice lo contrario: ese ajuste se mantiene. Lo que deja de funcionar a partir de enero de 2027 es la recogida: Gmail ya no irá a buscar los correos de otra dirección (ajuste «Consultar el correo de otras cuentas»). Están afectadas las direcciones profesionales con tu nombre de dominio alojadas en OVHcloud, o2switch, IONOS u otro proveedor de hosting, y las direcciones de los operadores franceses Orange, Free y SFR, de Outlook o de Yahoo, cuando Gmail recoge sus correos. Escribe tu dirección: la herramienta lee dónde está alojada, te hace tres preguntas y te dice qué deja de funcionar para ti y qué hacer.',
     authorIntro: 'Herramienta creada por',
     authorBio: `desarrollador freelance cerca de Rennes, Francia. Mi propia dirección profesional está alojada en o2switch y la leo en un Gmail gratuito: probé las soluciones el 19 de noviembre de 2026. Configuro el correo de pequeñas empresas a distancia y respondo en 24${NBSP}h.`,
   },
@@ -79,7 +77,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
     resultLabel: 'Tu resultado',
     idleTitle: 'Escribe tu dirección para empezar',
     idleText:
-      'La herramienta dice dónde están alojados tus correos, en Google o en otro proveedor, y luego, tras tres preguntas, qué deja de funcionar para ti a partir de enero de 2027: el envío, la recepción, los dos o nada.',
+      'La herramienta dice dónde están alojados tus correos, en Google o en otro proveedor, y luego, tras tres preguntas, qué deja de funcionar para ti a partir de enero de 2027: la recepción en Gmail, o nada. El envío con tu dirección, en cambio, sigue.',
     loadingTitle: 'Leyendo el dominio…',
     loadingText: 'Leo los servidores de correo de este nombre de dominio. Unos segundos.',
     errorTitles: {
@@ -106,10 +104,11 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
     },
     unknownHostName: 'un proveedor que la herramienta no reconoce (servidor {mxHost})',
     pendingTitle: 'Dirección alojada fuera de Google',
-    pendingText: 'Puede estar afectada, según cómo la uses. Responde a las tres preguntas: el veredicto aparece aquí.',
+    pendingText:
+      'Puede estar afectada, según cómo lleguen sus correos a Gmail. Responde a las tres preguntas: el veredicto aparece aquí.',
     verdictTitles: {
-      bothAffected: 'Afectada: el envío y la recepción dejan de funcionar',
-      sendingAffected: 'Afectada: el envío con esta dirección deja de funcionar',
+      bothAffected: 'Afectada: la recepción deja de funcionar, el envío sigue',
+      sendingAffected: 'No afectada: «Enviar como» se mantiene',
       receivingAffected: 'Afectada: la recepción en Gmail deja de funcionar',
       notAffected: 'No afectada, con tus ajustes actuales',
       toCheck: 'Por comprobar en Gmail: un minuto',
@@ -121,41 +120,32 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
     },
     verdictTexts: {
       bothAffected:
-        'A partir de enero de 2027, según Google, tu Gmail gratuito ya no podrá enviar con tu dirección @{domain} («Enviar como») ni recoger sus correos en {host} («Consultar el correo de otras cuentas»). Los correos que ya han llegado se quedan en Gmail. Hay que elegir una solución antes, para no perder ningún mensaje.',
+        'A partir de enero de 2027, según Google, Gmail ya no recogerá los correos de tu dirección @{domain} en {host}: el ajuste «Consultar el correo de otras cuentas» deja de funcionar. Los correos nuevos se quedarán en {host}, sin llegar a Gmail. Los que ya han llegado se quedan. El envío con @{domain}, en cambio, sigue: el ajuste «Enviar como» se mantiene, según la página de ayuda de Google actualizada el 16 de diciembre de 2026.',
       sendingAffected:
-        'A partir de enero de 2027, según Google, tu Gmail gratuito ya no podrá enviar con tu dirección @{domain}: el ajuste «Enviar como» deja de funcionar para las direcciones alojadas fuera de Google. La recepción no cambia si tus correos llegan por un reenvío automático.',
+        'Buena noticia: puedes seguir escribiendo desde Gmail con tu dirección @{domain}. Google había anunciado el fin del ajuste «Enviar como». Su página de ayuda, actualizada el 16 de diciembre de 2026, dice ahora que se mantiene. Y Gmail no recoge tus correos en {host}: si llegan a Gmail, es por un reenvío, que sigue funcionando. No hay nada que hacer.',
       receivingAffected:
-        'A partir de enero de 2027, según Google, Gmail ya no recogerá los correos de tu dirección @{domain} en {host}: el ajuste «Consultar el correo de otras cuentas» deja de funcionar. Los correos nuevos se quedarán en {host}, sin llegar a Gmail. Los que ya han llegado se quedan.',
+        'A partir de enero de 2027, según Google, Gmail ya no recogerá los correos de tu dirección @{domain} en {host}: el ajuste «Consultar el correo de otras cuentas» deja de funcionar. Los correos nuevos se quedarán en {host}, sin llegar a Gmail. Los que ya han llegado se quedan. Y si quieres escribir con tu dirección @{domain} desde Gmail, el ajuste «Enviar como» sigue disponible.',
       notAffected:
-        'Tus correos llegan a Gmail por un reenvío automático configurado en {host}, y escribes con tu dirección @gmail.com: Google no toca ni lo uno ni lo otro. No hay nada que hacer, salvo que quieras escribir a tus clientes con tu dirección @{domain}.',
+        'Tu dirección no aparece en la línea «Consultar el correo de otras cuentas»: si tus correos @{domain} llegan a Gmail, es por un reenvío automático configurado en {host}, que Google no toca. No hay nada que hacer. Y si algún día quieres escribir a tus clientes con tu dirección @{domain} desde Gmail, el ajuste «Enviar como» sigue disponible.',
       toCheck:
-        'Tu dirección está alojada en {host}: está afectada si aparece en los ajustes de Gmail. Abre Gmail en un ordenador, la rueda dentada, «Ver todos los ajustes», pestaña «Cuentas e importación», y lee las dos líneas de abajo.',
+        'Tu dirección está alojada en {host}: está afectada si Gmail recoge sus correos. Abre Gmail en un ordenador, la rueda dentada, «Ver todos los ajustes», pestaña «Cuentas e importación», y lee la línea «Consultar el correo de otras cuentas».',
       notInGmail:
         'El cambio de enero de 2027 solo afecta a Gmail. Si lees y envías tus correos @{domain} en el webmail de tu proveedor, en Outlook, Thunderbird o Apple Mail, nada cambia para ti.',
       googleHosted:
-        'Google lo escribe: el fin de «Enviar como» no afecta ni a las direcciones alojadas en Google ni a los alias de Google Workspace. No hay nada que hacer para {domain}.',
+        'Los correos de {domain} ya están en Google: Gmail no tiene que ir a buscarlos a otro sitio, y la recogida que se retira en enero de 2027 no te afecta. Google escribe también que «Enviar como» sigue estando disponible para las cuentas de Google Workspace. No hay nada que hacer para {domain}.',
       gmailAddress:
-        'Google lo escribe: enviar con otra dirección de Gmail sigue siendo posible. El cambio de enero de 2027 afecta a las direcciones alojadas en otros proveedores. Si también tienes una dirección con tu nombre de dominio, prueba esa.',
+        'Google lo escribe: enviar con otra dirección de Gmail sigue siendo posible. El cambio de enero de 2027 afecta a la recogida de las direcciones alojadas en otros proveedores. Si también tienes una dirección con tu nombre de dominio, prueba esa.',
       noMailSetup:
         'Ninguna dirección @{domain} puede recibir correo. Comprueba lo que va después de la @ en tu dirección profesional y repite la prueba.',
       invalidDomain:
         'Ningún servidor responde para {domain}: el nombre está mal escrito, caducado o aún sin registrar. Comprueba lo que va después de la @ en tu dirección.',
     },
-    checkSendingNote:
-      'Envío por comprobar: si tu dirección aparece en la línea «Enviar como», el envío con esta dirección deja de funcionar.',
-    checkReceivingNote:
-      'Recepción por comprobar: si tu dirección aparece en la línea «Consultar el correo de otras cuentas», la recepción deja de funcionar. Si no aparece y tus correos llegan, es un reenvío: sigue funcionando.',
     stepsTitle: 'Qué hacer, en orden',
     verdictSteps: {
       bothAffected: [
-        'Antes de enero: crea en {host} un reenvío automático de tu dirección a tu Gmail, para seguir recibiendo.',
-        `Para seguir escribiendo con @{domain} desde Gmail: pasa ese Gmail a Google Workspace (de 6,80 a 8,10${NBSP}€ sin IVA al mes), o escribe desde el webmail de {host} o desde un programa de correo (gratis).`,
-        'Después de cualquier cambio, envíate un correo de prueba y comprueba que no llega a spam.',
-      ],
-      sendingAffected: [
-        `Para dejar Gmail tal cual: pásalo a Google Workspace (de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón), y la dirección @{domain} se convierte en una dirección de Google.`,
-        'O sigue con Gmail gratuito y escribe con @{domain} desde el webmail de {host}, un programa de correo o la aplicación Gmail del móvil.',
-        'O escribe con tu dirección @gmail.com: gratis, pero tus clientes ven una dirección de Gmail.',
+        'Antes de enero: crea en {host} un reenvío automático de tu dirección @{domain} a tu dirección de Gmail, para seguir recibiendo.',
+        'No cambies nada en la línea «Enviar como»: sigues escribiendo con @{domain} desde Gmail.',
+        'Envíate un correo de prueba desde otra dirección, y mira también la carpeta Spam de Gmail.',
       ],
       receivingAffected: [
         'Crea en {host} un reenvío automático de tu dirección @{domain} a tu dirección de Gmail: Google confirma que el reenvío sigue funcionando.',
@@ -163,14 +153,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
         'Conserva el acceso al webmail de {host}: ahí se quedan los correos si el reenvío deja de funcionar algún día.',
       ],
       toCheck: [
-        'Línea «Enviar como»: si tu dirección @{domain} aparece ahí, el envío deja de funcionar.',
-        'Línea «Consultar el correo de otras cuentas»: si aparece ahí, la recepción deja de funcionar.',
-        'Vuelve aquí y cambia tus dos respuestas: la herramienta te indica los pasos que seguir.',
+        'Línea «Consultar el correo de otras cuentas»: si tu dirección @{domain} aparece ahí, la recepción deja de funcionar en enero de 2027. Si no aparece y tus correos llegan, es un reenvío: sigue funcionando.',
+        'Vuelve aquí y cambia tu respuesta a la tercera pregunta: la herramienta te indica los pasos que seguir.',
       ],
     },
     hostGuideTitle: 'La guía para tu correo',
     disclaimer:
-      'La herramienta lee dónde está alojado el dominio; no ve los ajustes de tu Gmail. El veredicto se basa en tus respuestas y en las páginas de ayuda de Google leídas el 19 de noviembre de 2026. Google no ha dado un día concreto.',
+      'La herramienta lee dónde está alojado el dominio; no ve los ajustes de tu Gmail. El veredicto se basa en tus respuestas y en la página de ayuda de Google revisada el 27 de diciembre de 2026. Google no ha dado un día concreto.',
     idleCtaIntro: `¿Prefieres que lo mire yo? Envíame tu dirección: te digo en 24${NBSP}h qué está afectado y qué solución te conviene.`,
     idleCtaLabel: 'Pedir una opinión gratuita',
     ctaIntro: `Puedo ocuparme a distancia: reenvío, ajustes del nombre de dominio, paso a Google Workspace, pruebas de envío. Primera opinión gratuita en 24${NBSP}h, y si te basta con un ajuste gratuito, te lo digo.`,
@@ -182,96 +171,97 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
   },
   summary: {
     eyebrow: 'En resumen',
-    text: 'A partir de enero de 2027, según Google, una cuenta de Gmail gratuita ya no puede enviar correos con una dirección alojada fuera de Google («Enviar como»), ni recoger los correos de otro buzón («Consultar el correo de otras cuentas»), y Gmailify se retira. El reenvío automático a Gmail, la aplicación Gmail del móvil y Google Workspace siguen funcionando. Una dirección profesional alojada en OVHcloud, o2switch o IONOS y leída en un Gmail gratuito está, por tanto, afectada; una dirección de Google Workspace no lo está.',
-    dateLabel: 'Páginas de ayuda de Google revisadas el 19 de noviembre de 2026. Google no da un día concreto.',
+    text: 'Google ha dado marcha atrás: su página de ayuda, actualizada el 16 de diciembre de 2026, dice que «Enviar como» sigue disponible en Gmail para las direcciones alojadas en otros proveedores. Lo que deja de funcionar en enero de 2027 es la recogida: Gmail ya no irá a buscar los correos de otro buzón («Consultar el correo de otras cuentas»), y Gmailify se retira. Una dirección profesional alojada en OVHcloud, o2switch o IONOS y recogida por un Gmail gratuito está, por tanto, afectada solo en la recepción. Basta con un reenvío automático creado en el proveedor: recibes en Gmail y sigues respondiendo ahí con tu dirección.',
+    dateLabel: 'Página de ayuda de Google revisada el 27 de diciembre de 2026. Google no da un día concreto.',
   },
   facts: {
     anchorId: 'que-deja-de-funcionar',
     eyebrow: 'Lo que dice Google',
-    title: 'Qué deja de funcionar en Gmail a partir de enero de 2027',
-    intro: 'Seis hechos, cada uno leído el 19 de noviembre de 2026 en una página de ayuda de Google.',
+    title: 'Qué deja de funcionar en Gmail en enero de 2027, y qué se mantiene',
+    intro:
+      'Seis hechos, cada uno leído el 27 de diciembre de 2026 en la página de ayuda de Google, actualizada el 16 de diciembre de 2026.',
     facts: [
       {
-        contextLabel: 'Enero de 2027',
-        title: '«Enviar como» deja de funcionar para las direcciones alojadas en otros proveedores',
-        text: 'Google escribe: «Ya no podrás enviar correos desde cuentas de correo de terceros en Gmail en la Web ni en las aplicaciones móviles de Gmail». El ajuste se llama «Enviar como», en la pestaña «Cuentas e importación».',
+        contextLabel: 'Desde el 16 de diciembre de 2026',
+        title: '«Enviar como» se mantiene para las direcciones alojadas en otros proveedores',
+        text: 'Google escribe: «Gmail ha decidido mantener la compatibilidad con la función “Enviar como” para direcciones que no sean de Gmail». El 14 de diciembre de 2026, la misma página todavía anunciaba el fin de este ajuste. En Gmail, se llama «Enviar como», en la pestaña «Cuentas e importación».',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
+      },
+      {
+        contextLabel: 'Envío',
+        title: 'Nada que cambiar si ya escribes con tu dirección',
+        text: '«Si actualmente envías correos desde otra dirección en Gmail, no tienes que hacer nada en tu configuración actual». Google precisa que esto incluye «los dominios personalizados que usen un servidor de correo saliente (SMTP) externo»: es el caso de una dirección con tu nombre de dominio que envía por el servidor de su proveedor.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'Enero de 2027',
-        title: '«Consultar el correo de otras cuentas» (recogida por POP3) también deja de funcionar',
-        text: 'Gmail ya no recogerá los correos de otro buzón: Google escribe que «ya no se podrá obtener correos de cuentas de terceros en tu cuenta de Gmail con POP». La opción desaparece de Gmail para ordenadores, y Gmailify se retira al mismo tiempo.',
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        title: '«Consultar el correo de otras cuentas» (recogida por POP3) deja de funcionar',
+        text: 'Google escribe: «Gmail en la Web dejará de recibir correos de cuentas de terceros mediante POP». Gmail ya no irá, pues, a buscar los correos de otro buzón. Gmailify se retira al mismo tiempo.',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Desde 2026',
+        contextLabel: 'Desde enero de 2026',
         title: 'Los ajustes nuevos ya están cerrados',
-        text: '«Después del primer trimestre del 2026, esta función dejará de admitir nuevos usuarios. Los usuarios que ya tengan la función podrán seguir utilizándola hasta enero del 2027». Un ajuste que funciona hoy funciona, por tanto, hasta esa fecha.',
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        text: 'Según el calendario de Google, desde enero de 2026 ya no se puede crear una recogida por POP ni activar Gmailify, y Google añade: «Las configuraciones actuales seguirán funcionando mientras cambias a otra opción». Una recogida que funciona hoy funciona, por tanto, hasta su eliminación, en enero de 2027.',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'Calendario',
         title: 'No se anuncia ningún día concreto',
-        text: 'Google da tres etapas: anuncio y notificación en Gmail en el tercer trimestre de 2026, periodo de transición hasta finales de 2026, y luego la eliminación completa en «enero del 2027». Ninguna página da el día.',
+        text: 'El calendario de Google tiene cuatro etapas: anuncio en septiembre de 2025, cierre de los ajustes nuevos en enero de 2026, confirmación en diciembre de 2026 de que «Enviar como» se mantiene, y luego eliminación de Gmailify y de la recogida por POP en enero de 2027. La página no da ningún día.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Empresas',
-        title: 'Google remite a los profesionales a tres soluciones',
-        text: 'A la pregunta «¿Qué ocurre si en mi empresa dependemos de la función “Enviar como”?», Google responde: un programa de correo para ordenador, la interfaz de tu proveedor, o «utilizar Google Workspace para un dominio personalizado».',
-        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
-        sourceUrl: THIRD_PARTY_CHANGES_URL,
-      },
-      {
-        contextLabel: 'Advertencia',
-        title: 'Google desaconseja las herramientas que prometen recrear la función',
-        text: 'Las herramientas de terceros y las extensiones de navegador que ofrecen replicar «Enviar como» «suelen requerir acceso a tus credenciales de correo», escribe Google, que no garantiza ni su seguridad ni su fiabilidad.',
+        contextLabel: 'Soluciones',
+        title: 'Google recomienda cuatro opciones, entre ellas el reenvío',
+        text: 'A quien lee otra dirección en Gmail en el ordenador, Google le recomienda: el sitio web o la aplicación de su proveedor de correo, una aplicación de correo para ordenadores, la aplicación Gmail del móvil, o el reenvío automático del correo a Gmail. Y como «Enviar como» se mantiene, sigues respondiendo desde Gmail con tu dirección.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
     ],
     calloutEmphasizedIntro: 'Lo que Google no escribe.',
     calloutText:
-      'Los ejemplos de Google son direcciones de Yahoo y Hotmail. La dirección de un nombre de dominio alojado en un proveedor de hosting no se cita palabra por palabra. Pero Google escribe que el cambio «solo se aplica a cuentas de correo de terceros que no sean de Google» y responde «Google Workspace para un dominio personalizado» a las empresas: por eso la considero afectada, y corregiré esta página si Google lo aclara.',
+      'Google no da ningún día concreto de enero de 2027, y no dice si todas las cuentas se cortarán el mismo día. Corregiré esta página si Google lo aclara.',
   },
   unchanged: {
     anchorId: 'que-sigue-igual',
     eyebrow: 'Lo que sigue',
     title: 'Qué no cambia en enero de 2027',
-    intro: 'Escrito por Google en las mismas páginas de ayuda, leídas el 19 de noviembre de 2026.',
+    intro: 'Escrito por Google en la misma página de ayuda, revisada el 27 de diciembre de 2026.',
     items: [
+      {
+        title: '«Enviar como», para todas tus direcciones',
+        description:
+          'En Gmail en el ordenador y en la aplicación Gmail, sigues escribiendo con otra dirección de Gmail, un alias o una dirección alojada en otro proveedor. Google cita los «dominios personalizados, incluidas las direcciones configuradas con un servidor de correo saliente (SMTP) externo».',
+      },
       {
         title: 'El reenvío automático a Gmail',
         description:
-          'Un reenvío configurado en tu proveedor sigue llevando tus correos a Gmail. Google: «Puedes configurar tu proveedor externo para que reenvíe automáticamente los mensajes a tu dirección de Gmail».',
-      },
-      {
-        title: 'Las direcciones alojadas en Google',
-        description:
-          'Una dirección de Google Workspace, un alias de Google Workspace u otra dirección de Gmail se pueden seguir usando en «Enviar como».',
+          'Un reenvío configurado en tu proveedor sigue llevando tus correos a Gmail. Google: «Puedes configurar tu proveedor de correo de terceros para que reenvíe automáticamente los mensajes recibidos a tu dirección de Gmail».',
       },
       {
         title: 'La aplicación Gmail del móvil',
         description:
-          'En Android, iPhone y iPad, puedes seguir añadiendo la dirección de otro proveedor como una cuenta aparte, leerla y escribir con ella. La aplicación se conecta entonces directamente a tu proveedor: no es el ajuste «Enviar como».',
+          'En Android, iPhone y iPad, puedes seguir añadiendo la dirección de otro proveedor como una cuenta aparte, leerla y escribir con ella. Solo las funciones de Gmailify, como la protección contra el spam de Gmail, dejan de aplicarse a esas cuentas.',
       },
       {
         title: 'Los correos que ya han llegado',
         description:
-          '«Los mensajes que ya hayas importado de una cuenta de terceros a Gmail permanecerán en tu buzón».',
+          '«Los mensajes que ya hayas importado de una cuenta de terceros a Gmail permanecerán en tu bandeja de entrada».',
       },
       {
         title: 'Gmail en Outlook, Thunderbird o Apple Mail',
-        description: 'Leer tu dirección de Gmail en un programa de correo sigue siendo posible, como hoy.',
+        description: 'Si lees tu dirección de Gmail en un programa de correo, Google lo escribe: «no cambiará nada».',
       },
       {
-        title: 'La importación puntual',
+        title: 'La recogida por POP en la aplicación Gmail para Android',
         description:
-          '«Importar correo y contactos» sigue disponible para recuperar correos antiguos una sola vez, sin sincronización continua.',
+          'Google escribe que «puedes seguir consultando cuentas de correo de terceros mediante POP en la aplicación Gmail para Android». Es en Gmail en la Web, el del navegador, donde la recogida deja de funcionar.',
       },
     ],
   },
@@ -295,13 +285,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
         label: 'Envío',
         title: 'Lee la línea «Enviar como»',
         description:
-          'Si tu dirección profesional aparece ahí, debajo de tu dirección de Gmail, el envío con esa dirección deja de funcionar a partir de enero de 2027.',
+          'Si tu dirección profesional aparece ahí, debajo de tu dirección de Gmail, escribes con ella desde Gmail. Ese ajuste se mantiene: no hay nada que cambiar en esa línea.',
       },
       {
         label: 'Recepción',
         title: 'Lee la línea «Consultar el correo de otras cuentas»',
         description:
-          'Si tu dirección aparece ahí, Gmail recoge tus correos en tu proveedor: esa recepción deja de funcionar. Si la línea está vacía y tus correos llegan igualmente, vienen de un reenvío, que sigue funcionando.',
+          'Si tu dirección aparece ahí, Gmail recoge tus correos en tu proveedor: esa recepción deja de funcionar en enero de 2027. Si la línea está vacía y tus correos llegan igualmente, vienen de un reenvío, que sigue funcionando.',
       },
       {
         label: 'Resultado',
@@ -313,7 +303,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
   solutions: {
     anchorId: 'soluciones',
     eyebrow: 'Las soluciones',
-    title: `Cinco alternativas a «Enviar como», desde gratis hasta 8,10${NBSP}€ al mes`,
+    title: `Cinco formas de seguir recibiendo tus correos, desde gratis hasta 8,10${NBSP}€ al mes`,
     intro:
       'Qué conserva cada una, cuánto cuesta y a quién le conviene. Precios de Google para Francia, leídos el 19 de noviembre de 2026.',
     solutionColumnLabel: 'Solución',
@@ -323,14 +313,14 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
       {
         name: 'Reenvío automático a Gmail',
         coverage:
-          'Sigues recibiendo en Gmail. Respondes con tu dirección @gmail.com: tus clientes ya no ven tu dirección profesional.',
+          'Sigues recibiendo en Gmail, y respondes ahí con tu dirección profesional gracias a «Enviar como», que se mantiene. Es la solución gratuita completa.',
         price: `0${NBSP}€`,
-        priceCondition: 'Ajuste en tu proveedor, solo recepción',
+        priceCondition: 'Ajuste en tu proveedor, antes de enero',
       },
       {
-        name: 'Reenvío y webmail del proveedor',
+        name: 'Webmail del proveedor',
         coverage:
-          'Recibes en Gmail y escribes con tu dirección profesional desde la web de tu proveedor. Dos sitios que abrir.',
+          'Lees y escribes con tu dirección profesional en la web de tu proveedor. Nada pasa por Gmail, y nada depende de Google.',
         price: `0${NBSP}€`,
         priceCondition: 'Incluido en tu hosting',
       },
@@ -350,13 +340,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
       {
         name: 'Google Workspace',
         coverage:
-          'Tu Gmail pasa a ser profesional: misma pantalla, mismos correos, envío y recepción con tu dirección profesional, en el ordenador y en el móvil.',
+          'Tu dirección profesional pasa a ser un buzón alojado en Google: misma pantalla que Gmail, ningún reenvío que vigilar, y direcciones para un equipo.',
         price: `De 6,80 a 8,10${NBSP}€ sin IVA al mes`,
         priceCondition: `Por buzón: 6,80${NBSP}€ con un año de compromiso, 8,10${NBSP}€ sin él. Prueba de 14 días`,
       },
     ],
     calloutEmphasizedIntro: 'Mi opinión.',
-    calloutText: `Si tus clientes nunca ven tu dirección, porque sobre todo recibes, el reenvío gratuito basta. Si escribes todos los días a clientes desde Gmail con tu dirección profesional, Google Workspace es la única solución que no cambia en nada tus costumbres, por 81,60 a 97,20${NBSP}€ sin IVA al año y por buzón.`,
+    calloutText: `Para una sola persona, el reenvío gratuito basta: recibes en Gmail y sigues escribiendo ahí con tu dirección profesional. Google Workspace ya no es un paso obligado. Es una elección, útil si quieres un buzón alojado en Google, sin reenvío que vigilar, o direcciones para un equipo, por 81,60 a 97,20${NBSP}€ sin IVA al año y por buzón.`,
   },
   hosts: {
     anchorId: 'proveedores',
@@ -452,7 +442,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
       },
       {
         title: 'Las herramientas que te piden la contraseña',
-        text: 'Hay extensiones y servicios que prometen recrear «Enviar como». Google advierte: suelen pedir las credenciales de tu buzón. Ninguna de las cinco soluciones de esta página las necesita.',
+        text: 'Hay extensiones y servicios que prometen recoger tu buzón en lugar de Gmail. Mi consejo: desconfía de los que piden la contraseña de tu correo. Ninguna de las cinco soluciones de esta página la necesita.',
         pitfall: 'Dar la contraseña de tu correo a un servicio desconocido para ganar diez minutos.',
       },
     ],
@@ -461,7 +451,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
     eyebrow: 'Experiencia',
     title: 'Lo que probé el 19 de noviembre de 2026',
     emphasizedIntro: 'A mí también me afecta.',
-    text: 'Mi dirección profesional está alojada en o2switch y la leo en un Gmail gratuito, con los dos ajustes que dejan de funcionar. Así que hice el cambio en una cuenta de Gmail de prueba: la opción de Google Workspace de mejorar la cuenta de Gmail que ya tienes («Mettre à niveau ce compte» en la página francesa) conservó el mismo buzón, la misma contraseña y las 1799 conversaciones, con la dirección antigua y la nueva en el mismo buzón. Desde la primera pantalla hasta que Gmail quedó activado, unos 40 minutos, ajustes del nombre de dominio incluidos. Lo que no he comprobado: la vuelta atrás.',
+    text: 'Mi dirección profesional está alojada en o2switch y la leo en un Gmail gratuito, con los dos ajustes, de los que al final solo uno deja de funcionar: la recogida. El 19 de noviembre de 2026, cuando Google todavía anunciaba el fin de los dos, hice el paso a Google Workspace en una cuenta de Gmail de prueba: la opción de Google Workspace de mejorar la cuenta de Gmail que ya tienes («Mettre à niveau ce compte» en la página francesa) conservó el mismo buzón, la misma contraseña y las 1799 conversaciones, con la dirección antigua y la nueva en el mismo buzón. Desde la primera pantalla hasta que Gmail quedó activado, unos 40 minutos, ajustes del nombre de dominio incluidos. Lo que no he comprobado: la vuelta atrás.',
   },
   faq: {
     eyebrow: 'Preguntas frecuentes',
@@ -470,51 +460,51 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
       {
         question: '¿Gmail elimina «Enviar como»?',
         answer:
-          'Sí, para las direcciones alojadas fuera de Google. Según la página de ayuda de Google leída el 19 de noviembre de 2026, a partir de enero de 2027 una cuenta de Gmail ya no puede enviar correos desde una cuenta de correo de terceros, ni en la Web ni en las aplicaciones móviles. «Enviar como» sigue siendo posible con otra dirección de Gmail o con un alias de Google Workspace.',
+          'No. El 14 de diciembre de 2026, la página de ayuda de Google todavía anunciaba el fin de este ajuste para las direcciones alojadas en otros proveedores. Desde su actualización del 16 de diciembre de 2026, dice lo contrario: «Gmail ha decidido mantener la compatibilidad con la función “Enviar como” para direcciones que no sean de Gmail». Si ya escribes con tu dirección profesional desde Gmail, no tienes nada que cambiar.',
       },
       {
-        question: '¿En qué fecha exacta deja Gmail de ofrecer «Enviar como» y la recogida del correo de otras cuentas?',
+        question: '¿En qué fecha deja Gmail de ofrecer «Enviar como» y la recogida del correo de otras cuentas?',
         answer:
-          'Google escribe «A partir de enero del 2027», sin dar el día. El calendario publicado prevé una notificación en Gmail en el tercer trimestre de 2026, un periodo de transición hasta finales de 2026, y luego la eliminación completa en enero de 2027. Esta página se actualiza si Google concreta o mueve la fecha.',
+          '«Enviar como» ya no se retira: la página de ayuda de Google, actualizada el 16 de diciembre de 2026, dice que se mantiene. Para la recogida del correo de otras cuentas, Google escribe «En enero del 2027», sin dar el día, y no dice si todas las cuentas se cortarán el mismo día. Esta página se actualiza si Google concreta o mueve la fecha.',
       },
       {
         question: '¿Gmail deja de usar POP3 en 2027?',
         answer:
-          'Sí, para la recogida: a partir de enero de 2027, según Google, Gmail ya no recogerá por POP3 los correos de una dirección alojada en otro proveedor (ajuste «Consultar el correo de otras cuentas»). Leer tu dirección de Gmail en Outlook o Thunderbird no cambia, y la aplicación Gmail del móvil puede seguir leyendo otra dirección, añadida como una cuenta aparte.',
+          'Sí, para la recogida: a partir de enero de 2027, según Google, Gmail en la Web ya no recogerá por POP3 los correos de una dirección alojada en otro proveedor (ajuste «Consultar el correo de otras cuentas»). Leer tu dirección de Gmail en Outlook o Thunderbird no cambia, y la aplicación Gmail del móvil puede seguir leyendo otra dirección, añadida como una cuenta aparte. El envío con «Enviar como» no cambia.',
       },
       {
         question: 'El final estaba anunciado para enero de 2026: ¿por qué mi recogida de correo sigue funcionando?',
         answer:
-          'Varios artículos habían anunciado enero de 2026. La página de ayuda de Google, leída el 19 de noviembre de 2026, dice que la función ya no acepta usuarios nuevos después del primer trimestre de 2026 y que los usuarios actuales la conservan hasta enero de 2027. Una recogida ya configurada funciona, por tanto, hasta esa fecha.',
+          'Varios artículos habían anunciado enero de 2026. Según el calendario de Google, revisado el 27 de diciembre de 2026, enero de 2026 es el momento en que se cerraron los ajustes nuevos: «Las configuraciones actuales seguirán funcionando mientras cambias a otra opción». Una recogida ya configurada funciona, por tanto, hasta su eliminación, en enero de 2027.',
       },
       {
         question: '¿Mi dirección profesional de OVH, o2switch o IONOS está afectada?',
         answer:
-          'Sí, si la lees o escribes con ella en una cuenta de Gmail gratuita. Una dirección con tu nombre de dominio alojada en OVHcloud, o2switch, IONOS u otro proveedor de hosting es, para Gmail, una cuenta de correo de terceros. No está afectada si la usas en el webmail del proveedor, en Outlook o Thunderbird, o si los correos del dominio están en Google Workspace.',
+          'Sí, si Gmail recoge sus correos con el ajuste «Consultar el correo de otras cuentas»: esa recepción deja de funcionar en enero de 2027. No, si sus correos llegan a Gmail por un reenvío, si la usas en el webmail del proveedor, en Outlook o Thunderbird, o si los correos del dominio están en Google Workspace. En todos los casos, puedes seguir escribiendo con ella desde Gmail: «Enviar como» se mantiene.',
       },
       {
         question: '¿Voy a perder los correos que ya he recibido en Gmail?',
         answer:
-          'No. Google escribe que los mensajes ya importados a Gmail desde una cuenta de terceros permanecen en el buzón. Lo que deja de funcionar es la llegada de los correos nuevos por «Consultar el correo de otras cuentas» y el envío con la dirección de terceros.',
+          'No. Google lo escribe: «Los mensajes que ya hayas importado de una cuenta de terceros a Gmail permanecerán en tu bandeja de entrada». Lo que deja de funcionar es la llegada de los correos nuevos por «Consultar el correo de otras cuentas».',
       },
       {
         question: '¿Cómo sigo recibiendo en Gmail los correos de mi dirección profesional?',
         answer:
-          'Creando un reenvío automático en tu proveedor, de tu dirección profesional a tu dirección de Gmail. Google confirma que esta solución sigue siendo posible y que no depende de «Enviar como». Conserva el buzón en tu proveedor: un reenvío puede ser rechazado o clasificado como spam.',
+          'Creando un reenvío automático en tu proveedor, de tu dirección profesional a tu dirección de Gmail. Es una de las cuatro opciones que Google recomienda. Conserva el buzón en tu proveedor: según Google, un correo reenviado puede clasificarse como spam. Google aconseja también añadir la dirección de origen al ajuste «Enviar como».',
       },
       {
         question: '¿Cómo sigo enviando con mi dirección profesional desde Gmail?',
-        answer: `En Gmail en el ordenador, solo una solución mantiene tus costumbres: pasar la cuenta a Google Workspace, donde la dirección de tu nombre de dominio se convierte en una dirección de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón, precios leídos el 19 de noviembre de 2026). Gratis, puedes enviar desde el webmail de tu proveedor, desde un programa como Thunderbird o desde la aplicación Gmail del móvil, donde la dirección se añade como una cuenta aparte.`,
+        answer: `No tienes que hacer nada: el ajuste «Enviar como» se mantiene, también para una dirección con tu nombre de dominio que envía por el servidor de su proveedor. Google Workspace (de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón, precios leídos el 19 de noviembre de 2026) ya no hace falta para eso: es una elección, si quieres un buzón alojado en Google.`,
       },
       {
         question: '¿La aplicación Gmail del móvil está afectada?',
         answer:
-          'El ajuste «Enviar como» también deja de funcionar en las aplicaciones móviles. En cambio, Google escribe que el acceso a las cuentas de terceros desde la aplicación Gmail para Android, iPhone y iPad no cambia: se puede añadir la dirección de otro proveedor como una cuenta aparte, leerla y escribir con ella.',
+          'No para el envío: «Enviar como» también se mantiene en la aplicación móvil Gmail. Y Google escribe que se puede seguir añadiendo la dirección de otro proveedor como una cuenta aparte, leerla y escribir con ella. Solo las funciones de Gmailify, como la protección contra el spam de Gmail, dejan de aplicarse a esas cuentas.',
       },
       {
         question: '¿Mi dirección de Orange, Free, SFR o laposte.net leída en Gmail está afectada?',
         answer:
-          'Sí, si Gmail recoge sus correos con el ajuste «Consultar el correo de otras cuentas»: esa recepción deja de funcionar en enero de 2027. Los correos que ya han llegado se quedan. Para después: un reenvío automático cuando el proveedor lo ofrece (Orange lo ofrece, laposte.net escribe que no), su webmail o la aplicación Gmail del móvil.',
+          'Sí, si Gmail recoge sus correos con el ajuste «Consultar el correo de otras cuentas»: esa recepción deja de funcionar en enero de 2027. Los correos que ya han llegado se quedan. Para después: un reenvío automático cuando el proveedor lo ofrece (Orange lo ofrece, laposte.net escribe que no), su webmail o la aplicación Gmail del móvil. Y puedes seguir escribiendo con esa dirección desde Gmail.',
       },
       {
         question: '¿Qué es Gmailify y qué cambia?',
@@ -523,7 +513,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_ES: DibodevGmailSendAsCheckPageContent = {
       },
       {
         question: '¿Gmail pasa a ser de pago en enero de 2027?',
-        answer: `No. El Gmail gratuito sigue siendo gratuito: solo dejan de funcionar «Enviar como» para las direcciones alojadas en otros proveedores, «Consultar el correo de otras cuentas» y Gmailify. Google Workspace (6,80${NBSP}€ sin impuestos al mes con un año de compromiso, precio leído para Francia) es solo una de las cinco soluciones, y las otras cuatro son gratuitas.`,
+        answer: `No. El Gmail gratuito sigue siendo gratuito: solo dejan de funcionar «Consultar el correo de otras cuentas» y Gmailify. «Enviar como» se mantiene. Google Workspace (6,80${NBSP}€ sin impuestos al mes con un año de compromiso, precio leído para Francia) es solo una de las cinco soluciones, y las otras cuatro son gratuitas.`,
       },
       {
         question: '¿Cuánto cuesta Google Workspace para una sola dirección?',

@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: `Correo profesional en Gmail tras enero de 2027: desde 90${NBSP}€`,
-    description: `Desde enero de 2027, Gmail gratuito ya no enviará con tu dirección profesional: ¿quién puede ayudarte? Léo Guillaume, desarrollador freelance, desde 90${NBSP}€.`,
+    description: `Desde enero de 2027, Gmail ya no recogerá tu dirección profesional: ¿quién puede ayudarte? Léo Guillaume, desarrollador freelance, desde 90${NBSP}€.`,
     serviceName: 'Configuración de la dirección de correo profesional en Gmail y paso a Google Workspace',
   },
   breadcrumbLabel: 'Dirección de correo profesional en Gmail',
@@ -20,7 +20,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     titlePart1: 'Tu dirección de correo profesional en Gmail después de enero de 2027: ',
     titleHighlight1: 'hago los ajustes',
     titlePart2: ' a distancia',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y trabajo a distancia en toda Francia. Me ocupo del ajuste que hay que hacer si lees tu dirección profesional en Gmail: a partir de enero de 2027, según Google, una cuenta de Gmail gratuita ya no podrá enviar con una dirección alojada en otro proveedor («Enviar como») ni recoger los correos de esa dirección («Consultar el correo de otras cuentas»). Diagnóstico gratuito en 24${NBSP}h, y luego o bien un reenvío a tu Gmail, o bien el paso de tu Gmail a Google Workspace, con las pruebas de envío y de recepción. El precio se anuncia antes de empezar.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, y trabajo a distancia en toda Francia. Me ocupo del ajuste que hay que hacer si lees tu dirección profesional en Gmail: a partir de enero de 2027, según Google, Gmail ya no recogerá los correos de una dirección alojada en otro proveedor («Consultar el correo de otras cuentas»). El envío con tu dirección, en cambio, sigue: el 14 de diciembre de 2026, la página de ayuda de Google todavía anunciaba el fin de «Enviar como»; desde su actualización del 16 de diciembre de 2026, dice lo contrario. Diagnóstico gratuito en 24${NBSP}h, y luego o bien un reenvío a tu Gmail, o bien el paso de tu Gmail a Google Workspace, con las pruebas de envío y de recepción. El precio se anuncia antes de empezar.`,
     ctaText: 'Enviar mi dirección',
     secondaryCtaText: 'Ver los precios',
     reassurances: [`Respuesta en 24${NBSP}h`, 'Ningún correo perdido', 'Precio anunciado antes de empezar'],
@@ -42,7 +42,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
         title: 'Mantener tu Gmail gratuito',
         price: `Desde 90${NBSP}€`,
         description:
-          'Creo en tu proveedor de hosting el reenvío de tu dirección profesional a tu Gmail, compruebo que los correos llegan y no acaban en spam, y te enseño desde dónde escribir con tu dirección profesional. Sin suscripción. Recibes como antes; desde Gmail, escribes con tu dirección @gmail.com.',
+          'Creo en tu proveedor de hosting el reenvío de tu dirección profesional a tu Gmail, compruebo que los correos llegan y no acaban en spam, y te enseño desde dónde escribir con tu dirección profesional. Sin suscripción. Recibes como antes, y sigues escribiendo con tu dirección profesional desde Gmail: «Enviar como» se mantiene.',
         isHighlighted: false,
       },
       {
@@ -100,7 +100,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     anchorId: 'para-quien',
     eyebrow: 'Para quién',
     title: 'Direcciones, proveedores y casos cubiertos',
-    intro: 'Cualquier dirección alojada fuera de Google y usada en un Gmail gratuito.',
+    intro: 'Cualquier dirección alojada fuera de Google cuyos correos recoge un Gmail gratuito.',
     items: [
       {
         title: 'Artesanos, autónomos, profesiones liberales',
@@ -190,7 +190,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         question: '¿Por qué dos precios?',
-        answer: `Porque son dos intervenciones distintas. Desde 90${NBSP}€, tu Gmail sigue siendo gratuito: creo un reenvío de tu dirección profesional a Gmail, recibes como antes, pero desde Gmail escribes con tu dirección @gmail.com. Desde 190${NBSP}€, tu Gmail se convierte en una cuenta de Google Workspace: sigues recibiendo y escribiendo con tu dirección profesional, como hoy, y pagas a Google una suscripción de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón (precios leídos el 19 de noviembre de 2026).`,
+        answer: `Porque son dos intervenciones distintas. Desde 90${NBSP}€, tu Gmail sigue siendo gratuito: creo un reenvío de tu dirección profesional a Gmail, recibes como antes, y sigues escribiendo con tu dirección profesional desde Gmail, porque «Enviar como» se mantiene. Desde 190${NBSP}€, tu Gmail se convierte en una cuenta de Google Workspace: tu dirección profesional pasa a ser un buzón alojado en Google, sin reenvío que vigilar, y pagas a Google una suscripción de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón (precios leídos el 19 de noviembre de 2026).`,
       },
       {
         question: '¿Por qué «desde»?',
@@ -204,7 +204,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         question: '¿Hay que hacerlo antes de enero de 2027?',
         answer:
-          'Es más cómodo. Google escribe que los ajustes actuales funcionan hasta enero de 2027 y no da un día concreto. Hacer el cambio antes es hacerlo a una hora elegida, con pruebas, en lugar de una mañana en la que los correos ya no salen. Si ya te ha pasado, no se ha perdido nada: los correos esperan en tu proveedor, y empiezo por ahí.',
+          'Es más cómodo. Google escribe que los ajustes actuales siguen funcionando, anuncia el fin de la recogida para enero de 2027 y no da un día concreto. Hacer el cambio antes es hacerlo a una hora elegida, con pruebas, en lugar de una mañana en la que los correos ya no llegan. Si ya te ha pasado, no se ha perdido nada: los correos esperan en tu proveedor, y empiezo por ahí.',
       },
       {
         question: '¿Voy a perder correos durante el cambio?',
@@ -224,7 +224,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         question: '¿Y si me basta con un ajuste gratuito?',
         answer:
-          'Te lo digo en el diagnóstico. Si sobre todo recibes y tus clientes nunca ven tu dirección, basta un reenvío que puedes crear tú mismo en tu proveedor, y las guías de este sitio muestran dónde hacer clic.',
+          'Te lo digo en el diagnóstico. A menudo basta un reenvío que puedes crear tú mismo en tu proveedor: recibes en Gmail y sigues escribiendo ahí con tu dirección profesional. Las guías de este sitio muestran dónde hacer clic.',
       },
       {
         question: '¿Trabajas con webmasters y agencias?',

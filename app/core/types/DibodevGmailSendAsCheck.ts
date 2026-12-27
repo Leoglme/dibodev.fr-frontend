@@ -27,7 +27,7 @@ export type DibodevGmailSendAsQuestionKey = 'reading' | 'sending' | 'receiving'
 
 export type DibodevGmailSendAsReadingAnswer = 'inGmail' | 'elsewhere'
 
-/** The address the recipients see when the visitor writes from Gmail. */
+/** The address the recipients see when the visitor writes from Gmail: it changes the wording of the verdict, not whether something stops. */
 export type DibodevGmailSendAsSendingAnswer = 'domainAddress' | 'gmailAddress' | 'unknown'
 
 /** Whether the address is on the "Check mail from other accounts" line of the Gmail settings. */
@@ -40,6 +40,7 @@ export type DibodevGmailSendAsAnswers = {
   receiving: DibodevGmailSendAsReceivingAnswer | null
 }
 
+/** Names kept for the PostHog history and the contact links already sent: `bothAffected` and `receivingAffected` both mean "the POP fetch stops" (the visitor also sends with the address, or not), `sendingAffected` means "sends with the address, nothing stops". */
 export type DibodevGmailSendAsVerdict =
   | 'bothAffected'
   | 'sendingAffected'
@@ -52,11 +53,8 @@ export type DibodevGmailSendAsVerdict =
   | 'noMailSetup'
   | 'invalidDomain'
 
-/** `mustCheck…` is true when the visitor did not know: the card then says where to look in Gmail. */
 export type DibodevGmailSendAsOutcome = {
   verdict: DibodevGmailSendAsVerdict
-  mustCheckSending: boolean
-  mustCheckReceiving: boolean
 }
 
 export type DibodevGmailSendAsHostGuideArticle = {

@@ -81,20 +81,6 @@
           <p class="text-[15px] leading-6">{{ hostingLine }}</p>
         </div>
 
-        <ul v-if="checkNotes.length > 0" class="grid gap-2.5">
-          <li v-for="note in checkNotes" :key="note" class="flex items-start gap-2.5">
-            <DibodevIcon
-              name="Info"
-              mode="stroke"
-              :width="18"
-              :height="18"
-              class="mt-0.5 shrink-0 text-amber-300"
-              aria-hidden="true"
-            />
-            <span class="text-[15px] leading-6">{{ note }}</span>
-          </li>
-        </ul>
-
         <div v-if="stepTexts.length > 0" class="grid gap-2.5 border-t border-white/20 pt-5">
           <p class="text-xs font-medium tracking-[0.08em] text-white/85 uppercase">{{ props.wording.stepsTitle }}</p>
           <ol class="grid gap-2">
@@ -346,18 +332,6 @@ const hostingLine: ComputedRef<string> = computed((): string =>
     ? fillTemplate(props.wording.hostingLines[result.value.hosting])
     : '',
 )
-
-const checkNotes: ComputedRef<string[]> = computed((): string[] => {
-  const notes: string[] = []
-
-  if (outcome.value?.mustCheckSending) {
-    notes.push(props.wording.checkSendingNote)
-  }
-  if (outcome.value?.mustCheckReceiving) {
-    notes.push(props.wording.checkReceivingNote)
-  }
-  return notes
-})
 
 const stepTexts: ComputedRef<string[]> = computed((): string[] =>
   outcome.value ? (props.wording.verdictSteps[outcome.value.verdict] ?? []).map(fillTemplate) : [],

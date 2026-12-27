@@ -153,31 +153,31 @@ export const HOSTING_ALERT_FORM_WORDING: Record<SupportedLocale, DibodevSecurity
   },
 }
 
-/** Texts of the form of the Gmail checker: one e-mail the day free Gmail drops other addresses, or when Google gives a date. */
+/** Texts of the form of the Gmail checker: one e-mail the day Gmail stops fetching the mail of other addresses (POP fetch and Gmailify; "Send mail as" stays), or when Google gives a date. */
 export const GMAIL_ALERT_FORM_WORDING: Record<SupportedLocale, DibodevSecurityAlertFormWording> = {
   fr: {
     ...SECURITY_ALERT_FORM_WORDING.fr,
-    title: 'Être prévenu le jour où Google coupe',
-    titleWithSite: 'Être prévenu le jour où Google coupe',
-    intro: `Google écrit «${NBSP}à partir de janvier 2027${NBSP}», sans donner de jour. Laissez votre adresse${NBSP}: je vous écris une seule fois, le jour où la coupure commence ou quand Google annonce une date, avec ce qu’il faut faire.`,
+    title: 'Être prévenu le jour où Google coupe la relève',
+    titleWithSite: 'Être prévenu le jour où Google coupe la relève',
+    intro: `Google écrit «${NBSP}à partir de janvier 2027${NBSP}», sans donner de jour, pour la fin de la relève du courrier des autres comptes («${NBSP}Consulter d’autres comptes de messagerie${NBSP}») et de Gmailify. Laissez votre adresse${NBSP}: je vous écris une seule fois, le jour où la coupure commence ou quand Google annonce une date, avec ce qu’il faut faire.`,
     consent:
       'J’accepte de recevoir un seul e-mail sur ce sujet. Je peux me désinscrire en un clic, et mon adresse n’est jamais transmise ni utilisée pour autre chose.',
   },
   en: {
     ...SECURITY_ALERT_FORM_WORDING.en,
-    title: 'Be warned the day Gmail drops your other addresses',
-    titleWithSite: 'Be warned the day Gmail drops your other addresses',
+    title: 'Be warned the day Gmail stops fetching your other addresses',
+    titleWithSite: 'Be warned the day Gmail stops fetching your other addresses',
     intro:
-      'Google says “starting January 2027” and gives no day. Leave your address: I will write to you once, the day the switch-off starts or when Google announces a date, with what to do.',
+      'Google says “In January 2027” and gives no day for the end of mail fetching from other accounts (“Check mail from other accounts”) and of Gmailify. Leave your address: I will write to you once, the day the switch-off starts or when Google announces a date, with what to do.',
     consent:
       'I agree to receive a single e-mail on this subject. I can unsubscribe in one click, and my address is never passed on or used for anything else.',
   },
   es: {
     ...SECURITY_ALERT_FORM_WORDING.es,
-    title: 'Recibe un aviso el día del corte de Gmail',
-    titleWithSite: 'Recibe un aviso el día del corte de Gmail',
+    title: 'Recibe un aviso el día en que Gmail corte la recogida',
+    titleWithSite: 'Recibe un aviso el día en que Gmail corte la recogida',
     intro:
-      'Google dice «a partir de enero de 2027», sin dar un día. Deja tu dirección: te escribo una sola vez, el día en que empiece el corte o cuando Google anuncie una fecha, con lo que hay que hacer.',
+      'Google dice «En enero del 2027», sin dar un día, para el fin de la recogida del correo de otras cuentas («Consultar el correo de otras cuentas») y de Gmailify. Deja tu dirección: te escribo una sola vez, el día en que empiece el corte o cuando Google anuncie una fecha, con lo que hay que hacer.',
     consent:
       'Acepto recibir un solo correo sobre este tema. Puedo darme de baja con un clic, y mi dirección nunca se transmite ni se usa para otra cosa.',
   },
@@ -205,7 +205,7 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
           'Dès qu’une nouvelle faille touche les sites PHP ou WordPress, vous saurez si votre site est concerné et quoi faire.',
         hosting:
           'Dès que la page de statut de votre hébergeur annonce un incident, vous le saurez, avec un lien vers son état en direct.',
-        gmail: `Le jour où Google commence à couper «${NBSP}Envoyer en tant que${NBSP}» et la relève du courrier des autres comptes dans Gmail gratuit, ou dès qu’il annonce une date, vous recevez un e-mail avec ce qu’il faut faire. Un seul, puis plus rien.`,
+        gmail: `Le jour où Google commence à couper la relève du courrier des autres comptes dans Gmail («${NBSP}Consulter d’autres comptes de messagerie${NBSP}») et Gmailify, ou dès qu’il annonce une date, vous recevez un e-mail avec ce qu’il faut faire. Un seul, puis plus rien.`,
       },
       linkLabel: 'Retour aux outils gratuits',
     },
@@ -235,7 +235,7 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
         hosting:
           'As soon as the status page of your web host announces an incident, you will know, with a link to its live status.',
         gmail:
-          'The day Google starts switching off “Send mail as” and fetching mail from other accounts in free Gmail, or as soon as it announces a date, you get one e-mail with what to do. Just one, then nothing more.',
+          'The day Google starts switching off mail fetching from other accounts in Gmail (“Check mail from other accounts”) and Gmailify, or as soon as it announces a date, you get one e-mail with what to do. Just one, then nothing more.',
       },
       linkLabel: 'Back to the free tools',
     },
@@ -265,7 +265,7 @@ export const SECURITY_ALERT_PAGES: Record<SupportedLocale, DibodevSecurityAlertP
         hosting:
           'En cuanto la página de estado de tu hosting anuncie una incidencia, lo sabrás, con un enlace a su estado en directo.',
         gmail:
-          'El día en que Google empiece a cortar «Enviar como» y la recogida del correo de otras cuentas en Gmail gratuito, o en cuanto anuncie una fecha, recibirás un correo con lo que hay que hacer. Uno solo, y nada más.',
+          'El día en que Google empiece a cortar la recogida del correo de otras cuentas en Gmail («Consultar el correo de otras cuentas») y Gmailify, o en cuanto anuncie una fecha, recibirás un correo con lo que hay que hacer. Uno solo, y nada más.',
       },
       linkLabel: 'Volver a las herramientas gratuitas',
     },

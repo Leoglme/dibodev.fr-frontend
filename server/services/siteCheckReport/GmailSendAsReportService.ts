@@ -5,7 +5,6 @@ import type {
   SiteCheckReportLevel,
   SiteCheckReportLink,
   SiteCheckReportMailTexts,
-  SiteCheckReportPoint,
   SiteCheckReportSection,
 } from '~~/server/types/tools/siteCheckReport'
 import type {
@@ -27,8 +26,8 @@ import { SiteCheckReportTextUtils } from '~~/server/utils/SiteCheckReportTextUti
 
 const NO_ANSWERS: GmailSendAsAnswers = { reading: null, sending: null, receiving: null }
 const LEVEL_BY_VERDICT: Record<DibodevGmailSendAsVerdict, SiteCheckReportLevel> = {
-  bothAffected: 'critical',
-  sendingAffected: 'warning',
+  bothAffected: 'warning',
+  sendingAffected: 'ok',
   receivingAffected: 'warning',
   notAffected: 'ok',
   toCheck: 'info',
@@ -76,7 +75,7 @@ export class GmailSendAsReportService {
       level: LEVEL_BY_VERDICT[outcome.verdict],
       title: QuizTextUtils.fillTemplate(wording.verdictTitles[outcome.verdict], values),
       summary: QuizTextUtils.fillTemplate(wording.verdictTexts[outcome.verdict], values),
-      sections: this.buildHostingSections(result, outcome, wording, values),
+      sections: this.buildHostingSections(result, wording, values),
       stepsTitle: wording.stepsTitle,
       steps: (wording.verdictSteps[outcome.verdict] ?? []).map((step: string): string =>
         QuizTextUtils.fillTemplate(step, values),
@@ -117,44 +116,23 @@ export class GmailSendAsReportService {
   }
 
   /**
-   * Where the mail of the domain is hosted, then what the visitor still has to look at in Gmail when an answer was "I don't know".
+   * Where the mail of the domain is hosted.
    * @param {GmailSendAsCheckResult} result - The check.
-   * @param {DibodevGmailSendAsOutcome} outcome - The verdict.
    * @param {DibodevGmailSendAsCheckerWording} wording - The texts of the checker.
    * @param {Record<string, string>} values - The values of the templates.
    * @returns {SiteCheckReportSection[]} The section, or none for a domain that does not exist.
    */
   private static buildHostingSections(
     result: GmailSendAsCheckResult,
-    outcome: DibodevGmailSendAsOutcome,
     wording: DibodevGmailSendAsCheckerWording,
     values: Record<string, string>,
   ): SiteCheckReportSection[] {
-    const points: SiteCheckReportPoint[] = []
+    if (result.hosting === 'invalidDomain') {
+      return []
+    }
+    const hostingLine: string = QuizTextUtils.fillTemplate(wording.hostingLines[result.hosting], values)
 
-    if (result.hosting !== 'invalidDomain') {
-      points.push(
-        SiteCheckReportTextUtils.buildFactPoint(
-          QuizTextUtils.fillTemplate(wording.hostingLines[result.hosting], values),
-        ),
-      )
-    }
-    if (outcome.mustCheckSending) {
-      points.push(this.buildCheckNotePoint(wording.checkSendingNote))
-    }
-    if (outcome.mustCheckReceiving) {
-      points.push(this.buildCheckNotePoint(wording.checkReceivingNote))
-    }
-    return points.length > 0 ? [{ title: wording.hostingTitle, points }] : []
-  }
-
-  /**
-   * A line of the Gmail settings the visitor still has to read, shown as a warning.
-   * @param {string} note - The sentence of the result card.
-   * @returns {SiteCheckReportPoint} The point.
-   */
-  private static buildCheckNotePoint(note: string): SiteCheckReportPoint {
-    return { level: 'warning', label: '', statusLabel: null, text: note, advice: null }
+    return [{ title: wording.hostingTitle, points: [SiteCheckReportTextUtils.buildFactPoint(hostingLine)] }]
   }
 
   /**

@@ -5,7 +5,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
   meta: {
     title: 'Business email in Gmail after January 2027: set-up from €90',
     description:
-      'From January 2027, free Gmail will no longer send with your business address: who can help? Léo Guillaume, freelance developer: remote set-up, from €90.',
+      'From January 2027, Gmail will no longer fetch your business address: who can help? Léo Guillaume, freelance developer: remote set-up, from €90.',
     serviceName: 'Business email address set-up in Gmail and move to Google Workspace',
   },
   breadcrumbLabel: 'Business email address in Gmail',
@@ -21,7 +21,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     titleHighlight1: 'I do the set-up',
     titlePart2: ' remotely',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, and I work remotely anywhere in France. I handle the setting to change if you read your business address in Gmail: from January 2027, according to Google, a free Gmail account will no longer be able to send with an address hosted elsewhere (“Send mail as”) or to fetch its mail (“Check mail from other accounts”). Free diagnosis within 24 hours, then either forwarding to your Gmail or moving your Gmail to Google Workspace, with sending and receiving tests. The price is announced before starting.',
+      'I am Léo Guillaume, a freelance developer near Rennes, and I work remotely anywhere in France. I handle the setting to change if you read your business address in Gmail: in January 2027, according to Google, Gmail will stop fetching the mail of an address hosted elsewhere (“Check mail from other accounts”). Sending with your address carries on: on 14 December 2026, the Google help page still announced the end of “Send mail as”; since its update of 16 December 2026, it says the opposite. Free diagnosis within 24 hours, then either forwarding to your Gmail or moving your Gmail to Google Workspace, with sending and receiving tests. The price is announced before starting.',
     ctaText: 'Send my address',
     secondaryCtaText: 'See the prices',
     reassurances: ['Reply within 24 h', 'No email lost', 'Price announced before starting'],
@@ -44,7 +44,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
         title: 'Keep your free Gmail',
         price: 'From €90',
         description:
-          'I set up, with your host, the forwarding of your business address to your Gmail, I check that emails arrive and do not go to spam, and I show you where to write with your business address. No subscription. You receive as before; from Gmail, you write with your @gmail.com address.',
+          'I set up, with your host, the forwarding of your business address to your Gmail, I check that emails arrive and do not go to spam, and I show you where to write with your business address. No subscription. You receive as before, and you keep writing with your business address from Gmail: “Send mail as” stays.',
         isHighlighted: false,
       },
       {
@@ -103,7 +103,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     anchorId: 'for-whom',
     eyebrow: 'For whom',
     title: 'Addresses, hosts and situations covered',
-    intro: 'Any address hosted elsewhere than with Google and used in a free Gmail.',
+    intro: 'Any address hosted elsewhere than with Google whose mail a free Gmail fetches.',
     items: [
       {
         title: 'Tradespeople, freelancers, self-employed professionals',
@@ -198,7 +198,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'Why two prices?',
         answer:
-          'Because they are two different jobs. From €90, your Gmail stays free: I set up forwarding from your business address to Gmail, you receive as before, but from Gmail you write with your @gmail.com address. From €190, your Gmail becomes a Google Workspace account: you keep receiving and writing with your business address, as you do today, and you pay Google a subscription of €6.80 to €8.10 excl. VAT per month and per mailbox (prices read on 19 November 2026).',
+          'Because they are two different jobs. From €90, your Gmail stays free: I set up forwarding from your business address to Gmail, you receive as before, and you keep writing with your business address from Gmail, since “Send mail as” stays. From €190, your Gmail becomes a Google Workspace account: your business address becomes a mailbox hosted by Google, with no forwarding to watch, and you pay Google a subscription of €6.80 to €8.10 excl. VAT per month and per mailbox (prices read on 19 November 2026).',
       },
       {
         question: 'Why “from”?',
@@ -213,7 +213,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'Does it have to be done before January 2027?',
         answer:
-          'It is more comfortable. Google writes that the current settings work until January 2027 and gives no precise day. Making the change before then means doing it at a chosen time, with tests, rather than on a morning when emails no longer go out. If that has already happened, nothing is lost: the emails are waiting with your host, and that is where I start.',
+          'It is more comfortable. Google writes that the current settings keep working, announces the end of mail fetching for January 2027 and gives no precise day. Making the change before then means doing it at a chosen time, with tests, rather than on a morning when emails no longer come in. If that has already happened, nothing is lost: the emails are waiting with your host, and that is where I start.',
       },
       {
         question: 'Will I lose emails during the change?',
@@ -233,7 +233,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'What if a free setting is enough for me?',
         answer:
-          'I tell you so at the diagnosis. If you mostly receive and your customers never see your address, forwarding that you can set up yourself with your host is enough, and the guides on this site show where to click.',
+          'I tell you so at the diagnosis. Forwarding that you can set up yourself with your host is often enough: you receive in Gmail and you keep writing there with your business address. The guides on this site show where to click.',
       },
       {
         question: 'Do you work with webmasters and agencies?',

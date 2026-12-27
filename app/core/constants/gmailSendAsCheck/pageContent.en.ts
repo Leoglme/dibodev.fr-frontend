@@ -2,34 +2,32 @@ import type { DibodevGmailSendAsCheckPageContent } from '~/core/types/DibodevGma
 import { GMAIL_HELP_PAGE_URLS } from '~/core/constants/gmailSendAsCheck/pageShared'
 
 const THIRD_PARTY_CHANGES_URL: string = `${GMAIL_HELP_PAGE_URLS.thirdPartyChanges}?hl=en`
-const GMAILIFY_AND_POP_URL: string = `${GMAIL_HELP_PAGE_URLS.gmailifyAndPop}?hl=en`
 const THIRD_PARTY_CHANGES_SOURCE_NAME: string = 'Gmail Help, third-party email accounts'
-const GMAILIFY_AND_POP_SOURCE_NAME: string = 'Gmail Help, Gmailify and POP'
 
-// Gmail labels and Google quotes are the wording of the English help pages (?hl=en), read on 19 November 2026.
+// Gmail labels and Google quotes are the wording of the English help pages (?hl=en); the reading dates are in `pageShared.ts`.
 export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
   meta: {
-    title: 'Gmail “Send mail as” ends in 2027: free address check',
+    title: 'Gmail 2027: “Send mail as” stays, free address check',
     description:
-      'Free Gmail stops “Send mail as” and POP3 fetching for an address hosted elsewhere from January 2027. Enter your address: verdict and solutions.',
+      'Google changed its mind: “Send mail as” stays in Gmail. Only POP3 fetching of another address stops in January 2027. Test your address for free.',
     inLanguage: 'en',
-    schemaAbout: 'End of “Send mail as”, “Check mail from other accounts” and Gmailify in Gmail in January 2027',
+    schemaAbout: '“Send mail as” stays, “Check mail from other accounts” and Gmailify end in Gmail in January 2027',
   },
   breadcrumbLabel: 'Gmail, January 2027: is my address affected?',
   shareImage: {
     titleLines: ['Gmail 2027: is my', 'address affected?'],
     highlight: 'affected',
-    subtitle: 'End of “Send mail as”: free check, verdict and solutions',
+    subtitle: '“Send mail as” stays, mail fetching stops: free check',
     badge: 'Free check',
     alt: 'Gmail, January 2027: is my address affected? Free check by Dibodev',
   },
   hero: {
-    titleBefore: 'End of “Send mail as” in Gmail: is your address ',
+    titleBefore: '“Send mail as” stays in Gmail, mail fetching stops: is your address ',
     titleHighlight: 'affected',
     titleAfter: '?',
-    reassurances: ['Free, no sign-up', 'Result in one minute', 'Google pages re-read on 19 November 2026'],
+    reassurances: ['Free, no sign-up', 'Result in one minute', 'Google page re-read on 27 December 2026'],
     description:
-      'From January 2027, according to Google, a free Gmail account will no longer be able to send emails with an address hosted elsewhere (the “Send mail as” setting) or to fetch the mail of that address (the “Check mail from other accounts” setting). This affects business addresses on your own domain name hosted with OVHcloud, o2switch, IONOS or another host, as well as Orange, Free or SFR addresses (French internet providers) and Outlook or Yahoo addresses read in Gmail. Enter your address: the tool reads where it is hosted, asks you three questions, and tells you what stops for you and what to do.',
+      'Google has reversed its decision. On 14 December 2026, its help page still announced the end of the “Send mail as” setting for addresses hosted elsewhere. Since its update of 16 December 2026, it says the opposite: this setting stays. What stops in January 2027 is mail fetching: Gmail will no longer fetch the mail of another address (the “Check mail from other accounts” setting). This affects business addresses on your own domain name hosted with OVHcloud, o2switch, IONOS or another host, as well as Orange, Free or SFR addresses (French internet providers) and Outlook or Yahoo addresses, when Gmail fetches their mail. Enter your address: the tool reads where it is hosted, asks you three questions, and tells you what stops for you and what to do.',
     authorIntro: 'Tool built by',
     authorBio:
       'freelance developer near Rennes, France. My own business address is hosted with o2switch and read in a free Gmail: I tested the solutions on 19 November 2026. I set up email for small businesses remotely and I reply within 24 hours.',
@@ -75,7 +73,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
     resultLabel: 'Your result',
     idleTitle: 'Enter your address to start',
     idleText:
-      'The tool says where your mail is hosted, with Google or elsewhere, then, after three questions, what stops for you from January 2027: sending, receiving, both, or nothing.',
+      'The tool says where your mail is hosted, with Google or elsewhere, then, after three questions, what stops for you in January 2027: receiving in Gmail, or nothing. Sending with your address carries on.',
     loadingTitle: 'Reading the domain…',
     loadingText: 'I read the mail servers of this domain name. A few seconds.',
     errorTitles: {
@@ -101,10 +99,11 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
     },
     unknownHostName: 'a host the tool does not recognise (server {mxHost})',
     pendingTitle: 'Address hosted outside Google',
-    pendingText: 'It may be affected, depending on how you use it. Answer the three questions: the verdict shows here.',
+    pendingText:
+      'It may be affected, depending on how its mail arrives in Gmail. Answer the three questions: the verdict shows here.',
     verdictTitles: {
-      bothAffected: 'Affected: sending and receiving stop',
-      sendingAffected: 'Affected: sending with this address stops',
+      bothAffected: 'Affected: receiving stops, sending carries on',
+      sendingAffected: 'Not affected: “Send mail as” stays',
       receivingAffected: 'Affected: receiving in Gmail stops',
       notAffected: 'Not affected, with your current settings',
       toCheck: 'To check in Gmail: one minute',
@@ -116,41 +115,32 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
     },
     verdictTexts: {
       bothAffected:
-        'From January 2027, according to Google, your free Gmail will no longer be able to send with your @{domain} address (“Send mail as”) or to fetch its mail from {host} (“Check mail from other accounts”). Emails that have already arrived stay in Gmail. You need to choose a solution before then, so that no message is lost.',
+        'In January 2027, according to Google, Gmail will stop fetching the mail of your @{domain} address from {host}: the “Check mail from other accounts” setting stops. New emails will stay with {host}, without arriving in Gmail. Emails that have already arrived stay. Sending with @{domain} carries on: the “Send mail as” setting stays, according to the Google help page updated on 16 December 2026.',
       sendingAffected:
-        'From January 2027, according to Google, your free Gmail will no longer be able to send with your @{domain} address: the “Send mail as” setting stops for addresses hosted outside Google. Receiving is not affected if your mail arrives through automatic forwarding.',
+        'Good news: you can keep writing from Gmail with your @{domain} address. Google had announced the end of the “Send mail as” setting. Its help page, updated on 16 December 2026, now says it stays. And Gmail does not fetch your mail from {host}: if it arrives in Gmail, it is through forwarding, which carries on. Nothing to do.',
       receivingAffected:
-        'From January 2027, according to Google, Gmail will no longer fetch the mail of your @{domain} address from {host}: the “Check mail from other accounts” setting stops. New emails will stay with {host}, without arriving in Gmail. Emails that have already arrived stay.',
+        'In January 2027, according to Google, Gmail will stop fetching the mail of your @{domain} address from {host}: the “Check mail from other accounts” setting stops. New emails will stay with {host}, without arriving in Gmail. Emails that have already arrived stay. And if you want to write with your @{domain} address from Gmail, the “Send mail as” setting remains available.',
       notAffected:
-        'Your mail arrives in Gmail through automatic forwarding set up with {host}, and you write with your @gmail.com address: Google changes neither. Nothing to do, unless you want to write to your customers with your @{domain} address.',
+        'Your address is not on the “Check mail from other accounts” line: if your @{domain} mail arrives in Gmail, it is through automatic forwarding set up with {host}, which Google does not touch. Nothing to do. And if one day you want to write to your customers with your @{domain} address from Gmail, the “Send mail as” setting remains available.',
       toCheck:
-        'Your address is hosted with {host}: it is affected if it appears in the Gmail settings. Open Gmail on a computer, the gear icon, “See all settings”, “Accounts and Import” tab, and read the two lines below.',
+        'Your address is hosted with {host}: it is affected if Gmail fetches its mail. Open Gmail on a computer, the gear icon, “See all settings”, “Accounts and Import” tab, and read the “Check mail from other accounts” line.',
       notInGmail:
         'The January 2027 change only affects Gmail. If you read and send your @{domain} mail in the webmail of your host, in Outlook, Thunderbird or Apple Mail, nothing changes for you.',
       googleHosted:
-        'Google says so: the end of “Send mail as” affects neither addresses hosted by Google nor Google Workspace aliases. Nothing to do for {domain}.',
+        'The mail of {domain} is already with Google: Gmail does not have to fetch it from anywhere else, and the mail fetching that stops in January 2027 does not concern you. Google also writes that “Send as” remains supported for Google Workspace accounts. Nothing to do for {domain}.',
       gmailAddress:
-        'Google says so: sending with another Gmail address remains possible. The January 2027 change affects addresses hosted elsewhere. If you also have an address on your own domain name, test that one.',
+        'Google says so: sending with another Gmail address remains possible. The January 2027 change affects the fetching of addresses hosted elsewhere. If you also have an address on your own domain name, test that one.',
       noMailSetup:
         'No address at @{domain} can receive email. Check what follows the @ in your business address and run the test again.',
       invalidDomain:
         'No server answers for {domain}: the name is misspelt, expired, or not registered yet. Check what follows the @ in your address.',
     },
-    checkSendingNote:
-      'Sending to check: if your address is on the “Send mail as” line, sending with this address stops.',
-    checkReceivingNote:
-      'Receiving to check: if your address is on the “Check mail from other accounts” line, receiving stops. If it is not there and your mail still arrives, it is forwarding: it carries on.',
     stepsTitle: 'What to do, in order',
     verdictSteps: {
       bothAffected: [
-        'Before January: set up automatic forwarding with {host}, from your address to your Gmail, to keep receiving.',
-        'To keep writing with @{domain} from Gmail: move this Gmail to Google Workspace (€6.80 to €8.10 excl. VAT per month), or write from the webmail of {host} or an email program (free).',
-        'After any change, send yourself a test email and check that it does not land in spam.',
-      ],
-      sendingAffected: [
-        'To keep Gmail as it is: move it to Google Workspace (€6.80 to €8.10 excl. VAT per month and per mailbox), and the @{domain} address becomes a Google address.',
-        'Or stay on free Gmail and write with @{domain} from the webmail of {host}, an email program or the Gmail app on your phone.',
-        'Or write with your @gmail.com address: free, but your customers see a Gmail address.',
+        'Before January: set up automatic forwarding with {host}, from your @{domain} address to your Gmail address, to keep receiving.',
+        'Change nothing on the “Send mail as” line: you keep writing with @{domain} from Gmail.',
+        'Send yourself a test email from another address, and look in the Gmail Spam folder too.',
       ],
       receivingAffected: [
         'Set up automatic forwarding with {host}, from your @{domain} address to your Gmail address: Google confirms that forwarding keeps working.',
@@ -158,14 +148,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
         'Keep access to the webmail of {host}: that is where the mail stays if forwarding stops one day.',
       ],
       toCheck: [
-        '“Send mail as” line: if your @{domain} address is listed there, sending stops.',
-        '“Check mail from other accounts” line: if it is listed there, receiving stops.',
-        'Come back here and change your two answers: the tool gives you the steps to follow.',
+        '“Check mail from other accounts” line: if your @{domain} address is listed there, receiving stops in January 2027. If it is not there and your mail still arrives, it is forwarding: it carries on.',
+        'Come back here and change your answer to the third question: the tool gives you the steps to follow.',
       ],
     },
     hostGuideTitle: 'The guide for your mail host',
     disclaimer:
-      'The tool reads where the domain is hosted; it does not see the settings of your Gmail. The verdict rests on your answers and on the Google help pages read on 19 November 2026. Google has not given a precise day.',
+      'The tool reads where the domain is hosted; it does not see the settings of your Gmail. The verdict rests on your answers and on the Google help page re-read on 27 December 2026. Google has not given a precise day.',
     idleCtaIntro:
       'Would you rather I had a look? Send me your address: I tell you within 24 hours what is affected and which solution suits you.',
     idleCtaLabel: 'Ask for free advice',
@@ -179,96 +168,96 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
   },
   summary: {
     eyebrow: 'In short',
-    text: 'From January 2027, according to Google, a free Gmail account can no longer send emails with an address hosted outside Google (“Send mail as”), nor fetch the mail of another mailbox (“Check mail from other accounts”), and Gmailify stops. Automatic forwarding to Gmail, the Gmail app on a phone and Google Workspace keep working. A business address hosted with OVHcloud, o2switch or IONOS and read in a free Gmail is therefore affected; a Google Workspace address is not.',
-    dateLabel: 'Google help pages re-read on 19 November 2026. Google gives no precise day.',
+    text: 'Google has reversed its decision: its help page, updated on 16 December 2026, says that “Send as” stays available in Gmail for addresses hosted elsewhere. What stops in January 2027 is mail fetching: Gmail will no longer fetch the mail of another mailbox (“Check mail from other accounts”), and Gmailify stops. A business address hosted with OVHcloud, o2switch or IONOS and fetched by a free Gmail is therefore affected for receiving only. Automatic forwarding set up with the host is enough: you receive in Gmail and you keep replying there with your address.',
+    dateLabel: 'Google help page re-read on 27 December 2026. Google gives no precise day.',
   },
   facts: {
     anchorId: 'what-stops',
     eyebrow: 'What Google says',
-    title: 'What stops in Gmail from January 2027',
-    intro: 'Six facts, each read on 19 November 2026 on a Google help page.',
+    title: 'What stops in Gmail in January 2027, and what stays',
+    intro: 'Six facts, each read on 27 December 2026 on the Google help page, updated on 16 December 2026.',
     facts: [
       {
-        contextLabel: 'January 2027',
-        title: '“Send mail as” stops for addresses hosted elsewhere',
-        text: 'Google writes: “You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps.” Google calls the feature “Send as”; in Gmail, the setting is named “Send mail as”, in the “Accounts and Import” tab.',
+        contextLabel: 'Since 16 December 2026',
+        title: '“Send mail as” stays for addresses hosted elsewhere',
+        text: 'Google writes: “Gmail will no longer end support for the ‘Send as’ feature for non-Gmail addresses.” On 14 December 2026, the same page still announced the end of this setting. Google calls the feature “Send as”; in Gmail, the setting is named “Send mail as”, in the “Accounts and Import” tab.',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
+      },
+      {
+        contextLabel: 'Sending',
+        title: 'Nothing to change if you already write with your address',
+        text: '“If you currently send email from a different address in Gmail, you don’t need to take action for your existing setup.” Google adds that this includes “custom domains that use an external outgoing mail server (SMTP)”: that is the case of an address on your own domain name that sends through the server of its host.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'January 2027',
-        title: '“Check mail from other accounts” (POP3 fetching) stops too',
-        text: 'Gmail will no longer fetch the mail of another mailbox: “Fetching emails from third-party accounts into your Gmail account, with POP, will no longer be supported.” The option disappears from Gmail on a computer, and Gmailify stops at the same time.',
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        title: '“Check mail from other accounts” (POP3 fetching) stops',
+        text: 'Google writes: “Gmail on the web will no longer pull in emails from third-party accounts using POP.” So Gmail will no longer fetch the mail of another mailbox. Gmailify stops at the same time.',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Since 2026',
+        contextLabel: 'Since January 2026',
         title: 'New set-ups are already closed',
-        text: '“After the first quarter of 2026, this feature no longer supports new users. Existing users can still use the feature until January 2027.” So a setting that works today works until that date.',
-        sourceName: GMAILIFY_AND_POP_SOURCE_NAME,
-        sourceUrl: GMAILIFY_AND_POP_URL,
+        text: 'According to Google’s timeline, new POP fetching and Gmailify set-ups have been closed since January 2026, and Google adds: “Existing setups continue to work while you switch to another option.” So fetching that works today works until it is removed, in January 2027.',
+        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
+        sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
         contextLabel: 'Timeline',
         title: 'No precise day is announced',
-        text: 'Google gives three stages: announcement and notification in Gmail in the third quarter of 2026, a transition period until the end of 2026, then full removal in “January 2027”. No page gives the day.',
+        text: 'Google’s timeline has four stages: announcement in September 2025, new set-ups closed in January 2026, confirmation in December 2026 that “Send as” stays, then removal of Gmailify and POP fetching in January 2027. The page gives no day.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
       {
-        contextLabel: 'Businesses',
-        title: 'Google points businesses to three solutions',
-        text: 'To the question “What if I rely on ‘Send as’ for my business?”, Google answers: a desktop mail client, your provider’s own interface, or “Google Workspace for a custom domain”.',
-        sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
-        sourceUrl: THIRD_PARTY_CHANGES_URL,
-      },
-      {
-        contextLabel: 'Warning',
-        title: 'Google warns against tools that promise to recreate the feature',
-        text: 'Third-party tools and browser extensions that offer to replicate the “Send mail as” feature “often require access to your email credentials”, Google writes, and it cannot guarantee their safety or reliability.',
+        contextLabel: 'Solutions',
+        title: 'Google recommends four options, including forwarding',
+        text: 'To people who read another address in Gmail on a computer, Google recommends: the website or app of their email provider, a desktop mail app, the Gmail app on a phone, or automatic forwarding of mail to Gmail. And since “Send as” stays, you keep replying from Gmail with your address.',
         sourceName: THIRD_PARTY_CHANGES_SOURCE_NAME,
         sourceUrl: THIRD_PARTY_CHANGES_URL,
       },
     ],
     calloutEmphasizedIntro: 'What Google does not write.',
     calloutText:
-      'Google’s examples are Yahoo and Hotmail addresses. An address on a domain name hosted with a web host is not named word for word. But Google writes that the discontinuation “only applies to third-party, non-Google email accounts” and answers “Google Workspace for a custom domain” to businesses: so I treat it as affected, and I will correct this page if Google clarifies.',
+      'Google gives no precise day in January 2027, and does not say whether all accounts will be cut off on the same day. I will correct this page if Google clarifies.',
   },
   unchanged: {
     anchorId: 'what-continues',
     eyebrow: 'What carries on',
     title: 'What does not change in January 2027',
-    intro: 'Written by Google on the same help pages, read on 19 November 2026.',
+    intro: 'Written by Google on the same help page, re-read on 27 December 2026.',
     items: [
+      {
+        title: '“Send mail as”, for all your addresses',
+        description:
+          'In Gmail on a computer and in the Gmail app, you keep writing with another Gmail address, an alias, or an address hosted elsewhere. Google lists “custom domains, including addresses set up with an external outgoing mail server (SMTP)”.',
+      },
       {
         title: 'Automatic forwarding to Gmail',
         description:
-          'Forwarding set up with your host keeps bringing your mail into Gmail. Google: “You can configure your third-party provider to auto-forward messages to your Gmail address.”',
-      },
-      {
-        title: 'Addresses hosted by Google',
-        description:
-          'A Google Workspace address, a Google Workspace alias or another Gmail address can still be used in “Send mail as”.',
+          'Forwarding set up with your host keeps bringing your mail into Gmail. Google: “You can set up your third-party email provider to automatically forward incoming messages to your Gmail address.”',
       },
       {
         title: 'The Gmail app on your phone',
         description:
-          'On Android, iPhone and iPad, you can still add the address of another provider as a separate account, read it and write with it. The app then connects directly to your host: it is not the “Send mail as” setting.',
+          'On Android, iPhone and iPad, you can still add the address of another provider as a separate account, read it and write with it. Only Gmailify features, such as Gmail’s spam protection, no longer apply to those accounts.',
       },
       {
         title: 'Emails that have already arrived',
         description:
-          '“Any messages you’ve already imported from a third-party account into Gmail will remain in your mailbox.”',
+          '“Any messages you’ve already imported from a third-party account into Gmail will stay in your inbox.”',
       },
       {
         title: 'Gmail in Outlook, Thunderbird or Apple Mail',
-        description: 'Reading your Gmail address in an email program remains possible, as it is today.',
+        description: 'If you read your Gmail address in an email program, Google says so: “nothing changes”.',
       },
       {
-        title: 'One-off import',
+        title: 'POP fetching in the Gmail app for Android',
         description:
-          '“Import mail and contacts” remains available to bring in old emails once, without continuous syncing.',
+          'Google writes: “You can continue to check third-party email accounts using POP in the Gmail app for Android.” It is in Gmail on the web, the one in your browser, that fetching stops.',
       },
     ],
   },
@@ -291,13 +280,13 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
         label: 'Sending',
         title: 'Read the “Send mail as” line',
         description:
-          'If your business address is listed there, under your Gmail address, sending with this address stops from January 2027.',
+          'If your business address is listed there, under your Gmail address, you write with it from Gmail. This setting stays: nothing to change on this line.',
       },
       {
         label: 'Receiving',
         title: 'Read the “Check mail from other accounts” line',
         description:
-          'If your address is listed there, Gmail fetches your mail from the host: this receiving stops. If the line is empty and your mail still arrives, it comes from forwarding, which carries on.',
+          'If your address is listed there, Gmail fetches your mail from the host: this receiving stops in January 2027. If the line is empty and your mail still arrives, it comes from forwarding, which carries on.',
       },
       {
         label: 'Result',
@@ -309,7 +298,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
   solutions: {
     anchorId: 'solutions',
     eyebrow: 'The solutions',
-    title: 'Five alternatives to “Send mail as”, from free to €8.10 a month',
+    title: 'Five ways to keep receiving your mail, from free to €8.10 a month',
     intro:
       'What each one keeps, what it costs, and who it suits. Google’s prices for France, read on 19 November 2026.',
     solutionColumnLabel: 'Solution',
@@ -319,14 +308,14 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
       {
         name: 'Automatic forwarding to Gmail',
         coverage:
-          'You still receive in Gmail. You reply with your @gmail.com address: your customers no longer see your business address.',
+          'You still receive in Gmail, and you reply there with your business address thanks to “Send mail as”, which stays. It is the complete free solution.',
         price: '€0',
-        priceCondition: 'Set up with the host, receiving only',
+        priceCondition: 'Set up with the host, to do before January',
       },
       {
-        name: 'Forwarding and the host’s webmail',
+        name: 'The host’s webmail',
         coverage:
-          'You receive in Gmail and you write with your business address from the website of your host. Two places to open.',
+          'You read and you write with your business address on the website of your host. Nothing goes through Gmail, and nothing depends on Google.',
         price: '€0',
         priceCondition: 'Included in your hosting',
       },
@@ -346,14 +335,14 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
       {
         name: 'Google Workspace',
         coverage:
-          'Your Gmail becomes a business account: same screen, same emails, sending and receiving with your business address, on a computer and on a phone.',
+          'Your business address becomes a mailbox hosted by Google: same screen as Gmail, no forwarding to watch, and addresses for a team.',
         price: '€6.80 to €8.10 excl. VAT per month',
         priceCondition: 'Per mailbox: €6.80 with a one-year commitment, €8.10 without. 14-day trial',
       },
     ],
     calloutEmphasizedIntro: 'My opinion.',
     calloutText:
-      'If your customers never see your address, because you mostly receive, free forwarding is enough. If you write to customers every day from Gmail with your business address, Google Workspace is the only solution that changes nothing in your habits, for €81.60 to €97.20 excl. VAT per year and per mailbox.',
+      'For one person, free forwarding is enough: you receive in Gmail and you keep writing there with your business address. Google Workspace is no longer a required step. It is a choice, useful if you want a mailbox hosted by Google, with no forwarding to watch, or addresses for a team, for €81.60 to €97.20 excl. VAT per year and per mailbox.',
   },
   hosts: {
     anchorId: 'hosts',
@@ -448,7 +437,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
       },
       {
         title: 'Tools that ask for your password',
-        text: 'Extensions and services promise to recreate “Send mail as”. Google warns: they often ask for the login details of your mailbox. None of the five solutions on this page needs them.',
+        text: 'Extensions and services promise to fetch your mailbox in place of Gmail. My advice: be wary of those that ask for the password of your mailbox. None of the five solutions on this page needs it.',
         pitfall: 'Giving the password of your mailbox to an unknown service to save ten minutes.',
       },
     ],
@@ -457,7 +446,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
     eyebrow: 'First-hand',
     title: 'What I tested on 19 November 2026',
     emphasizedIntro: 'I am affected too.',
-    text: 'My business address is hosted with o2switch and I read it in a free Gmail, with the two settings that stop. So I made the move on a test Gmail account: the “Upgrade this account” option of Google Workspace (“Mettre à niveau ce compte” on the French sign-up page) kept the same mailbox, the same password and the 1,799 conversations, with the old address and the new one in the same mailbox. From the first screen to the one saying that Gmail is active, about 40 minutes, domain name settings included. What I did not check: going back.',
+    text: 'My business address is hosted with o2switch and I read it in a free Gmail, with the two settings, only one of which stops in the end: mail fetching. On 19 November 2026, when Google was still announcing the end of both, I made the move to Google Workspace on a test Gmail account: the “Upgrade this account” option of Google Workspace (“Mettre à niveau ce compte” on the French sign-up page) kept the same mailbox, the same password and the 1,799 conversations, with the old address and the new one in the same mailbox. From the first screen to the one saying that Gmail is active, about 40 minutes, domain name settings included. What I did not check: going back.',
   },
   faq: {
     eyebrow: 'Frequently asked questions',
@@ -466,52 +455,52 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
       {
         question: 'Is Gmail removing “Send mail as”?',
         answer:
-          'Yes, for addresses hosted outside Google. According to the Google help page read on 19 November 2026, from January 2027 a Gmail account can no longer send mail from a third-party email account, either on the web or in the mobile apps. “Send mail as” remains possible with another Gmail address or a Google Workspace alias.',
+          'No. On 14 December 2026, the Google help page still announced the end of this setting for addresses hosted elsewhere. Since its update of 16 December 2026, it says the opposite: “Gmail will no longer end support for the ‘Send as’ feature for non-Gmail addresses.” If you already write with your business address from Gmail, you have nothing to change.',
       },
       {
-        question: 'On what exact date does Gmail stop “Send mail as” and fetching mail from other accounts?',
+        question: 'On what date does Gmail stop “Send mail as” and fetching mail from other accounts?',
         answer:
-          'Google writes “Starting January 2027”, without giving a day. The published timeline plans a notification in Gmail in the third quarter of 2026, a transition period until the end of 2026, then full removal in January 2027. This page is updated if Google clarifies or moves the date.',
+          '“Send mail as” no longer stops: the Google help page, updated on 16 December 2026, says it stays. For fetching mail from other accounts, Google writes “In January 2027”, without giving a day, and does not say whether all accounts will be cut off on the same day. This page is updated if Google clarifies or moves the date.',
       },
       {
         question: 'Is Gmail ending POP3 in 2027?',
         answer:
-          'Yes, for fetching: from January 2027, according to Google, Gmail no longer fetches by POP3 the mail of an address hosted elsewhere (the “Check mail from other accounts” setting). Reading your Gmail address in Outlook or Thunderbird does not change, and the Gmail app on a phone can still read another address, added as a separate account.',
+          'Yes, for fetching: in January 2027, according to Google, Gmail on the web stops fetching by POP3 the mail of an address hosted elsewhere (the “Check mail from other accounts” setting). Reading your Gmail address in Outlook or Thunderbird does not change, and the Gmail app on a phone can still read another address, added as a separate account. Sending with “Send mail as” is not affected.',
       },
       {
         question: 'The end was announced for January 2026: why does my mail fetching still work?',
         answer:
-          'Several articles had announced January 2026. The Google help page, read on 19 November 2026, says the feature no longer accepts new users after the first quarter of 2026 and that existing users keep it until January 2027. A fetch that is already set up therefore works until that date.',
+          'Several articles had announced January 2026. According to Google’s timeline, re-read on 27 December 2026, January 2026 is when new set-ups were closed: “Existing setups continue to work while you switch to another option.” A fetch that is already set up therefore works until it is removed, in January 2027.',
       },
       {
         question: 'Is my business address at OVH, o2switch or IONOS affected?',
         answer:
-          'Yes, if you read it or write with it in a free Gmail account. An address on your own domain name hosted with OVHcloud, o2switch, IONOS or another host is, for Gmail, a third-party email account. It is not affected if you use it in the webmail of the host, in Outlook or Thunderbird, or if the mail of the domain is with Google Workspace.',
+          'Yes, if Gmail fetches its mail through the “Check mail from other accounts” setting: this receiving stops in January 2027. No, if its mail arrives in Gmail through forwarding, if you use it in the webmail of the host, in Outlook or Thunderbird, or if the mail of the domain is with Google Workspace. In every case, you can keep writing with it from Gmail: “Send mail as” stays.',
       },
       {
         question: 'Will I lose the emails already received in Gmail?',
         answer:
-          'No. Google writes that any messages already imported into Gmail from a third-party account will remain in the mailbox. What stops is the arrival of new emails through “Check mail from other accounts” and sending with the third-party address.',
+          'No. Google says so: “Any messages you’ve already imported from a third-party account into Gmail will stay in your inbox.” What stops is the arrival of new emails through “Check mail from other accounts”.',
       },
       {
         question: 'How do I keep receiving the mail of my business address in Gmail?',
         answer:
-          'By setting up automatic forwarding with your host, from your business address to your Gmail address. Google confirms that this solution remains possible and that it does not depend on “Send mail as”. Keep the mailbox with the host: a forwarded email can be refused or filed as spam.',
+          'By setting up automatic forwarding with your host, from your business address to your Gmail address. It is one of the four options Google recommends. Keep the mailbox with the host: according to Google, a forwarded email can be filed as spam. Google also advises adding the original address to the “Send mail as” setting.',
       },
       {
         question: 'How do I keep sending with my business address from Gmail?',
         answer:
-          'In Gmail on a computer, only one solution keeps your habits: moving the account to Google Workspace, where the address on your domain name becomes a Google address (€6.80 to €8.10 excl. VAT per month and per mailbox, prices read on 19 November 2026). For free, you can send from the webmail of your host, from a program such as Thunderbird, or from the Gmail app on your phone, where the address is added as a separate account.',
+          'You have nothing to do: the “Send mail as” setting stays, including for an address on your own domain name that sends through the server of its host. Google Workspace (€6.80 to €8.10 excl. VAT per month and per mailbox, prices read on 19 November 2026) is no longer needed for that: it is a choice, if you want a mailbox hosted by Google.',
       },
       {
         question: 'Is the Gmail app on a phone affected?',
         answer:
-          'The “Send mail as” setting also stops in the mobile apps. However, Google writes that access to third-party accounts from the Gmail app for Android, iPhone and iPad does not change: you can add the address of another provider there as a separate account, read it and write with it.',
+          'Not for sending: “Send mail as” also stays in the Gmail mobile app. And Google writes that you can still add the address of another provider there as a separate account, read it and write with it. Only Gmailify features, such as Gmail’s spam protection, no longer apply to those accounts.',
       },
       {
         question: 'Is my Orange, Free, SFR or laposte.net address read in Gmail affected?',
         answer:
-          'Yes, if Gmail fetches its mail through the “Check mail from other accounts” setting: this receiving stops in January 2027. Emails that have already arrived stay. For what comes next: automatic forwarding when the provider offers it (Orange does, laposte.net writes that it does not), its webmail, or the Gmail app on your phone.',
+          'Yes, if Gmail fetches its mail through the “Check mail from other accounts” setting: this receiving stops in January 2027. Emails that have already arrived stay. For what comes next: automatic forwarding when the provider offers it (Orange does, laposte.net writes that it does not), its webmail, or the Gmail app on your phone. And you can still write with this address from Gmail.',
       },
       {
         question: 'What is Gmailify, and what changes?',
@@ -521,7 +510,7 @@ export const GMAIL_SEND_AS_CHECK_PAGE_EN: DibodevGmailSendAsCheckPageContent = {
       {
         question: 'Is Gmail becoming a paid service in January 2027?',
         answer:
-          'No. Free Gmail stays free: only “Send mail as” for addresses hosted elsewhere, “Check mail from other accounts” and Gmailify stop. Google Workspace (€6.80 excluding tax per month with a one-year commitment, the price read for France) is only one of the five solutions, and the other four are free.',
+          'No. Free Gmail stays free: only “Check mail from other accounts” and Gmailify stop. “Send mail as” stays. Google Workspace (€6.80 excluding tax per month with a one-year commitment, the price read for France) is only one of the five solutions, and the other four are free.',
       },
       {
         question: 'How much does Google Workspace cost for a single address?',

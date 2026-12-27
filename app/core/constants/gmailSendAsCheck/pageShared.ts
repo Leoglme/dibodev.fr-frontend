@@ -5,8 +5,8 @@ import type {
 import type { DibodevToolTeaserContent } from '~/core/types/DibodevToolTeaser'
 import { NBSP } from '~/core/constants/typography'
 
-/** Day the Google help pages and the Google Workspace prices were last re-read: move it at each re-read. */
-export const GMAIL_SEND_AS_CHECK_PAGE_UPDATED_AT: string = '2026-11-19'
+/** Day the Google help page on third-party accounts was last re-read: move it at each re-read. */
+export const GMAIL_SEND_AS_CHECK_PAGE_UPDATED_AT: string = '2026-12-27'
 
 export const GMAIL_SEND_AS_CHECK_API_PATH: string = '/api/tools/gmail-send-as-check'
 
@@ -30,17 +30,16 @@ export const GMAIL_SEND_AS_VERDICTS: DibodevGmailSendAsVerdict[] = [
   'invalidDomain',
 ]
 
-/** Verdicts that leave something to do before January 2027: the card then lists the ways out and the guide of the host. */
+/** Verdicts that leave something to do before January 2027 (the POP fetch stops, or may stop): the card then shows the guide of the host and the alert form. */
 export const GMAIL_SEND_AS_VERDICTS_WITH_SOLUTIONS: DibodevGmailSendAsVerdict[] = [
   'bothAffected',
-  'sendingAffected',
   'receivingAffected',
   'toCheck',
 ]
 
 export const GMAIL_SEND_AS_VERDICT_ICONS: Record<DibodevGmailSendAsVerdict, string> = {
-  bothAffected: 'XCircle',
-  sendingAffected: 'AlertCircle',
+  bothAffected: 'AlertCircle',
+  sendingAffected: 'CheckCircle',
   receivingAffected: 'AlertCircle',
   notAffected: 'CheckCircle',
   toCheck: 'Info',
@@ -84,7 +83,7 @@ export const GMAIL_SEND_AS_RELATED_ARTICLE_SLUGS: string[] = [
   'adresse-mail-association-gmail-janvier-2027',
 ]
 
-/** Google help pages read on 19 November 2026; each language adds its own `?hl=`. */
+/** Google help pages; each language adds its own `?hl=` and quotes the wording of that version. */
 export const GMAIL_HELP_PAGE_URLS: Record<
   'thirdPartyChanges' | 'gmailifyAndPop' | 'sendMailAs' | 'addAccount' | 'forwarding',
   string
@@ -107,28 +106,28 @@ export const GMAIL_SEND_AS_CHECK_TEASER: DibodevToolTeaserContent = {
   wording: {
     fr: {
       emphasizedIntro: `Votre adresse professionnelle est-elle concernée${NBSP}?`,
-      text: `À partir de janvier 2027, un Gmail gratuit n’envoie plus avec une adresse hébergée ailleurs et ne la relève plus. Entrez votre adresse${NBSP}: l’outil dit où elle est hébergée et ce qui s’arrête pour vous.`,
+      text: `À partir de janvier 2027, Gmail ne va plus chercher les mails d’une adresse hébergée ailleurs. «${NBSP}Envoyer en tant que${NBSP}», lui, reste. Entrez votre adresse${NBSP}: l’outil dit où elle est hébergée et ce qui s’arrête pour vous.`,
       linkLabel: 'Tester mon adresse',
       listLabel: `Gmail, janvier 2027${NBSP}: mon adresse est-elle concernée${NBSP}?`,
-      hubDescription: `Fin de «${NBSP}Envoyer en tant que${NBSP}» et de «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» dans Gmail gratuit${NBSP}: l’outil lit où votre adresse est hébergée, pose trois questions et dit ce qui s’arrête, avec les solutions et leur coût.`,
+      hubDescription: `«${NBSP}Envoyer en tant que${NBSP}» reste, «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» s’arrête dans Gmail en janvier 2027${NBSP}: l’outil lit où votre adresse est hébergée, pose trois questions et dit ce qui s’arrête pour vous, avec les solutions et leur coût.`,
       hubMeta: '1 adresse · 3 questions',
     },
     en: {
       emphasizedIntro: 'Is your business address affected?',
-      text: 'From January 2027, a free Gmail no longer sends with an address hosted elsewhere and no longer fetches it. Enter your address: the tool tells you where it is hosted and what stops for you.',
+      text: 'In January 2027, Gmail stops fetching the mail of an address hosted elsewhere. “Send mail as” stays. Enter your address: the tool tells you where it is hosted and what stops for you.',
       linkLabel: 'Test my address',
       listLabel: 'Gmail, January 2027: is my address affected?',
       hubDescription:
-        'End of “Send mail as” and “Check mail from other accounts” in free Gmail: the tool reads where your address is hosted, asks three questions and tells you what stops, with the ways out and their cost.',
+        '“Send mail as” stays, “Check mail from other accounts” stops in Gmail in January 2027: the tool reads where your address is hosted, asks three questions and tells you what stops for you, with the ways out and their cost.',
       hubMeta: '1 address · 3 questions',
     },
     es: {
       emphasizedIntro: '¿Tu dirección profesional está afectada?',
-      text: 'A partir de enero de 2027, un Gmail gratuito ya no envía con una dirección alojada en otro proveedor ni la recoge. Escribe tu dirección: la herramienta te dice dónde está alojada y qué deja de funcionar.',
+      text: 'A partir de enero de 2027, Gmail ya no recoge los correos de una dirección alojada en otro proveedor. «Enviar como», en cambio, se mantiene. Escribe tu dirección: la herramienta te dice dónde está alojada y qué deja de funcionar.',
       linkLabel: 'Probar mi dirección',
       listLabel: 'Gmail, enero de 2027: ¿mi dirección está afectada?',
       hubDescription:
-        'Fin de «Enviar como» y de «Consultar el correo de otras cuentas» en Gmail gratuito: la herramienta lee dónde está alojada tu dirección, hace tres preguntas y te dice qué deja de funcionar, con las soluciones y su coste.',
+        '«Enviar como» se mantiene, «Consultar el correo de otras cuentas» deja de funcionar en Gmail en enero de 2027: la herramienta lee dónde está alojada tu dirección, hace tres preguntas y te dice qué deja de funcionar para ti, con las soluciones y su coste.',
       hubMeta: '1 dirección · 3 preguntas',
     },
   },

@@ -60,8 +60,8 @@ export const SITE_CHECK_VERDICT_LABELS_FR: Record<SiteCheckToolKey, Record<strin
     unknown: 'page illisible',
   },
   gmailSendAs: {
-    bothAffected: 'envoi et réception touchés',
-    sendingAffected: 'envoi touché',
+    bothAffected: 'réception touchée, envoi conservé',
+    sendingAffected: 'pas concernée, envoi conservé',
     receivingAffected: 'réception touchée',
     notAffected: 'pas concernée',
     toCheck: 'à vérifier dans Gmail',

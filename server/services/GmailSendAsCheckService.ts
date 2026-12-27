@@ -7,7 +7,7 @@ const GMAIL_ADDRESS_DOMAINS: string[] = ['gmail.com', 'googlemail.com']
 /** SPF include of Google Workspace: its presence means Google is already allowed to send for the domain. */
 const GOOGLE_SPF_INCLUDE_MARKER: string = '_spf.google.com'
 
-/** Tells where the mail of a domain is hosted, which decides whether the end of Gmail's "Send mail as" can touch its addresses. */
+/** Tells where the mail of a domain is hosted, which decides whether the end of Gmail's POP fetch ("Check mail from other accounts") can touch its addresses; "Send mail as" stays. */
 export class GmailSendAsCheckService {
   /**
    * Reads the mail servers of the domain (through the deliverability checker and its cache) and names its host.

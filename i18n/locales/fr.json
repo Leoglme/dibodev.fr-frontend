@@ -711,8 +711,8 @@
         "messageWithDomain": "Bonjour,\nje viens de tester mon adresse du domaine {domain} avec l'outil « Gmail, janvier 2027 : mon adresse est-elle concernée ? ». Résultat : « {verdict} ».\nPouvez-vous me dire quelle solution me convient ?\nNombre d'adresses sur ce nom de domaine : ",
         "messageWithoutDomain": "Bonjour,\nje lis mon adresse professionnelle dans Gmail et je voudrais savoir ce qui change pour moi en janvier 2027, et quoi faire.\nMon adresse professionnelle : \nMon hébergeur, si je le connais : ",
         "verdicts": {
-          "bothAffected": "l'envoi et la réception dans Gmail s'arrêtent",
-          "sendingAffected": "l'envoi avec cette adresse depuis Gmail s'arrête",
+          "bothAffected": "la réception dans Gmail s'arrête, l'envoi avec mon adresse continue",
+          "sendingAffected": "pas concernée, j'écris avec cette adresse depuis Gmail et ce réglage reste",
           "receivingAffected": "la réception dans Gmail s'arrête",
           "notAffected": "pas concernée avec mes réglages actuels",
           "toCheck": "à vérifier dans Gmail",
@@ -1321,7 +1321,7 @@
     },
     "securityAlerts": {
       "title": "Alertes par e-mail : failles, pannes d'hébergeur et coupure de Gmail",
-      "paragraph1": "Quand vous demandez une alerte depuis un outil du site (nouvelle faille PHP ou WordPress, panne de votre hébergeur, jour où Google coupe l'envoi et la relève des autres adresses dans Gmail gratuit), je conserve votre adresse e-mail, le sujet de l'alerte, le nom de domaine que vous avez indiqué le cas échéant, la langue et la date, dans un fichier sur mon serveur, uniquement pour envoyer cette alerte et pour me signaler votre demande dans un récapitulatif quotidien. L'alerte n'est activée qu'après votre clic sur le lien de confirmation reçu par e-mail ; sans ce clic, rien n'est envoyé.",
+      "paragraph1": "Quand vous demandez une alerte depuis un outil du site (nouvelle faille PHP ou WordPress, panne de votre hébergeur, jour où Google coupe la relève du courrier des autres adresses dans Gmail), je conserve votre adresse e-mail, le sujet de l'alerte, le nom de domaine que vous avez indiqué le cas échéant, la langue et la date, dans un fichier sur mon serveur, uniquement pour envoyer cette alerte et pour me signaler votre demande dans un récapitulatif quotidien. L'alerte n'est activée qu'après votre clic sur le lien de confirmation reçu par e-mail ; sans ce clic, rien n'est envoyé.",
       "paragraph2": "Chaque message contient un lien de désinscription qui arrête l'envoi immédiatement. Les adresses non confirmées sous trente jours et les adresses désinscrites depuis plus de trente jours sont effacées. Les e-mails partent par le prestataire Mailjet (serveurs dans l'Union européenne). Aucune adresse n'est transmise à un tiers ni utilisée pour de la publicité."
     },
     "siteChecks": {

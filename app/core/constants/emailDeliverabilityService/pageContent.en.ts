@@ -131,7 +131,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         title: 'You read your business address in Gmail',
         description:
-          'According to Google, a free Gmail account will no longer be able to send with an address hosted elsewhere from January 2027. Forwarding or moving to Google Workspace have their own page.',
+          'According to Google, from January 2027 a free Gmail account will no longer fetch the mail of an address hosted elsewhere; sending with that address continues. Forwarding or moving to Google Workspace have their own page.',
         link: { label: 'The business email in Gmail offer', to: '/en/business-email-address-gmail' },
       },
       {

@@ -1,6 +1,6 @@
 import type { EmailProviderKey } from '~~/server/types/tools/emailDeliverabilityCheck'
 
-/** Where the mail of the domain lives: only an address hosted outside Google can lose "Send mail as" and the POP fetch in a free Gmail. */
+/** Where the mail of the domain lives: only an address hosted outside Google can lose the POP fetch in Gmail ("Send mail as" stays). */
 export type GmailSendAsHosting =
   | 'gmailAddress'
   | 'googleHosted'
