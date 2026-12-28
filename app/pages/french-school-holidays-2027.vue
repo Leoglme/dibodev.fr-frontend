@@ -99,6 +99,7 @@ import {
   SCHOOL_ZONES,
 } from '~/core/constants/schoolHolidays2027/pageShared'
 import { SCHOOL_HOLIDAYS_2027_PAGES } from '~/core/constants/schoolHolidays2027Page'
+import { WEEK_NUMBERS_2027_ROUTE_NAME } from '~/core/constants/weekNumbers2027/pageShared'
 import { CalendarDateUtils } from '~/core/utils/CalendarDateUtils'
 import { QuizTextUtils } from '~/core/utils/QuizTextUtils'
 
@@ -122,6 +123,11 @@ const relatedPages: DibodevResourcePill[] = [
     label: t('footer.publicHolidays2027'),
     routeName: PUBLIC_HOLIDAYS_2027_ROUTE_NAME,
     toolId: PUBLIC_HOLIDAYS_2027_ROUTE_NAME,
+  },
+  {
+    label: t('footer.weekNumbers2027'),
+    routeName: WEEK_NUMBERS_2027_ROUTE_NAME,
+    toolId: WEEK_NUMBERS_2027_ROUTE_NAME,
   },
 ]
 const zoneLabels: string[] = SCHOOL_ZONES.map((zone: DibodevSchoolZone): string => formatZone(zone))

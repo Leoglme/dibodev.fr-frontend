@@ -21,6 +21,7 @@
         "softwareEndOfLifeCalendar": "Calendrier des fins de support",
         "publicHolidays2027": "Jours fériés et ponts 2027",
         "schoolHolidays2027": "Vacances scolaires 2027",
+        "weekNumbers2027": "Numéros de semaine 2027",
         "publicAid": "Aides pour votre site ou logiciel",
         "blog": "Le blog : web, IA et outils métier"
       }
@@ -264,6 +265,7 @@
     "endOfLifeCalendar": "Calendrier des fins de support",
     "publicHolidays2027": "Jours fériés et ponts 2027",
     "schoolHolidays2027": "Vacances scolaires 2027",
+    "weekNumbers2027": "Numéros de semaine 2027",
     "pricing": "Tarifs",
     "about": "À propos",
     "dibodevReliability": "Dibodev est-il fiable ?",

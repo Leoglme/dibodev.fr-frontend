@@ -21,6 +21,7 @@
         "softwareEndOfLifeCalendar": "End of support calendar",
         "publicHolidays2027": "French public holidays 2027",
         "schoolHolidays2027": "French school holidays 2027",
+        "weekNumbers2027": "Week numbers 2027",
         "publicAid": "Aid for your website or software",
         "freelanceRennes": "Freelance web developer in Rennes"
       }
@@ -263,6 +264,7 @@
     "endOfLifeCalendar": "End of support calendar",
     "publicHolidays2027": "French public holidays 2027",
     "schoolHolidays2027": "French school holidays 2027",
+    "weekNumbers2027": "Week numbers 2027",
     "pricing": "Pricing",
     "freelanceRennes": "Freelance developer in Rennes",
     "about": "About",

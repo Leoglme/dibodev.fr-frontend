@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "points": {
     "S5": [
       {
@@ -79,26 +79,6 @@
         "kind": "page",
         "publishedAt": "2026-10-01",
         "alternateUrls": ["https://dibodev.fr/en/tools", "https://dibodev.fr/es/herramientas"]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-coach-sportif",
-        "title": "Quel logiciel pour un coach sportif ou une salle de musculation ?",
-        "kind": "tool",
-        "publishedAt": "2026-09-30",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/personal-trainer-software",
-          "https://dibodev.fr/es/herramientas/software-entrenador-personal"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-plombier-chauffagiste",
-        "title": "Quel logiciel pour un plombier-chauffagiste ?",
-        "kind": "tool",
-        "publishedAt": "2026-09-30",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/plumbing-heating-software",
-          "https://dibodev.fr/es/herramientas/software-fontaneria-calefaccion"
-        ]
       },
       {
         "url": "https://dibodev.fr/blog/developpeur-nuxt-freelance-rennes",
@@ -333,76 +313,6 @@
         ]
       },
       {
-        "url": "https://dibodev.fr/outils/facture-electronique-suis-je-concerne",
-        "title": "Facture électronique : suis-je concerné, et quand ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/e-invoicing-am-i-concerned",
-          "https://dibodev.fr/es/herramientas/factura-electronica-me-afecta"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/site-wordpress-pirate-verifier",
-        "title": "Mon site WordPress est-il piraté ? Vérification gratuite",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/wordpress-hacked-check",
-          "https://dibodev.fr/es/herramientas/wordpress-hackeado-comprobar"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/demarchage-telephonique-interdit-puis-je-appeler",
-        "title": "Démarchage téléphonique interdit : puis-je encore appeler ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/cold-calling-ban-france-check",
-          "https://dibodev.fr/es/herramientas/prospeccion-telefonica-prohibida-francia"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/hebergeur-en-panne",
-        "title": "Votre hébergeur est-il en panne ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/web-host-down",
-          "https://dibodev.fr/es/herramientas/hosting-caido"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/mes-mails-arrivent-en-spam",
-        "title": "Mes e-mails arrivent-ils en spam ? Vérifier SPF, DKIM et DMARC",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/email-spam-check-spf-dkim-dmarc",
-          "https://dibodev.fr/es/herramientas/correos-llegan-a-spam"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/tester-mon-site",
-        "title": "Tester mon site internet : 8 vérifications gratuites",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/test-my-website",
-          "https://dibodev.fr/es/herramientas/probar-mi-web"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/accessibilite-site-internet-suis-je-concerne",
-        "title": "Accessibilité numérique : mon site est-il concerné, et depuis quand ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/web-accessibility-am-i-concerned",
-          "https://dibodev.fr/es/herramientas/accesibilidad-web-me-afecta"
-        ]
-      },
-      {
         "url": "https://dibodev.fr/blog/alternative-gad-garage-logiciel-garage",
         "title": "Alternative à GAD Garage : quel logiciel de garage choisir en 2026 ?",
         "kind": "article",
@@ -443,6 +353,16 @@
         ]
       },
       {
+        "url": "https://dibodev.fr/outils/logiciel-coach-sportif",
+        "title": "Quel logiciel pour un coach sportif ou une salle de musculation ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/personal-trainer-software",
+          "https://dibodev.fr/es/herramientas/software-entrenador-personal"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/outils/logiciel-electricien",
         "title": "Quel logiciel pour un électricien ?",
         "kind": "tool",
@@ -460,6 +380,16 @@
         "alternateUrls": [
           "https://dibodev.fr/en/tools/field-service-software",
           "https://dibodev.fr/es/herramientas/software-gestion-intervenciones"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-plombier-chauffagiste",
+        "title": "Quel logiciel pour un plombier-chauffagiste ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-19",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/plumbing-heating-software",
+          "https://dibodev.fr/es/herramientas/software-fontaneria-calefaccion"
         ]
       },
       {
@@ -551,29 +481,29 @@
           "https://dibodev.fr/en/blog/logiciel-reservation-en-ligne-sur-mesure-loisirs",
           "https://dibodev.fr/es/blog/logiciel-reservation-en-ligne-sur-mesure-loisirs"
         ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/version-joomla-verifier-mon-site",
-        "title": "Mon site Joomla est-il prêt pour Joomla 6 ? Vérifier sa version",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/joomla-version-check",
-          "https://dibodev.fr/es/herramientas/version-joomla-comprobar-mi-web"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/generateur-spf-dmarc",
-        "title": "Générateur SPF et DMARC",
-        "kind": "tool",
-        "publishedAt": "2026-10-21",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/spf-dmarc-record-generator",
-          "https://dibodev.fr/es/herramientas/generador-spf-dmarc"
-        ]
       }
     ],
     "S9": [
+      {
+        "url": "https://dibodev.fr/outils/facture-electronique-suis-je-concerne",
+        "title": "Facture électronique : suis-je concerné, et quand ?",
+        "kind": "tool",
+        "publishedAt": "2026-10-25",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/e-invoicing-am-i-concerned",
+          "https://dibodev.fr/es/herramientas/factura-electronica-me-afecta"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/site-wordpress-pirate-verifier",
+        "title": "Mon site WordPress est-il piraté ? Vérification gratuite",
+        "kind": "tool",
+        "publishedAt": "2026-10-26",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/wordpress-hacked-check",
+          "https://dibodev.fr/es/herramientas/wordpress-hackeado-comprobar"
+        ]
+      },
       {
         "url": "https://dibodev.fr/outils/logiciel-paysagiste",
         "title": "Quel logiciel pour votre entreprise de paysage ?",
@@ -595,53 +525,13 @@
         ]
       },
       {
-        "url": "https://dibodev.fr/outils/logiciel-carrosserie",
-        "title": "Quel logiciel pour votre carrosserie ?",
+        "url": "https://dibodev.fr/outils/demarchage-telephonique-interdit-puis-je-appeler",
+        "title": "Démarchage téléphonique interdit : puis-je encore appeler ?",
         "kind": "tool",
         "publishedAt": "2026-10-26",
         "alternateUrls": [
-          "https://dibodev.fr/en/tools/auto-body-shop-software",
-          "https://dibodev.fr/es/herramientas/software-taller-carroceria"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-gestion-de-stock",
-        "title": "Quel logiciel pour gérer votre stock ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/inventory-management-software",
-          "https://dibodev.fr/es/herramientas/software-gestion-de-stock"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-menuisier",
-        "title": "Quel logiciel pour votre menuiserie ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/carpentry-software",
-          "https://dibodev.fr/es/herramientas/software-carpinteria"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-organisme-de-formation",
-        "title": "Quel logiciel pour votre organisme de formation ou votre centre de cours ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/training-center-software",
-          "https://dibodev.fr/es/herramientas/software-centro-de-formacion"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-reservation-activites-loisirs",
-        "title": "Quel logiciel de réservation pour votre activité de loisirs ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/leisure-activity-booking-software",
-          "https://dibodev.fr/es/herramientas/software-reservas-actividades-ocio"
+          "https://dibodev.fr/en/tools/cold-calling-ban-france-check",
+          "https://dibodev.fr/es/herramientas/prospeccion-telefonica-prohibida-francia"
         ]
       },
       {
@@ -743,59 +633,79 @@
           "https://dibodev.fr/en/blog/updraftplus-revoquer-updraftcentral-verifier-sauvegardes",
           "https://dibodev.fr/es/blog/updraftplus-revoquer-updraftcentral-verifier-sauvegardes"
         ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-batiment",
-        "title": "Quel logiciel pour votre entreprise du bâtiment ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/construction-company-software",
-          "https://dibodev.fr/es/herramientas/software-empresa-construccion"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-pointage-planning",
-        "title": "Quel logiciel de pointage et de planning pour votre équipe ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/time-tracking-software",
-          "https://dibodev.fr/es/herramientas/software-control-horario"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-restaurant",
-        "title": "Quel logiciel pour votre restaurant ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/restaurant-software",
-          "https://dibodev.fr/es/herramientas/software-restaurante"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-salon-de-coiffure",
-        "title": "Quel logiciel pour votre salon de coiffure ou votre institut ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/hair-salon-software",
-          "https://dibodev.fr/es/herramientas/software-peluqueria"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/logiciel-gite-chambre-hotes-hotel",
-        "title": "Quel logiciel pour vos gîtes, vos chambres d'hôtes ou votre petit hôtel ?",
-        "kind": "tool",
-        "publishedAt": "2026-10-26",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/holiday-rental-hotel-software",
-          "https://dibodev.fr/es/herramientas/software-alojamiento-turistico"
-        ]
       }
     ],
     "S10": [
+      {
+        "url": "https://dibodev.fr/outils/hebergeur-en-panne",
+        "title": "Votre hébergeur est-il en panne ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/web-host-down",
+          "https://dibodev.fr/es/herramientas/hosting-caido"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/mes-mails-arrivent-en-spam",
+        "title": "Mes e-mails arrivent-ils en spam ? Vérifier SPF, DKIM et DMARC",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/email-spam-check-spf-dkim-dmarc",
+          "https://dibodev.fr/es/herramientas/correos-llegan-a-spam"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-carrosserie",
+        "title": "Quel logiciel pour votre carrosserie ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/auto-body-shop-software",
+          "https://dibodev.fr/es/herramientas/software-taller-carroceria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-gestion-de-stock",
+        "title": "Quel logiciel pour gérer votre stock ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/inventory-management-software",
+          "https://dibodev.fr/es/herramientas/software-gestion-de-stock"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-menuisier",
+        "title": "Quel logiciel pour votre menuiserie ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/carpentry-software",
+          "https://dibodev.fr/es/herramientas/software-carpinteria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-organisme-de-formation",
+        "title": "Quel logiciel pour votre organisme de formation ou votre centre de cours ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/training-center-software",
+          "https://dibodev.fr/es/herramientas/software-centro-de-formacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-reservation-activites-loisirs",
+        "title": "Quel logiciel de réservation pour votre activité de loisirs ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-01",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/leisure-activity-booking-software",
+          "https://dibodev.fr/es/herramientas/software-reservas-actividades-ocio"
+        ]
+      },
       {
         "url": "https://dibodev.fr/outils/modeles-gratuits",
         "title": "Modèles gratuits par métier",
@@ -934,6 +844,16 @@
         "alternateUrls": ["https://dibodev.fr/en/website-price-barometer", "https://dibodev.fr/es/precio-pagina-web"]
       },
       {
+        "url": "https://dibodev.fr/outils/tester-mon-site",
+        "title": "Tester mon site internet : 8 vérifications gratuites",
+        "kind": "tool",
+        "publishedAt": "2026-11-02",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/test-my-website",
+          "https://dibodev.fr/es/herramientas/probar-mi-web"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/site-internet-par-metier",
         "title": "Sites internet par métier",
         "kind": "page",
@@ -1062,56 +982,6 @@
         ]
       },
       {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-de-materiel",
-        "title": "Contrat de location de matériel + état des lieux",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/equipment-rental-agreement",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-de-material"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-formation-auto-ecole",
-        "title": "Contrat de formation auto-école + fiche de suivi de l'élève",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/driving-school-contract",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-formacion-autoescuela"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-reparation-velo",
-        "title": "Fiche de dépôt et de réparation vélo",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/bike-repair-ticket",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-reparacion-de-bicicleta"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-entretien-chaudiere",
-        "title": "Attestation d'entretien de chaudière + carnet des visites",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/boiler-service-certificate",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-mantenimiento-de-caldera"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/pv-de-reception-de-travaux",
-        "title": "PV de réception de travaux + PV de levée des réserves",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/works-acceptance-report",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-recepcion-de-obra"
-        ]
-      },
-      {
         "url": "https://dibodev.fr/blog/alternative-batappli-logiciel-batiment",
         "title": "Alternative à Batappli : quel logiciel de devis et de facturation bâtiment choisir en 2026 ?",
         "kind": "article",
@@ -1210,259 +1080,59 @@
           "https://dibodev.fr/en/blog/alternative-synchroteam-logiciel-gestion-interventions",
           "https://dibodev.fr/es/blog/alternative-synchroteam-logiciel-gestion-interventions"
         ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-commande",
-        "title": "Bon de commande + suivi des commandes",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/purchase-order",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-pedido"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-livraison",
-        "title": "Bon de livraison + fiche de réserves à la livraison",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/delivery-note",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/albaran-de-entrega"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-pointage",
-        "title": "Fiche de pointage des heures + récapitulatif du mois",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/timesheet",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-fichaje"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/feuille-de-presence",
-        "title": "Feuille de présence + liste de présence du mois",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/attendance-list",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-asistencia"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-frais",
-        "title": "Note de frais + relevé des trajets en véhicule personnel",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/expense-report",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/nota-de-gastos"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/compte-rendu-de-reunion",
-        "title": "Compte rendu de réunion + relevé de décisions et plan d'actions",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/meeting-minutes",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-reunion"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-du-jour-reunion",
-        "title": "Ordre du jour de réunion + convocation",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/meeting-agenda",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-del-dia-reunion"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/planning-hebdomadaire",
-        "title": "Planning hebdomadaire d'équipe + semainier à imprimer",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/weekly-schedule",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/planning-semanal"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/recu-de-paiement",
-        "title": "Reçu de paiement + reçu d'acompte",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/payment-receipt",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/recibo-de-pago"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/registre-unique-du-personnel",
-        "title": "Registre unique du personnel",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/staff-register",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/registro-de-personal"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-facture",
-        "title": "Modèle de facture + facture d'acompte",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/invoice-template",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-factura"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/lettre-de-relance-facture-impayee",
-        "title": "Lettres de relance de facture impayée + suivi des règlements",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/payment-reminder-letter",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/carta-de-reclamacion-de-factura"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-sortie",
-        "title": "Bon de sortie de stock + bon de sortie de matériel",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/stock-issue-slip",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/vale-de-salida"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-poste",
-        "title": "Fiche de poste + profil de poste",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/job-description",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/descripcion-de-puesto"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-renseignements",
-        "title": "Fiche de renseignements : salarié, client, adhérent ou élève",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/information-form",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-datos"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/demande-de-conge",
-        "title": "Demande de congé + planning des congés",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/leave-request",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/solicitud-de-vacaciones"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-de-mission",
-        "title": "Ordre de mission + état de fin de mission",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/mission-order",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-de-mision"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/facture-proforma",
-        "title": "Facture pro forma + version export",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/proforma-invoice",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/factura-proforma"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-service",
-        "title": "Note de service + 3 exemples",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/internal-memo",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/comunicado-interno"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-devis",
-        "title": "Modèle de devis + suivi des devis",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/quote-template",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-presupuesto"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-prestation-de-services",
-        "title": "Contrat de prestation de services",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/service-agreement",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-prestacion-de-servicios"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-saisonniere",
-        "title": "Contrat de location saisonnière + état descriptif des lieux",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/seasonal-rental-agreement",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-vacacional"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-de-presence",
-        "title": "Attestation de présence + attestation de stage",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/attendance-certificate",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-asistencia"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/changement-adresse-mail",
-        "title": "Changement d'adresse mail : messages + liste des comptes à mettre à jour",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/email-address-change",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/cambio-de-direccion-de-correo"
-        ]
-      },
-      {
-        "url": "https://dibodev.fr/outils/modeles-gratuits/calendrier-2027",
-        "title": "Calendrier 2027 Excel et PDF : jours fériés, numéros de semaine, jours ouvrés, vacances scolaires et planning des congés",
-        "kind": "template",
-        "publishedAt": "2026-11-01",
-        "alternateUrls": [
-          "https://dibodev.fr/en/tools/free-templates/france-public-holidays-2027",
-          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/festivos-francia-2027"
-        ]
       }
     ],
     "S11": [
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-de-materiel",
+        "title": "Contrat de location de matériel + état des lieux",
+        "kind": "template",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/equipment-rental-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-de-material"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-formation-auto-ecole",
+        "title": "Contrat de formation auto-école + fiche de suivi de l'élève",
+        "kind": "template",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/driving-school-contract",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-formacion-autoescuela"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-reparation-velo",
+        "title": "Fiche de dépôt et de réparation vélo",
+        "kind": "template",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/bike-repair-ticket",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-reparacion-de-bicicleta"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-entretien-chaudiere",
+        "title": "Attestation d'entretien de chaudière + carnet des visites",
+        "kind": "template",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/boiler-service-certificate",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-mantenimiento-de-caldera"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/pv-de-reception-de-travaux",
+        "title": "PV de réception de travaux + PV de levée des réserves",
+        "kind": "template",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/works-acceptance-report",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-recepcion-de-obra"
+        ]
+      },
       {
         "url": "https://dibodev.fr/outils/site-conforme-rgpd-cookies",
         "title": "Mon site est-il conforme au RGPD ? Test gratuit des cookies et traceurs",
@@ -1471,6 +1141,16 @@
         "alternateUrls": [
           "https://dibodev.fr/en/tools/gdpr-cookie-check",
           "https://dibodev.fr/es/herramientas/web-cumple-rgpd-cookies"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/accessibilite-site-internet-suis-je-concerne",
+        "title": "Accessibilité numérique : mon site est-il concerné, et depuis quand ?",
+        "kind": "tool",
+        "publishedAt": "2026-11-08",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/web-accessibility-am-i-concerned",
+          "https://dibodev.fr/es/herramientas/accesibilidad-web-me-afecta"
         ]
       },
       {
@@ -1521,6 +1201,16 @@
         "alternateUrls": [
           "https://dibodev.fr/en/joomla-website-update",
           "https://dibodev.fr/es/actualizacion-web-joomla"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/version-joomla-verifier-mon-site",
+        "title": "Mon site Joomla est-il prêt pour Joomla 6 ? Vérifier sa version",
+        "kind": "tool",
+        "publishedAt": "2026-11-09",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/joomla-version-check",
+          "https://dibodev.fr/es/herramientas/version-joomla-comprobar-mi-web"
         ]
       }
     ],
@@ -1676,6 +1366,56 @@
     ],
     "S12": [
       {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-commande",
+        "title": "Bon de commande + suivi des commandes",
+        "kind": "template",
+        "publishedAt": "2026-11-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/purchase-order",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-pedido"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-livraison",
+        "title": "Bon de livraison + fiche de réserves à la livraison",
+        "kind": "template",
+        "publishedAt": "2026-11-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/delivery-note",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/albaran-de-entrega"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-pointage",
+        "title": "Fiche de pointage des heures + récapitulatif du mois",
+        "kind": "template",
+        "publishedAt": "2026-11-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/timesheet",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-fichaje"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/feuille-de-presence",
+        "title": "Feuille de présence + liste de présence du mois",
+        "kind": "template",
+        "publishedAt": "2026-11-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/attendance-list",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/hoja-de-asistencia"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-frais",
+        "title": "Note de frais + relevé des trajets en véhicule personnel",
+        "kind": "template",
+        "publishedAt": "2026-11-15",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/expense-report",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/nota-de-gastos"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/etude-sites-internet-mairies",
         "title": "Les sites internet des mairies françaises sont-ils à jour ? Étude 2026",
         "kind": "page",
@@ -1779,7 +1519,7 @@
         "url": "https://dibodev.fr/outils/gmail-envoyer-en-tant-que-mon-adresse-est-elle-concernee",
         "title": "Gmail, janvier 2027 : mon adresse est-elle concernée ?",
         "kind": "tool",
-        "publishedAt": "2026-11-16",
+        "publishedAt": "2026-11-19",
         "alternateUrls": [
           "https://dibodev.fr/en/tools/gmail-send-mail-as-is-my-address-affected",
           "https://dibodev.fr/es/herramientas/gmail-enviar-como-mi-direccion-esta-afectada"
@@ -1898,6 +1638,56 @@
     ],
     "S13": [
       {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/compte-rendu-de-reunion",
+        "title": "Compte rendu de réunion + relevé de décisions et plan d'actions",
+        "kind": "template",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/meeting-minutes",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/acta-de-reunion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-du-jour-reunion",
+        "title": "Ordre du jour de réunion + convocation",
+        "kind": "template",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/meeting-agenda",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-del-dia-reunion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/planning-hebdomadaire",
+        "title": "Planning hebdomadaire d'équipe + semainier à imprimer",
+        "kind": "template",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/weekly-schedule",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/planning-semanal"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/recu-de-paiement",
+        "title": "Reçu de paiement + reçu d'acompte",
+        "kind": "template",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/payment-receipt",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/recibo-de-pago"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/registre-unique-du-personnel",
+        "title": "Registre unique du personnel",
+        "kind": "template",
+        "publishedAt": "2026-11-22",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/staff-register",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/registro-de-personal"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/blog/alternative-batigest-logiciel-batiment",
         "title": "Alternative à Batigest : quel logiciel de bâtiment choisir en 2026 ?",
         "kind": "article",
@@ -1980,6 +1770,56 @@
         ]
       },
       {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-facture",
+        "title": "Modèle de facture + facture d'acompte",
+        "kind": "template",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/invoice-template",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-factura"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/lettre-de-relance-facture-impayee",
+        "title": "Lettres de relance de facture impayée + suivi des règlements",
+        "kind": "template",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/payment-reminder-letter",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/carta-de-reclamacion-de-factura"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/bon-de-sortie",
+        "title": "Bon de sortie de stock + bon de sortie de matériel",
+        "kind": "template",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/stock-issue-slip",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/vale-de-salida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-poste",
+        "title": "Fiche de poste + profil de poste",
+        "kind": "template",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/job-description",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/descripcion-de-puesto"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/fiche-de-renseignements",
+        "title": "Fiche de renseignements : salarié, client, adhérent ou élève",
+        "kind": "template",
+        "publishedAt": "2026-11-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/information-form",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/ficha-de-datos"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/blog/mail-lws-sur-gmail-janvier-2027-que-faire",
         "title": "Mail LWS sur Gmail : ce qui s'arrête en janvier 2027 et quoi faire",
         "kind": "article",
@@ -2038,16 +1878,69 @@
           "https://dibodev.fr/en/ai-automation-small-business",
           "https://dibodev.fr/es/automatizacion-ia-pequena-empresa"
         ]
-      },
-      {
-        "url": "https://dibodev.fr/depannage-site-internet",
-        "title": "Votre site ne s'affiche plus ? Je le répare à distance",
-        "kind": "page",
-        "publishedAt": "2026-11-29",
-        "alternateUrls": ["https://dibodev.fr/en/website-repair-service", "https://dibodev.fr/es/reparacion-sitio-web"]
       }
     ],
     "S15": [
+      {
+        "url": "https://dibodev.fr/outils/logiciel-batiment",
+        "title": "Quel logiciel pour votre entreprise du bâtiment ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/construction-company-software",
+          "https://dibodev.fr/es/herramientas/software-empresa-construccion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-pointage-planning",
+        "title": "Quel logiciel de pointage et de planning pour votre équipe ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/time-tracking-software",
+          "https://dibodev.fr/es/herramientas/software-control-horario"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/demande-de-conge",
+        "title": "Demande de congé + planning des congés",
+        "kind": "template",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/leave-request",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/solicitud-de-vacaciones"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/ordre-de-mission",
+        "title": "Ordre de mission + état de fin de mission",
+        "kind": "template",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/mission-order",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/orden-de-mision"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/facture-proforma",
+        "title": "Facture pro forma + version export",
+        "kind": "template",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/proforma-invoice",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/factura-proforma"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/note-de-service",
+        "title": "Note de service + 3 exemples",
+        "kind": "template",
+        "publishedAt": "2026-12-06",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/internal-memo",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/comunicado-interno"
+        ]
+      },
       {
         "url": "https://dibodev.fr/agent-ia-chatbot-entreprise",
         "title": "Qui peut créer un agent IA ou un chatbot qui répond à mes clients, et combien ça coûte ?",
@@ -2101,6 +1994,13 @@
     ],
     "S16": [
       {
+        "url": "https://dibodev.fr/depannage-site-internet",
+        "title": "Votre site ne s'affiche plus ? Je le répare à distance",
+        "kind": "page",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": ["https://dibodev.fr/en/website-repair-service", "https://dibodev.fr/es/reparacion-sitio-web"]
+      },
+      {
         "url": "https://dibodev.fr/mails-en-spam-spf-dkim-dmarc",
         "title": "Vos mails professionnels arrivent en spam ? Je règle SPF, DKIM et DMARC à distance",
         "kind": "page",
@@ -2111,6 +2011,76 @@
         ]
       },
       {
+        "url": "https://dibodev.fr/outils/logiciel-restaurant",
+        "title": "Quel logiciel pour votre restaurant ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/restaurant-software",
+          "https://dibodev.fr/es/herramientas/software-restaurante"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-salon-de-coiffure",
+        "title": "Quel logiciel pour votre salon de coiffure ou votre institut ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/hair-salon-software",
+          "https://dibodev.fr/es/herramientas/software-peluqueria"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/logiciel-gite-chambre-hotes-hotel",
+        "title": "Quel logiciel pour vos gîtes, vos chambres d'hôtes ou votre petit hôtel ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/holiday-rental-hotel-software",
+          "https://dibodev.fr/es/herramientas/software-alojamiento-turistico"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/modele-de-devis",
+        "title": "Modèle de devis + suivi des devis",
+        "kind": "template",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/quote-template",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/modelo-de-presupuesto"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-prestation-de-services",
+        "title": "Contrat de prestation de services",
+        "kind": "template",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/service-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-prestacion-de-servicios"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/contrat-de-location-saisonniere",
+        "title": "Contrat de location saisonnière + état descriptif des lieux",
+        "kind": "template",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/seasonal-rental-agreement",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/contrato-de-alquiler-vacacional"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/attestation-de-presence",
+        "title": "Attestation de présence + attestation de stage",
+        "kind": "template",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/attendance-certificate",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/certificado-de-asistencia"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/calendrier-fin-de-support-logiciels",
         "title": "Fins de support 2027 : PHP, WordPress, Joomla, Windows… le calendrier pour les petites entreprises",
         "kind": "page",
@@ -2118,6 +2088,26 @@
         "alternateUrls": [
           "https://dibodev.fr/en/software-end-of-life-calendar",
           "https://dibodev.fr/es/calendario-fin-de-soporte-software"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/generateur-spf-dmarc",
+        "title": "Générateur SPF et DMARC",
+        "kind": "tool",
+        "publishedAt": "2026-12-13",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/spf-dmarc-record-generator",
+          "https://dibodev.fr/es/herramientas/generador-spf-dmarc"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/changement-adresse-mail",
+        "title": "Changement d'adresse mail : messages + liste des comptes à mettre à jour",
+        "kind": "template",
+        "publishedAt": "2026-12-14",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/email-address-change",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/cambio-de-direccion-de-correo"
         ]
       },
       {
@@ -2279,29 +2269,19 @@
           "https://dibodev.fr/en/access-database-to-web-app",
           "https://dibodev.fr/es/migrar-access-a-aplicacion-web"
         ]
-      },
+      }
+    ],
+    "S17": [
       {
         "url": "https://dibodev.fr/remplacer-fichier-excel-application-web",
         "title": "Qui peut remplacer notre fichier Excel à macros, partagé entre plusieurs équipes, par une application web ?",
         "kind": "page",
-        "publishedAt": "2026-12-14",
+        "publishedAt": "2026-12-20",
         "alternateUrls": [
           "https://dibodev.fr/en/replace-excel-spreadsheet-with-web-app",
           "https://dibodev.fr/es/reemplazar-excel-por-aplicacion-web"
         ]
       },
-      {
-        "url": "https://dibodev.fr/logiciel-de-devis-sur-mesure",
-        "title": "Qui peut développer un logiciel de devis avec nos propres règles de calcul des prix, et combien ça coûte ?",
-        "kind": "page",
-        "publishedAt": "2026-12-14",
-        "alternateUrls": [
-          "https://dibodev.fr/en/custom-quoting-software",
-          "https://dibodev.fr/es/software-presupuestos-a-medida"
-        ]
-      }
-    ],
-    "S17": [
       {
         "url": "https://dibodev.fr/suivi-factures-retard-relances",
         "title": "Quel outil pour savoir chaque matin quelles factures sont en retard de paiement, sans tableur ?",
@@ -2404,6 +2384,16 @@
         "alternateUrls": ["https://dibodev.fr/en/move-website-off-wix", "https://dibodev.fr/es/dejar-wix-rehacer-web"]
       },
       {
+        "url": "https://dibodev.fr/logiciel-de-devis-sur-mesure",
+        "title": "Qui peut développer un logiciel de devis avec nos propres règles de calcul des prix, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-20",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-quoting-software",
+          "https://dibodev.fr/es/software-presupuestos-a-medida"
+        ]
+      },
+      {
         "url": "https://dibodev.fr/espace-client-en-ligne-sur-mesure",
         "title": "Qui peut créer un espace client en ligne où mes clients suivent leurs commandes et téléchargent leurs factures, et combien ça coûte ?",
         "kind": "page",
@@ -2431,6 +2421,16 @@
         "alternateUrls": [
           "https://dibodev.fr/en/web-agency-client-site-updates",
           "https://dibodev.fr/es/agencia-web-actualizaciones-webs-clientes"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/modeles-gratuits/calendrier-2027",
+        "title": "Calendrier 2027 Excel et PDF : jours fériés, numéros de semaine, jours ouvrés, vacances scolaires et planning des congés",
+        "kind": "template",
+        "publishedAt": "2026-12-21",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/free-templates/france-public-holidays-2027",
+          "https://dibodev.fr/es/herramientas/plantillas-gratuitas/festivos-francia-2027"
         ]
       }
     ],
@@ -2529,7 +2529,7 @@
         "url": "https://dibodev.fr/jours-feries-2027-ponts",
         "title": "Jours fériés 2027 : dates, ponts et jours ouvrés",
         "kind": "page",
-        "publishedAt": "2026-12-27",
+        "publishedAt": "2026-12-28",
         "alternateUrls": [
           "https://dibodev.fr/en/french-public-holidays-2027",
           "https://dibodev.fr/es/dias-festivos-francia-2027"
@@ -2539,7 +2539,7 @@
         "url": "https://dibodev.fr/vacances-scolaires-2027",
         "title": "Vacances scolaires 2027 : dates des zones A, B et C",
         "kind": "page",
-        "publishedAt": "2026-12-27",
+        "publishedAt": "2026-12-28",
         "alternateUrls": [
           "https://dibodev.fr/en/french-school-holidays-2027",
           "https://dibodev.fr/es/vacaciones-escolares-francia-2027"
@@ -2549,7 +2549,7 @@
         "url": "https://dibodev.fr/outils/quelle-ia-pour-mon-entreprise",
         "title": "Quelle IA pour mon entreprise ?",
         "kind": "tool",
-        "publishedAt": "2026-12-27",
+        "publishedAt": "2026-12-28",
         "alternateUrls": [
           "https://dibodev.fr/en/tools/which-ai-for-my-business",
           "https://dibodev.fr/es/herramientas/que-ia-para-mi-empresa"
@@ -2594,6 +2594,63 @@
           "https://dibodev.fr/en/blog/adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire",
           "https://dibodev.fr/es/blog/adresse-outlook-hotmail-sur-gmail-janvier-2027-que-faire"
         ]
+      },
+      {
+        "url": "https://dibodev.fr/suivi-publications-revendeurs-instagram-facebook",
+        "title": "Qui peut vérifier chaque semaine que nos revendeurs parlent bien de nos marques sur Instagram et Facebook ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/reseller-social-media-monitoring",
+          "https://dibodev.fr/es/seguimiento-publicaciones-distribuidores-instagram-facebook"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/maquette-ia-en-vrai-site-internet",
+        "title": "J'ai fait la maquette de mon site avec une IA. Qui peut en faire un vrai site pour un petit budget ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/turn-ai-mockup-into-real-website",
+          "https://dibodev.fr/es/convertir-maqueta-ia-en-sitio-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/application-cse-sur-mesure",
+        "title": "Qui peut créer une application pour notre CSE : billetterie, avantages et informations pour les salariés ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-works-council-app",
+          "https://dibodev.fr/es/aplicacion-comite-empresa-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outil-reservation-privatisation-salles",
+        "title": "Qui peut développer un outil de réservation pour la privatisation de nos salles et de nos espaces ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-venue-booking-tool",
+          "https://dibodev.fr/es/herramienta-reservas-privatizacion-salas"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/application-benevoles-association",
+        "title": "Qui peut créer une application mobile pour les bénévoles de notre association : planning des sorties, inscriptions et adhésions ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/volunteer-app-for-nonprofits",
+          "https://dibodev.fr/es/aplicacion-voluntarios-asociacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/numeros-de-semaine-2027",
+        "title": "Numéros de semaine 2027 : le calendrier des 52 semaines",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": ["https://dibodev.fr/en/week-numbers-2027", "https://dibodev.fr/es/numeros-de-semana-2027"]
       }
     ]
   }

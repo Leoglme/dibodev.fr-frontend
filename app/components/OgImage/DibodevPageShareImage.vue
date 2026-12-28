@@ -72,6 +72,13 @@ import { PERSON_NAME } from '~/config/schema'
 const PORTRAIT_SRC: string = '/images/og/leo-guillaume-portrait.jpg'
 /** Rubik has no glyph for the non-breaking hyphen the site uses in « full‑stack »: Satori would draw a box. */
 const NON_BREAKING_HYPHEN_REGEX: RegExp = /‑/g
+/** Calendar icon shared by the pages of dates. */
+const CALENDAR_ICON_PATHS: string[] = [
+  'M8 2v4',
+  'M16 2v4',
+  'M3 10h18',
+  'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',
+]
 /** Lucide icons (ISC licence), written as paths only: the renderer draws <path> elements. */
 const PAGE_ICON_PATHS: Record<ShareImagePage, string[]> = {
   home: ['m18 16 4-4-4-4', 'm6 8-4 4 4 4', 'm14.5 4-5 16'],
@@ -102,18 +109,9 @@ const PAGE_ICON_PATHS: Record<ShareImagePage, string[]> = {
     'M17.5 17.5 16 16.3V14',
     'M22 16a6 6 0 1 1-12 0 6 6 0 0 1 12 0',
   ],
-  publicHolidays2027: [
-    'M8 2v4',
-    'M16 2v4',
-    'M3 10h18',
-    'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',
-  ],
-  schoolHolidays2027: [
-    'M8 2v4',
-    'M16 2v4',
-    'M3 10h18',
-    'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',
-  ],
+  publicHolidays2027: CALENDAR_ICON_PATHS,
+  schoolHolidays2027: CALENDAR_ICON_PATHS,
+  weekNumbers2027: CALENDAR_ICON_PATHS,
   projects: [
     'm6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2',
   ],

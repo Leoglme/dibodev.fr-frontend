@@ -98,6 +98,7 @@ import {
 } from '~/core/constants/publicHolidays2027/pageShared'
 import { PUBLIC_HOLIDAYS_2027_PAGES } from '~/core/constants/publicHolidays2027Page'
 import { SCHOOL_HOLIDAYS_2027_ROUTE_NAME } from '~/core/constants/schoolHolidays2027/pageShared'
+import { WEEK_NUMBERS_2027_ROUTE_NAME } from '~/core/constants/weekNumbers2027/pageShared'
 import { CalendarDateUtils } from '~/core/utils/CalendarDateUtils'
 import { QuizTextUtils } from '~/core/utils/QuizTextUtils'
 
@@ -120,6 +121,11 @@ const relatedPages: DibodevResourcePill[] = [
     label: t('footer.schoolHolidays2027'),
     routeName: SCHOOL_HOLIDAYS_2027_ROUTE_NAME,
     toolId: SCHOOL_HOLIDAYS_2027_ROUTE_NAME,
+  },
+  {
+    label: t('footer.weekNumbers2027'),
+    routeName: WEEK_NUMBERS_2027_ROUTE_NAME,
+    toolId: WEEK_NUMBERS_2027_ROUTE_NAME,
   },
 ]
 

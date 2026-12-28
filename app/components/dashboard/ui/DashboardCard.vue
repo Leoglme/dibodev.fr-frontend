@@ -9,7 +9,7 @@
         <h2 class="text-[15.5px] font-medium tracking-[-0.005em] text-gray-100">{{ props.title }}</h2>
         <p v-if="props.description" class="text-muted mt-0.5 text-[13px]">{{ props.description }}</p>
       </div>
-      <div v-if="$slots.actions" class="ml-auto flex shrink-0 items-center gap-2">
+      <div v-if="$slots.actions" class="ml-auto flex min-w-0 items-center gap-2">
         <slot name="actions" />
       </div>
     </header>

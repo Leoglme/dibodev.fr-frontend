@@ -73,6 +73,18 @@ export class CalendarDateUtils {
   }
 
   /**
+   * Moves a day forward, or back with a negative number.
+   * @param {string} isoDate - The day, as `YYYY-MM-DD`.
+   * @param {number} dayCount - The number of days to add.
+   * @returns {string} The new day, as `YYYY-MM-DD`.
+   */
+  public static addDays(isoDate: string, dayCount: number): string {
+    const day: Date = CalendarDateUtils.parse(isoDate)
+    day.setUTCDate(day.getUTCDate() + dayCount)
+    return day.toISOString().slice(0, 10)
+  }
+
+  /**
    * Puts the first letter of a text in upper case.
    * @param {string} text - The text.
    * @returns {string} The text with a capital first letter.

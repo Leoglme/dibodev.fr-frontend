@@ -11,6 +11,7 @@ export type ShareImagePage =
   | 'softwareEndOfLifeCalendar'
   | 'publicHolidays2027'
   | 'schoolHolidays2027'
+  | 'weekNumbers2027'
   | 'publicAid'
   | 'projects'
   | 'blog'
