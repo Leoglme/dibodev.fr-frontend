@@ -255,6 +255,11 @@
     "customerPortal": "Custom customer portal",
     "aiDocumentReading": "Delivery notes and invoices read by AI",
     "webAgencyPartner": "Webmasters and agencies: client site updates",
+    "resellerSocialMonitoring": "Reseller social media monitoring",
+    "aiMockupWebsite": "AI mockup to real website",
+    "worksCouncilApp": "Works council app (CSE)",
+    "venueBookingTool": "Private hire booking tool",
+    "volunteerApp": "Volunteer app for nonprofits",
     "endOfLifeCalendar": "End of support calendar",
     "publicHolidays2027": "French public holidays 2027",
     "schoolHolidays2027": "French school holidays 2027",
@@ -901,6 +906,21 @@
       },
       "webAgencyPartner": {
         "message": "Hello,\nI am a webmaster (or a web agency) and I am looking for someone to handle the technical side of my clients' sites.\nThe link to the site or sites: \nWhat needs doing (PHP version, moving to Joomla 6, WordPress updates, hacked site): \nThe person to contact at my client's (name, email): "
+      },
+      "resellerSocialMonitoring": {
+        "message": "Hello,\nI am looking for someone to check every week that our resellers are really talking about our brands on Instagram and Facebook.\nNumber of resellers, roughly, and their countries: \nThe brands, hashtags or keywords to follow: \nHow we check today (by hand, spreadsheet, software…): \nWhat we want to receive (dashboard, Excel export, weekly email): "
+      },
+      "aiMockupWebsite": {
+        "message": "Hello,\nI made my website mockup with AI and I am looking for someone to turn it into a real website.\nWhat I have (an image, a file, a link) and the tool I used: \nMy trade and my town: \nWhat the site should do (calls, quote requests, photos of my work…): \nMy domain name, if I already have one, and my budget: "
+      },
+      "worksCouncilApp": {
+        "message": "Hello,\nwe are looking for someone to build an app for our works council (CSE) in France.\nHow many employees are concerned, and how many sites if there are several: \nWhat employees should find in it (news, sign-ups, reimbursements, bookings…): \nThe ticketing platform or tool we already have: \nWhat takes up our time or is missing today: "
+      },
+      "venueBookingTool": {
+        "message": "Hello,\nwe hire out our rooms for private events and I am looking for someone to build a booking tool (requests, calendar, quotes, deposits).\nOur venue and the number of spaces to hire out: \nHow requests reach us, and roughly how many per month: \nWhat wastes our time today (availability, quotes, deposits, follow-ups): \nThe software we use now (till, table bookings, calendar, invoicing): "
+      },
+      "volunteerApp": {
+        "message": "Hello,\nI am looking for someone to build an app for the volunteers of our nonprofit: outing schedule, sign-ups and memberships.\nOur nonprofit and what we run (outings, missions, events): \nHow many volunteers and members we have: \nOur tools today (spreadsheet, WhatsApp group, membership tool…): \nThe rules to follow (levels, pairs, equipment, branches) and what gets in the way: "
       },
       "dibodevReliability": {
         "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "

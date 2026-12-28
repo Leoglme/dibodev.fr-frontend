@@ -22,6 +22,7 @@ import type {
 import {
   DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT,
   DASHBOARD_WEEKLY_AI_TEST_ANSWER_COUNT,
+  DASHBOARD_WEEKLY_CHATGPT_NAMED_ANSWER_COUNT,
   DASHBOARD_WEEKLY_DIFFERENCE_METRICS,
   DASHBOARD_WEEKLY_CHANNELS,
   DASHBOARD_WEEKLY_DONE_KINDS,
@@ -106,6 +107,9 @@ export class WeeklyPointUtils {
     if (metricKey === 'aiNamedAnswers') {
       return `${formattedValue} sur ${DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT}`
     }
+    if (metricKey === 'chatgptNamedAnswers') {
+      return `${formattedValue} sur ${DASHBOARD_WEEKLY_CHATGPT_NAMED_ANSWER_COUNT}`
+    }
     return formattedValue
   }
 
@@ -184,7 +188,7 @@ export class WeeklyPointUtils {
    *
    * @param {DashboardWeeklyPoint} openedPoint - The opened point.
    * @param {DashboardWeeklyPoint | null} comparedPoint - The compared point, null when there is none.
-   * @returns {DashboardWeeklyChannelComparison[]} The four channels, in display order.
+   * @returns {DashboardWeeklyChannelComparison[]} The channels, in display order.
    */
   public static buildChannelComparisons(
     openedPoint: DashboardWeeklyPoint,

@@ -285,6 +285,10 @@
           "origin": "rebuilt",
           "note": "Aucune relevée le jour même"
         },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
         "contactRequests": {
           "value": 1,
           "origin": "measured",
@@ -394,6 +398,10 @@
           "origin": "rebuilt"
         },
         "chatgptVisits": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
           "value": 0,
           "origin": "rebuilt"
         },
@@ -527,6 +535,10 @@
           "value": 2,
           "origin": "rebuilt"
         },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
         "contactRequests": {
           "value": 0,
           "origin": "measured"
@@ -615,6 +627,10 @@
           "value": 4,
           "origin": "rebuilt",
           "note": "1 relevée le jour même"
+        },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
         },
         "contactRequests": {
           "value": 0,
@@ -739,6 +755,10 @@
           "note": "1 visite venue de Gemini le 17 octobre, hors de la semaine mesurée"
         },
         "chatgptVisits": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
           "value": 0,
           "origin": "rebuilt"
         },
@@ -900,6 +920,10 @@
           "origin": "rebuilt",
           "note": "Aucune relevée le jour même"
         },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
         "templateDownloads": {
           "value": 0,
           "origin": "rebuilt",
@@ -1054,6 +1078,10 @@
         },
         "chatgptVisits": {
           "value": 7,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 1,
           "origin": "rebuilt"
         },
         "aiTestCitations": {
@@ -1243,6 +1271,10 @@
           "value": 14,
           "origin": "rebuilt"
         },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
+        },
         "copilotCitations": {
           "value": 152,
           "origin": "rebuilt"
@@ -1418,6 +1450,10 @@
         },
         "chatgptVisits": {
           "value": 22,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 0,
           "origin": "rebuilt"
         },
         "copilotCitations": {
@@ -1630,6 +1666,10 @@
         },
         "chatgptVisits": {
           "value": 30,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 0,
           "origin": "rebuilt"
         },
         "copilotCitations": {
@@ -1901,6 +1941,14 @@
         "chatgptVisits": {
           "value": 41,
           "origin": "measured"
+        },
+        "chatgptNamedAnswers": {
+          "value": 2,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 2,
+          "origin": "rebuilt"
         },
         "copilotCitations": {
           "value": 881,
@@ -2245,6 +2293,14 @@
         "chatgptVisits": {
           "value": 65,
           "origin": "measured"
+        },
+        "chatgptNamedAnswers": {
+          "value": 4,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 1,
+          "origin": "rebuilt"
         },
         "copilotCitations": {
           "value": 4070,
@@ -2627,6 +2683,14 @@
         "chatgptVisits": {
           "value": 37,
           "origin": "measured"
+        },
+        "chatgptNamedAnswers": {
+          "value": 6,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 0,
+          "origin": "rebuilt"
         },
         "copilotCitations": {
           "value": 3447,
@@ -3163,6 +3227,14 @@
           "value": 38,
           "origin": "measured"
         },
+        "chatgptNamedAnswers": {
+          "value": 3,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 1,
+          "origin": "rebuilt"
+        },
         "copilotCitations": {
           "value": 3709,
           "origin": "measured",
@@ -3657,6 +3729,19 @@
           "value": 21,
           "origin": "measured"
         },
+        "chatgptPagesRead": {
+          "value": 97,
+          "origin": "rebuilt",
+          "note": "Lu le 28 décembre dans les journaux du serveur (robot ChatGPT-User)"
+        },
+        "chatgptNamedAnswers": {
+          "value": 5,
+          "origin": "rebuilt"
+        },
+        "chatgptContactRequests": {
+          "value": 1,
+          "origin": "rebuilt"
+        },
         "copilotCitations": {
           "value": 5800,
           "origin": "measured",
@@ -3862,6 +3947,26 @@
           "label": "Visites venues d’une IA",
           "goal": 45,
           "metric": "aiVisits"
+        },
+        {
+          "label": "Visites venues de ChatGPT",
+          "goal": 40,
+          "metric": "chatgptVisits"
+        },
+        {
+          "label": "Pages lues par ChatGPT pour répondre",
+          "goal": 105,
+          "metric": "chatgptPagesRead"
+        },
+        {
+          "label": "Réponses de ChatGPT qui nomment Dibodev, sur 12",
+          "goal": 6,
+          "metric": "chatgptNamedAnswers"
+        },
+        {
+          "label": "Demandes venues de ChatGPT",
+          "goal": 2,
+          "metric": "chatgptContactRequests"
         },
         {
           "label": "Réponses d’IA qui nomment Dibodev, sur 36",

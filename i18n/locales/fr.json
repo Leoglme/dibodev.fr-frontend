@@ -256,6 +256,11 @@
     "customerPortal": "Espace client en ligne sur mesure",
     "aiDocumentReading": "Bons de livraison et factures lus par l’IA",
     "webAgencyPartner": "Webmasters et agences : sites de vos clients",
+    "resellerSocialMonitoring": "Suivi des publications des revendeurs",
+    "aiMockupWebsite": "Maquette IA en vrai site",
+    "worksCouncilApp": "Application pour votre CSE",
+    "venueBookingTool": "Outil de privatisation de salles",
+    "volunteerApp": "Application pour les bénévoles",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "publicHolidays2027": "Jours fériés et ponts 2027",
     "schoolHolidays2027": "Vacances scolaires 2027",
@@ -901,6 +906,21 @@
       },
       "webAgencyPartner": {
         "message": "Bonjour,\nje suis webmaster (ou agence web) et je cherche quelqu'un pour la partie technique des sites de mes clients.\nLe lien du ou des sites : \nCe qu'il faut faire (version de PHP, passage à Joomla 6, mises à jour de WordPress, site piraté) : \nLa personne à contacter chez mon client (nom, e-mail) : "
+      },
+      "resellerSocialMonitoring": {
+        "message": "Bonjour,\nje cherche quelqu'un pour vérifier chaque semaine que nos revendeurs parlent bien de nos marques sur Instagram et Facebook.\nNombre de revendeurs, à peu près, et leurs pays : \nLes marques, mots-dièse ou mots-clés à suivre : \nComment nous vérifions aujourd'hui (à la main, tableur, logiciel…) : \nCe que nous voulons recevoir (tableau de bord, export Excel, e-mail de la semaine) : "
+      },
+      "aiMockupWebsite": {
+        "message": "Bonjour,\nj'ai fait la maquette de mon site avec une IA et je cherche quelqu'un pour en faire un vrai site.\nCe que j'ai (une image, un fichier, un lien) et l'outil utilisé : \nMon métier et ma ville : \nCe que le site doit faire (appels, demandes de devis, photos de réalisations…) : \nMon nom de domaine, si j'en ai déjà un, et mon budget : "
+      },
+      "worksCouncilApp": {
+        "message": "Bonjour,\nnous cherchons quelqu'un pour créer une application pour notre CSE.\nNombre de salariés concernés, et de sites s'il y en a plusieurs : \nCe que les salariés doivent y trouver (informations, inscriptions, remboursements, réservations…) : \nLa plateforme de billetterie ou l'outil que nous avons déjà : \nCe qui nous prend du temps ou manque aujourd'hui : "
+      },
+      "venueBookingTool": {
+        "message": "Bonjour,\nnous privatisons nos salles et je cherche quelqu'un pour développer un outil de réservation (demandes, calendrier, devis, acomptes).\nNotre lieu et le nombre d'espaces à privatiser : \nComment arrivent les demandes, et combien par mois à peu près : \nCe qui nous fait perdre du temps aujourd'hui (disponibilités, devis, acomptes, relances) : \nNos logiciels actuels (caisse, réservation de tables, agenda, facturation) : "
+      },
+      "volunteerApp": {
+        "message": "Bonjour,\nje cherche quelqu'un pour créer une application pour les bénévoles de notre association : planning des sorties, inscriptions et adhésions.\nNotre association et ce que nous organisons (sorties, missions, événements) : \nLe nombre de bénévoles et d'adhérents : \nNos outils aujourd'hui (tableur, groupe WhatsApp, HelloAsso, AssoConnect…) : \nLes règles à respecter (niveaux, binômes, matériel, antennes) et ce qui coince : "
       },
       "dibodevReliability": {
         "message": "Bonjour,\nje vais peut-être vous confier un projet et j'ai quelques questions avant de me décider.\nMon projet (site, logiciel, automatisation, reprise d'un site existant) : \nCe que je voudrais vérifier (devis, propriété du code, suivi après la livraison) : \nMon échéance, s'il y en a une : "

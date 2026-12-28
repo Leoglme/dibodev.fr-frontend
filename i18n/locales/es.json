@@ -255,6 +255,11 @@
     "customerPortal": "Área de clientes a medida",
     "aiDocumentReading": "Albaranes y facturas leídos por la IA",
     "webAgencyPartner": "Webmasters y agencias: webs de tus clientes",
+    "resellerSocialMonitoring": "Seguimiento de publicaciones de distribuidores",
+    "aiMockupWebsite": "De maqueta con IA a web real",
+    "worksCouncilApp": "Aplicación para un CSE francés",
+    "venueBookingTool": "Privatización de salas",
+    "volunteerApp": "App para voluntarios de asociaciones",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "publicHolidays2027": "Festivos en Francia 2027",
     "schoolHolidays2027": "Vacaciones escolares Francia 2027",
@@ -901,6 +906,21 @@
       },
       "webAgencyPartner": {
         "message": "Hola,\nsoy webmaster (o agencia web) y busco a alguien para la parte técnica de las webs de mis clientes.\nEl enlace de la web o de las webs: \nLo que hay que hacer (versión de PHP, paso a Joomla 6, actualizaciones de WordPress, web hackeada): \nLa persona de contacto de mi cliente (nombre, correo): "
+      },
+      "resellerSocialMonitoring": {
+        "message": "Hola,\nbusco a alguien que compruebe cada semana que nuestros distribuidores hablan de verdad de nuestras marcas en Instagram y Facebook.\nNúmero de distribuidores, más o menos, y sus países: \nLas marcas, hashtags o palabras clave que seguir: \nCómo lo revisamos hoy (a mano, hoja de cálculo, programa…): \nLo que queremos recibir (panel, exportación a Excel, correo semanal): "
+      },
+      "aiMockupWebsite": {
+        "message": "Hola,\nhe hecho la maqueta de mi web con una IA y busco a alguien que la convierta en una web de verdad.\nLo que tengo (una imagen, un archivo, un enlace) y la herramienta que he usado: \nMi oficio y mi ciudad: \nLo que debe conseguir la web (llamadas, solicitudes de presupuesto, fotos de trabajos…): \nMi dominio, si ya tengo uno, y mi presupuesto: "
+      },
+      "worksCouncilApp": {
+        "message": "Hola,\nbuscamos a alguien que cree una aplicación para nuestro comité (CSE) en Francia.\nCuántos empleados hay, y cuántos centros si son varios: \nLo que los empleados deben encontrar en ella (información, inscripciones, reembolsos, reservas…): \nLa plataforma de entradas o la herramienta que ya tenemos: \nLo que nos quita tiempo o falta hoy: "
+      },
+      "venueBookingTool": {
+        "message": "Hola,\nalquilamos nuestras salas para eventos privados y busco a alguien que desarrolle una herramienta de reservas (solicitudes, calendario, presupuestos, anticipos).\nNuestro local y el número de espacios que privatizamos: \nCómo llegan las solicitudes, y cuántas al mes más o menos: \nLo que nos hace perder tiempo hoy (disponibilidad, presupuestos, anticipos, recordatorios): \nNuestros programas actuales (caja, reserva de mesas, agenda, facturación): "
+      },
+      "volunteerApp": {
+        "message": "Hola,\nbusco a alguien que cree una aplicación para los voluntarios de nuestra asociación: calendario de salidas, inscripciones y altas de socios.\nNuestra asociación y lo que organizamos (salidas, misiones, eventos): \nCuántos voluntarios y socios somos: \nNuestras herramientas de hoy (hoja de cálculo, grupo de WhatsApp, herramienta de socios…): \nLas reglas que seguir (niveles, parejas, material, sedes) y lo que no funciona: "
       },
       "dibodevReliability": {
         "message": "Hola,\nquizá te confíe un proyecto y tengo algunas preguntas antes de decidirme.\nMi proyecto (web, software, automatización, retomar una web existente): \nLo que me gustaría comprobar (presupuesto, propiedad del código, seguimiento después de la entrega): \nMi plazo, si lo hay: "

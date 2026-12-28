@@ -31,6 +31,11 @@ import { QUOTE_SOFTWARE_SERVICE_CONTACT_TOPIC } from '~/core/constants/quoteSoft
 import { CUSTOMER_PORTAL_SERVICE_CONTACT_TOPIC } from '~/core/constants/customerPortalService/pageShared'
 import { AI_DOCUMENT_READING_SERVICE_CONTACT_TOPIC } from '~/core/constants/aiDocumentReadingService/pageShared'
 import { WEB_AGENCY_PARTNER_SERVICE_CONTACT_TOPIC } from '~/core/constants/webAgencyPartnerService/pageShared'
+import { RESELLER_SOCIAL_MONITORING_SERVICE_CONTACT_TOPIC } from '~/core/constants/resellerSocialMonitoringService/pageShared'
+import { AI_MOCKUP_WEBSITE_SERVICE_CONTACT_TOPIC } from '~/core/constants/aiMockupWebsiteService/pageShared'
+import { WORKS_COUNCIL_APP_SERVICE_CONTACT_TOPIC } from '~/core/constants/worksCouncilAppService/pageShared'
+import { VENUE_BOOKING_TOOL_SERVICE_CONTACT_TOPIC } from '~/core/constants/venueBookingToolService/pageShared'
+import { VOLUNTEER_APP_SERVICE_CONTACT_TOPIC } from '~/core/constants/volunteerAppService/pageShared'
 import { DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC } from '~/core/constants/dibodevReliabilityPage/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
@@ -69,6 +74,11 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [CUSTOMER_PORTAL_SERVICE_CONTACT_TOPIC]: 'contact.form.customerPortal.message',
   [AI_DOCUMENT_READING_SERVICE_CONTACT_TOPIC]: 'contact.form.aiDocumentReading.message',
   [WEB_AGENCY_PARTNER_SERVICE_CONTACT_TOPIC]: 'contact.form.webAgencyPartner.message',
+  [RESELLER_SOCIAL_MONITORING_SERVICE_CONTACT_TOPIC]: 'contact.form.resellerSocialMonitoring.message',
+  [AI_MOCKUP_WEBSITE_SERVICE_CONTACT_TOPIC]: 'contact.form.aiMockupWebsite.message',
+  [WORKS_COUNCIL_APP_SERVICE_CONTACT_TOPIC]: 'contact.form.worksCouncilApp.message',
+  [VENUE_BOOKING_TOOL_SERVICE_CONTACT_TOPIC]: 'contact.form.venueBookingTool.message',
+  [VOLUNTEER_APP_SERVICE_CONTACT_TOPIC]: 'contact.form.volunteerApp.message',
   [DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC]: 'contact.form.dibodevReliability.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

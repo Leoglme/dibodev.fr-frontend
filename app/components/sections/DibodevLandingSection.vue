@@ -39,9 +39,11 @@
               </span>
               <span v-else>{{ props.title ?? $t('home.hero.title') }}</span>
             </h1>
-            <p class="max-w-[600px] text-[17px] leading-7 text-gray-200">
-              {{ props.description }}
-            </p>
+            <div class="grid max-w-[600px] gap-4 text-[17px] leading-7 text-gray-200">
+              <p v-for="(descriptionParagraph, paragraphIndex) in descriptionParagraphs" :key="paragraphIndex">
+                {{ descriptionParagraph }}
+              </p>
+            </div>
           </div>
 
           <div
@@ -208,6 +210,9 @@ const { track } = useTracking()
 /* COMPUTED */
 /** Centred only when asked for and when no visual takes the right-hand column. */
 const isCentered: ComputedRef<boolean> = computed((): boolean => props.align === 'center' && !slots.aside)
+
+/** Paragraphs of the intro: a blank line in the text starts a new one. */
+const descriptionParagraphs: ComputedRef<string[]> = computed((): string[] => props.description.split('\n\n'))
 
 const titleClass: ComputedRef<string> = computed((): string => {
   if (props.compactTitle) {

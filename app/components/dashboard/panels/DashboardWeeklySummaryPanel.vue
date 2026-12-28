@@ -9,10 +9,14 @@
       </h2>
     </section>
 
-    <section class="grid grid-cols-2 gap-2.5 @2xl/page:gap-4 @4xl/page:grid-cols-4" aria-label="Les quatre canaux">
+    <section
+      class="grid grid-cols-2 gap-2.5 @2xl/page:gap-4 @4xl/page:grid-cols-3 @6xl/page:grid-cols-5"
+      aria-label="Les canaux"
+    >
       <DashboardChannelSummaryCard
         v-for="channelComparison in props.channelComparisons"
         :key="channelComparison.channel.key"
+        class="last:odd:col-span-2 @6xl/page:last:odd:col-span-1"
         :channel-comparison="channelComparison"
       />
     </section>
@@ -97,7 +101,7 @@ import {
 } from '~/core/constants/dashboardWeeklyPoints'
 import { WeeklyPointUtils } from '~/core/utils/WeeklyPointUtils'
 
-/** Summary of a weekly point: its headline, the four channels, one figure across every point and the goals for the next one. */
+/** Summary of a weekly point: its headline, the channels, one figure across every point and the goals for the next one. */
 const props: DashboardWeeklySummaryPanelProps = defineProps({
   sortedPoints: {
     type: Array as PropType<DashboardWeeklyPoint[]>,

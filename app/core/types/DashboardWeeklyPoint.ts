@@ -10,6 +10,9 @@ export type DashboardWeeklyMetricKey =
   | 'bingImpressions'
   | 'aiVisits'
   | 'chatgptVisits'
+  | 'chatgptPagesRead'
+  | 'chatgptNamedAnswers'
+  | 'chatgptContactRequests'
   | 'copilotCitations'
   | 'aiTestCitations'
   | 'aiNamedAnswers'
@@ -28,7 +31,7 @@ export type DashboardWeeklyMetricValue = {
   note?: string
 }
 
-export type DashboardWeeklyChannelKey = 'google' | 'bing' | 'aiAssistants' | 'site'
+export type DashboardWeeklyChannelKey = 'google' | 'bing' | 'chatgpt' | 'aiAssistants' | 'site'
 
 export type DashboardWeeklyDoneKind = 'page' | 'article' | 'update' | 'action'
 

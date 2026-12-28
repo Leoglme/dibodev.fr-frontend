@@ -35,6 +35,12 @@ jobs:
             awk -F'\t' '$2 ~ /User/ { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 50
             echo "--- Same, per bot (top 30)"
             awk -F'\t' '$2 ~ /User/ { print $2 " " $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 30
+            echo "--- Pages read to answer someone, per bot and per day"
+            awk -F'\t' '$2 ~ /User/ { print $2 " " $1 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c
+            echo "--- Top 40 pages ChatGPT read to answer someone (ChatGPT-User)"
+            awk -F'\t' '$2 == "ChatGPT-User" { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 40
+            echo "--- Top 30 pages read by the search index of ChatGPT (OAI-SearchBot)"
+            awk -F'\t' '$2 == "OAI-SearchBot" { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 30
             echo "--- Top 30 pages read by the AI search indexes (OAI-SearchBot, PerplexityBot, Claude-SearchBot)"
             awk -F'\t' '$2 ~ /SearchBot|PerplexityBot/ { print $3 }' /tmp/ai-crawler-lines.tsv | sort | uniq -c | sort -rn | head -n 30
             echo "--- Service and price pages: requests per bot"

@@ -5,7 +5,11 @@ import type {
   DashboardWeeklyStatTabKey,
   DashboardWeeklyStatVisitSource,
 } from '~/core/types/DashboardWeeklyStats'
-import { DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT } from '~/core/constants/dashboardWeeklyPoints'
+import {
+  DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT,
+  DASHBOARD_WEEKLY_CHATGPT_COLOR,
+  DASHBOARD_WEEKLY_CHATGPT_NAMED_ANSWER_COUNT,
+} from '~/core/constants/dashboardWeeklyPoints'
 
 export const DASHBOARD_WEEKLY_STAT_DEFAULT_TAB: DashboardWeeklyStatTabKey = 'tableau'
 
@@ -67,6 +71,38 @@ export const DASHBOARD_WEEKLY_STAT_CHARTS: DashboardWeeklyStatChartDefinition[] 
     whole: null,
   },
   {
+    headlineMetric: 'chatgptPagesRead',
+    channel: 'chatgpt',
+    form: 'bars',
+    series: [{ label: 'Pages lues', color: null, metric: 'chatgptPagesRead', subtractedMetric: null }],
+    whole: null,
+  },
+  {
+    headlineMetric: 'chatgptVisits',
+    channel: 'chatgpt',
+    form: 'bars',
+    series: [{ label: 'Visites', color: null, metric: 'chatgptVisits', subtractedMetric: null }],
+    whole: null,
+  },
+  {
+    headlineMetric: 'chatgptNamedAnswers',
+    channel: 'chatgpt',
+    form: 'bars',
+    series: [{ label: 'Réponses', color: null, metric: 'chatgptNamedAnswers', subtractedMetric: null }],
+    whole: {
+      totalCount: DASHBOARD_WEEKLY_CHATGPT_NAMED_ANSWER_COUNT,
+      filledLabel: 'Réponses qui nomment Dibodev',
+      emptyLabel: 'Autres réponses',
+    },
+  },
+  {
+    headlineMetric: 'chatgptContactRequests',
+    channel: 'chatgpt',
+    form: 'dots',
+    series: [{ label: 'Demandes', color: null, metric: 'chatgptContactRequests', subtractedMetric: null }],
+    whole: null,
+  },
+  {
     headlineMetric: 'copilotCitations',
     channel: 'aiAssistants',
     form: 'bars',
@@ -96,7 +132,7 @@ export const DASHBOARD_WEEKLY_STAT_CHARTS: DashboardWeeklyStatChartDefinition[] 
     channel: 'aiAssistants',
     form: 'stackedBars',
     series: [
-      { label: 'ChatGPT', color: null, metric: 'chatgptVisits', subtractedMetric: null },
+      { label: 'ChatGPT', color: DASHBOARD_WEEKLY_CHATGPT_COLOR, metric: 'chatgptVisits', subtractedMetric: null },
       {
         label: 'Autres assistants',
         color: DASHBOARD_WEEKLY_STAT_REST_COLOR,

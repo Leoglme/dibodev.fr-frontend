@@ -82,8 +82,12 @@
           <span v-for="index in 8" :key="index" class="dash-skeleton h-14 min-w-[70px] flex-1" />
         </div>
         <span class="dash-skeleton h-9 w-full max-w-[560px]" />
-        <div class="grid grid-cols-2 gap-2.5 @2xl/page:gap-4 @4xl/page:grid-cols-4">
-          <span v-for="index in 4" :key="index" class="dash-skeleton h-[150px]" />
+        <div class="grid grid-cols-2 gap-2.5 @2xl/page:gap-4 @4xl/page:grid-cols-3 @6xl/page:grid-cols-5">
+          <span
+            v-for="index in 5"
+            :key="index"
+            class="dash-skeleton h-[150px] last:col-span-2 @6xl/page:last:col-span-1"
+          />
         </div>
         <div class="grid gap-4 @5xl/page:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
           <span class="dash-skeleton h-[280px]" />

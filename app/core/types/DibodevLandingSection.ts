@@ -34,7 +34,7 @@ export type DibodevLandingAlignment = 'left' | 'center'
  * @property {string} titlePart2 - Structured title: text between the highlighted words.
  * @property {string} titleHighlight2 - Structured title: second highlighted word.
  * @property {string} titlePart3 - Structured title: text after the second highlighted word.
- * @property {string} description - Intro paragraph under the title.
+ * @property {string} description - Intro under the title; a blank line starts a new paragraph.
  * @property {string} ctaText - Primary button label (no primary button when empty).
  * @property {string} ctaTarget - CSS selector scrolled to when the primary button has no route.
  * @property {string | null} ctaPrimaryTo - Route of the primary button.

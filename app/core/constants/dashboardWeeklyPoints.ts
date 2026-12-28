@@ -11,6 +11,8 @@ import type {
 export const DASHBOARD_WEEKLY_DIFFERENCE_METRICS: DashboardWeeklyMetricKey[] = [
   'aiTestCitations',
   'aiNamedAnswers',
+  'chatgptNamedAnswers',
+  'chatgptContactRequests',
   'contactRequests',
 ]
 
@@ -19,6 +21,12 @@ export const DASHBOARD_WEEKLY_AI_TEST_ANSWER_COUNT: number = 20
 
 /** Number of answers checked at each weekly point (twelve buyer questions, three assistants): `aiNamedAnswers` reads "10 sur 36". */
 export const DASHBOARD_WEEKLY_AI_NAMED_ANSWER_COUNT: number = 36
+
+/** Number of those answers given by ChatGPT (the twelve buyer questions): `chatgptNamedAnswers` reads "5 sur 12". */
+export const DASHBOARD_WEEKLY_CHATGPT_NAMED_ANSWER_COUNT: number = 12
+
+/** Colour of ChatGPT, as a channel and as a series next to the other assistants. */
+export const DASHBOARD_WEEKLY_CHATGPT_COLOR: string = '#2f5597'
 
 /** Share of a goal from which its ring turns green; it stays orange down to 50 %. */
 export const DASHBOARD_WEEKLY_GOAL_REACHED_PERCENT: number = 80
@@ -50,7 +58,22 @@ export const DASHBOARD_WEEKLY_METRICS: Record<DashboardWeeklyMetricKey, Dashboar
   bingClicks: { label: 'Clics Bing', channelLabel: 'Clics', hint: null },
   bingImpressions: { label: 'Impressions Bing', channelLabel: 'Impressions', hint: null },
   aiVisits: { label: 'Visites venues d’une IA', channelLabel: 'Visites venues d’une IA', hint: null },
-  chatgptVisits: { label: 'Visites venues de ChatGPT', channelLabel: 'Visites venues de ChatGPT', hint: null },
+  chatgptVisits: { label: 'Visites venues de ChatGPT', channelLabel: 'Visites', hint: null },
+  chatgptPagesRead: {
+    label: 'Pages lues par ChatGPT pour répondre',
+    channelLabel: 'Pages lues pour répondre',
+    hint: 'journaux du serveur, relevé commencé le 20 décembre',
+  },
+  chatgptNamedAnswers: {
+    label: 'Réponses de ChatGPT qui nomment Dibodev',
+    channelLabel: 'Réponses qui nomment Dibodev',
+    hint: 'douze questions d’acheteur',
+  },
+  chatgptContactRequests: {
+    label: 'Demandes venues de ChatGPT',
+    channelLabel: 'Demandes sérieuses',
+    hint: 'comptées aussi dans les demandes sérieuses du site',
+  },
   copilotCitations: { label: 'Citations dans Copilot', channelLabel: 'Citations dans Copilot', hint: null },
   aiTestCitations: {
     label: 'Réponses d’IA qui citent Dibodev',
@@ -81,7 +104,7 @@ export const DASHBOARD_WEEKLY_METRICS: Record<DashboardWeeklyMetricKey, Dashboar
   },
 }
 
-/** The four acquisition channels, in display order, with their colour and the figure shown first. */
+/** The acquisition channels, in display order, with their colour and the figure shown first. */
 export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
   {
     key: 'google',
@@ -113,6 +136,17 @@ export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
     metrics: ['bingClicks', 'bingImpressions'],
   },
   {
+    key: 'chatgpt',
+    label: 'ChatGPT',
+    sourceLabel: 'PostHog, journaux du serveur, test des IA',
+    color: DASHBOARD_WEEKLY_CHATGPT_COLOR,
+    tintColor: '#d0d9ea',
+    headlineMetric: 'chatgptVisits',
+    headlineUnitSingular: 'visite',
+    headlineUnitPlural: 'visites',
+    metrics: ['chatgptVisits', 'chatgptPagesRead', 'chatgptNamedAnswers', 'chatgptContactRequests'],
+  },
+  {
     key: 'aiAssistants',
     label: 'Assistants IA',
     sourceLabel: 'ChatGPT, Gemini, Copilot, Perplexity',
@@ -121,7 +155,7 @@ export const DASHBOARD_WEEKLY_CHANNELS: DashboardWeeklyChannelDefinition[] = [
     headlineMetric: 'aiVisits',
     headlineUnitSingular: 'visite',
     headlineUnitPlural: 'visites',
-    metrics: ['aiVisits', 'chatgptVisits', 'copilotCitations', 'aiPagesRead', 'aiNamedAnswers', 'aiTestCitations'],
+    metrics: ['aiVisits', 'copilotCitations', 'aiPagesRead', 'aiNamedAnswers', 'aiTestCitations'],
   },
   {
     key: 'site',
