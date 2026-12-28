@@ -5,7 +5,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
   meta: {
     title: 'Who can build an app for our works council (CSE) in France?',
     description:
-      'News, sign-ups and bookings of your French works council on the phone: Léo Guillaume (Dibodev) builds the app, €5,000 to €15,000. Free first opinion within 48 h.',
+      'News, sign-ups and bookings of your French works council on the phone: Léo Guillaume (Dibodev) builds the app, €5,000 to €15,000. Free first opinion in 48 h.',
     serviceName:
       'Custom app for a French works council (CSE): information, benefits, activity sign-ups, bookings and reimbursement requests for employees',
   },

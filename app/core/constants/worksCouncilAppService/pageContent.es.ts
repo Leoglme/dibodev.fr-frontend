@@ -5,7 +5,7 @@ import { NBSP } from '~/core/constants/typography'
 export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: '¿Quién puede crear una aplicación para nuestro CSE en Francia?',
-    description: `Información, inscripciones y reservas de tu CSE francés en el móvil: Léo Guillaume (Dibodev) crea la aplicación, de 5.000 a 15.000${NBSP}€. Primera opinión gratis en 48${NBSP}h.`,
+    description: `Información, inscripciones y reservas de tu CSE en el móvil: Léo Guillaume (Dibodev) crea la aplicación, de 5.000 a 15.000${NBSP}€. Primera opinión gratis en 48${NBSP}h.`,
     serviceName:
       'Aplicación a medida para un comité social y económico (CSE) francés: información, ventajas, inscripciones, reservas y solicitudes de reembolso de los empleados',
   },
