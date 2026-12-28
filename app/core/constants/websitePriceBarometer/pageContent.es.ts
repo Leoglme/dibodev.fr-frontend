@@ -160,7 +160,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
           { state: 'yes', text: '{builderMonthly}, del plan más barato al más caro de los seis creadores recogidos' },
           {
             state: 'yes',
-            text: '{templatePrice} sin IVA (348 € con IVA) una sola vez, dominio y alojamiento incluidos',
+            text: '{templatePrice} € sin IVA (348 € con IVA) una sola vez, dominio y alojamiento incluidos',
           },
           {
             state: 'partial',
@@ -172,7 +172,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
         label: 'Coste a tres años',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice} sin IVA (348 € con IVA)' },
+          { state: 'yes', text: '{templatePrice} € sin IVA (348 € con IVA)' },
           { state: 'partial', text: '{customThreeYears}, mantenimiento de {maintenanceMonthly} incluido' },
         ],
       },

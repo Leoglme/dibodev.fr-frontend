@@ -290,7 +290,7 @@ const threeYearRows: ComputedRef<DibodevComparisonRow[]> = computed((): DibodevC
     builderThreeYears: formatRange(
       WebsitePriceBarometerUtils.costOver(noMonthlyCost, builderSubscriptionRange, WEBSITE_PRICE_COMPARISON_YEARS),
     ),
-    templatePrice: formatRange(DIBODEV_TEMPLATE_WEBSITE_PRICE),
+    templatePrice: PriceBarometerUtils.formatAmount(DIBODEV_TEMPLATE_WEBSITE_PRICE, page.numberLocale),
     showcaseRange: formatRange(showcaseMedianRange),
     maintenanceMonthly: formatMonthlyRange(maintenanceMedianRange),
     customThreeYears: formatRange(

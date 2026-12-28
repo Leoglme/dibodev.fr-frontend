@@ -1,5 +1,4 @@
 import type { SupportedLocale } from '~/core/constants/categorySlugs'
-import type { DibodevPriceRange } from '~/core/types/DibodevPriceBarometer'
 import type {
   DibodevWebsitePriceBarometerDataset,
   DibodevWebsitePriceBarometerSourceKind,
@@ -37,8 +36,8 @@ export const WEBSITE_PRICE_BAROMETER_PROVIDER_KINDS: DibodevWebsitePriceBaromete
 /** Website builders: their monthly price is the subscription that keeps the site online. */
 export const WEBSITE_PRICE_BAROMETER_BUILDER_KINDS: DibodevWebsitePriceBarometerSourceKind[] = ['builder']
 
-/** Dibodev's template website (generated with DevLeadHunter), paid once, domain and hosting included. */
-export const DIBODEV_TEMPLATE_WEBSITE_PRICE: DibodevPriceRange = { min: 290, max: 290 }
+/** Dibodev's template website (generated with DevLeadHunter): price before VAT, paid once, domain and hosting included. */
+export const DIBODEV_TEMPLATE_WEBSITE_PRICE: number = 290
 
 /** Number of years of the comparison between a builder subscription, a template site and a custom site. */
 export const WEBSITE_PRICE_COMPARISON_YEARS: number = 3

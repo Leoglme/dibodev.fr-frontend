@@ -164,7 +164,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
           },
           {
             state: 'yes',
-            text: '{templatePrice} excl. VAT (€348 incl. VAT) paid once, domain name and hosting included',
+            text: '€{templatePrice} excl. VAT (€348 incl. VAT) paid once, domain name and hosting included',
           },
           {
             state: 'partial',
@@ -176,7 +176,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
         label: 'Three-year cost',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice} excl. VAT (€348 incl. VAT)' },
+          { state: 'yes', text: '€{templatePrice} excl. VAT (€348 incl. VAT)' },
           { state: 'partial', text: '{customThreeYears}, maintenance of {maintenanceMonthly} included' },
         ],
       },

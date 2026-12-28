@@ -160,7 +160,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
           { state: 'yes', text: '{builderMonthly}, du forfait le moins cher au plus cher des six créateurs relevés' },
           {
             state: 'yes',
-            text: '{templatePrice} HT (348 € TTC) une seule fois, nom de domaine et hébergement compris',
+            text: `{templatePrice}${NBSP}€ HT (348${NBSP}€ TTC) une seule fois, nom de domaine et hébergement compris`,
           },
           { state: 'partial', text: '{showcaseRange} au forfait (médianes des sources qui chiffrent le site vitrine)' },
         ],
@@ -169,7 +169,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
         label: 'Coût sur trois ans',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice} HT (348 € TTC)' },
+          { state: 'yes', text: `{templatePrice}${NBSP}€ HT (348${NBSP}€ TTC)` },
           { state: 'partial', text: '{customThreeYears}, maintenance de {maintenanceMonthly} comprise' },
         ],
       },
