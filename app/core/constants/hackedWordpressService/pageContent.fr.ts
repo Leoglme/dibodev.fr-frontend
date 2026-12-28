@@ -44,20 +44,21 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Mise à jour de WordPress et de PHP',
-        price: `De 190 à 390${NBSP}€`,
+        price: `De 190 à 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 à 468${NBSP}€ TTC`,
         description: `WordPress, le thème, les extensions et la version de PHP${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé. Sauvegarde hors du serveur, test sur une copie et compte rendu écrit compris.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Site vitrine à refaire',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Quand le site est trop ancien pour être sauvé à un prix raisonnable, je le refais en gardant vos textes, vos photos, votre nom de domaine et les adresses de vos pages.`,
         isHighlighted: false,
       },
       {
         title: 'Suivi et maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Après le nettoyage, si vous le souhaitez${NBSP}: les mises à jour faites chaque mois et une surveillance du site, pour que la porte reste fermée. Le prix dépend de ce qu’il y a à suivre.`,
         isHighlighted: false,
       },
@@ -65,7 +66,7 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     notes: [
       `Nettoyage et remise en sécurité${NBSP}: sur devis, après le diagnostic, parce que le prix dépend de ce qui a été touché.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',

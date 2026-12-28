@@ -47,7 +47,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Custom Windows and Mac software',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'This is the price of most tools for small businesses. It depends on the number of screens, the people using it, the synchronisation and the links with your other software. It is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Small tool or automation',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'A single, clearly defined task: reading files, preparing a document, filling in a table. The tool can grow later, screen by screen, without starting over.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates, fixes and, depending on the tool, hosting and backups. Larger changes are priced separately. The software stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       'If you also need a mobile app, the guide price on this site starts at €3,500. When it shares the code of the software, it has its own line in the quote. An add-on connected to software you keep costs €2,500 to €7,000.',
       'Signing, which proves to Windows and to the Mac where the software comes from, is paid separately, directly to Apple and to Microsoft or a certificate vendor. The official amounts are in the frequently asked questions.',
       'These are guide prices, not a quote: the price of your software is written in the quote by options.',
-      'Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my software',
     highlightLabel: 'Always the first step',

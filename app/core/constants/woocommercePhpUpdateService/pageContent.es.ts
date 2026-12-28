@@ -39,7 +39,8 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Tienda WooCommerce',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ sin IVA`,
+        priceIncludingTax: `468${NBSP}€ con IVA`,
         description:
           'Copia completa fuera del servidor, PHP, WordPress, WooCommerce, tema y plugins actualizados en la copia, pruebas de un pedido, del pago, del envío y de los correos, cambio a una hora tranquila, informe escrito. Si un plugin se rompe por el camino, lo arreglo.',
         isHighlighted: true,
@@ -47,7 +48,8 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Web WordPress sin tienda',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Para comparar: la misma actualización en una web corporativa WordPress, sin carrito ni pago en línea. No es el precio de una tienda.',
         isHighlighted: false,
@@ -55,7 +57,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones mensuales de WordPress, WooCommerce, los plugins y PHP, copias de seguridad comprobadas, vigilancia, según lo que haya que seguir. Sin permanencia.',
         isHighlighted: false,
@@ -65,7 +67,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
     notes: [
       'Plugins o tema hechos a medida, o un plugin abandonado sin equivalente: el precio exacto se escribe en un presupuesto después del diagnóstico, porque primero hay que leer ese código.',
       `La web corporativa a 190${NBSP}€ solo está para comparar: una tienda cuesta 390${NBSP}€, porque hay que probar los pedidos, el pago y el envío.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi tienda',
     highlightLabel: 'El precio de una tienda',
@@ -192,7 +194,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
     questions: [
       {
         question: `¿Cuánto cuesta pasar una tienda WooCommerce de PHP${NBSP}7.4 a PHP${NBSP}8.3, y quién puede hacerlo?`,
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, hace este paso a distancia, en toda Francia, por 390${NBSP}€ por tienda WooCommerce. El precio incluye una copia completa de la tienda, la actualización de PHP, WordPress, WooCommerce, el tema y los plugins en la copia, las pruebas de un pedido, del pago y de los correos, el cambio a una hora tranquila y un informe escrito. Cuando la tienda tiene plugins o un tema hechos a medida, el precio exacto se escribe en un presupuesto después del diagnóstico. El diagnóstico es gratuito, en 24${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, hace este paso a distancia, en toda Francia, por 390${NBSP}€ por tienda WooCommerce. El precio incluye una copia completa de la tienda, la actualización de PHP, WordPress, WooCommerce, el tema y los plugins en la copia, las pruebas de un pedido, del pago y de los correos, el cambio a una hora tranquila y un informe escrito. Cuando la tienda tiene plugins o un tema hechos a medida, el precio exacto se escribe en un presupuesto después del diagnóstico. El diagnóstico es gratuito, en 24${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: `Mi tienda WooCommerce está en PHP${NBSP}8.0, 8.1 u 8.2: ¿también hay que actualizarla?`,

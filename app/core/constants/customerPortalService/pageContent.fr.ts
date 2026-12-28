@@ -44,21 +44,21 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complément relié à votre logiciel',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre logiciel de gestion reste en place${NBSP}: l’espace client lit ses commandes et ses factures, par son API ou par un export automatique, et les montre à chaque client. Payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Espace client sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand l’espace client fait plus que montrer${NBSP}: messages par commande, documents déposés par vos clients, demandes à valider, plusieurs logiciels à relier. C’est le prix de la plupart des outils métier, davantage pour une plateforme complète.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour de sécurité et corrections, et le branchement adapté si votre logiciel change son API ou son export. L’espace client reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -68,7 +68,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     notes: [
       `Certains logiciels de gestion ou de facturation proposent déjà un espace client${NBSP}: si le vôtre montre ce dont vos clients ont besoin, je vous le dirai au premier avis, et vous n’aurez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre espace client est écrit dans le devis par options, après le premier échange.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon espace client',
     highlightLabel: 'Toujours la première étape',
@@ -191,7 +191,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     questions: [
       {
         question: `Qui peut créer un espace client en ligne où mes clients suivent leurs commandes et téléchargent leurs factures, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des espaces clients en ligne sur mesure, à distance, partout en France. Chaque client a son compte, avec un identifiant par personne${NBSP}: il y suit ses commandes, lues dans votre logiciel de gestion, télécharge ses factures et ses documents, et vous écrit à propos d’une commande. Un complément relié à votre logiciel coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, un espace client sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des espaces clients en ligne sur mesure, à distance, partout en France. Chaque client a son compte, avec un identifiant par personne${NBSP}: il y suit ses commandes, lues dans votre logiciel de gestion, télécharge ses factures et ses documents, et vous écrit à propos d’une commande. Un complément relié à votre logiciel coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, un espace client sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `L’espace client peut-il lire les commandes dans notre logiciel de gestion${NBSP}?`,

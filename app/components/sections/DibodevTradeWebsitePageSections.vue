@@ -253,6 +253,7 @@ const pricingOffers: ComputedRef<DibodevPricingOffer[]> = computed((): DibodevPr
   {
     title: sharedWording.pricing.templateOfferTitle,
     price: sharedWording.pricing.templateOfferPrice,
+    priceIncludingTax: sharedWording.pricing.templateOfferPriceIncludingTax,
     description: props.page.pricing.templateOfferDescription,
     isHighlighted: true,
   },

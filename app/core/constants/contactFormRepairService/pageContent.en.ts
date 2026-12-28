@@ -42,14 +42,16 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Contact form repair',
-        price: 'From €190',
+        price: 'From €190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Finding where the message gets lost, the fix (authenticated SMTP sending, sender address, plugin, reCAPTCHA), a copy of the messages kept in the site when possible, test sends and a written report.',
         isHighlighted: false,
       },
       {
         title: 'SPF, DKIM and DMARC setup',
-        price: '€90, fixed price',
+        price: '€90 excl. VAT, fixed price',
+        priceIncludingTax: '€108 incl. VAT',
         description:
           'When the messages do leave but are rejected or filed as spam: the three settings of your domain name, at your host and at each tool that sends on your behalf, with test emails.',
         isHighlighted: false,
@@ -57,7 +59,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Website maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates, backups, monitoring and fixes every month, including a test send of the form, so the breakdown does not come back without anyone noticing.',
         isHighlighted: false,
@@ -67,7 +69,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
     notes: [
       'Contact form repair: from €190. The exact price is written in a quote after the diagnosis, because it depends on the cause.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -209,7 +211,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       {
         question: 'How much does it cost to fix a contact form?',
         answer:
-          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. To give you an idea: the SPF, DKIM and DMARC setup costs €90, fixed price, when the messages leave but land in spam; the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. To give you an idea: the SPF, DKIM and DMARC setup costs €90, fixed price, when the messages leave but land in spam; the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices exclude VAT (20% in France).',
       },
       {
         question: 'How can I tell whether my form still works?',

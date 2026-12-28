@@ -488,7 +488,7 @@
         "aiAutomation": {
           "title": "Automatisation et IA",
           "description": "Tri des demandes, extraction de données de vos documents, réponses automatiques : l'IA intégrée à vos outils.",
-          "price": "À partir de 2 500 €"
+          "price": "À partir de 2 500 € HT"
         },
         "seo": {
           "title": "Référencement SEO",
@@ -497,17 +497,17 @@
         "software": {
           "title": "Logiciel de gestion sur mesure",
           "description": "Planning, devis et factures, stocks, suivi du temps : un outil qui remplace vos fichiers Excel et s'adapte à votre façon de travailler.",
-          "price": "À partir de 5 000 €"
+          "price": "À partir de 5 000 € HT"
         },
         "website": {
           "title": "Site web professionnel",
           "description": "Un site clair et rapide, bien référencé sur Google, que vous pouvez mettre à jour vous-même.",
-          "price": "À partir de 1 500 €"
+          "price": "À partir de 1 500 € HT"
         },
         "mobile": {
           "title": "Application mobile",
           "description": "Une application iOS et Android pour vos équipes sur le terrain ou pour vos clients.",
-          "price": "À partir de 3 500 €"
+          "price": "À partir de 3 500 € HT"
         }
       },
       "eyebrow": "Services"
@@ -551,28 +551,28 @@
       "offers": {
         "website": {
           "title": "Site web",
-          "price": "À partir de 1 500 €",
+          "price": "À partir de 1 500 € HT",
           "description": "Site vitrine de quelques pages, rapide et bien référencé, que vous mettez à jour vous-même."
         },
         "automation": {
           "title": "Automatisation ou petit outil",
-          "price": "À partir de 2 500 €",
+          "price": "À partir de 2 500 € HT",
           "description": "Un besoin précis : une automatisation, un tableau de bord ou une intégration d'IA dans un outil existant."
         },
         "software": {
           "title": "Logiciel de gestion sur mesure",
-          "price": "De 5 000 à 15 000 €",
+          "price": "De 5 000 à 15 000 € HT",
           "description": "Planning, stocks, devis, suivi du temps : la plupart des outils de TPE et PME se situent dans cette fourchette."
         },
         "maintenance": {
           "title": "Maintenance et évolutions",
-          "price": "De 100 à 300 € par mois",
+          "price": "De 100 à 300 € HT par mois",
           "description": "Hébergement, sauvegardes, mises à jour et corrections. Les évolutions plus importantes sont chiffrées à part."
         }
       },
       "dailyRateNote": "J'interviens aussi à la journée, en régie : 400 € par jour.",
       "freeQuoteNote": "Le premier échange et le devis sont gratuits.",
-      "vatNote": "Prix nets : TVA non applicable (article 293 B du CGI).",
+      "vatNote": "Prix hors taxes (HT) : TVA de 20 % en plus.",
       "cta": "Demander un devis gratuit",
       "highlightLabel": "Le plus demandé",
       "estimatorLink": "Estimer le budget de mon projet"
@@ -1325,7 +1325,8 @@
       "addressLine2": "35230 Saint-Erblon",
       "addressLine3": "France",
       "contact": "Contact :",
-      "siret": "SIRET : 988 307 906 00020"
+      "siret": "SIRET : 988 307 906 00020",
+      "vatNumber": "N° de TVA intracommunautaire : FR02988307906"
     },
     "host": {
       "title": "Hébergeur",
@@ -1620,16 +1621,16 @@
       "marketNoteB2bLink": "projets d'application métier B2B",
       "project": {
         "title": "Application métier au forfait",
-        "price": "De 5 000 à 15 000 €",
+        "price": "De 5 000 à 15 000 € HT",
         "description": "Le prix dépend du nombre d'écrans, d'utilisateurs et de connexions à vos logiciels existants. La plupart des outils de TPE et PME se situent dans cette fourchette. Une plateforme plus complète peut coûter davantage. Le prix est fixé dans le devis, avant de commencer."
       },
       "maintenance": {
         "title": "Maintenance et évolutions",
-        "price": "De 100 à 300 € par mois",
+        "price": "De 100 à 300 € HT par mois",
         "description": "Hébergement, sauvegardes, mises à jour et corrections, selon l'outil. Les évolutions plus importantes sont chiffrées à part."
       },
       "note": "Le premier échange et le devis sont gratuits.",
-      "vatNote": "Prix nets : TVA non applicable (article 293 B du CGI).",
+      "vatNote": "Prix hors taxes (HT) : TVA de 20 % en plus.",
       "eyebrow": "Tarifs"
     },
     "projects": {
@@ -1801,7 +1802,7 @@
       "title": "Ce qu'on me demande avant de démarrer",
       "rate": {
         "question": "Quel est le tarif d'un développeur web freelance à Rennes ?",
-        "answer": "Je travaille au forfait : un site vitrine démarre à 1 500 €, une application mobile à 3 500 €, une application métier se situe entre 5 000 et 15 000 € et une automatisation avec l'IA démarre à 2 500 €. En régie, mon tarif est de 400 € par jour. Prix nets, TVA non applicable (article 293 B du CGI)."
+        "answer": "Je travaille au forfait : un site vitrine démarre à 1 500 €, une application mobile à 3 500 €, une application métier se situe entre 5 000 et 15 000 € et une automatisation avec l'IA démarre à 2 500 €. En régie, mon tarif est de 400 € par jour. Prix hors taxes (HT), TVA de 20 % en plus."
       },
       "delay": {
         "question": "Combien de temps prend un projet ?",
@@ -2182,7 +2183,7 @@
       "mobileApp": "Application mobile",
       "ai": "Intelligence artificielle"
     },
-    "note": "Fourchettes établies à partir des projets déjà livrés. Prix nets, TVA non applicable (article 293 B du CGI).",
+    "note": "Fourchettes établies à partir des projets déjà livrés. Prix hors taxes (HT), TVA de 20 % en plus.",
     "resultLabel": "Estimation indicative",
     "priceRange": "{min} à {max}",
     "durationLabel": "Durée",
@@ -2241,7 +2242,7 @@
   "toolPage": {
     "updatedOn": "Mis à jour le",
     "aboutTitle": "À propos du test",
-    "customSoftwareOffer": "Avec mon entreprise, Dibodev, je développe ce que les logiciels du marché ne font pas : un complément relié à votre logiciel (2 500 à 7 000 €, une seule fois) ou un outil sur mesure (5 000 à 15 000 €, plus 100 à 300 € par mois de maintenance). Le premier avis est gratuit."
+    "customSoftwareOffer": "Avec mon entreprise, Dibodev, je développe ce que les logiciels du marché ne font pas : un complément relié à votre logiciel (2 500 à 7 000 €, une seule fois) ou un outil sur mesure (5 000 à 15 000 €, plus 100 à 300 € par mois de maintenance). Le premier avis est gratuit. Prix hors taxes (HT), TVA de 20 % en plus."
   },
   "sourcedFacts": {
     "source": "Source : {name}"

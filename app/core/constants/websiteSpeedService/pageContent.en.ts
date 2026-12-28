@@ -43,7 +43,8 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Speed-up',
-        price: '€190 or €390',
+        price: '€190 or €390 excl. VAT',
+        priceIncludingTax: '€228 or €468 incl. VAT',
         description:
           '€190 for a brochure website, €390 for an online shop or a heavy site, a fixed price given after the diagnosis. Included: measuring before and after, compressed images, the cache, heavy plugins removed or replaced, a copy of the site and the written report. The PHP update, if needed, has its own price.',
         isHighlighted: false,
@@ -51,7 +52,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Brochure website to rebuild',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'When the site is too old or too heavy to be sped up at a reasonable price, I rebuild it and keep your texts, your photos, your domain name and the addresses of your pages.',
         isHighlighted: false,
@@ -59,7 +60,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Follow-up and maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'After the speed-up, if you wish: updates done every month and the site watched, so that it stays fast. The price depends on what there is to look after.',
         isHighlighted: false,
@@ -68,7 +69,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'Speed-up: fixed price, given after the free diagnosis and before any change. A paid licence, for example for a cache plugin, is at your expense.',
       'Separate, with a price stated at the diagnosis: the PHP update (€190 or €390), and on quote a theme or page builder to replace, custom code or a change of host.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -208,7 +209,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How much does it cost to speed up a slow website?',
         answer:
-          'The speed-up costs €190 for a brochure website and €390 for an online shop or a heavy site: a fixed price, given after the free diagnosis and before any change. It includes measuring before and after, compressed images, the cache, heavy plugins removed or replaced, a copy of the site before anything and the written report. If the slowness also comes from an old PHP version, the update has its own price, €190 for a brochure website and €390 for an online shop or a heavy site; a rebuilt brochure website starts at €1,500, and maintenance then costs €100 to €300 per month, if you wish. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The speed-up costs €190 for a brochure website and €390 for an online shop or a heavy site: a fixed price, given after the free diagnosis and before any change. It includes measuring before and after, compressed images, the cache, heavy plugins removed or replaced, a copy of the site before anything and the written report. If the slowness also comes from an old PHP version, the update has its own price, €190 for a brochure website and €390 for an online shop or a heavy site; a rebuilt brochure website starts at €1,500, and maintenance then costs €100 to €300 per month, if you wish. Prices exclude VAT (20% in France).',
       },
       {
         question: 'My website became very slow after my host changed servers. Who can look at it?',

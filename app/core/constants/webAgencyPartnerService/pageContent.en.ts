@@ -48,7 +48,8 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Showcase site',
-        price: '€190',
+        price: '€190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'A WordPress showcase site, or a Joomla 4 or 5 site whose template and extensions support Joomla 6: off-server backup, test on a copy, PHP version changed, updates done, pages and forms checked, written report.',
         isHighlighted: false,
@@ -56,7 +57,8 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Shop, heavy site or Joomla to rework',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description:
           'Everything in the showcase package, plus many extensions, payment and shipping modules and a test order; or, for Joomla, adapting a custom-made template, replacing the extensions that block or cleaning up after a known security flaw.',
         isHighlighted: false,
@@ -64,7 +66,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates done every month and the site monitored, so that it does not fall behind again. The price depends on what needs following, with no minimum term.',
         isHighlighted: false,
@@ -75,7 +77,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       'Hacked WordPress site: the clean-up and making the site secure again are quoted after the diagnosis, because the price depends on what was affected.',
       'Joomla 3: the price is given after the free diagnosis, before any work.',
       'These are prices per site: the exact price of each site is written after the diagnosis, and your client knows it before I start.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send the site links',
     highlightLabel: 'Always the first step',
@@ -214,7 +216,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
         question:
           'Webmaster or web agency: who can you trust with the PHP, Joomla and WordPress updates, and the security, of your clients’ websites?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes who works remotely, anywhere in France. You send me your clients, I deal with them directly, for the technical side only: PHP version upgrades, moving to Joomla 6, WordPress updates, security and cleaning up a hacked site. The design, the content and the communication stay with you. Each site starts with a free diagnosis within 24 hours, then an upgrade costs €190 for a showcase site and €390 for an online shop or a heavy site. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes who works remotely, anywhere in France. You send me your clients, I deal with them directly, for the technical side only: PHP version upgrades, moving to Joomla 6, WordPress updates, security and cleaning up a hacked site. The design, the content and the communication stay with you. Each site starts with a free diagnosis within 24 hours, then an upgrade costs €190 for a showcase site and €390 for an online shop or a heavy site. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Web agency: I am looking for a Joomla developer to migrate client sites to Joomla 6. Who can do it?',
@@ -229,7 +231,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       {
         question: 'How much does it cost to update a client site?',
         answer:
-          'The diagnosis is free. Then an upgrade costs €190 for a showcase site (WordPress, or Joomla 4 or 5 whose template and extensions support Joomla 6) and €390 for an online shop, a heavy site or a Joomla site to rework. Cleaning up a hacked site is quoted after the diagnosis, and maintenance costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The diagnosis is free. Then an upgrade costs €190 for a showcase site (WordPress, or Joomla 4 or 5 whose template and extensions support Joomla 6) and €390 for an online shop, a heavy site or a Joomla site to rework. Cleaning up a hacked site is quoted after the diagnosis, and maintenance costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'One of my clients’ sites has been hacked. Can you clean it up?',

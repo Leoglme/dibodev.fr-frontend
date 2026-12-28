@@ -122,7 +122,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
         'marine-et-mots':
           'Projecteur and Performance offers from €2,000 to €3,500 before VAT depending on the options; "turnkey" template site €549; one-page offer without a displayed price.',
         dibodev:
-          'That is me: template website €290 paid once, generated with DevLeadHunter (my product), domain and hosting included; custom showcase website from €1,500; maintenance of custom websites €100 to €300 per month.',
+          'That is me: template website €290 paid once, generated with DevLeadHunter (my product), domain and hosting included; custom showcase website from €1,500; maintenance of custom websites €100 to €300 per month. Net prices on the day of the record, excluding VAT since 21 December 2026.',
         fenxi: 'Showcase websites from €2,000 before VAT; UX/UI diagnosis €1,300 before VAT, deducted from a redesign.',
         'la-taniere-numerique':
           'Essentiel from €2,500 before VAT (5 pages, one year of hosting included), Business from €4,500 (up to 10 pages, blog), Premium from €7,500.',
@@ -162,7 +162,10 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
             state: 'yes',
             text: '{builderMonthly}, from the cheapest to the most expensive plan of the six builders recorded',
           },
-          { state: 'yes', text: '{templatePrice} paid once, domain name and hosting included' },
+          {
+            state: 'yes',
+            text: '{templatePrice} excl. VAT (€348 incl. VAT) paid once, domain name and hosting included',
+          },
           {
             state: 'partial',
             text: '{showcaseRange} at a fixed price (medians of the sources that price the showcase website)',
@@ -173,7 +176,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
         label: 'Three-year cost',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice}' },
+          { state: 'yes', text: '{templatePrice} excl. VAT (€348 incl. VAT)' },
           { state: 'partial', text: '{customThreeYears}, maintenance of {maintenanceMonthly} included' },
         ],
       },
@@ -321,7 +324,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_EN: DibodevWebsitePriceBaromet
       {
         question: 'Are the prices with or without VAT?',
         answer:
-          'Each card says so. French freelancers under the VAT exemption display net prices, with no VAT to add: that is my case (no VAT applicable, article 293 B of the French tax code). Agencies display prices before VAT, to which 20 % VAT is added, which you recover if you are VAT-registered. Website builders display sometimes prices before VAT (Webnode, IONOS, Simplébo), sometimes prices including VAT (Wix, Jimdo).',
+          'Each card says so. French freelancers under the VAT exemption display net prices, with no VAT to add: that was my case on the day of the record, and my prices exclude VAT since 21 December 2026. Agencies display prices before VAT, to which 20 % VAT is added, which you recover if you are VAT-registered. Website builders display sometimes prices before VAT (Webnode, IONOS, Simplébo), sometimes prices including VAT (Wix, Jimdo).',
       },
       {
         question: 'Pay once or subscribe?',

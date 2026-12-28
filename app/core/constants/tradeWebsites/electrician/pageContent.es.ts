@@ -183,7 +183,7 @@ export const ELECTRICIAN_WEBSITE_PAGE_ES: DibodevTradeWebsitePageContent = {
       {
         question: '290 €, ¿de verdad está todo incluido?',
         answer:
-          'Sí para la puesta en línea: la web, tu dominio y el alojamiento. Tú aportas tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos.',
+          'Sí para la puesta en línea: la web, tu dominio y el alojamiento. Tú aportas tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos. Este precio no incluye el IVA: 348 € con IVA.',
       },
       {
         question: '¿Puedo modificar mi web yo mismo?',

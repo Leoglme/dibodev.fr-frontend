@@ -43,21 +43,22 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mise à jour de WordPress et de PHP',
-        price: `De 190 à 390${NBSP}€`,
+        price: `De 190 à 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 à 468${NBSP}€ TTC`,
         description: `WordPress, le thème, les extensions et la version de PHP${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé. Sauvegarde hors du serveur, test sur une copie et compte rendu écrit compris.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Logiciel métier, intranet, application',
-        price: `Dès 690${NBSP}€`,
+        price: `Dès 690${NBSP}€ HT`,
         description: `Quand c’est un outil sur mesure qui ne démarre plus après un changement de version${NBSP}: montée de version de PHP et du framework, tests sur une copie, mise en production accompagnée.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Site vitrine à refaire',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Quand le site est trop ancien pour être réparé à un prix raisonnable, je le refais en gardant vos textes, vos photos, votre nom de domaine et les adresses de vos pages.`,
         isHighlighted: false,
       },
@@ -65,7 +66,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     notes: [
       `Réparation d’un site en panne${NBSP}: à partir de 190${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification. Ensuite, si vous le souhaitez, la maintenance coûte de 100 à 300${NBSP}€ par mois.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -191,7 +192,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Combien coûte la réparation d’un site en panne${NBSP}?`,
-        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la montée de version d’un logiciel métier, d’un intranet ou d’une application commence à 690${NBSP}€${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la montée de version d’un logiciel métier, d’un intranet ou d’une application commence à 690${NBSP}€${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `«${NBSP}Il y a eu une erreur critique sur ce site${NBSP}»${NBSP}: que faire en premier${NBSP}?`,

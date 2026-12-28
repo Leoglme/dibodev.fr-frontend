@@ -43,7 +43,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Getting PHP business software running again',
-        price: 'From €690',
+        price: 'From €690 excl. VAT',
         description:
           'Copy of the code and the database, restart on a copy, replacement of what PHP has removed, setup of the new server, upgrade of PHP and of the framework if there is one, supported go-live.',
         isHighlighted: false,
@@ -51,7 +51,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Rewriting the software',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the code is too old to repair at a reasonable price: custom business software that carries over the rules and data of the old one. That is the price of most business tools, set in a quote by options.',
         isHighlighted: false,
@@ -59,7 +59,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates of PHP and the libraries, checked backups, monitoring and small fixes, depending on the software. No minimum term. The software stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
     notes: [
       'Getting PHP business software running again: from €690. The exact price is written in a quote after the diagnosis, because it depends on the age of the code, its size and what blocks.',
       'These are guide prices, not a quote: when both repairing and rewriting are possible, the quote shows both options with their price, and you choose.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my software',
     highlightLabel: 'Always the first step',
@@ -213,7 +213,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
       {
         question: 'How much does it cost to get old PHP software running again?',
         answer:
-          'The diagnosis is free. I get PHP business software running again from €690; the exact price is written in a quote after the diagnosis, because it depends on the age of the code, its size and what blocks. If the software has to be rewritten, custom business software costs €5,000 to €15,000 for most tools. Afterwards, if you wish, maintenance costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The diagnosis is free. I get PHP business software running again from €690; the exact price is written in a quote after the diagnosis, because it depends on the age of the code, its size and what blocks. If the software has to be rewritten, custom business software costs €5,000 to €15,000 for most tools. Afterwards, if you wish, maintenance costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Should we repair our old PHP software or rewrite it?',

@@ -43,7 +43,8 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Keep your free Gmail',
-        price: 'From €90',
+        price: 'From €90 excl. VAT',
+        priceIncludingTax: '€108 incl. VAT',
         description:
           'I set up at your host the forwarding of your business address to your Gmail, I check that emails arrive and do not go to spam, and I show you where to write with your business address. No subscription.',
         isHighlighted: false,
@@ -51,7 +52,8 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Move to Google Workspace',
-        price: 'From €190',
+        price: 'From €190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Your Gmail becomes a business account and you write with your business address. I verify your domain name, recreate your addresses, switch reception to Google, set up sender authentication and test. The Google subscription (€6.80 to €8.10 excl. VAT per month and per mailbox, prices read on 19 November 2026) is paid to Google, in your name.',
         isHighlighted: false,
@@ -61,7 +63,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     notes: [
       'SPF, DKIM and DMARC setup: €90, fixed price, test emails and written report included.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my domain name',
     highlightLabel: 'Always the first step',
@@ -202,7 +204,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'How much does it cost to set up SPF, DKIM and DMARC?',
         answer:
-          'The first opinion is free. The SPF, DKIM and DMARC setup costs €90, a fixed price. Here are also the prices I show for the closest services: from €90 to forward your business address to Gmail while checking that emails arrive and do not go to spam; from €190 to move to Google Workspace, with sender authentication set up, plus the subscription paid to Google. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. The SPF, DKIM and DMARC setup costs €90, a fixed price. Here are also the prices I show for the closest services: from €90 to forward your business address to Gmail while checking that emails arrive and do not go to spam; from €190 to move to Google Workspace, with sender authentication set up, plus the subscription paid to Google. Your price is written in a quote by options, before any change. Prices exclude VAT (20% in France).',
       },
       {
         question: 'I send few emails: am I concerned?',

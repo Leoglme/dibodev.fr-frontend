@@ -44,7 +44,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Portail revendeurs sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'C’est le prix de la plupart des outils de TPE et PME. Il dépend du nombre d’écrans, de vos règles de prix et des liens avec vos logiciels, et il est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const RESELLER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complément relié à vos logiciels',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Quand votre boutique en ligne ou votre ERP fait déjà l’essentiel${NBSP}: une médiathèque pour vos revendeurs, un bon de commande en ligne ou un import automatique des commandes, relié à ce que vous avez, payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. Le portail reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     notes: [
       `Si vos revendeurs commandent dans un catalogue simple, avec une seule grille de remises, je vous dirai au premier avis si le module B2B de votre boutique en ligne ou de votre ERP suffit${NBSP}: vous n’avez pas forcément besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre portail est écrit dans le devis par options, après un premier échange.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon projet de portail',
     highlightLabel: 'Toujours la première étape',
@@ -210,7 +210,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     questions: [
       {
         question: `Qui peut créer un portail où nos revendeurs passent commande, voient leurs conditions et téléchargent nos visuels, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des portails revendeurs sur mesure, à distance, partout en France${NBSP}: un compte par revendeur, son catalogue et ses prix, la commande en ligne envoyée à votre administration des ventes ou à votre ERP, le suivi des commandes et des factures, une médiathèque de visuels et de fiches produits toujours à jour, et des statistiques par revendeur. Un portail sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des projets de TPE et PME, sur devis par options${NBSP}; un complément relié à votre boutique ou à votre ERP coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des portails revendeurs sur mesure, à distance, partout en France${NBSP}: un compte par revendeur, son catalogue et ses prix, la commande en ligne envoyée à votre administration des ventes ou à votre ERP, le suivi des commandes et des factures, une médiathèque de visuels et de fiches produits toujours à jour, et des statistiques par revendeur. Un portail sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des projets de TPE et PME, sur devis par options${NBSP}; un complément relié à votre boutique ou à votre ERP coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Le module B2B de notre boutique en ligne ne suffirait-il pas${NBSP}?`,

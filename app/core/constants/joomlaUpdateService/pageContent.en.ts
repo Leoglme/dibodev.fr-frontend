@@ -41,14 +41,16 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Simple version upgrade',
-        price: '€190',
+        price: '€190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'A Joomla 4 or 5 website whose template and extensions support Joomla 6: backup outside the server, test on a copy, latest Joomla 5 release, PHP 8.3 then Joomla 6, extensions updated, pages and forms checked, written report.',
         isHighlighted: true,
       },
       {
         title: 'Template, extensions or security to rework',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description:
           'The whole base package, plus the adaptation of a custom-made template, the replacement of the extensions that block (form, gallery, editor) or the clean-up after a known vulnerability: suspicious accounts removed, patched version.',
         isHighlighted: false,
@@ -57,7 +59,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'Joomla 3 or a website to rebuild: the move takes several steps (3.10, 4.4, 5.4, then 6) or a transfer of the content into a fresh Joomla 6. The price is announced after the free diagnosis, before any work.',
       'Maintenance: monthly updates and monitoring for €100 a month, with no minimum term.',
-      'Net prices, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France and Europe.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France and Europe.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Base package',
@@ -227,7 +229,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How does payment work?',
         answer:
-          'The diagnosis is free, the price is announced in writing before the work, and the invoice is paid by bank transfer. Net prices, VAT not applicable. No subscription required: monthly maintenance is an option you can cancel whenever you want.',
+          'The diagnosis is free, the price is announced in writing before the work, and the invoice is paid by bank transfer. Prices exclude VAT (20% in France). No subscription required: monthly maintenance is an option you can cancel whenever you want.',
       },
     ],
   },

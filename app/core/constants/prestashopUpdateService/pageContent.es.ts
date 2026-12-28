@@ -39,14 +39,15 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Actualización de una tienda que mantiene su versión',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ sin IVA`,
+        priceIncludingTax: `468${NBSP}€ con IVA`,
         description: `Para una tienda que ya está en PrestaShop${NBSP}8 o 9: PHP, módulos y tema actualizados, módulos de pago y envío revisados, un pedido de prueba, copia de seguridad e informe incluidos. No es el precio de pasar de 1.7 a 8 o 9.`,
         isHighlighted: false,
         link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Mantenimiento después de la actualización',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones mensuales de PrestaShop, de los módulos y de PHP, copias de seguridad comprobadas, vigilancia, según lo que haya que seguir. Sin permanencia.',
         isHighlighted: false,
@@ -56,7 +57,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
     notes: [
       `Actualización de PrestaShop${NBSP}1.7 a 8 o 9: presupuesto después del diagnóstico. Cuando demasiados módulos no existen para la versión objetivo, el presupuesto muestra dos opciones con su precio, y tú eliges.`,
       'Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi tienda',
     highlightLabel: 'Siempre el primer paso',
@@ -199,7 +200,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         question: `¿Cuánto cuesta actualizar una tienda PrestaShop${NBSP}1.7?`,
-        answer: `La primera opinión es gratuita. El paso de 1.7 a 8 o 9 se presupuesta después del diagnóstico, porque depende del tema, del número de módulos y de los overrides. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de PHP, de los módulos y del tema de una tienda que mantiene su versión cuesta 390${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. El paso de 1.7 a 8 o 9 se presupuesta después del diagnóstico, porque depende del tema, del número de módulos y de los overrides. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de PHP, de los módulos y del tema de una tienda que mantiene su versión cuesta 390${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'Mi tienda en 1.7 todavía funciona: ¿por qué cambiar?',

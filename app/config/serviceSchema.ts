@@ -23,10 +23,13 @@ export type SchemaServiceDefinition = {
   areaServed?: string[]
 }
 
+/** A price before VAT: `price` for a fixed price, `minPrice` for a price "from". */
 export type SchemaPriceSpecification = {
   '@type': 'PriceSpecification'
-  minPrice: number
+  price?: number
+  minPrice?: number
   priceCurrency: 'EUR'
+  valueAddedTaxIncluded: false
 }
 
 export type SchemaServiceOffer = {
@@ -53,7 +56,7 @@ export type SchemaService = {
 }
 
 /**
- * Builds one offer of a service: a fixed price, or a starting price published as a price specification.
+ * Builds one offer of a service: a free offer, a fixed price, or a starting price; paid prices are declared before VAT.
  * @param {SchemaServiceOfferDefinition} offer - The offer.
  * @param {string} pageUrl - Address of the service page.
  * @returns {SchemaServiceOffer} The Offer JSON-LD.
@@ -63,18 +66,33 @@ function buildServiceOffer(offer: SchemaServiceOfferDefinition, pageUrl: string)
     return {
       '@type': 'Offer',
       name: offer.name,
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: offer.price, priceCurrency: 'EUR' },
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        minPrice: offer.price,
+        priceCurrency: 'EUR',
+        valueAddedTaxIncluded: false,
+      },
       priceCurrency: 'EUR',
       url: pageUrl,
     }
   }
-  return {
+  const fixedPriceOffer: SchemaServiceOffer = {
     '@type': 'Offer',
     name: offer.name,
     price: offer.price,
     priceCurrency: 'EUR',
     url: pageUrl,
   }
+
+  if (offer.price > 0) {
+    fixedPriceOffer.priceSpecification = {
+      '@type': 'PriceSpecification',
+      price: offer.price,
+      priceCurrency: 'EUR',
+      valueAddedTaxIncluded: false,
+    }
+  }
+  return fixedPriceOffer
 }
 
 /**

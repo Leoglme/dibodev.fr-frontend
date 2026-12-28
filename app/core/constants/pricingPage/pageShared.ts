@@ -2,7 +2,7 @@ import type { LocationQueryRaw } from 'vue-router'
 import type { DibodevPricingLineId, DibodevPricingLineSource } from '~/core/types/DibodevPricingPage'
 
 /** Day the prices of the page were last checked against the pages that publish them. */
-export const PRICING_PAGE_UPDATED_ON: string = '2026-12-21'
+export const PRICING_PAGE_UPDATED_ON: string = '2026-12-28'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const PRICING_PAGE_PATH: string = '/tarifs'

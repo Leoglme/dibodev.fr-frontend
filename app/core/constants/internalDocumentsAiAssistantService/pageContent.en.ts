@@ -47,14 +47,14 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_EN: DibodevUpdateServi
       },
       {
         title: 'AI assistant on your documents',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'An assistant that answers from a clearly defined set of documents, citing the source, with each person’s access rights. This is the starting price; more document sources or finer access rights are priced as options.',
         isHighlighted: false,
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: hosting, updates when an AI model changes, review of the questions left unanswered, fixes. Otherwise, the code and the access are yours.',
         isHighlighted: false,
@@ -65,7 +65,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_EN: DibodevUpdateServi
       'The usage of the AI model is not included in these prices: it is paid directly to the model provider, on an account in your name, according to the number of questions.',
       'If the assistant in your office suite is enough, I tell you so in the first opinion: you do not need any development.',
       'These are guide prices, not a quote: the price of your assistant is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',
@@ -211,7 +211,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_EN: DibodevUpdateServi
       {
         question: 'Who can build an AI assistant that answers my employees’ questions from our internal documents?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom AI assistants for small and medium businesses, remotely, anywhere in France. The assistant answers your employees from your procedures, technical sheets, standard contracts or knowledge base, cites the document and the passage it used, respects each person’s access rights and says when it does not know. I am trained in artificial intelligence and data at Epitech (MSc Pro, 2022-2025) and I have been building AI chats in production for PrePeers since April 2026. The first opinion is free, within 48 hours, by email, and an assistant costs from €2,500, on a quote by options. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom AI assistants for small and medium businesses, remotely, anywhere in France. The assistant answers your employees from your procedures, technical sheets, standard contracts or knowledge base, cites the document and the passage it used, respects each person’s access rights and says when it does not know. I am trained in artificial intelligence and data at Epitech (MSc Pro, 2022-2025) and I have been building AI chats in production for PrePeers since April 2026. The first opinion is free, within 48 hours, by email, and an assistant costs from €2,500, on a quote by options. Prices exclude VAT (20% in France).',
       },
       {
         question: 'How does the assistant find the answer, and can it make one up?',

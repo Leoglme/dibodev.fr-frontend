@@ -45,7 +45,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Herramienta de reservas a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Desde la solicitud en línea hasta la agenda del equipo, pasando por el calendario, el presupuesto y el anticipo. Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa. Se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Complemento conectado a tu programa',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu programa actual ya hace lo esencial y falta una pieza: el formulario de solicitud, el presupuesto con opciones o el anticipo. Una pequeña herramienta a medida cubre ese hueco y se conecta a él, cuando lo permite. Pagada una sola vez.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Una tarifa o una opción la cambias sin mí; una evolución más importante se presupuesta aparte. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       'Si alquilas una sola sala, con franjas sencillas, seguramente basta con un programa del mercado: te lo diré en la primera opinión, y no necesitarás un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después del primer intercambio.',
       `Las comisiones del proveedor de pago no están incluidas: corren de tu cuenta, en una cuenta a tu nombre. Por ejemplo, Stripe Francia muestra 1,5${NBSP}% + 0,25${NBSP}€ por pago con una tarjeta estándar del Espacio Económico Europeo (página leída el 28 de diciembre de 2026).`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mis salas',
     highlightLabel: 'Siempre el primer paso',
@@ -223,7 +223,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       {
         question:
           '¿Quién puede desarrollar una herramienta de reservas para la privatización de nuestras salas y espacios?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, Francia, desarrolla herramientas de reservas a medida para la privatización de salas y espacios, a distancia, en toda Francia: solicitud en línea, calendario por espacio, presupuesto con opciones, anticipo pagado en línea, recordatorios y agenda del equipo. Una herramienta a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de los proyectos, con presupuesto por opciones; un complemento conectado al programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, Francia, desarrolla herramientas de reservas a medida para la privatización de salas y espacios, a distancia, en toda Francia: solicitud en línea, calendario por espacio, presupuesto con opciones, anticipo pagado en línea, recordatorios y agenda del equipo. Una herramienta a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de los proyectos, con presupuesto por opciones; un complemento conectado al programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Qué programa usar para gestionar las solicitudes de privatización y los anticipos?',

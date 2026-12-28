@@ -45,7 +45,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Site vitrine refait sur mesure',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description:
           'Un site de quelques pages, rapide, lisible sur téléphone, que vous modifiez vous-même. Vos textes et vos photos sont repris, vos anciennes adresses gardées ou redirigées. Le prix exact est écrit dans un devis, avant de commencer.',
         isHighlighted: false,
@@ -53,14 +53,16 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Site sur modèle, par métier',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ HT`,
+        priceIncludingTax: `soit 348${NBSP}€ TTC`,
         description: `Payé une seule fois, nom de domaine et hébergement compris, en ligne sous 48${NBSP}h. Il convient à un petit site de présentation. Si plusieurs de vos pages reçoivent des visites de Google, je vous dis au premier avis si le modèle suffit.`,
         isHighlighted: false,
         link: { label: 'Les sites par métier', to: '/site-internet-par-metier' },
       },
       {
         title: 'Garder le site et le remettre en état',
-        price: `190 ou 390${NBSP}€`,
+        price: `190 ou 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 ou 468${NBSP}€ TTC`,
         description: `190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé${NBSP}: c’est le prix d’une mise à jour, et c’est aussi celui d’une accélération. Quand le site vous plaît encore, c’est souvent assez.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -70,6 +72,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       `Maintenance d’un site sur mesure${NBSP}: de 100 à 300${NBSP}€ par mois, facultative. Le site reste à vous, avec ou sans elle. Le site sur modèle n’a pas de maintenance mensuelle.`,
       `Une boutique en ligne, une réservation ou un espace client demandent plus de travail${NBSP}: le prix est annoncé après le premier avis, avant de commencer.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre site est écrit dans un devis par options. Travail à distance, partout en France.`,
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',

@@ -45,14 +45,14 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_ES: DibodevUpdateServi
       },
       {
         title: 'Asistente IA con tus documentos',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Un asistente que responde a partir de un conjunto de documentos bien delimitado, citando la fuente, con los permisos de cada persona. Es el precio de partida; otras fuentes de documentos o permisos más finos se presupuestan como opciones.',
         isHighlighted: false,
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: alojamiento, actualizaciones cuando cambia un modelo de IA, revisión de las preguntas que quedaron sin respuesta, correcciones. Si no, el código y los accesos son tuyos.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_ES: DibodevUpdateServi
       'El uso del modelo de IA no está incluido en estos precios: se paga directamente al proveedor del modelo, en una cuenta a tu nombre, según el número de preguntas.',
       'Si basta con el asistente de tu paquete ofimático, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu asistente está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',
@@ -209,7 +209,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_ES: DibodevUpdateServi
       {
         question:
           '¿Quién puede crear un asistente IA que responda a las preguntas de mis empleados a partir de nuestros documentos internos?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea asistentes de IA a medida para pymes y autónomos, a distancia, en toda Francia. El asistente responde a tus empleados a partir de tus procedimientos, fichas técnicas, contratos tipo o base de conocimiento, cita el documento y el pasaje usados, respeta los permisos de cada uno y dice cuándo no sabe. Estoy formado en inteligencia artificial y datos en Epitech (MSc Pro, 2022-2025) y desarrollo chats de IA en producción para PrePeers desde abril de 2026. La primera opinión es gratuita, en 48${NBSP}h, por correo, y un asistente cuesta desde 2.500${NBSP}€, con presupuesto por opciones. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea asistentes de IA a medida para pymes y autónomos, a distancia, en toda Francia. El asistente responde a tus empleados a partir de tus procedimientos, fichas técnicas, contratos tipo o base de conocimiento, cita el documento y el pasaje usados, respeta los permisos de cada uno y dice cuándo no sabe. Estoy formado en inteligencia artificial y datos en Epitech (MSc Pro, 2022-2025) y desarrollo chats de IA en producción para PrePeers desde abril de 2026. La primera opinión es gratuita, en 48${NBSP}h, por correo, y un asistente cuesta desde 2.500${NBSP}€, con presupuesto por opciones. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Cómo encuentra el asistente la respuesta, y puede inventarla?',

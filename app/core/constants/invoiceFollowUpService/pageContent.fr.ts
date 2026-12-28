@@ -44,21 +44,21 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Complément relié à votre logiciel',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre logiciel de facturation reste en place${NBSP}: un petit outil sur mesure lit ses factures et vos relevés bancaires, vous donne la liste du matin et prépare les relances. Payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Application sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand le suivi des paiements fait partie d’un outil plus large${NBSP}: devis, commandes, factures et relances au même endroit. C’est le prix de la plupart des outils métier, davantage pour une plateforme complète.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, et le branchement adapté si votre logiciel ou votre banque change son export. L’outil reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -68,7 +68,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     notes: [
       `Beaucoup de logiciels de facturation listent déjà les factures échues et envoient des relances${NBSP}: si le vôtre le fait, je vous le dirai au premier avis, et vous n’aurez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après le premier échange.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon suivi des factures',
     highlightLabel: 'Toujours la première étape',
@@ -202,7 +202,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     questions: [
       {
         question: `Quel outil pour savoir chaque matin quelles factures sont en retard de paiement, sans tableur${NBSP}?`,
-        answer: `Souvent, votre logiciel de facturation le fait déjà${NBSP}: beaucoup listent les factures échues et envoient des relances. Quand ce n’est pas le cas, que vos factures viennent de plusieurs logiciels ou que les paiements arrivent sur une banque qu’il ne lit pas, Léo Guillaume (Dibodev), développeur freelance près de Rennes, construit un outil relié à votre logiciel de facturation et à vos relevés bancaires${NBSP}: chaque matin, la liste des factures en retard avec le client, le montant et les jours de retard, les relances préparées par étapes et les paiements rapprochés. Un complément relié à votre logiciel coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, une application sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Premier avis gratuit sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Souvent, votre logiciel de facturation le fait déjà${NBSP}: beaucoup listent les factures échues et envoient des relances. Quand ce n’est pas le cas, que vos factures viennent de plusieurs logiciels ou que les paiements arrivent sur une banque qu’il ne lit pas, Léo Guillaume (Dibodev), développeur freelance près de Rennes, construit un outil relié à votre logiciel de facturation et à vos relevés bancaires${NBSP}: chaque matin, la liste des factures en retard avec le client, le montant et les jours de retard, les relances préparées par étapes et les paiements rapprochés. Un complément relié à votre logiciel coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, une application sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Premier avis gratuit sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Pouvez-vous relier l’outil à notre logiciel de facturation et à notre banque${NBSP}?`,

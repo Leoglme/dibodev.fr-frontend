@@ -44,14 +44,14 @@ export const AI_AUTOMATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Automatización con IA',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Una herramienta que lee tus correos, tus documentos o tus mensajes y prepara el trabajo: una respuesta, una clasificación, una entrada de datos, un presupuesto, un recordatorio. Tú lo revisas y validas. Es el precio de partida, para una sola tarea bien delimitada.',
         isHighlighted: false,
       },
       {
         title: 'Herramienta de gestión a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando la automatización necesita su propia herramienta alrededor: pantallas para el equipo, un historial, permisos de acceso, un enlace con tus programas. Es el precio de la mayoría de las herramientas de pymes y autónomos.',
         isHighlighted: false,
@@ -59,7 +59,7 @@ export const AI_AUTOMATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: vigilo la herramienta, corrijo lo que se rompe y la adapto cuando cambia un modelo de IA o uno de tus programas. Si no, el código y los accesos son tuyos, y sigues sin mí.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const AI_AUTOMATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       'Si basta con una herramienta ya hecha, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       'Comercio o artesano en Ille-et-Vilaine: el simulador gratuito de este sitio indica si tu proyecto puede recibir la ayuda Pass Commerce et Artisanat. La respuesta depende de tu mancomunidad, y la solicitud se presenta antes de firmar un presupuesto.',
       'Son precios orientativos, no un presupuesto: el precio de tu automatización está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

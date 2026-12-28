@@ -40,20 +40,22 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       },
       {
         title: 'Réparation du formulaire',
-        price: `À partir de 190${NBSP}€`,
+        price: `À partir de 190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Recherche de l’endroit où le message se perd, correction (envoi par SMTP authentifié, adresse d’expéditeur, extension, reCAPTCHA), copie des messages gardée dans le site quand c’est possible, envois de test et compte rendu écrit.`,
         isHighlighted: false,
       },
       {
         title: 'Réglage de SPF, DKIM et DMARC',
-        price: `90${NBSP}€, prix fixe`,
+        price: `90${NBSP}€ HT, prix fixe`,
+        priceIncludingTax: `soit 108${NBSP}€ TTC`,
         description: `Quand les messages partent bien mais sont rejetés ou classés en spam${NBSP}: les trois réglages de votre nom de domaine, chez votre hébergeur et chez chaque logiciel qui envoie en votre nom, avec mails de test.`,
         isHighlighted: false,
         link: { label: 'L’offre mails en spam et ses prix', to: '/mails-en-spam-spf-dkim-dmarc' },
       },
       {
         title: 'Maintenance du site',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Mises à jour, sauvegardes, surveillance et corrections chaque mois, y compris un envoi de test du formulaire, pour que la panne ne revienne pas sans que personne ne s’en aperçoive.`,
         isHighlighted: false,
         link: { label: 'L’offre maintenance et ses prix', to: '/maintenance-site-internet-application' },
@@ -62,7 +64,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
     notes: [
       `Réparation d’un formulaire de contact${NBSP}: à partir de 190${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -189,7 +191,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       },
       {
         question: `Combien coûte la réparation d’un formulaire de contact${NBSP}?`,
-        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour vous situer${NBSP}: le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe, quand les messages partent mais arrivent en spam${NBSP}; la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour vous situer${NBSP}: le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe, quand les messages partent mais arrivent en spam${NBSP}; la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Votre prix est écrit dans un devis par options, avant toute modification. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Comment savoir si mon formulaire marche encore${NBSP}?`,

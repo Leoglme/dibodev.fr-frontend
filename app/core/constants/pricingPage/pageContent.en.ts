@@ -5,25 +5,25 @@ import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 export const PRICING_PAGE_EN: DibodevPricingPageContent = {
   numberLocale: 'en-GB',
   meta: {
-    title: 'Freelance developer prices 2026: websites, software, AI',
+    title: 'Freelance developer prices 2027: websites, software, AI',
     description:
-      'All the prices of Léo Guillaume (Dibodev) on 21 December 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
+      'All the prices of Léo Guillaume (Dibodev) on 28 December 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
     serviceName: 'Websites, custom software and AI automation, updates and takeovers of existing projects',
   },
   breadcrumbLabel: 'Pricing',
   shareImage: {
-    titleLines: ['Prices 2026', 'websites, software, AI'],
-    highlight: 'Prices 2026',
+    titleLines: ['Prices 2027', 'websites, software, AI'],
+    highlight: 'Prices 2027',
     subtitle: 'Fixed prices, announced before the work starts',
     badge: 'Free quote',
-    alt: '2026 prices of Léo Guillaume, freelance developer: websites, software, AI and one-off jobs, at a fixed price',
+    alt: '2027 prices of Léo Guillaume, freelance developer: websites, software, AI and one-off jobs, at a fixed price',
   },
   hero: {
-    titlePart1: 'Freelance developer prices in 2026: ',
+    titlePart1: 'Freelance developer prices in 2027: ',
     titleHighlight1: 'websites, software, AI',
     titlePart2: ' and one-off jobs',
     description:
-      'I am Léo Guillaume, a freelance developer in Saint-Erblon, near Rennes, France: I work remotely, at a fixed price, and the price is announced before the work starts. Dibodev’s prices go from €90, the starting price for setting up a business address in Gmail, to €15,000, the top of the range for custom business software. At Dibodev, the first conversation and the quote are free, and prices are net: VAT not applicable (art. 293 B of the French tax code).',
+      'I am Léo Guillaume, a freelance developer in Saint-Erblon, near Rennes, France: I work remotely, at a fixed price, and the price is announced before the work starts. Dibodev’s prices go from €90, the starting price for setting up a business address in Gmail, to €15,000, the top of the range for custom business software. At Dibodev, the first conversation and the quote are free, and prices exclude VAT (20% in France).',
     ctaText: 'Ask for a free quote',
     secondaryCtaText: 'See all prices',
     reassurances: ['Price announced before the work', 'First conversation and quote are free', 'Remote work'],
@@ -49,7 +49,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'PHP and WordPress update, showcase site',
             coverage:
               'Backup off the server, test on a copy, PHP version changed at the host, WordPress, theme and plugins updated, written report.',
-            price: '€190',
+            price: '€190 excl. VAT (€228 incl. VAT)',
             priceCondition: 'Fixed price, after a free diagnosis.',
             linkLabel: 'The PHP update offer',
           },
@@ -58,7 +58,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'PHP update, online shop or heavy site',
             coverage:
               'The showcase site package, plus the many plugins, the payment and delivery modules, and a test of an order and of the forms.',
-            price: '€390',
+            price: '€390 excl. VAT (€468 incl. VAT)',
             priceCondition: 'Fixed price, after a free diagnosis.',
             linkLabel: 'The PHP update offer',
           },
@@ -67,7 +67,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'PHP update, business software or intranet',
             coverage:
               'Audit of the code and its dependencies, upgrade of PHP and of the framework, tests on a copy, assisted launch in production.',
-            price: 'From €690',
+            price: 'From €690 excl. VAT',
             priceCondition: 'Quoted after a conversation.',
             linkLabel: 'The PHP update offer',
           },
@@ -76,7 +76,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Move to Joomla 6, simple upgrade',
             coverage:
               'A Joomla 4 or 5 site whose template and extensions follow Joomla 6: backup, test on a copy, PHP 8.3 then Joomla 6, pages and forms checked, written report.',
-            price: '€190',
+            price: '€190 excl. VAT (€228 incl. VAT)',
             priceCondition: 'Fixed price, after a free diagnosis.',
             linkLabel: 'The Joomla offer',
           },
@@ -85,7 +85,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Move to Joomla 6, template or extensions to rework',
             coverage:
               'The basic package, plus the adaptation of a custom-made template, the replacement of the extensions that block, or the clean-up after a known vulnerability.',
-            price: '€390',
+            price: '€390 excl. VAT (€468 incl. VAT)',
             priceCondition: 'Joomla 3: price announced after the free diagnosis.',
             linkLabel: 'The Joomla offer',
           },
@@ -94,7 +94,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Speeding up a slow website, showcase site',
             coverage:
               'Measured on mobile before and after with PageSpeed Insights, compressed images, cache, heavy plugins removed or replaced, copy of the site before anything, written report.',
-            price: '€190',
+            price: '€190 excl. VAT (€228 incl. VAT)',
             priceCondition: 'Fixed price, after a free diagnosis. The PHP update, if needed, has its own price.',
             linkLabel: 'The speed-up offer',
           },
@@ -103,7 +103,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Speeding up a slow website, online shop or heavy site',
             coverage:
               'The showcase site package, plus the many plugins and a test order: the cart and the payment still work with the cache.',
-            price: '€390',
+            price: '€390 excl. VAT (€468 incl. VAT)',
             priceCondition: 'Fixed price, after a free diagnosis. The PHP update, if needed, has its own price.',
             linkLabel: 'The speed-up offer',
           },
@@ -112,7 +112,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Business address in Gmail, with forwarding',
             coverage:
               'Gmail stays free: forwarding created at the host, sending and receiving tests, SPF, DKIM and DMARC records checked, written report.',
-            price: 'From €90',
+            price: 'From €90 excl. VAT (€108 incl. VAT)',
             priceCondition: 'Starting price for one address; the final price is announced after the free diagnosis.',
             linkLabel: 'The business address offer',
           },
@@ -121,7 +121,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Business address in Gmail, with Google Workspace',
             coverage:
               'Gmail becomes a business account: domain name verified, addresses recreated, receiving switched to Google, sending authenticated and tested.',
-            price: 'From €190',
+            price: 'From €190 excl. VAT (€228 incl. VAT)',
             priceCondition: 'The Google Workspace subscription is paid separately, to Google.',
             linkLabel: 'The business address offer',
           },
@@ -130,7 +130,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Emails in spam: SPF, DKIM and DMARC setup',
             coverage:
               'Everything that sends in your name is listed: a single SPF, DKIM switched on in each software tool, DMARC, test emails and a written report.',
-            price: '€90',
+            price: '€90 excl. VAT (€108 incl. VAT)',
             priceCondition: 'Fixed price, after a free first opinion.',
             linkLabel: 'The emails-in-spam offer',
           },
@@ -139,7 +139,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Broken website: remote repair',
             coverage:
               'WordPress critical error, blank page, 500 error: copy of the site off the server, search for the cause, fix and written report.',
-            price: 'From €190',
+            price: 'From €190 excl. VAT (€228 incl. VAT)',
             priceCondition: 'The exact price is written in a quote after the free diagnosis: it depends on the cause.',
             linkLabel: 'The repair offer',
           },
@@ -164,7 +164,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Template website, by trade',
             coverage:
               'A website built from a template designed for a trade, with your texts, your photos and your contact details. Domain name and hosting included.',
-            price: '€290',
+            price: '€290 excl. VAT (€348 incl. VAT)',
             priceCondition: 'Paid once, with no monthly maintenance.',
             linkLabel: 'Websites by trade',
           },
@@ -173,7 +173,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Custom showcase website',
             coverage:
               'A showcase site of a few pages, fast and well referenced, that you update yourself. The code belongs to you.',
-            price: 'From €1,500',
+            price: 'From €1,500 excl. VAT',
             priceCondition: 'Fixed price, written in a free quote.',
             linkLabel: 'The websites and applications offer',
           },
@@ -189,7 +189,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             id: 'mobileApp',
             name: 'Mobile app',
             coverage: 'An iOS and Android app for your field teams or your customers.',
-            price: 'From €3,500',
+            price: 'From €3,500 excl. VAT',
             priceCondition: 'Fixed price, written in a free quote.',
             linkLabel: 'The mobile app offer',
           },
@@ -198,7 +198,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Business application, custom management software',
             coverage:
               'Scheduling, inventory, quotes and invoices, time tracking, online booking: a tool that replaces the Excel files.',
-            price: '€5,000 to €15,000',
+            price: '€5,000 to €15,000 excl. VAT',
             priceCondition: 'For most small business tools; more for a full platform.',
             linkLabel: 'The business software offer',
           },
@@ -207,7 +207,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Add-on connected to existing software',
             coverage:
               'A link between two software tools you keep, for example inventory and invoicing: export, automatic import or direct connection.',
-            price: '€2,500 to €7,000',
+            price: '€2,500 to €7,000 excl. VAT',
             priceCondition: 'Paid once, depending on what your two tools allow.',
             linkLabel: 'The offer to connect two software tools',
           },
@@ -222,7 +222,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             id: 'aiAutomation',
             name: 'Automation, AI assistant or small tool',
             coverage: 'A specific need: an automation, a dashboard or an AI integration in an existing tool.',
-            price: 'From €2,500',
+            price: 'From €2,500 excl. VAT',
             priceCondition: 'Fixed price, written in a free quote.',
             linkLabel: 'The websites and applications offer',
           },
@@ -248,7 +248,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Website taken over, to be updated',
             coverage:
               'A WordPress or Joomla site, or a PHP version to change: backup off the server, test on a copy, update, written report.',
-            price: '€190 to €390',
+            price: '€190 to €390 excl. VAT (€228 to €468 incl. VAT)',
             priceCondition: 'Depending on the size of the site and on what blocks.',
             linkLabel: 'The takeover offer',
           },
@@ -257,7 +257,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             name: 'Application built with an AI tool, securing',
             coverage:
               'For an application built with Lovable, Bolt, v0 or Cursor: database access rules, keys removed from the browser, backups, accounts and permissions.',
-            price: '€900 to €1,500',
+            price: '€900 to €1,500 excl. VAT',
             priceCondition: 'Three to seven days, after a free audit.',
             linkLabel: 'The AI-built application offer',
           },
@@ -265,7 +265,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             id: 'aiAppTakeover',
             name: 'Application built with an AI tool, takeover and launch',
             coverage: 'Blocking bugs fixed, duplicates removed, tests on the sensitive flows, clean deployment.',
-            price: '€2,500 to €6,000',
+            price: '€2,500 to €6,000 excl. VAT',
             priceCondition: 'Two to four weeks.',
             linkLabel: 'The AI-built application offer',
           },
@@ -281,7 +281,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             id: 'customMaintenance',
             name: 'Maintenance of a custom website or tool',
             coverage: 'Hosting, backups, updates and fixes. Larger improvements are quoted separately.',
-            price: '€100 to €300 per month',
+            price: '€100 to €300 per month excl. VAT',
             priceCondition: 'Depending on what there is to follow.',
             linkLabel: 'The maintenance offer',
           },
@@ -289,16 +289,16 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             id: 'monthlyFollowUp',
             name: 'Monthly follow-up of an updated website',
             coverage: 'Monthly updates and monitoring, after a PHP, WordPress or Joomla update.',
-            price: '€100 per month',
+            price: '€100 per month excl. VAT',
             priceCondition: 'No minimum term.',
             linkLabel: 'The PHP update offer',
           },
         ],
       },
     ],
-    vatNoteEmphasizedIntro: 'Prices net, VAT not applicable (art. 293 B of the French tax code).',
+    vatNoteEmphasizedIntro: 'Prices exclude VAT (20% in France).',
     vatNoteText:
-      'The amount shown is the amount of the invoice. The first conversation and the quote are free, and all the work is done remotely.',
+      'For the fixed prices of €90, €190, €290 and €390, the price with VAT is written next to it. The first conversation and the quote are free, and all the work is done remotely.',
   },
   included: {
     eyebrow: 'Always included',
@@ -426,7 +426,7 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
       {
         question: 'Are your prices with or without VAT?',
         answer:
-          'Dibodev’s prices are net prices: VAT not applicable (art. 293 B of the French tax code). On 29 November 2026, the amount shown on this page is therefore the amount of the invoice, with no VAT to add.',
+          'Dibodev’s prices are shown excluding VAT: since 21 December 2026, French VAT of 20% is added on the quote and on the invoice. For the fixed prices of €90, €190, €290 and €390, the price with VAT is written next to it: €108, €228, €348 and €468. A business in another EU country with a valid VAT number is invoiced without French VAT (reverse charge).',
       },
       {
         question: 'Are there costs after the launch?',

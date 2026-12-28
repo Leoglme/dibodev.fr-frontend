@@ -43,21 +43,21 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         title: 'Paiement relié à votre outil',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre site ou votre logiciel reste en place. J’y branche le paiement${NBSP}: la réservation, l’abonnement ou la facture passe à «${NBSP}payé${NBSP}» quand l’argent est encaissé, et l’information arrive dans votre logiciel de gestion s’il le permet. Payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Application avec paiement',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand il faut aussi construire l’outil autour${NBSP}: réservation, espace client, gestion des abonnés, factures. C’est le prix de la plupart des outils métier, davantage pour une plateforme complète. Il est fixé dans le devis avant de commencer.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, et le branchement adapté si le prestataire de paiement change le sien. L’outil reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -70,6 +70,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePag
       `Frais par prélèvement, lus le même jour. GoCardless, offre Standard${NBSP}: 1${NBSP}% + 0,20${NBSP}€, plafonnés à 2${NBSP}€ en zone euro, prix hors TVA. Stripe et Mollie${NBSP}: 0,35${NBSP}€ par prélèvement SEPA.`,
       `Les autres cartes (professionnelles, premium, étrangères) coûtent souvent plus cher${NBSP}: regardez la page de tarifs du prestataire avant de choisir. Ces frais sont à votre charge, en plus du développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre projet est écrit dans le devis par options. Intervention à distance, partout en France.`,
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     ],
     ctaLabel: 'Décrire mon besoin',
     highlightLabel: 'Toujours la première étape',

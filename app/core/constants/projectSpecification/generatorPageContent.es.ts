@@ -165,28 +165,29 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_ES: DibodevProjectSpecificatio
     offers: [
       {
         title: 'Web con plantilla',
-        price: '290 € una sola vez',
+        price: '290 € sin IVA, una sola vez',
+        priceIncludingTax: '348 € con IVA',
         description:
           'Dominio y alojamiento incluidos. Para esta web no hace falta pliego de condiciones: basta con una llamada de 30 minutos.',
         isHighlighted: false,
       },
       {
         title: 'Web a medida',
-        price: 'Desde 1500 €',
+        price: 'Desde 1500 € sin IVA',
         description:
           'Diseño único, reserva de citas, presupuestos o tienda online: el precio depende de tu pliego de condiciones.',
         isHighlighted: true,
       },
       {
         title: 'IA y automatización',
-        price: 'Desde 2500 €',
+        price: 'Desde 2500 € sin IVA',
         description:
           'Una tarea repetitiva en manos de la IA: clasificación de solicitudes, documentos que se rellenan solos, asistente.',
         isHighlighted: false,
       },
       {
         title: 'Software de gestión',
-        price: '5000 a 15 000 €',
+        price: '5000 a 15 000 € sin IVA',
         description:
           'A precio cerrado, tras una primera conversación gratuita. Una app móvil se presupuesta aparte, a partir de tu pliego de condiciones.',
         isHighlighted: false,
@@ -194,7 +195,7 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_ES: DibodevProjectSpecificatio
     ],
     notes: [
       'Mantenimiento de 100 a 300 € al mes, si lo quieres.',
-      'Precios netos: IVA no aplicable (artículo 293 B del Código General de Impuestos francés).',
+      'Precios sin IVA (20 % en Francia).',
       'Eres propietario de la web, del código y del dominio.',
     ],
     ctaLabel: 'Pedir un presupuesto',

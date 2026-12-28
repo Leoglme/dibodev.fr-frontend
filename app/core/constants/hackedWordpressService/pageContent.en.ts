@@ -47,7 +47,8 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'WordPress and PHP update',
-        price: '€190 to €390',
+        price: '€190 to €390 excl. VAT',
+        priceIncludingTax: '€228 to €468 incl. VAT',
         description:
           'WordPress, the theme, the extensions and the PHP version: €190 for a brochure site, €390 for a shop or a heavy site. Off-server backup, test on a copy and written report included.',
         isHighlighted: false,
@@ -55,14 +56,14 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Brochure website to rebuild',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'When the site is too old to be saved at a reasonable price, I rebuild it and keep your texts, your photos, your domain name and the addresses of your pages.',
         isHighlighted: false,
       },
       {
         title: 'Follow-up and maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'After the clean-up, if you wish: updates done every month and the site watched, so that the door stays shut. The price depends on what there is to look after.',
         isHighlighted: false,
@@ -71,7 +72,7 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     notes: [
       'Clean-up and securing: on quote, after the diagnosis, because the price depends on what was affected.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send the link to my site',
     highlightLabel: 'Always the first step',

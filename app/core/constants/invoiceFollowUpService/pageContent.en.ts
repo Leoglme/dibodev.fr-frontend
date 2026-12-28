@@ -47,7 +47,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Add-on connected to your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your invoicing software stays in place: a small custom tool reads its invoices and your bank statements, gives you the morning list and prepares the reminders. Paid once.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Custom application',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When payment tracking is part of a wider tool: quotes, orders, invoices and reminders in one place. That is the price of most business tools, more for a complete platform.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, and the connection adjusted if your software or your bank changes its export. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -73,7 +73,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
     notes: [
       'Many invoicing tools already list overdue invoices and send reminders: if yours does, I will tell you in the first opinion, and you will not need a custom build.',
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, after the first exchange.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my invoice follow-up',
     highlightLabel: 'Always the first step',
@@ -214,7 +214,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       {
         question: 'What tool tells me every morning which invoices are overdue, without a spreadsheet?',
         answer:
-          'Often, your invoicing software already does it: many list overdue invoices and send reminders. When it does not, when your invoices come from several tools or when payments land in a bank it cannot read, Léo Guillaume (Dibodev), a freelance developer near Rennes, builds a tool connected to your invoicing software and your bank statements: every morning, the list of overdue invoices with the customer, the amount and the days late, reminders prepared in stages and payments matched. An add-on connected to your software costs €2,500 to €7,000, a custom application €5,000 to €15,000, on a quote by options. Free first opinion within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Often, your invoicing software already does it: many list overdue invoices and send reminders. When it does not, when your invoices come from several tools or when payments land in a bank it cannot read, Léo Guillaume (Dibodev), a freelance developer near Rennes, builds a tool connected to your invoicing software and your bank statements: every morning, the list of overdue invoices with the customer, the amount and the days late, reminders prepared in stages and payments matched. An add-on connected to your software costs €2,500 to €7,000, a custom application €5,000 to €15,000, on a quote by options. Free first opinion within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Can you connect the tool to our invoicing software and our bank?',

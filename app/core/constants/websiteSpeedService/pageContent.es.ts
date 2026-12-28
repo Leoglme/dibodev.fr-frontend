@@ -39,14 +39,15 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aceleración',
-        price: `190 o 390${NBSP}€`,
+        price: `190 o 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 o 468${NBSP}€ con IVA`,
         description: `190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada, precio fijo anunciado después del diagnóstico. Incluido: la medición antes y después, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos, una copia de la web y el informe escrito. La actualización de PHP, si hace falta, tiene su propio precio.`,
         isHighlighted: false,
         link: { label: 'La actualización de PHP y sus precios', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Web corporativa que rehacer',
-        price: `Desde 1500${NBSP}€`,
+        price: `Desde 1500${NBSP}€ sin IVA`,
         description:
           'Cuando la web es demasiado antigua o demasiado pesada para acelerarla a un precio razonable, la rehago conservando tus textos, tus fotos, tu dominio y las direcciones de tus páginas.',
         isHighlighted: false,
@@ -54,7 +55,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Seguimiento y mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Después de la aceleración, si quieres: las actualizaciones hechas cada mes y una vigilancia de la web, para que siga siendo rápida. El precio depende de lo que haya que seguir.',
         isHighlighted: false,
@@ -63,7 +64,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       `Aceleración: precio fijo, anunciado después del diagnóstico gratuito y antes de cualquier cambio. Una licencia de pago, por ejemplo para un plugin de caché, corre a tu cargo.`,
       `Aparte, con un precio indicado en el diagnóstico: la actualización de PHP (190 o 390${NBSP}€), y con presupuesto un tema o un constructor de páginas que sustituir, código a medida o un cambio de hosting.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -197,7 +198,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: '¿Cuánto cuesta acelerar una web lenta?',
-        answer: `La aceleración cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada: un precio fijo, anunciado después del diagnóstico gratuito y antes de cualquier cambio. Incluye la medición antes y después, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos, una copia de la web antes de nada y el informe escrito. Si la lentitud viene también de una versión antigua de PHP, la actualización tiene su propio precio, 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta después de 100 a 300${NBSP}€ al mes, si quieres. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La aceleración cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada: un precio fijo, anunciado después del diagnóstico gratuito y antes de cualquier cambio. Incluye la medición antes y después, las imágenes comprimidas, la caché, los plugins pesados retirados o sustituidos, una copia de la web antes de nada y el informe escrito. Si la lentitud viene también de una versión antigua de PHP, la actualización tiene su propio precio, 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta después de 100 a 300${NBSP}€ al mes, si quieres. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'Mi web va muy lenta desde que mi hosting cambió de servidor. ¿Quién puede mirarla?',

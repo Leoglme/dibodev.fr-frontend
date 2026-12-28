@@ -46,7 +46,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mobile app',
-        price: 'From €3,500',
+        price: 'From €3,500 excl. VAT',
         description:
           'An app for your volunteers, on iPhone and Android, and on the web if you want, written once. This is the starting price, for clearly defined screens and features, such as the schedule and signing up for outings.',
         isHighlighted: false,
@@ -54,7 +54,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'App with a back office for the committee',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When there is also a full management space behind it: outings, memberships and their renewal, access rights, a history and exports. The price depends on the number of screens and rules, and it is set in the quote.',
         isHighlighted: false,
@@ -62,7 +62,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Add-on connected to your membership tool',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'When your membership tool does its job well and only one thing is missing: a small custom tool connected to it, if that tool allows it. You pay for it once.',
         isHighlighted: false,
@@ -73,7 +73,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'Afterwards, if you wish, maintenance (hosting, backups, updates and fixes) costs €100 to €300 per month depending on the tool. Keep that amount in mind before voting the budget: it comes back every year.',
       'For an app published in the stores, the Apple and Google fees come on top, paid directly to them, on accounts in the name of the nonprofit.',
       'These are guide prices, not a quote: the price of your app is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe our nonprofit',
     highlightLabel: 'Always the first step',
@@ -222,7 +222,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
         question:
           'Who can build a mobile app for the volunteers of our nonprofit: outing schedule, sign-ups and memberships?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds mobile apps for the volunteers of nonprofits, remotely, anywhere in France: outing schedule, one-tap sign-up, waiting list, reminders, memberships and a screen for the committee. A mobile app costs from €3,500, and €5,000 to €15,000 with a full back office; an add-on connected to software you already have costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email, and it says first whether an off-the-shelf tool is enough. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds mobile apps for the volunteers of nonprofits, remotely, anywhere in France: outing schedule, one-tap sign-up, waiting list, reminders, memberships and a screen for the committee. A mobile app costs from €3,500, and €5,000 to €15,000 with a full back office; an add-on connected to software you already have costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email, and it says first whether an off-the-shelf tool is enough. Prices exclude VAT (20% in France).',
       },
       {
         question: 'What is the best app to organise the volunteers of a nonprofit?',

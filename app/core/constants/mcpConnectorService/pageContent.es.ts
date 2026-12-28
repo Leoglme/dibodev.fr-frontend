@@ -45,14 +45,14 @@ export const MCP_CONNECTOR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Conector MCP a medida',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Un conector de solo lectura a un programa, a través de su API o de su base de datos, con el acceso propio de cada persona y el registro de las llamadas. Es el precio de partida, para una necesidad bien delimitada; las acciones (crear, modificar) se presupuestan como opciones.',
         isHighlighted: false,
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: alojamiento del conector, actualizaciones cuando cambian el protocolo o tu programa, correcciones, y revisión del registro cuando una respuesta no cuadra. Si no, el código y los accesos son tuyos.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       'Las suscripciones a Claude o a ChatGPT no están incluidas en estos precios: se pagan directamente a Anthropic o a OpenAI, a nombre de tu empresa.',
       'Si el editor de tu programa ya ofrece un conector que responde a tus preguntas, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu conector está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',
@@ -219,7 +219,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: '¿Quién puede crear un conector MCP para que Claude o ChatGPT lean los datos de mi programa?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea conectores MCP a medida para pymes y autónomos, a distancia, en toda Francia. El conector da a Claude o a ChatGPT un acceso controlado a los datos de tu programa: primero solo lectura, cada persona conectada con su propia cuenta, un registro de cada llamada. Estoy formado en inteligencia artificial y datos en Epitech (MSc Pro, 2022-2025) y desarrollo chats de IA en producción para PrePeers desde abril de 2026. La primera opinión es gratuita, en 48${NBSP}h, por correo, y un conector cuesta desde 2.500${NBSP}€, con presupuesto por opciones. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea conectores MCP a medida para pymes y autónomos, a distancia, en toda Francia. El conector da a Claude o a ChatGPT un acceso controlado a los datos de tu programa: primero solo lectura, cada persona conectada con su propia cuenta, un registro de cada llamada. Estoy formado en inteligencia artificial y datos en Epitech (MSc Pro, 2022-2025) y desarrollo chats de IA en producción para PrePeers desde abril de 2026. La primera opinión es gratuita, en 48${NBSP}h, por correo, y un conector cuesta desde 2.500${NBSP}€, con presupuesto por opciones. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Qué es un conector MCP?',

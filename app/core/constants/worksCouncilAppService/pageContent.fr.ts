@@ -44,21 +44,21 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Application CSE sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `L’application des salariés et l’espace de gestion des élus${NBSP}: informations, inscriptions, demandes, réservations, droits d’accès et exports. Le prix dépend du nombre d’écrans et de règles, et il est fixé dans le devis avant de commencer.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Complément à votre plateforme',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre plateforme fait l’essentiel et il manque une seule chose, par exemple le planning du logement de vacances${NBSP}: un petit outil sur mesure à côté, relié à elle si elle le permet, payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. L’application reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       `Une application web qui s’installe sur l’écran d’accueil du téléphone suffit souvent. S’il vous faut une application publiée chez Apple et Google, le repère affiché sur ce site est à partir de 3${NBSP}500${NBSP}€ pour des écrans et des fonctions bien délimités, et de 5${NBSP}000 à 15${NBSP}000${NBSP}€ avec un espace de gestion complet. Les frais des boutiques se paient en plus, directement à elles.`,
       `L’abonnement à une plateforme de billetterie n’est pas compris${NBSP}: vous le payez à la plateforme, si vous en gardez une.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre application est écrit dans le devis par options.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire notre CSE',
     highlightLabel: 'Toujours la première étape',
@@ -202,7 +202,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     questions: [
       {
         question: `Qui peut créer une application pour notre CSE${NBSP}: billetterie, avantages et informations pour les salariés${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des applications sur mesure pour les CSE, à distance, partout en France${NBSP}: informations, inscriptions aux activités, aides selon vos règles, demandes de remboursement, réservation des biens du CSE. Pour les billets à prix négociés, vous gardez une plateforme du marché et l’application y mène. Une application sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils, un complément à une plateforme déjà en place de 2${NBSP}500 à 7${NBSP}000${NBSP}€, et la maintenance de 100 à 300${NBSP}€ par mois si vous la voulez. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des applications sur mesure pour les CSE, à distance, partout en France${NBSP}: informations, inscriptions aux activités, aides selon vos règles, demandes de remboursement, réservation des biens du CSE. Pour les billets à prix négociés, vous gardez une plateforme du marché et l’application y mène. Une application sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils, un complément à une plateforme déjà en place de 2${NBSP}500 à 7${NBSP}000${NBSP}€, et la maintenance de 100 à 300${NBSP}€ par mois si vous la voulez. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Application CSE sur mesure ou plateforme du marché${NBSP}?`,

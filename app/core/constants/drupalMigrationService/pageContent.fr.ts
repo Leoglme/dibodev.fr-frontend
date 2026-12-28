@@ -43,20 +43,20 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Site vitrine refait',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Le site refait en WordPress ou sur mesure, plus simple à tenir à jour, en gardant vos textes, vos images, votre nom de domaine et les adresses de vos pages, avec des redirections 301 quand une adresse change.`,
         isHighlighted: false,
       },
       {
         title: 'Outil métier en application sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand Drupal${NBSP}7 sert d’outil interne (fiches, demandes, espace adhérents, suivi)${NBSP}: je le reconstruis en application web sur mesure et j’y reprends vos données.`,
         isHighlighted: false,
         link: { label: 'L’offre application sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance du nouveau site',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Mises à jour, sauvegardes vérifiées et surveillance chaque mois, pour ne plus se retrouver bloqué sur une version abandonnée. Sans engagement de durée.`,
         isHighlighted: false,
         link: { label: 'L’offre maintenance', to: '/maintenance-site-internet-application' },
@@ -65,7 +65,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     notes: [
       `Copie du site et inventaire des contenus et des modules${NBSP}: chiffrés dans le devis après le premier avis. Quand deux chemins se valent, le devis montre les deux avec leur prix, et vous choisissez.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre projet est écrit dans le devis par options, avant tout travail.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Travail à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Travail à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -199,7 +199,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         question: `Combien coûte la sortie de Drupal${NBSP}7${NBSP}?`,
-        answer: `Le premier avis est gratuit. Ensuite, le prix dépend du chemin, et il est écrit dans un devis par options${NBSP}: un site vitrine refait commence à 1${NBSP}500${NBSP}€, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, et la maintenance du nouveau site coûte de 100 à 300${NBSP}€ par mois. La migration vers un Drupal actuel se chiffre dans un devis par options après l’inventaire, parce que le prix dépend du nombre de types de contenus, de modules et de langues. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Ensuite, le prix dépend du chemin, et il est écrit dans un devis par options${NBSP}: un site vitrine refait commence à 1${NBSP}500${NBSP}€, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, et la maintenance du nouveau site coûte de 100 à 300${NBSP}€ par mois. La migration vers un Drupal actuel se chiffre dans un devis par options après l’inventaire, parce que le prix dépend du nombre de types de contenus, de modules et de langues. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Mon site en Drupal${NBSP}7 s’affiche encore${NBSP}: est-ce grave${NBSP}?`,

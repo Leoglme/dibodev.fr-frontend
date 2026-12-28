@@ -43,7 +43,8 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'WordPress and PHP update',
-        price: '€190 to €390',
+        price: '€190 to €390 excl. VAT',
+        priceIncludingTax: '€228 to €468 incl. VAT',
         description:
           'WordPress, the theme, the plugins and the PHP version: €190 for a brochure website, €390 for an online shop or a busy site. Off-server backup, test on a copy and written report included.',
         isHighlighted: false,
@@ -51,7 +52,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Business software, intranet, application',
-        price: 'From €690',
+        price: 'From €690 excl. VAT',
         description:
           'When a custom tool no longer starts after a version change: PHP and framework upgrade, tests on a copy, supported go-live.',
         isHighlighted: false,
@@ -59,7 +60,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Brochure website to rebuild',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'When the site is too old to be repaired at a reasonable price, I rebuild it and keep your texts, your photos, your domain name and the addresses of your pages.',
         isHighlighted: false,
@@ -68,7 +69,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'Repair of a broken website: from €190. The exact price is written in a quote after the diagnosis, because it depends on the cause.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change. Afterwards, if you wish, maintenance costs €100 to €300 per month.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -208,7 +209,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How much does it cost to repair a broken website?',
         answer:
-          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. To give you an idea, here are the prices I show for the closest services: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; the upgrade of business software, an intranet or an application starts at €690; a rebuilt brochure website starts at €1,500; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. To give you an idea, here are the prices I show for the closest services: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; the upgrade of business software, an intranet or an application starts at €690; a rebuilt brochure website starts at €1,500; maintenance costs €100 to €300 per month. Your price is written in a quote by options, before any change. Prices exclude VAT (20% in France).',
       },
       {
         question: '“There has been a critical error on this website”: what should I do first?',

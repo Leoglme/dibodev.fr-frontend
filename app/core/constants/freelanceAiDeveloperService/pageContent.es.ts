@@ -46,7 +46,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Asistente de IA, agente o automatización',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Una necesidad concreta y bien delimitada: responder a preguntas, preparar una tarea que se repite, leer documentos, conectar la IA a un programa. Es el precio de partida, el tuyo está escrito en el presupuesto.',
         isHighlighted: false,
@@ -54,7 +54,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Software de gestión con IA dentro',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando también hacen falta pantallas para el equipo, un historial y permisos de acceso. Es el precio de la mayoría de las herramientas para pymes, fijado en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -62,7 +62,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: alojamiento, copias de seguridad, correcciones y adaptación cuando cambia un modelo de IA. Si no, el código y los accesos son tuyos, y sigues sin mí.',
         isHighlighted: false,
@@ -73,6 +73,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       `Un complemento conectado a un programa que conservas cuesta de 2.500 a 7.000${NBSP}€, pagado una sola vez, según lo que permita ese programa.`,
       'El uso del modelo de IA no está incluido: se paga directamente al proveedor del modelo, en una cuenta a tu nombre, según el volumen.',
       'Son precios orientativos, no un presupuesto: el precio de tu proyecto está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
+      'Precios sin IVA (20 % en Francia).',
     ],
     ctaLabel: 'Describir mi necesidad',
     highlightLabel: 'Siempre el primer paso',

@@ -181,7 +181,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_EN: DibodevReliabilityPageContent 
       },
       {
         question: 'How is the price set?',
-        answer: `In a quote, after a first conversation: nothing starts before you agree. The first opinion is free, within 48 hours. As a guide, custom business software costs €5,000 to €15,000, an automation or an AI agent starts at €2,500, maintenance costs €100 to €300 per month, and on a daily rate, I charge €400 per day. Net prices, VAT not applicable (article 293 B of the French tax code).`,
+        answer: `In a quote, after a first conversation: nothing starts before you agree. The first opinion is free, within 48 hours. As a guide, custom business software costs €5,000 to €15,000, an automation or an AI agent starts at €2,500, maintenance costs €100 to €300 per month, and on a daily rate, I charge €400 per day. Prices exclude VAT (20% in France).`,
       },
     ],
   },

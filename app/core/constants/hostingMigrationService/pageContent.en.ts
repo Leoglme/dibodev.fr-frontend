@@ -43,7 +43,8 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Update before the move',
-        price: '€190 to €390',
+        price: '€190 to €390 excl. VAT',
+        priceIncludingTax: '€228 to €468 incl. VAT',
         description:
           'An old site may not run on the new host’s PHP version. WordPress, the theme, the plugins and PHP brought up to date: €190 for a brochure website, €390 for an online shop or a busy site.',
         isHighlighted: false,
@@ -51,7 +52,8 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Business email address in Gmail',
-        price: 'From €90',
+        price: 'From €90 excl. VAT',
+        priceIncludingTax: '€108 incl. VAT',
         description:
           'If you read your emails in Gmail, the move is the right time to sort this out: forwarding to Gmail from €90, or a switch to Google Workspace from €190, and your emails no longer depend on the website host.',
         isHighlighted: false,
@@ -59,7 +61,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Maintenance after the move',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates, backups, monitoring and fixes every month at the new host, if you no longer want to deal with it.',
         isHighlighted: false,
@@ -69,7 +71,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
     notes: [
       'Change of web host: by quote after a free first opinion, because the price depends on the size of the site and the number of mailboxes. The quote is fixed and written before I start.',
       'The subscription at the new host is paid to the host, in your name. For business software or an application, the upgrade starts at €690.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -211,7 +213,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       {
         question: 'How much does a change of web host cost?',
         answer:
-          'The first opinion is free. The move is priced by quote, because the price depends on the size of the site and the number of mailboxes; the quote is fixed and written before I start. To give you an idea, here are the prices I show for the services that often go with it: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; business software or an application starts at €690; a business email address in Gmail starts at €90; maintenance costs €100 to €300 per month. The subscription at the new host is paid to the host. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. The move is priced by quote, because the price depends on the size of the site and the number of mailboxes; the quote is fixed and written before I start. To give you an idea, here are the prices I show for the services that often go with it: the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site; business software or an application starts at €690; a business email address in Gmail starts at €90; maintenance costs €100 to €300 per month. The subscription at the new host is paid to the host. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Will my site be down during the change?',

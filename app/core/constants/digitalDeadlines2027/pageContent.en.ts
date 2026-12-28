@@ -184,7 +184,7 @@ export const DIGITAL_DEADLINES_2027_PAGE_CONTENT_EN: DibodevDigitalDeadlines2027
     intro: 'The price is shown when Dibodev has a service for it. Otherwise, you know who to ask.',
     nameColumnLabel: 'Deadline',
     actionColumnLabel: 'What to do',
-    providerColumnLabel: 'Who can do it, and at what price',
+    providerColumnLabel: 'Who can do it, and at what price (excl. VAT)',
     undatedCallout: {
       emphasizedIntro: 'What about WordPress or PrestaShop?',
       text: `WordPress publishes no end date per version: only the latest one is officially supported, so keep it up to date. For PrestaShop${NBSP}8.2, fixes will stop when PrestaShop${NBSP}10 is released. The end is announced, the date is not set.`,
@@ -196,7 +196,7 @@ export const DIGITAL_DEADLINES_2027_PAGE_CONTENT_EN: DibodevDigitalDeadlines2027
     eyebrow: 'Services and prices',
     title: 'What Dibodev can do for you',
     intro:
-      'I am Léo Guillaume, a freelance developer near Rennes, France. I work remotely, all over France. The first opinion is free, and the price is announced before any work starts.',
+      'I am Léo Guillaume, a freelance developer near Rennes, France. I work remotely, all over France. The first opinion is free, and the price is announced before any work starts. Prices exclude VAT (20% in France).',
     items: {
       phpUpdate: {
         title: 'Update PHP',

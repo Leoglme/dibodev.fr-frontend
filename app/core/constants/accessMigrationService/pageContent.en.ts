@@ -47,7 +47,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Custom web application',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'That is the price of most tools of small and medium businesses. It depends on the number of screens, users and links with your other software, and it is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Add-on connected to off-the-shelf software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'When off-the-shelf software does most of what the database did, and there is still a gap to fill: a small custom tool connected to that software, paid once.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. Larger changes are priced separately. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -73,7 +73,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     notes: [
       'If your database does something very common (invoices, stock, scheduling, customer file), I will tell you in the first opinion whether off-the-shelf software is enough: you do not necessarily need a custom build.',
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, after seeing the database.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my Access database',
     highlightLabel: 'Always the first step',
@@ -223,7 +223,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         question:
           'Our business runs on an old Access database (or a large Excel workbook with macros): who can replace it with a web app, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, replaces Access databases and Excel macro workbooks with web applications, remotely, anywhere in France. I carry over the tables and the data, the most used forms and reports, I add per-person access rights and automatic backups, and the tool opens in a browser. Custom business software costs €5,000 to €15,000 for most tools of small and medium businesses, on a quote by options. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, replaces Access databases and Excel macro workbooks with web applications, remotely, anywhere in France. I carry over the tables and the data, the most used forms and reports, I add per-person access rights and automatic backups, and the tool opens in a browser. Custom business software costs €5,000 to €15,000 for most tools of small and medium businesses, on a quote by options. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Has Microsoft abandoned Access?',

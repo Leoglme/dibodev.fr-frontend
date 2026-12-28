@@ -44,13 +44,13 @@ export const MAINTENANCE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance d’un site ou d’un outil sur mesure',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Hébergement, sauvegardes, mises à jour et corrections. Les évolutions plus importantes sont chiffrées à part. Le prix dépend de ce qu’il y a à suivre.`,
         isHighlighted: false,
       },
       {
         title: 'Suivi mensuel d’un site mis à jour',
-        price: `100${NBSP}€ par mois`,
+        price: `100${NBSP}€ HT par mois`,
         description:
           'Mises à jour mensuelles et surveillance, après une mise à jour de PHP, de WordPress ou de Joomla. Sans engagement de durée.',
         isHighlighted: false,
@@ -58,7 +58,8 @@ export const MAINTENANCE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Remise à jour avant le suivi',
-        price: `190 ou 390${NBSP}€`,
+        price: `190 ou 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 ou 468${NBSP}€ TTC`,
         description: `Quand le site a pris du retard, on le remet à jour une fois avant de le suivre${NBSP}: mise à jour de PHP et de WordPress, 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé. Sauvegarde hors du serveur, test sur une copie, compte rendu écrit.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
@@ -67,7 +68,7 @@ export const MAINTENANCE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     notes: [
       `Ce que la maintenance ne couvre pas${NBSP}: une nouvelle fonction, une évolution importante ou une refonte. Elles se chiffrent à part, par devis, avant d’être commencées.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix mensuel de votre maintenance est écrit dans le devis par options, avant toute intervention.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Demander un premier avis',
     highlightLabel: 'Toujours la première étape',
@@ -201,7 +202,7 @@ export const MAINTENANCE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Combien coûte la maintenance d’un site internet par mois${NBSP}?`,
-        answer: `Chez Dibodev, la maintenance d’un site ou d’un outil sur mesure coûte de 100 à 300${NBSP}€ par mois, selon ce qu’il y a à suivre. Après une mise à jour de PHP, de WordPress ou de Joomla, le suivi mensuel coûte 100${NBSP}€ par mois, sans engagement de durée. Si le site doit d’abord être remis à jour, la mise à jour de PHP et de WordPress coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Chez Dibodev, la maintenance d’un site ou d’un outil sur mesure coûte de 100 à 300${NBSP}€ par mois, selon ce qu’il y a à suivre. Après une mise à jour de PHP, de WordPress ou de Joomla, le suivi mensuel coûte 100${NBSP}€ par mois, sans engagement de durée. Si le site doit d’abord être remis à jour, la mise à jour de PHP et de WordPress coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Que comprend un forfait de maintenance, et qu’est-ce qui n’est pas compris${NBSP}?`,

@@ -11,6 +11,7 @@ export type DibodevPricingOfferLink = {
  * @type {DibodevPricingOffer}
  * @property {string} title - What the offer covers.
  * @property {string} price - Price or price range, already formatted.
+ * @property {string} priceIncludingTax - The same price with VAT, shown under the price; set on the small fixed or starting prices only.
  * @property {string} description - What is included and what makes the price vary.
  * @property {boolean} isHighlighted - Whether the card gets the emphasised (violet) border.
  * @property {DibodevPricingOfferLink | null} link - Optional link under the description, towards a related page.
@@ -18,6 +19,7 @@ export type DibodevPricingOfferLink = {
 export type DibodevPricingOffer = {
   title: string
   price: string
+  priceIncludingTax?: string
   description: string
   isHighlighted: boolean
   link?: DibodevPricingOfferLink | null

@@ -44,21 +44,22 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Votre maquette en site sur mesure',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Un site vitrine de quelques pages, rapide, construit d’après votre maquette et que vous mettez à jour vous-même. Le code est à vous. Le prix exact est écrit dans un devis, avant de commencer.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
       },
       {
         title: 'Site sur modèle, par métier',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ HT`,
+        priceIncludingTax: `soit 348${NBSP}€ TTC`,
         description: `Payé une seule fois, nom de domaine et hébergement compris, en ligne sous 48${NBSP}h. Le dessin est celui du modèle, pas celui de votre maquette${NBSP}: vos textes, vos photos et votre couleur y sont repris.`,
         isHighlighted: false,
         link: { label: 'Les sites par métier', to: '/site-internet-par-metier' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Pour un site sur mesure${NBSP}: hébergement, sauvegardes, mises à jour et petites évolutions, selon le site. Elle est facultative${NBSP}: le site reste à vous, avec ou sans maintenance.`,
         isHighlighted: false,
         link: { label: 'L’offre de maintenance', to: '/maintenance-site-internet-application' },
@@ -67,7 +68,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     notes: [
       `Une boutique en ligne, une réservation ou un espace client dessinés dans la maquette demandent plus de travail${NBSP}: le prix est annoncé après le premier avis, avant de commencer.`,
       `Le site sur modèle n’a pas de maintenance mensuelle. Pour un site sur mesure, le nom de domaine et l’hébergement sont pris à votre nom, et leur coût est précisé dans le devis.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Travail à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Travail à distance, partout en France.`,
     ],
     ctaLabel: 'Montrer ma maquette',
     highlightLabel: 'Toujours la première étape',
@@ -186,7 +187,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     questions: [
       {
         question: `J’ai fait la maquette de mon site avec une IA. Qui peut en faire un vrai site pour un petit budget${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, part de votre maquette telle qu’elle est (image, fichier HTML ou lien) et en fait un vrai site en ligne, à distance, partout en France. Un site vitrine sur mesure construit d’après la maquette commence à 1${NBSP}500${NBSP}€. Si le budget est plus petit, un site sur modèle coûte 290${NBSP}€ une seule fois, nom de domaine et hébergement compris, mais avec le dessin du modèle. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et le prix est annoncé avant de commencer. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, part de votre maquette telle qu’elle est (image, fichier HTML ou lien) et en fait un vrai site en ligne, à distance, partout en France. Un site vitrine sur mesure construit d’après la maquette commence à 1${NBSP}500${NBSP}€. Si le budget est plus petit, un site sur modèle coûte 290${NBSP}€ une seule fois, nom de domaine et hébergement compris, mais avec le dessin du modèle. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et le prix est annoncé avant de commencer. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `ChatGPT m’a fait le code de mon site, comment le mettre en ligne${NBSP}?`,

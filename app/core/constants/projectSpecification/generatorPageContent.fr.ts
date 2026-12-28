@@ -161,25 +161,26 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_FR: DibodevProjectSpecificatio
     offers: [
       {
         title: 'Site sur modèle',
-        price: `290${NBSP}€ une seule fois`,
+        price: `290${NBSP}€ HT, une seule fois`,
+        priceIncludingTax: `soit 348${NBSP}€ TTC`,
         description: `Nom de domaine et hébergement compris. Pour ce site-là, pas besoin de cahier des charges${NBSP}: un appel de 30${NBSP}minutes suffit.`,
         isHighlighted: false,
       },
       {
         title: 'Site sur mesure',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Design unique, prise de rendez-vous, devis ou boutique en ligne${NBSP}: le prix suit votre cahier des charges.`,
         isHighlighted: true,
       },
       {
         title: 'IA et automatisation',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `Une tâche répétitive confiée à l’IA${NBSP}: tri des demandes, document rempli tout seul, assistant.`,
         isHighlighted: false,
       },
       {
         title: 'Application métier',
-        price: `5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'Au forfait, après un premier échange gratuit. Une application mobile se chiffre sur devis, à partir de votre cahier des charges.',
         isHighlighted: false,
@@ -187,7 +188,7 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_FR: DibodevProjectSpecificatio
     ],
     notes: [
       `Maintenance de 100 à 300${NBSP}€ par mois, si vous la voulez.`,
-      `Prix nets${NBSP}: TVA non applicable (article 293${NBSP}B du CGI).`,
+      `Prix hors taxes (HT)${NBSP}: TVA de 20${NBSP}% en plus.`,
       'Vous êtes propriétaire du site, du code et du nom de domaine.',
     ],
     ctaLabel: 'Demander un devis',

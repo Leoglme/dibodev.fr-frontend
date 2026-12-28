@@ -142,7 +142,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_FR: DibodevAiAppCheckQuizWording = {
       title: 'À sécuriser avant d’aller plus loin',
       explanation:
         'Vos données ou vos utilisateurs méritent une vérification rapide des accès, des clés et des sauvegardes. En général quelques jours de travail, sans toucher à ce qui marche.',
-      price: `900 à 1${NBSP}500${NBSP}€`,
+      price: `900 à 1${NBSP}500${NBSP}€ HT`,
       priceSuffix: 'au forfait, après l’audit gratuit',
       nextStep: 'Mise en sécurité en 3 à 7 jours',
       leadBudget: `Mise en sécurité, 900 à 1${NBSP}500${NBSP}€`,
@@ -151,7 +151,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_FR: DibodevAiAppCheckQuizWording = {
       title: 'Une reprise s’impose',
       explanation:
         'Plusieurs signaux s’additionnent : données sensibles, utilisateurs réels, corrections en boucle ou code hors de votre contrôle. Il faut sécuriser, puis stabiliser, avant toute nouvelle fonction.',
-      price: `2${NBSP}500 à 6${NBSP}000${NBSP}€`,
+      price: `2${NBSP}500 à 6${NBSP}000${NBSP}€ HT`,
       priceSuffix: 'au forfait, après l’audit gratuit',
       nextStep: 'Reprise et mise en production en 2 à 4 semaines',
       leadBudget: `Reprise, 2${NBSP}500 à 6${NBSP}000${NBSP}€`,
@@ -163,8 +163,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_FR: DibodevAiAppCheckQuizWording = {
   firstOpinionLabel: 'Premier avis',
   firstOpinionValue: `Sous 48${NBSP}h`,
   nextStepLabel: 'Ensuite',
-  priceFootnote:
-    'Prix nets, TVA non applicable (article 293 B du CGI). Chaque étape a un prix fixe, annoncé avant de commencer.',
+  priceFootnote: `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Chaque étape a un prix fixe, annoncé avant de commencer.`,
   priceFootnoteLinkLabel: 'Voir les formules',
   adviceTitle: 'Ce que je vérifierais en premier',
   advice: {

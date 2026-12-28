@@ -46,14 +46,14 @@ export const AI_AUTOMATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Automation with AI',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'A tool that reads your emails, your documents or your messages and prepares the work: a reply, a filing, an entry, a quote, a reminder. You read it over and you approve. This is the starting price, for one clearly defined task.',
         isHighlighted: false,
       },
       {
         title: 'Custom business tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the automation needs its own tool around it: screens for the team, a history, access rights, a link with your software. This is the price of most tools for small and medium businesses.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const AI_AUTOMATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: I watch the tool, fix what breaks and adapt it when an AI model or one of your software tools changes. Otherwise, the code and the access are yours, and you carry on without me.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const AI_AUTOMATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'If a ready-made tool is enough, I tell you so in the first opinion: you do not need any development.',
       'Shop or craft business in Ille-et-Vilaine: the free simulator on this site tells you whether your project can be supported by the Pass Commerce et Artisanat. The answer depends on your local authority, and the application is filed before any quote is signed.',
       'These are guide prices, not a quote: the price of your automation is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

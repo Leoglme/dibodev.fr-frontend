@@ -42,14 +42,16 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Keep your free Gmail',
-        price: 'From €90',
+        price: 'From €90 excl. VAT',
+        priceIncludingTax: '€108 incl. VAT',
         description:
           'I set up, with your host, the forwarding of your business address to your Gmail, I check that emails arrive and do not go to spam, and I show you where to write with your business address. No subscription. You receive as before, and you keep writing with your business address from Gmail: “Send mail as” stays.',
         isHighlighted: true,
       },
       {
         title: 'Move your Gmail to Google Workspace',
-        price: 'From €190',
+        price: 'From €190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Your Gmail becomes a business account: same mailbox, same emails, and you keep writing with your business address. I verify your domain name, I recreate your addresses, I switch receiving over to Google, I set up sending authentication and I test. The Google subscription (€6.80 to €8.10 excl. VAT per month and per mailbox) is paid to Google, in your name.',
         isHighlighted: false,
@@ -57,7 +59,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
     ],
     notes: [
       '“From”: the starting price is for one address, on a domain name you have access to. It goes up with the number of addresses, the emails sent by your website (forms, online store) and the settings to fix. The final price is announced after the diagnosis, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my address',
     highlightLabel: 'To keep your habits as they are',
@@ -243,7 +245,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         question: 'How does payment work?',
         answer:
-          'A free diagnosis, a price announced before the work, then an invoice afterwards, paid by bank transfer. Prices net, VAT not applicable. The Google Workspace subscription, if you take it, is in your name and is paid directly to Google.',
+          'A free diagnosis, a price announced before the work, then an invoice afterwards, paid by bank transfer. Prices exclude VAT (20% in France). The Google Workspace subscription, if you take it, is in your name and is paid directly to Google.',
       },
     ],
   },

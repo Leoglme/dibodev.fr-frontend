@@ -44,7 +44,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Application mobile',
-        price: `À partir de 3${NBSP}500${NBSP}€`,
+        price: `À partir de 3${NBSP}500${NBSP}€ HT`,
         description:
           'Une application pour vos bénévoles, sur iPhone et Android, et sur le web si vous le voulez, écrite une seule fois. C’est le prix de départ, pour des écrans et des fonctions bien délimités, par exemple le planning et l’inscription aux sorties.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const VOLUNTEER_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Application avec l’espace du bureau',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand il y a aussi un espace de gestion complet derrière${NBSP}: les sorties, les adhésions et leur renouvellement, les droits de chacun, un historique et des exports. Le prix dépend du nombre d’écrans et de règles, et il est fixé dans le devis.`,
         isHighlighted: false,
         link: { label: 'L’offre application sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Complément relié à votre outil d’adhésion',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Quand votre outil d’adhésion fait bien son travail et qu’il manque une seule chose${NBSP}: un petit outil sur mesure relié à lui, si cet outil le permet. Il est payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
@@ -69,7 +69,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       `Ensuite, si vous le souhaitez, la maintenance (hébergement, sauvegardes, mises à jour et corrections) coûte de 100 à 300${NBSP}€ par mois selon l’outil. Pensez à ce montant avant de voter le budget${NBSP}: il revient chaque année.`,
       `Pour une application publiée dans les boutiques, les frais d’Apple et de Google se paient en plus, directement à eux, sur des comptes au nom de l’association.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre application est écrit dans le devis par options, avant tout développement.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire notre association',
     highlightLabel: 'Toujours la première étape',
@@ -209,7 +209,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: `Qui peut créer une application mobile pour les bénévoles de notre association${NBSP}: planning des sorties, inscriptions et adhésions${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des applications mobiles pour les bénévoles d’associations, à distance, partout en France${NBSP}: planning des sorties, inscription en un geste, liste d’attente, rappels, adhésions et écran pour le bureau. Une application mobile coûte à partir de 3${NBSP}500${NBSP}€, et de 5${NBSP}000 à 15${NBSP}000${NBSP}€ avec un espace de gestion complet${NBSP}; un complément relié à un logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et il dit d’abord si un outil du marché suffit. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des applications mobiles pour les bénévoles d’associations, à distance, partout en France${NBSP}: planning des sorties, inscription en un geste, liste d’attente, rappels, adhésions et écran pour le bureau. Une application mobile coûte à partir de 3${NBSP}500${NBSP}€, et de 5${NBSP}000 à 15${NBSP}000${NBSP}€ avec un espace de gestion complet${NBSP}; un complément relié à un logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et il dit d’abord si un outil du marché suffit. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Quelle application pour organiser les bénévoles d’une association${NBSP}?`,

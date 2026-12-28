@@ -43,7 +43,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Custom brochure website',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'A site of a few pages, fast, that you update yourself: your content moved over, every old address redirected, the code yours. The exact price is written in a quote, after a first exchange.',
         isHighlighted: false,
@@ -51,7 +51,8 @@ export const WIX_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Template website, by trade',
-        price: '€290',
+        price: '€290 excl. VAT',
+        priceIncludingTax: '€348 incl. VAT',
         description:
           'Paid once, domain name and hosting included, online within 48 hours. You change your texts, photos and prices from a simple editor. One template per trade, and one that suits all the others.',
         isHighlighted: false,
@@ -59,7 +60,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'For a custom website: hosting, backups, updates and small changes, depending on the site. It is optional: the site stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -69,7 +70,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'If your Wix site suits you and only one detail bothers you, I will tell you so in the first opinion: you do not necessarily need to rebuild it.',
       'These are guide prices, not a quote: the price of your site is written in the quote by options, after a first exchange. The template website has no monthly maintenance.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my Wix site',
     highlightLabel: 'Always the first step',
@@ -212,7 +213,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How much does it cost to rebuild a Wix website?',
         answer:
-          'The first opinion is free. A custom brochure website starts at €1,500, with the exact price written in a quote after a first exchange, because it depends on the number of pages, posts and products to move over. For the small website of a tradesperson or a shop, the template website costs €290 paid once, domain name and hosting included, online within 48 hours. Maintenance of a custom website is optional and costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A custom brochure website starts at €1,500, with the exact price written in a quote after a first exchange, because it depends on the number of pages, posts and products to move over. For the small website of a tradesperson or a shop, the template website costs €290 paid once, domain name and hosting included, online within 48 hours. Maintenance of a custom website is optional and costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Wix or a website built by a freelancer: which is better for a tradesperson?',

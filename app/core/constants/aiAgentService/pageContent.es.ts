@@ -44,14 +44,14 @@ export const AI_AGENT_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Agente IA o chatbot a medida',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Un asistente que responde a partir de tus documentos y tus reglas, en un canal (chat de la web, correo o WhatsApp), y que pasa el relevo a una persona cuando no sabe. Es el precio de partida, para una necesidad bien delimitada.',
         isHighlighted: false,
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: reviso las conversaciones en las que el asistente se atascó, actualizo lo que sabe, corrijo lo que se rompe y lo adapto cuando cambia un modelo de IA. Si no, el código y los accesos son tuyos.',
         isHighlighted: false,
@@ -62,7 +62,7 @@ export const AI_AGENT_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       'En WhatsApp, los mensajes que envía la empresa también se pagan aparte, a Meta, según el tipo de mensaje y el país del destinatario (documentación oficial de WhatsApp Business Platform, leída el 6 de diciembre de 2026).',
       'Si basta con un formulario o con el chat de un programa que ya tienes, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu asistente está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

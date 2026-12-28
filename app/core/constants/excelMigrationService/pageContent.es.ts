@@ -44,7 +44,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Aplicación web a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa. Depende del número de pantallas, de equipos, de reglas que recuperar y de importaciones que prever, y se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -52,7 +52,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complemento conectado a un programa del mercado',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Cuando un programa que ya tienes hace lo esencial, y el Excel solo sirve para cubrir un hueco: una pequeña herramienta a medida conectada a ese programa, pagada una sola vez.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
     notes: [
       `Si tu archivo lo usa un solo equipo y casi no tiene macros, te diré en la primera opinión si basta con Microsoft${NBSP}365: no necesitas forzosamente un desarrollo.`,
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después de ver el archivo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi archivo Excel',
     highlightLabel: 'Siempre el primer paso',
@@ -213,7 +213,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       {
         question:
           '¿Quién puede sustituir nuestro Excel con macros, compartido entre varios equipos, por una aplicación web?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, sustituye archivos Excel con macros compartidos entre varios equipos por aplicaciones web, a distancia, en toda Francia. Parto del archivo existente y mantengo sus reglas: una sola base en lugar de las copias que circulan, permisos según el papel de cada uno, el historial de los cambios, la importación de las exportaciones de tu ERP y la exportación a Excel. Un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas, con presupuesto por opciones; un complemento conectado a un programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, sustituye archivos Excel con macros compartidos entre varios equipos por aplicaciones web, a distancia, en toda Francia. Parto del archivo existente y mantengo sus reglas: una sola base en lugar de las copias que circulan, permisos según el papel de cada uno, el historial de los cambios, la importación de las exportaciones de tu ERP y la exportación a Excel. Un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas, con presupuesto por opciones; un complemento conectado a un programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question:

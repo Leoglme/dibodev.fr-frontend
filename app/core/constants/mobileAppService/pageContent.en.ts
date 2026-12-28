@@ -46,7 +46,7 @@ export const MOBILE_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mobile app',
-        price: 'From €3,500',
+        price: 'From €3,500 excl. VAT',
         description:
           'An app for your team or your customers, on iPhone and Android, and on the web if you want, written once. This is the starting price, for an app with clearly defined screens and features.',
         isHighlighted: false,
@@ -54,7 +54,7 @@ export const MOBILE_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'App with a full management back office',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the mobile app also has its management software behind it: a space for the office, accounts and access rights, a history, exports, a link with your software. This is the price of most business apps for small and medium businesses.',
         isHighlighted: false,
@@ -62,7 +62,7 @@ export const MOBILE_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: I watch the app, fix what breaks and update it when Apple, Google or your software change their rules. Otherwise, the code and the access are yours, and you carry on without me.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const MOBILE_APP_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'The store fees are not included in these prices: they are paid to Apple and Google, on accounts in your name. On 6 December 2026, the official Apple page states 99 US dollars per membership year for the developer program (price varies by region), and the official Google Play help a one-time registration fee of 25 US dollars.',
       'If a web app that installs on the home screen is enough, I tell you so in the first opinion: it costs less and goes through no store.',
       'These are guide prices, not a quote: the price of your app is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

@@ -43,14 +43,14 @@ export const MCP_CONNECTOR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Custom MCP connector',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'A read-only connector to one piece of software, through its API or its database, with each person’s own sign-in and a log of the calls. This is the starting price, for a clearly defined need; actions (create, update) are priced as options.',
         isHighlighted: false,
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: hosting of the connector, updates when the protocol or your software changes, fixes, and a look at the log when an answer seems off. Otherwise, the code and the access are yours.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'Claude or ChatGPT subscriptions are not included in these prices: they are paid directly to Anthropic or OpenAI, in your company’s name.',
       'If the publisher of your software already offers a connector that answers your questions, I tell you so in the first opinion: you do not need any development.',
       'These are guide prices, not a quote: the price of your connector is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',
@@ -218,7 +218,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'Who can build an MCP connector so that Claude or ChatGPT can read the data in my software?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom MCP connectors for small and medium businesses, remotely, anywhere in France. The connector gives Claude or ChatGPT controlled access to the data of your software: read-only first, each person signing in with their own account, a log of every call. I am trained in artificial intelligence and data at Epitech (MSc Pro, 2022-2025) and I have been building AI chats in production for PrePeers since April 2026. The first opinion is free, within 48 hours, by email, and a connector costs from €2,500, on a quote by options. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom MCP connectors for small and medium businesses, remotely, anywhere in France. The connector gives Claude or ChatGPT controlled access to the data of your software: read-only first, each person signing in with their own account, a log of every call. I am trained in artificial intelligence and data at Epitech (MSc Pro, 2022-2025) and I have been building AI chats in production for PrePeers since April 2026. The first opinion is free, within 48 hours, by email, and a connector costs from €2,500, on a quote by options. Prices exclude VAT (20% in France).',
       },
       {
         question: 'What is an MCP connector?',

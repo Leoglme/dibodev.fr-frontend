@@ -43,21 +43,22 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_FR: DibodevUpdateServicePage
       },
       {
         title: 'Réparation de la connexion',
-        price: `À partir de 190${NBSP}€`,
+        price: `À partir de 190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Copie des fichiers et de la base, vérification des identifiants et du serveur de base de données, réparation des tables si besoin, contrôle du site et de l’administration, compte rendu écrit. Prix exact dans le devis, après le diagnostic.`,
         isHighlighted: false,
         link: { label: 'Le dépannage de site en panne', to: '/depannage-site-internet' },
       },
       {
         title: 'Logiciel métier, intranet, application',
-        price: `Dès 690${NBSP}€`,
+        price: `Dès 690${NBSP}€ HT`,
         description: `Quand c’est un outil sur mesure en PHP qui ne joint plus sa base de données, souvent après un changement de serveur ou de version${NBSP}: diagnostic, correction, tests sur une copie, remise en service accompagnée.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Suivi et maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Après la réparation, si vous le souhaitez${NBSP}: les mises à jour faites chaque mois, une sauvegarde des fichiers et de la base rangée hors du serveur et vérifiée, et un œil sur la place occupée par la base.`,
         isHighlighted: false,
         link: { label: 'L’offre de maintenance', to: '/maintenance-site-internet-application' },
@@ -66,7 +67,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_FR: DibodevUpdateServicePage
     notes: [
       `Réparation d’un site en panne${NBSP}: à partir de 190${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification. Si la panne vient d’un site trop ancien, la mise à jour de WordPress et de PHP coûte de 190 à 390${NBSP}€.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -190,7 +191,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_FR: DibodevUpdateServicePage
       },
       {
         question: `Combien coûte la réparation d’une erreur de connexion à la base de données${NBSP}?`,
-        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour un logiciel métier, un intranet ou une application en PHP, l’intervention commence à 690${NBSP}€. Si le site est trop ancien, la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. La maintenance coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Pour un logiciel métier, un intranet ou une application en PHP, l’intervention commence à 690${NBSP}€. Si le site est trop ancien, la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. La maintenance coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Ai-je perdu mon site et mes données${NBSP}?`,

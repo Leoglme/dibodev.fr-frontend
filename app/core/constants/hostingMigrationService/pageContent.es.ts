@@ -39,21 +39,23 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Actualización antes de la mudanza',
-        price: `De 190 a 390${NBSP}€`,
+        price: `De 190 a 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 a 468${NBSP}€ con IVA`,
         description: `Una web antigua puede no funcionar con la versión de PHP del nuevo hosting. WordPress, el tema, los plugins y PHP actualizados: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada.`,
         isHighlighted: false,
         link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Correo profesional en Gmail',
-        price: `Desde 90${NBSP}€`,
+        price: `Desde 90${NBSP}€ sin IVA`,
+        priceIncludingTax: `108${NBSP}€ con IVA`,
         description: `Si lees tus correos en Gmail, la mudanza es el buen momento para resolverlo: reenvío a Gmail desde 90${NBSP}€, o paso a Google Workspace desde 190${NBSP}€, y tus correos ya no dependen del hosting de la web.`,
         isHighlighted: false,
         link: { label: 'La oferta correo profesional en Gmail', to: '/es/correo-profesional-gmail' },
       },
       {
         title: 'Mantenimiento después de la mudanza',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones, copias de seguridad, vigilancia y correcciones cada mes en el nuevo hosting, si ya no quieres ocuparte de ello.',
         isHighlighted: false,
@@ -63,7 +65,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
     notes: [
       'Cambio de hosting: con presupuesto tras una primera opinión gratuita, porque el precio depende del tamaño de la web y del número de buzones. El presupuesto es fijo y está escrito antes de empezar.',
       `La suscripción al nuevo hosting se paga al hosting, a tu nombre. Para un software de gestión o una aplicación, la actualización empieza en 690${NBSP}€.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -202,7 +204,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         question: '¿Cuánto cuesta un cambio de hosting?',
-        answer: `La primera opinión es gratuita. La mudanza se hace con presupuesto, porque el precio depende del tamaño de la web y del número de buzones; el presupuesto es fijo y está escrito antes de empezar. Para que te sitúes, estos son los precios que muestro para las intervenciones que suelen acompañarla: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; un software de gestión o una aplicación empieza en 690${NBSP}€; el correo profesional en Gmail empieza en 90${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. La suscripción al nuevo hosting se paga al hosting. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La mudanza se hace con presupuesto, porque el precio depende del tamaño de la web y del número de buzones; el presupuesto es fijo y está escrito antes de empezar. Para que te sitúes, estos son los precios que muestro para las intervenciones que suelen acompañarla: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; un software de gestión o una aplicación empieza en 690${NBSP}€; el correo profesional en Gmail empieza en 90${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. La suscripción al nuevo hosting se paga al hosting. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Mi web se cortará durante el cambio?',

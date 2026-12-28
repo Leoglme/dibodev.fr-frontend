@@ -45,7 +45,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aplicación móvil',
-        price: `Desde 3.500${NBSP}€`,
+        price: `Desde 3.500${NBSP}€ sin IVA`,
         description:
           'Una aplicación para tus voluntarios, en iPhone y Android, y en la web si quieres, escrita una sola vez. Es el precio de partida, para pantallas y funciones bien delimitadas, por ejemplo el calendario y la inscripción a las salidas.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aplicación con el espacio de la junta',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando hay también un espacio de gestión completo detrás: las salidas, los socios y su renovación, los permisos de cada uno, un historial y exportaciones. El precio depende del número de pantallas y de reglas, y se fija en el presupuesto.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Complemento conectado a tu herramienta de socios',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Cuando tu herramienta de socios hace bien su trabajo y solo falta una cosa: una pequeña herramienta a medida conectada a ella, si esa herramienta lo permite. Se paga una sola vez.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       `Después, si quieres, el mantenimiento (alojamiento, copias de seguridad, actualizaciones y correcciones) cuesta de 100 a 300${NBSP}€ al mes según la herramienta. Piensa en ese importe antes de votar el presupuesto: vuelve cada año.`,
       'Para una aplicación publicada en las tiendas, las tarifas de Apple y de Google se pagan aparte, directamente a ellos, en cuentas a nombre de la asociación.',
       'Son precios orientativos, no un presupuesto: el precio de tu aplicación está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir nuestra asociación',
     highlightLabel: 'Siempre el primer paso',
@@ -221,7 +221,7 @@ export const VOLUNTEER_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         question:
           '¿Quién puede crear una aplicación móvil para los voluntarios de nuestra asociación: calendario de salidas, inscripciones y altas de socios?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes (Francia), crea aplicaciones móviles para los voluntarios de asociaciones, a distancia, en toda Francia: calendario de salidas, inscripción con un toque, lista de espera, recordatorios, socios y una pantalla para la junta. Una aplicación móvil cuesta desde 3.500${NBSP}€, y de 5.000 a 15.000${NBSP}€ con un espacio de gestión completo; un complemento conectado a un programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo, y dice primero si basta con una herramienta del mercado. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes (Francia), crea aplicaciones móviles para los voluntarios de asociaciones, a distancia, en toda Francia: calendario de salidas, inscripción con un toque, lista de espera, recordatorios, socios y una pantalla para la junta. Una aplicación móvil cuesta desde 3.500${NBSP}€, y de 5.000 a 15.000${NBSP}€ con un espacio de gestión completo; un complemento conectado a un programa que ya tienes, de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo, y dice primero si basta con una herramienta del mercado. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Qué aplicación usar para organizar a los voluntarios de una asociación?',

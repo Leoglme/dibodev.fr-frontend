@@ -26,7 +26,7 @@ export const TRADE_WEBSITES_HUB_PAGE_EN: DibodevTradeWebsiteHubPageContent = {
     tradesCountLabel: 'trades',
     templatesCountLabel: 'website templates',
     priceValue: '€290',
-    priceLabel: 'paid once',
+    priceLabel: 'excl. VAT, paid once',
   },
   catalog: {
     anchorId: TRADE_WEBSITES_HUB_CATALOG_ANCHOR_ID,
@@ -115,7 +115,7 @@ export const TRADE_WEBSITES_HUB_PAGE_EN: DibodevTradeWebsiteHubPageContent = {
       {
         question: '€290, is that really everything?',
         answer:
-          'Yes for going online: the website, your domain name and hosting. You provide your texts and photos, or we write them together during a 30-minute call.',
+          'Yes for going online: the website, your domain name and hosting. You provide your texts and photos, or we write them together during a 30-minute call. This price excludes VAT: €348 with VAT.',
       },
       {
         question: 'Can I edit my website myself?',

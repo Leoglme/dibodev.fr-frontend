@@ -44,7 +44,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         title: 'Remettre en route un logiciel métier en PHP',
-        price: `À partir de 690${NBSP}€`,
+        price: `À partir de 690${NBSP}€ HT`,
         description:
           'Copie du code et de la base, remise en route sur une copie, remplacement de ce que PHP a retiré, configuration du nouveau serveur, montée de version de PHP et du framework s’il y en a un, mise en production accompagnée.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         title: 'Réécrire le logiciel',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand le code est trop ancien pour être réparé à un prix raisonnable${NBSP}: une application métier sur mesure qui reprend les règles et les données de l’ancien logiciel. C’est le prix de la plupart des outils métier, fixé dans un devis par options.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Mises à jour de PHP et des bibliothèques, sauvegardes vérifiées, surveillance et petites corrections, selon le logiciel. Sans engagement de durée. Le logiciel reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePag
     notes: [
       `Remise en route d’un logiciel métier en PHP${NBSP}: à partir de 690${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de l’âge du code, de sa taille et de ce qui bloque.`,
       `Ce sont des repères, pas un devis${NBSP}: quand réparer et réécrire sont tous deux possibles, le devis montre les deux options avec leur prix, et vous choisissez.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon logiciel',
     highlightLabel: 'Toujours la première étape',
@@ -201,7 +201,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         question: `Combien coûte la remise en route d’un vieux logiciel en PHP${NBSP}?`,
-        answer: `Le diagnostic est gratuit. Je remets en route un logiciel métier en PHP à partir de 690${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de l’âge du code, de sa taille et de ce qui bloque. Si le logiciel doit être réécrit, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils. Ensuite, si vous le souhaitez, la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le diagnostic est gratuit. Je remets en route un logiciel métier en PHP à partir de 690${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de l’âge du code, de sa taille et de ce qui bloque. Si le logiciel doit être réécrit, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils. Ensuite, si vous le souhaitez, la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Faut-il réparer notre vieux logiciel PHP ou le réécrire${NBSP}?`,

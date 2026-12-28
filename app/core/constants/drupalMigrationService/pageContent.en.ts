@@ -44,21 +44,21 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Rebuilt brochure website',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'The site rebuilt in WordPress or custom-made, easier to keep up to date, keeping your texts, your images, your domain name and your page addresses, with 301 redirects when an address changes.',
         isHighlighted: false,
       },
       {
         title: 'Business tool as a custom application',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description: `When Drupal${NBSP}7 is used as an internal tool (records, requests, members’ area, tracking): I rebuild it as a custom web application and bring your data into it.`,
         isHighlighted: false,
         link: { label: 'The custom application offer', to: '/en/custom-business-software-rennes' },
       },
       {
         title: 'Maintenance of the new site',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Updates, checked backups and monitoring every month, so you never get stuck on an abandoned version again. No minimum term.',
         isHighlighted: false,
@@ -68,7 +68,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     notes: [
       'Copy of the site and inventory of the content and modules: priced in the quote after the first opinion. When two paths are equally good, the quote shows both with their price, and you choose.',
       'These are guide prices, not a quote: the price of your project is written in the quote by options, before any work.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -213,7 +213,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       {
         question: `How much does it cost to move off Drupal${NBSP}7?`,
         answer:
-          'The first opinion is free. Then the price depends on the path, and it is written in a quote by options: a rebuilt brochure website starts at €1,500, a custom business application costs €5,000 to €15,000, and maintenance of the new site costs €100 to €300 per month. A migration to a current Drupal is priced in a quote by options after the inventory, because the price depends on the number of content types, modules and languages. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. Then the price depends on the path, and it is written in a quote by options: a rebuilt brochure website starts at €1,500, a custom business application costs €5,000 to €15,000, and maintenance of the new site costs €100 to €300 per month. A migration to a current Drupal is priced in a quote by options after the inventory, because the price depends on the number of content types, modules and languages. Prices exclude VAT (20% in France).',
       },
       {
         question: `My Drupal${NBSP}7 site still displays: is it serious?`,

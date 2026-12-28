@@ -39,21 +39,23 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Mise à jour avant le déménagement',
-        price: `De 190 à 390${NBSP}€`,
+        price: `De 190 à 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 à 468${NBSP}€ TTC`,
         description: `Un site ancien peut ne pas tourner sur la version de PHP du nouvel hébergeur. WordPress, le thème, les extensions et PHP mis à jour${NBSP}: 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Adresse professionnelle dans Gmail',
-        price: `À partir de 90${NBSP}€`,
+        price: `À partir de 90${NBSP}€ HT`,
+        priceIncludingTax: `soit 108${NBSP}€ TTC`,
         description: `Si vous lisez vos mails dans Gmail, le déménagement est le bon moment pour régler ce point${NBSP}: transfert vers Gmail à partir de 90${NBSP}€, ou passage à Google Workspace à partir de 190${NBSP}€, et vos mails ne dépendent plus de l’hébergeur du site.`,
         isHighlighted: false,
         link: { label: 'L’offre adresse pro dans Gmail', to: '/adresse-mail-professionnelle-gmail' },
       },
       {
         title: 'Maintenance après le déménagement',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Mises à jour, sauvegardes, surveillance et corrections chaque mois chez le nouvel hébergeur, si vous ne voulez plus vous en occuper.`,
         isHighlighted: false,
         link: { label: 'L’offre maintenance et ses prix', to: '/maintenance-site-internet-application' },
@@ -62,7 +64,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     notes: [
       `Changement d’hébergeur${NBSP}: sur devis après un premier avis gratuit, parce que le prix dépend de la taille du site et du nombre de boîtes mail. Le devis est fixe et écrit avant de commencer.`,
       `L’abonnement chez le nouvel hébergeur se paie à l’hébergeur, à votre nom. Pour un logiciel métier ou une application, la montée de version commence à 690${NBSP}€.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -187,7 +189,7 @@ export const HOSTING_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         question: `Combien coûte un changement d’hébergeur${NBSP}?`,
-        answer: `Le premier avis est gratuit. Le déménagement se fait sur devis, parce que le prix dépend de la taille du site et du nombre de boîtes mail${NBSP}; le devis est fixe et écrit avant de commencer. Pour vous situer, voici les prix que j’affiche pour les interventions qui l’accompagnent souvent${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un logiciel métier ou une application commence à 690${NBSP}€${NBSP}; l’adresse professionnelle dans Gmail commence à 90${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. L’abonnement chez le nouvel hébergeur se paie à l’hébergeur. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Le déménagement se fait sur devis, parce que le prix dépend de la taille du site et du nombre de boîtes mail${NBSP}; le devis est fixe et écrit avant de commencer. Pour vous situer, voici les prix que j’affiche pour les interventions qui l’accompagnent souvent${NBSP}: la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un logiciel métier ou une application commence à 690${NBSP}€${NBSP}; l’adresse professionnelle dans Gmail commence à 90${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. L’abonnement chez le nouvel hébergeur se paie à l’hébergeur. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Mon site va-t-il être coupé pendant le changement${NBSP}?`,

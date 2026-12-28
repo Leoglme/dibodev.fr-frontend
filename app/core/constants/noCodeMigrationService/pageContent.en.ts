@@ -47,7 +47,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Custom app',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'It replaces the tool: your data, the screens you really use, your rules, access rights per person. This is the price of most tools for small businesses. It depends on the number of screens and rules, and it is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Add-on plugged into your tool',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your tool does most of the job and one thing is missing: a link to your invoicing, a calculation, a document to produce, a screen for your customers. You keep the tool, and the add-on is paid once.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. Larger changes are priced separately. The app stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,6 +74,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       'With an add-on, you keep paying the subscription of your tool to its vendor. With a custom app, that subscription ends when you cancel it.',
       'What raises the price: several types of users with different rights, many automations to rebuild, untidy data, several software tools to connect.',
       'These are guide prices, not a quote: the price of your app is written in the quote by options. Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France).',
     ],
     ctaLabel: 'Describe our tool',
     highlightLabel: 'Always the first step',

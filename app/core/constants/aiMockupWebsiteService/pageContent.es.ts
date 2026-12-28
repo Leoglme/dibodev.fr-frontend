@@ -45,7 +45,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Tu maqueta en web a medida',
-        price: `Desde 1500${NBSP}€`,
+        price: `Desde 1500${NBSP}€ sin IVA`,
         description:
           'Una web corporativa de pocas páginas, rápida, construida a partir de tu maqueta y que actualizas tú. El código es tuyo. El precio exacto está escrito en un presupuesto, antes de empezar.',
         isHighlighted: false,
@@ -53,14 +53,15 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Web sobre plantilla, por oficio',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ sin IVA`,
+        priceIncludingTax: `348${NBSP}€ con IVA`,
         description: `Un solo pago, dominio y alojamiento incluidos, en línea en 48${NBSP}h. El diseño es el de la plantilla, no el de tu maqueta: incorpora tus textos, tus fotos y tu color.`,
         isHighlighted: false,
         link: { label: 'Las webs por oficio', to: '/es/pagina-web-por-oficio' },
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Para una web a medida: alojamiento, copias de seguridad, actualizaciones y pequeños cambios, según la web. Es opcional: la web sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -70,7 +71,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
     notes: [
       'Una tienda en línea, un sistema de reservas o un área de clientes dibujados en la maqueta piden más trabajo: el precio se anuncia después de la primera opinión, antes de empezar.',
       'La web sobre plantilla no tiene mantenimiento mensual. Para una web a medida, el dominio y el alojamiento se contratan a tu nombre, y su coste se indica en el presupuesto.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Trabajo a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Trabajo a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enseñar mi maqueta',
     highlightLabel: 'Siempre el primer paso',
@@ -206,7 +207,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       {
         question:
           'He hecho la maqueta de mi web con una IA. ¿Quién puede convertirla en una web de verdad con poco presupuesto?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, parte de tu maqueta tal como está (imagen, archivo HTML o enlace) y la convierte en una web de verdad, en línea, a distancia, en toda Francia. Una web corporativa a medida construida a partir de la maqueta empieza en 1500${NBSP}€. Si el presupuesto es menor, una web sobre plantilla cuesta 290${NBSP}€ en un solo pago, dominio y alojamiento incluidos, pero con el diseño de la plantilla. La primera opinión es gratuita, en 48${NBSP}h, por correo, y el precio se anuncia antes de empezar. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, parte de tu maqueta tal como está (imagen, archivo HTML o enlace) y la convierte en una web de verdad, en línea, a distancia, en toda Francia. Una web corporativa a medida construida a partir de la maqueta empieza en 1500${NBSP}€. Si el presupuesto es menor, una web sobre plantilla cuesta 290${NBSP}€ en un solo pago, dominio y alojamiento incluidos, pero con el diseño de la plantilla. La primera opinión es gratuita, en 48${NBSP}h, por correo, y el precio se anuncia antes de empezar. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'ChatGPT me ha hecho el código de mi web, ¿cómo la pongo en línea?',

@@ -44,7 +44,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       },
       {
         title: 'Outil de réservation sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'De la demande en ligne au planning de l’équipe, en passant par le calendrier, le devis et l’acompte. C’est le prix de la plupart des outils métier, davantage pour une plateforme complète. Il est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       },
       {
         title: 'Complément relié à votre logiciel',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre logiciel actuel fait déjà l’essentiel et il manque une pièce${NBSP}: le formulaire de demande, le devis à options ou l’acompte. Un petit outil sur mesure la comble et se relie à lui, quand il le permet. Payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Un tarif ou une option se change sans moi${NBSP}; une évolution plus importante est chiffrée à part. L’outil reste à vous, avec ou sans maintenance.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -69,7 +69,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       `Si vous louez une seule salle, sur des créneaux simples, un logiciel du marché suffit sans doute${NBSP}: je vous le dirai au premier avis, et vous n’aurez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après le premier échange.`,
       `Les frais du prestataire de paiement ne sont pas compris${NBSP}: ils sont à votre charge, sur un compte à votre nom. Exemple${NBSP}: Stripe affiche 1,5${NBSP}% + 0,25${NBSP}€ par paiement pour une carte standard de l’Espace économique européen (page lue le 28${NBSP}décembre 2026).`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mes salles',
     highlightLabel: 'Toujours la première étape',
@@ -205,7 +205,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
     questions: [
       {
         question: `Qui peut développer un outil de réservation pour la privatisation de nos salles et de nos espaces${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, développe des outils de réservation sur mesure pour la privatisation de salles et d’espaces, à distance, partout en France${NBSP}: demande en ligne, calendrier par espace, devis à options, acompte payé en ligne, relances et planning de l’équipe. Un outil sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des projets, sur devis par options${NBSP}; un complément relié au logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, développe des outils de réservation sur mesure pour la privatisation de salles et d’espaces, à distance, partout en France${NBSP}: demande en ligne, calendrier par espace, devis à options, acompte payé en ligne, relances et planning de l’équipe. Un outil sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des projets, sur devis par options${NBSP}; un complément relié au logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Quel logiciel pour gérer les demandes de privatisation et les acomptes${NBSP}?`,

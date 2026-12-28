@@ -154,21 +154,22 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_FR: DibodevAiAppTakeoverPageContent = 
       },
       {
         title: 'Diagnostic écrit',
-        price: `400${NBSP}€`,
+        price: `400${NBSP}€ HT`,
+        priceIncludingTax: `soit 480${NBSP}€ TTC`,
         description:
           'Liste complète des failles, bugs et corrections, classée par urgence, avec un prix fixe par étape. Déduit si vous continuez.',
         isHighlighted: false,
       },
       {
         title: 'Mise en sécurité',
-        price: `De 900 à 1${NBSP}500${NBSP}€`,
+        price: `De 900 à 1${NBSP}500${NBSP}€ HT`,
         description:
           'Règles d’accès de la base, clés retirées du navigateur, sauvegardes, comptes et droits. Trois à sept jours.',
         isHighlighted: false,
       },
       {
         title: 'Reprise et mise en production',
-        price: `De 2${NBSP}500 à 6${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 6${NBSP}000${NBSP}€ HT`,
         description:
           'Bugs bloquants corrigés, doublons supprimés, tests sur les parcours sensibles, déploiement propre. Deux à quatre semaines.',
         isHighlighted: true,
@@ -177,7 +178,7 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_FR: DibodevAiAppTakeoverPageContent = 
     notes: [
       `Une refonte complète se chiffre après le diagnostic : la plupart des outils de TPE et PME se situent entre 5${NBSP}000 et 15${NBSP}000${NBSP}€.`,
       `Maintenance ensuite, si vous le souhaitez : de 100 à 300${NBSP}€ par mois.`,
-      'Prix nets : TVA non applicable (article 293 B du CGI).',
+      `Prix hors taxes (HT) : TVA de 20${NBSP}% en plus.`,
     ],
     highlightLabel: 'Le plus fréquent',
     cta: 'Demander mon audit gratuit',

@@ -43,7 +43,8 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Reparación de la conexión',
-        price: `Desde 190${NBSP}€`,
+        price: `Desde 190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Copia de los archivos y de la base, comprobación de los datos de acceso y del servidor de base de datos, reparación de las tablas si hace falta, revisión de la web y de la administración, informe escrito. Precio exacto en el presupuesto, después del diagnóstico.',
         isHighlighted: false,
@@ -51,7 +52,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Software de gestión, intranet, aplicación',
-        price: `Desde 690${NBSP}€`,
+        price: `Desde 690${NBSP}€ sin IVA`,
         description:
           'Cuando una herramienta a medida en PHP ya no llega a su base de datos, a menudo tras un cambio de servidor o de versión: diagnóstico, corrección, pruebas en una copia, vuelta al servicio acompañada.',
         isHighlighted: false,
@@ -59,7 +60,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Seguimiento y mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Después de la reparación, si quieres: las actualizaciones hechas cada mes, una copia de seguridad de los archivos y de la base guardada fuera del servidor y comprobada, y un ojo en el espacio que ocupa la base.',
         isHighlighted: false,
@@ -69,7 +70,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_ES: DibodevUpdateServicePage
     notes: [
       `Reparación de una web caída: desde 190${NBSP}€. El precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa.`,
       `Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio. Si la caída viene de una web demasiado antigua, la actualización de WordPress y de PHP cuesta de 190 a 390${NBSP}€.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -206,7 +207,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         question: '¿Cuánto cuesta reparar un error de conexión a la base de datos?',
-        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para un software de gestión, una intranet o una aplicación en PHP, la intervención empieza en 690${NBSP}€. Si la web es demasiado antigua, la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. El mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para un software de gestión, una intranet o una aplicación en PHP, la intervención empieza en 690${NBSP}€. Si la web es demasiado antigua, la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. El mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿He perdido mi web y mis datos?',

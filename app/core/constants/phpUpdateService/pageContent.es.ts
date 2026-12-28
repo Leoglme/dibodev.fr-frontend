@@ -41,21 +41,23 @@ export const PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Web corporativa WordPress',
-        price: '190 €',
+        price: '190 € sin IVA',
+        priceIncludingTax: '228 € con IVA',
         description:
           'Copia de seguridad fuera del servidor, prueba en una copia, cambio de versión de PHP en el hosting, actualización de WordPress, del tema y de los plugins, control del parche, prueba de la portada y de la administración, informe escrito.',
         isHighlighted: true,
       },
       {
         title: 'Tienda o web cargada',
-        price: '390 €',
+        price: '390 € sin IVA',
+        priceIncludingTax: '468 € con IVA',
         description:
           'Todo el paquete de web corporativa, más los plugins numerosos, los módulos de pago y de envío, la prueba de un pedido y de los formularios, y la reparación si un plugin se rompe por el camino.',
         isHighlighted: false,
       },
       {
         title: 'Software de gestión, intranet, aplicación',
-        price: 'Desde 690 €',
+        price: 'Desde 690 € sin IVA',
         description:
           'Auditoría del código y de las dependencias, subida de versión de PHP y del framework (Laravel, Symfony o propio), pruebas en una copia, puesta en producción acompañada. Presupuesto en 48 h tras una llamada.',
         isHighlighted: false,
@@ -63,7 +65,7 @@ export const PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     ],
     notes: [
       'Seguimiento: actualizaciones mensuales y vigilancia por 100 € al mes, sin permanencia.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia y Europa.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia y Europa.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'El más solicitado',
@@ -231,7 +233,7 @@ export const PHP_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         question: '¿Cómo se paga?',
         answer:
-          'Un diagnóstico gratuito, un precio anunciado antes de la intervención y una factura al terminar, pagada por transferencia. Precios netos, IVA no aplicable. Sin suscripción obligatoria: el seguimiento mensual es una opción que puedes cancelar cuando quieras.',
+          'Un diagnóstico gratuito, un precio anunciado antes de la intervención y una factura al terminar, pagada por transferencia. Precios sin IVA (20 % en Francia). Sin suscripción obligatoria: el seguimiento mensual es una opción que puedes cancelar cuando quieras.',
       },
     ],
   },

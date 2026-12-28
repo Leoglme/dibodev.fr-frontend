@@ -39,14 +39,15 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Mise à jour d’une boutique qui garde sa version',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ HT`,
+        priceIncludingTax: `soit 468${NBSP}€ TTC`,
         description: `Pour une boutique déjà en PrestaShop${NBSP}8 ou 9${NBSP}: PHP, modules et thème mis à jour, modules de paiement et de livraison vérifiés, une commande testée, sauvegarde et compte rendu compris. Ce n’est pas le prix d’une montée de 1.7 vers 8 ou 9.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Maintenance après la montée',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Mises à jour de PrestaShop, des modules et de PHP chaque mois, sauvegardes vérifiées, surveillance, selon ce qu’il y a à suivre. Sans engagement de durée.`,
         isHighlighted: false,
         link: { label: 'L’offre maintenance', to: '/maintenance-site-internet-application' },
@@ -55,7 +56,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
     notes: [
       `Montée de version de PrestaShop${NBSP}1.7 vers 8 ou 9${NBSP}: sur devis après le diagnostic. Quand trop de modules n’existent pas pour la version visée, le devis montre deux options avec leur prix, et vous choisissez.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de ma boutique',
     highlightLabel: 'Toujours la première étape',
@@ -188,7 +189,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         question: `Combien coûte la mise à jour d’une boutique PrestaShop${NBSP}1.7${NBSP}?`,
-        answer: `Le premier avis est gratuit. La montée de version de 1.7 vers 8 ou 9 se chiffre dans un devis après le diagnostic, parce qu’elle dépend du thème, du nombre de modules et des surcharges. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de PHP, des modules et du thème d’une boutique qui garde sa version coûte 390${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La montée de version de 1.7 vers 8 ou 9 se chiffre dans un devis après le diagnostic, parce qu’elle dépend du thème, du nombre de modules et des surcharges. Pour vous situer, voici les prix que j’affiche pour les interventions les plus proches${NBSP}: la mise à jour de PHP, des modules et du thème d’une boutique qui garde sa version coûte 390${NBSP}€${NBSP}; la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Ma boutique en 1.7 fonctionne encore${NBSP}: pourquoi changer${NBSP}?`,

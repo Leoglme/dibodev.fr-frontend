@@ -44,21 +44,21 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Complemento a medida conectado a tus programas',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description: `Es el orden de precio que da el test de gestión de stock de este sitio: de 2.500 a 4.000${NBSP}€ para un equipo de 2 a 4 personas con un solo almacén, de 4.000 a 7.000${NBSP}€ para un equipo más grande o varios almacenes. Se paga una sola vez, además de tu suscripción actual.`,
         isHighlighted: false,
         link: { label: 'El test de gestión de stock', to: '/es/herramientas/software-gestion-de-stock' },
       },
       {
         title: 'Automatización con IA',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Cuando lo que hay que copiar no llega a un programa sino en un correo o en un PDF: un pedido, una factura de proveedor, un albarán. La herramienta lo lee, te lo enseña, y tú validas antes de que lo escriba en tu programa.',
         isHighlighted: false,
       },
       {
         title: 'Herramienta de gestión a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando el verdadero problema es la hoja de cálculo que hace de puente entre todos tus programas. Una herramienta hecha para ti la sustituye y sigue conectada a tu facturación y a tu contabilidad. Es el precio de la mayoría de las herramientas de pymes y autónomos.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       'Si basta con un conector ya hecho, del editor de uno de tus programas o de otro sitio, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       `Mantenimiento después, si quieres: de 100 a 300${NBSP}€ al mes.`,
       'Son precios orientativos, no un presupuesto: el precio de tu enlace está escrito en el presupuesto por opciones, después de haber visto los dos programas.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

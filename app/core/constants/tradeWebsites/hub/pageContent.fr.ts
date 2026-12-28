@@ -25,7 +25,7 @@ export const TRADE_WEBSITES_HUB_PAGE_FR: DibodevTradeWebsiteHubPageContent = {
     tradesCountLabel: 'métiers',
     templatesCountLabel: 'modèles de site',
     priceValue: `290${NBSP}€`,
-    priceLabel: 'une seule fois',
+    priceLabel: 'HT, une seule fois',
   },
   catalog: {
     anchorId: TRADE_WEBSITES_HUB_CATALOG_ANCHOR_ID,
@@ -107,7 +107,7 @@ export const TRADE_WEBSITES_HUB_PAGE_FR: DibodevTradeWebsiteHubPageContent = {
       },
       {
         question: `290${NBSP}€, c’est vraiment tout compris${NBSP}?`,
-        answer: `Oui pour la mise en ligne${NBSP}: le site, votre nom de domaine et l’hébergement. Vous fournissez vos textes et vos photos, ou on les écrit ensemble lors d’un appel de 30 minutes.`,
+        answer: `Oui pour la mise en ligne${NBSP}: le site, votre nom de domaine et l’hébergement. Vous fournissez vos textes et vos photos, ou on les écrit ensemble lors d’un appel de 30 minutes. Ce prix est hors taxes, soit 348${NBSP}€ TTC.`,
       },
       {
         question: `Puis-je modifier mon site moi-même${NBSP}?`,

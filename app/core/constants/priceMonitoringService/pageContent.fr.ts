@@ -43,20 +43,20 @@ export const PRICE_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Automatisation simple',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `C’est le prix de départ d’une automatisation chez moi. Par exemple${NBSP}: une liste courte de pages relevée à heures fixes, et un fichier Excel rempli tout seul, sans tableau de bord.`,
         isHighlighted: false,
       },
       {
         title: 'Outil de suivi des prix sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `C’est mon repère pour la plupart des outils métier sur mesure de TPE et PME. Relevé par produit, revendeur et pays, historique, comparaisons, alertes, tableau de bord web et export Excel. Le nombre de sites et de pays fait le prix.`,
         isHighlighted: false,
         link: { label: 'Comment je chiffre un outil sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Les sites de vos revendeurs changent${NBSP}: une page refaite, et le relevé ne lit plus le prix. La maintenance sert à ça. Elle fait partie du sujet, je la chiffre dans le devis dès le départ.`,
         isHighlighted: false,
       },
@@ -64,7 +64,7 @@ export const PRICE_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     notes: [
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, avant tout développement.`,
       `Le devis sépare ce qu’il faut pour commencer (le relevé, l’historique, l’export) de ce qui peut attendre (alertes, autres pays, tableau de bord à vos couleurs).`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Demander un premier avis',
     highlightLabel: 'Toujours la première étape',

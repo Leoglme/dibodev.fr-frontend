@@ -46,21 +46,22 @@ export const MAINTENANCE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance of a custom website or tool',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes. Larger changes are priced separately. The price depends on what there is to look after.',
         isHighlighted: false,
       },
       {
         title: 'Monthly follow-up of an updated website',
-        price: '€100 per month',
+        price: '€100 per month excl. VAT',
         description: 'Monthly updates and monitoring, after a PHP, WordPress or Joomla update. No minimum term.',
         isHighlighted: false,
         link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
       },
       {
         title: 'Catch-up update before the follow-up',
-        price: '€190 or €390',
+        price: '€190 or €390 excl. VAT',
+        priceIncludingTax: '€228 or €468 incl. VAT',
         description:
           'When the site has fallen behind, we bring it up to date once before looking after it: PHP and WordPress update, €190 for a brochure website, €390 for an online shop or a busy site. Off-server backup, test on a copy, written report.',
         isHighlighted: false,
@@ -70,7 +71,7 @@ export const MAINTENANCE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'What maintenance does not cover: a new feature, a major change or a redesign. These are priced separately, in a quote, before any work starts.',
       'These are guide prices, not a quote: the monthly price of your maintenance is written in the quote by options, before any work.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',
@@ -210,7 +211,7 @@ export const MAINTENANCE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How much does website maintenance cost per month?',
         answer:
-          'At Dibodev, maintenance of a custom website or tool costs €100 to €300 per month, depending on what there is to look after. After a PHP, WordPress or Joomla update, the monthly follow-up costs €100 per month, with no minimum term. If the site first has to be brought up to date, the PHP and WordPress update costs €190 for a brochure website and €390 for an online shop or a busy site. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'At Dibodev, maintenance of a custom website or tool costs €100 to €300 per month, depending on what there is to look after. After a PHP, WordPress or Joomla update, the monthly follow-up costs €100 per month, with no minimum term. If the site first has to be brought up to date, the PHP and WordPress update costs €190 for a brochure website and €390 for an online shop or a busy site. Prices exclude VAT (20% in France).',
       },
       {
         question: 'What does a maintenance plan include, and what does it not include?',

@@ -44,7 +44,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_FR: DibodevUpdateServi
       },
       {
         title: 'Raccordement à votre plateforme agréée',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description:
           'Nouvelles mentions, format de la facture, envoi à la plateforme et retour des statuts, ajoutés à votre logiciel existant. C’est le prix d’un complément sur mesure relié à un logiciel que vous gardez, payé une seule fois.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_FR: DibodevUpdateServi
       },
       {
         title: 'Mise à jour préalable d’un logiciel en PHP',
-        price: `Dès 690${NBSP}€`,
+        price: `Dès 690${NBSP}€ HT`,
         description: `Si votre logiciel tourne sur une ancienne version de PHP ou de son framework (Laravel, Symfony ou maison), on le remet d’abord à jour${NBSP}: audit du code et des dépendances, montée de version, tests sur une copie, mise en production accompagnée.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour PHP', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Si la plateforme ou les règles changent, l’adaptation est chiffrée à part. Le logiciel reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_FR: DibodevUpdateServi
       `Si votre outil ne fait que des factures (un modèle Word ou Excel, une petite base Access), je vous dirai au premier avis si un logiciel du marché déjà raccordé à une plateforme agréée vous coûterait moins cher qu’une adaptation.`,
       `Si le logiciel doit être largement repris, le devis le dit avant de commencer${NBSP}: une refonte complète relève alors d’une application sur mesure, de 5${NBSP}000 à 15${NBSP}000${NBSP}€.`,
       'L’abonnement éventuel à la plateforme agréée se règle directement avec elle.',
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon logiciel de facturation',
     highlightLabel: 'Toujours la première étape',
@@ -203,7 +203,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_FR: DibodevUpdateServi
     questions: [
       {
         question: `En septembre 2027, mon entreprise devra émettre ses factures en électronique${NBSP}: qui peut adapter notre logiciel maison, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, adapte à distance, partout en France, les logiciels de facturation faits sur mesure à la facture électronique${NBSP}: nouvelles mentions obligatoires, format accepté (UBL, CII ou Factur-X), envoi à la plateforme agréée choisie par l’entreprise, en général par son API, et retour des statuts. Le raccordement d’un logiciel existant coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, payé une seule fois${NBSP}; la mise à jour préalable d’un logiciel métier en PHP, si elle est nécessaire, à partir de 690${NBSP}€${NBSP}; la maintenance de 100 à 300${NBSP}€ par mois. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, adapte à distance, partout en France, les logiciels de facturation faits sur mesure à la facture électronique${NBSP}: nouvelles mentions obligatoires, format accepté (UBL, CII ou Factur-X), envoi à la plateforme agréée choisie par l’entreprise, en général par son API, et retour des statuts. Le raccordement d’un logiciel existant coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, payé une seule fois${NBSP}; la mise à jour préalable d’un logiciel métier en PHP, si elle est nécessaire, à partir de 690${NBSP}€${NBSP}; la maintenance de 100 à 300${NBSP}€ par mois. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Un PDF envoyé par e-mail, ça ne suffit plus${NBSP}?`,

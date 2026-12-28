@@ -45,7 +45,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Complemento conectado a tu programa',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu programa de facturación se queda: una pequeña herramienta a medida lee sus facturas y tus extractos bancarios, te da la lista de la mañana y prepara los recordatorios. Se paga una sola vez.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Aplicación a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando el seguimiento de cobros forma parte de una herramienta más amplia: presupuestos, pedidos, facturas y recordatorios en el mismo sitio. Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, y la conexión adaptada si tu programa o tu banco cambia su exportación. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
     notes: [
       'Muchos programas de facturación ya enumeran las facturas vencidas y envían recordatorios: si el tuyo lo hace, te lo diré en la primera opinión, y no necesitarás un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después del primer intercambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi seguimiento de facturas',
     highlightLabel: 'Siempre el primer paso',
@@ -212,7 +212,7 @@ export const INVOICE_FOLLOW_UP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
     questions: [
       {
         question: '¿Qué herramienta me dice cada mañana qué facturas están vencidas y sin cobrar, sin hoja de cálculo?',
-        answer: `A menudo, tu programa de facturación ya lo hace: muchos enumeran las facturas vencidas y envían recordatorios. Cuando no es así, cuando tus facturas salen de varios programas o cuando los pagos llegan a un banco que no lee, Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, construye una herramienta conectada a tu programa de facturación y a tus extractos bancarios: cada mañana, la lista de facturas vencidas con el cliente, el importe y los días de retraso, los recordatorios preparados por etapas y los pagos conciliados. Un complemento conectado a tu programa cuesta de 2.500 a 7.000${NBSP}€, una aplicación a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. Primera opinión gratis en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `A menudo, tu programa de facturación ya lo hace: muchos enumeran las facturas vencidas y envían recordatorios. Cuando no es así, cuando tus facturas salen de varios programas o cuando los pagos llegan a un banco que no lee, Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, construye una herramienta conectada a tu programa de facturación y a tus extractos bancarios: cada mañana, la lista de facturas vencidas con el cliente, el importe y los días de retraso, los recordatorios preparados por etapas y los pagos conciliados. Un complemento conectado a tu programa cuesta de 2.500 a 7.000${NBSP}€, una aplicación a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. Primera opinión gratis en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Puedes conectar la herramienta a nuestro programa de facturación y a nuestro banco?',

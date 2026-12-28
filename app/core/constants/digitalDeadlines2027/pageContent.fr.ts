@@ -185,7 +185,7 @@ export const DIGITAL_DEADLINES_2027_PAGE_CONTENT_FR: DibodevDigitalDeadlines2027
     intro: 'Le prix est indiqué quand Dibodev a un service pour cela. Sinon, vous savez à qui vous adresser.',
     nameColumnLabel: 'Échéance',
     actionColumnLabel: 'Que faire',
-    providerColumnLabel: 'Qui peut le faire, et à quel prix',
+    providerColumnLabel: 'Qui peut le faire, et à quel prix (HT)',
     undatedCallout: {
       emphasizedIntro: `Et WordPress ou PrestaShop${NBSP}?`,
       text: `WordPress ne publie pas de date de fin par version${NBSP}: seule la dernière est officiellement suivie, gardez-la à jour. Pour PrestaShop${NBSP}8.2, les correctifs s’arrêteront à la sortie de PrestaShop${NBSP}10. La fin est annoncée, la date n’est pas fixée.`,
@@ -196,8 +196,7 @@ export const DIGITAL_DEADLINES_2027_PAGE_CONTENT_FR: DibodevDigitalDeadlines2027
   services: {
     eyebrow: 'Services et prix',
     title: 'Ce que Dibodev peut faire pour vous',
-    intro:
-      'Je suis Léo Guillaume, développeur freelance près de Rennes. Je travaille à distance, partout en France. Le premier avis est gratuit, et le prix est annoncé avant de commencer.',
+    intro: `Je suis Léo Guillaume, développeur freelance près de Rennes. Je travaille à distance, partout en France. Le premier avis est gratuit, et le prix est annoncé avant de commencer. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     items: {
       phpUpdate: {
         title: 'Mettre à jour PHP',

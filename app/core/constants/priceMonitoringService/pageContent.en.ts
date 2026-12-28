@@ -46,14 +46,14 @@ export const PRICE_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Simple automation',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'This is my starting price for an automation. For example: a short list of pages read at fixed times, and an Excel file that fills itself in, with no dashboard.',
         isHighlighted: false,
       },
       {
         title: 'Custom price tracking tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'This is my guide price for most custom business tools for small and medium businesses. Readings by product, reseller and country, history, comparisons, alerts, web dashboard and Excel export. The number of websites and countries sets the price.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const PRICE_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Your resellers’ websites change: one redesigned page, and the tool no longer reads the price. Maintenance is there for that. It is part of the subject, and I price it in the quote from the start.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const PRICE_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
     notes: [
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, before any development.',
       'The quote separates what is needed to start (readings, history, export) from what can wait (alerts, other countries, a dashboard in your colours).',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

@@ -45,7 +45,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Primera versión a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'La aplicación web de tus clientes y tu espacio de administración: cuentas, recorrido principal, pago si el producto se vende en línea. Es mi horquilla para una aplicación a medida, más para una plataforma completa. El precio se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,14 +53,14 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Continuar un prototipo hecho con una IA',
-        price: `De 2.500 a 6.000${NBSP}€`,
+        price: `De 2.500 a 6.000${NBSP}€ sin IVA`,
         description: `Ya tienes un comienzo hecho con Lovable, Bolt o Cursor: corrijo lo que bloquea y lo pongo en producción, si el código merece conservarse. Solo la puesta en seguridad cuesta de 900 a 1.500${NBSP}€.`,
         isHighlighted: false,
         link: { label: 'La oferta para recuperar una aplicación IA', to: '/es/recuperar-aplicacion-lovable-bolt' },
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las funciones nuevas se presupuestan aparte. El producto sigue siendo tuyo, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,6 +72,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       `Una aplicación web se abre en el ordenador y en el móvil, y suele bastar para empezar. Si necesitas una aplicación móvil en las tiendas, el precio orientativo de esta web es desde 3.500${NBSP}€ para pantallas y funciones bien delimitadas, y de 5.000 a 15.000${NBSP}€ con un espacio de gestión completo.`,
       'Los servicios que pagas directamente no están incluidos: comisiones de pago, tarifas de las tiendas, envío masivo de correos o modelo de IA, según el producto.',
       'Son precios orientativos, no un presupuesto: el precio de tu primera versión está escrito en el presupuesto por opciones. Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia).',
     ],
     ctaLabel: 'Describir mi proyecto',
     highlightLabel: 'Siempre el primer paso',

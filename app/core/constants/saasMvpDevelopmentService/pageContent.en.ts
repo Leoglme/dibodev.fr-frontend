@@ -47,7 +47,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Custom first version',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'The web app for your customers and your back office: accounts, the main journey, payment if the product is sold online. This is my price range for a custom app, more for a complete platform. The price is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Taking over a prototype made with AI',
-        price: '€2,500 to €6,000',
+        price: '€2,500 to €6,000 excl. VAT',
         description:
           'You already have a start made with Lovable, Bolt or Cursor: I fix what is blocking and put it into production, if the code is worth keeping. The security work alone costs €900 to €1,500.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. New features are priced separately. The product stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -75,6 +75,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       'A web app opens on computers and phones, and is often enough to start with. If you need a mobile app in the stores, the guide price on this site starts at €3,500 for clearly defined screens and features, and is €5,000 to €15,000 with a full back office.',
       'Services you pay for directly are not included: payment fees, store fees, bulk email sending or an AI model, depending on the product.',
       'These are guide prices, not a quote: the price of your first version is written in the quote by options. Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France).',
     ],
     ctaLabel: 'Describe my project',
     highlightLabel: 'Always the first step',

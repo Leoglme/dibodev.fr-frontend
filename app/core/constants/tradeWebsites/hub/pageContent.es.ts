@@ -26,7 +26,7 @@ export const TRADE_WEBSITES_HUB_PAGE_ES: DibodevTradeWebsiteHubPageContent = {
     tradesCountLabel: 'oficios',
     templatesCountLabel: 'plantillas de web',
     priceValue: '290 €',
-    priceLabel: 'en un solo pago',
+    priceLabel: 'sin IVA, en un solo pago',
   },
   catalog: {
     anchorId: TRADE_WEBSITES_HUB_CATALOG_ANCHOR_ID,
@@ -115,7 +115,7 @@ export const TRADE_WEBSITES_HUB_PAGE_ES: DibodevTradeWebsiteHubPageContent = {
       {
         question: '290 €, ¿de verdad está todo incluido?',
         answer:
-          'Sí para la puesta en línea: la web, tu dominio y el alojamiento. Tú aportas tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos.',
+          'Sí para la puesta en línea: la web, tu dominio y el alojamiento. Tú aportas tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos. Este precio no incluye el IVA: 348 € con IVA.',
       },
       {
         question: '¿Puedo modificar mi web yo mismo?',

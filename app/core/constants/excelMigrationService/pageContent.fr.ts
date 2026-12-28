@@ -44,7 +44,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Application web sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'C’est le prix de la plupart des outils métier, davantage pour une plateforme complète. Il dépend du nombre d’écrans, d’équipes, de règles à reprendre et d’imports à prévoir, et il est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complément branché sur un logiciel du marché',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Quand un logiciel que vous avez déjà fait l’essentiel, et que le fichier Excel ne sert qu’à combler un trou${NBSP}: un petit outil sur mesure relié à ce logiciel, payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. L’outil reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     notes: [
       `Si votre fichier sert à une seule équipe et n’a presque pas de macros, je vous dirai au premier avis si Microsoft${NBSP}365 suffit${NBSP}: vous n’avez pas forcément besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après avoir vu le fichier.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon fichier Excel',
     highlightLabel: 'Toujours la première étape',
@@ -203,7 +203,7 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = 
     questions: [
       {
         question: `Qui peut remplacer notre fichier Excel à macros, partagé entre plusieurs équipes, par une application web${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remplace les fichiers Excel à macros partagés entre plusieurs équipes par des applications web, à distance, partout en France. Je pars du fichier existant et je garde ses règles${NBSP}: une seule base au lieu des copies qui circulent, des droits selon le rôle de chacun, l’historique des modifications, l’import des exports de votre ERP et l’export vers Excel. Une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils, sur devis par options${NBSP}; un complément branché sur un logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remplace les fichiers Excel à macros partagés entre plusieurs équipes par des applications web, à distance, partout en France. Je pars du fichier existant et je garde ses règles${NBSP}: une seule base au lieu des copies qui circulent, des droits selon le rôle de chacun, l’historique des modifications, l’import des exports de votre ERP et l’export vers Excel. Une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils, sur devis par options${NBSP}; un complément branché sur un logiciel que vous avez déjà, de 2${NBSP}500 à 7${NBSP}000${NBSP}€. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Notre suivi de production tient dans quinze fichiers Excel partagés. Qui peut en faire une application web${NBSP}?`,

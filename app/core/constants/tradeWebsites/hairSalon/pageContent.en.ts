@@ -169,7 +169,7 @@ export const HAIR_SALON_WEBSITE_PAGE_EN: DibodevTradeWebsitePageContent = {
       {
         question: '€290, is that really everything?',
         answer:
-          'Yes for going online: the website, your domain name and hosting. You provide your texts, your price list and your photos, or we write them together during a 30-minute call.',
+          'Yes for going online: the website, your domain name and hosting. You provide your texts, your price list and your photos, or we write them together during a 30-minute call. This price excludes VAT: €348 with VAT.',
       },
       {
         question: 'Can I change my prices and opening hours myself?',

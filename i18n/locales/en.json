@@ -488,7 +488,7 @@
         "aiAutomation": {
           "title": "Automation and AI",
           "description": "Sorting requests, extracting data from your documents, automatic replies: AI built into your tools.",
-          "price": "From €2,500"
+          "price": "From €2,500 excl. VAT"
         },
         "seo": {
           "title": "SEO",
@@ -497,17 +497,17 @@
         "software": {
           "title": "Custom management software",
           "description": "Scheduling, quotes and invoices, inventory, time tracking: a tool that replaces your spreadsheets and fits the way you work.",
-          "price": "From €5,000"
+          "price": "From €5,000 excl. VAT"
         },
         "website": {
           "title": "Professional website",
           "description": "A clear, fast website that ranks well on Google and that you can update yourself.",
-          "price": "From €1,500"
+          "price": "From €1,500 excl. VAT"
         },
         "mobile": {
           "title": "Mobile app",
           "description": "An iOS and Android app for your field teams or your customers.",
-          "price": "From €3,500"
+          "price": "From €3,500 excl. VAT"
         }
       },
       "eyebrow": "Services"
@@ -551,28 +551,28 @@
       "offers": {
         "website": {
           "title": "Website",
-          "price": "From €1,500",
+          "price": "From €1,500 excl. VAT",
           "description": "A showcase site of a few pages, fast and well referenced, that you update yourself."
         },
         "automation": {
           "title": "Automation or small tool",
-          "price": "From €2,500",
+          "price": "From €2,500 excl. VAT",
           "description": "A specific need: an automation, a dashboard or an AI integration in an existing tool."
         },
         "software": {
           "title": "Custom management software",
-          "price": "€5,000 to €15,000",
+          "price": "€5,000 to €15,000 excl. VAT",
           "description": "Scheduling, inventory, quotes, time tracking: most small business tools fall within this range."
         },
         "maintenance": {
           "title": "Maintenance and improvements",
-          "price": "€100 to €300 per month",
+          "price": "€100 to €300 per month excl. VAT",
           "description": "Hosting, backups, updates and fixes. Larger improvements are quoted separately."
         }
       },
       "dailyRateNote": "I also work by the day, on a time and materials basis: €400 per day.",
       "freeQuoteNote": "The first call and the quote are free.",
-      "vatNote": "Net prices: VAT not applicable (article 293 B of the French General Tax Code).",
+      "vatNote": "Prices exclude VAT (20% in France).",
       "cta": "Request a free quote",
       "highlightLabel": "Most requested",
       "estimatorLink": "Estimate my project budget"
@@ -1325,7 +1325,8 @@
       "addressLine2": "35230 Saint-Erblon",
       "addressLine3": "France",
       "contact": "Contact:",
-      "siret": "SIRET: 988 307 906 00020"
+      "siret": "SIRET: 988 307 906 00020",
+      "vatNumber": "VAT number: FR02988307906"
     },
     "host": {
       "title": "Hosting",
@@ -1620,16 +1621,16 @@
       "marketNoteB2bLink": "B2B business application projects",
       "project": {
         "title": "Business app at a fixed price",
-        "price": "€5,000 to €15,000",
+        "price": "€5,000 to €15,000 excl. VAT",
         "description": "The price depends on the number of screens, users and connections to your existing software. Most small business tools fall within this range; a more complete platform can cost more. The price is set in the quote, before we start."
       },
       "maintenance": {
         "title": "Maintenance and improvements",
-        "price": "€100 to €300 per month",
+        "price": "€100 to €300 per month excl. VAT",
         "description": "Hosting, backups, updates and fixes, depending on the tool. Larger improvements are quoted separately."
       },
       "note": "The first call and the quote are free.",
-      "vatNote": "Net prices: VAT not applicable (article 293 B of the French General Tax Code).",
+      "vatNote": "Prices exclude VAT (20% in France).",
       "eyebrow": "Pricing"
     },
     "projects": {
@@ -1801,7 +1802,7 @@
       "title": "What people ask me before starting",
       "rate": {
         "question": "How much does a freelance web developer in Rennes charge?",
-        "answer": "I work at a fixed price: a showcase website starts at €1,500, a mobile app at €3,500, a business application sits between €5,000 and €15,000 and an AI automation starts at €2,500. On a daily rate, I charge €400 per day. Net prices, VAT not applicable (article 293 B of the French tax code)."
+        "answer": "I work at a fixed price: a showcase website starts at €1,500, a mobile app at €3,500, a business application sits between €5,000 and €15,000 and an AI automation starts at €2,500. On a daily rate, I charge €400 per day. Prices exclude VAT (20% in France)."
       },
       "delay": {
         "question": "How long does a project take?",
@@ -2182,7 +2183,7 @@
       "mobileApp": "Mobile app",
       "ai": "Artificial intelligence"
     },
-    "note": "Ranges based on projects already delivered. Net prices, VAT not applicable (article 293 B of the French General Tax Code).",
+    "note": "Ranges based on projects already delivered. Prices exclude VAT (20% in France).",
     "resultLabel": "Indicative estimate",
     "priceRange": "{min} to {max}",
     "durationLabel": "Duration",
@@ -2241,7 +2242,7 @@
   "toolPage": {
     "updatedOn": "Updated on",
     "aboutTitle": "About this test",
-    "customSoftwareOffer": "With my company, Dibodev, I build what off-the-shelf software does not do: an extension connected to your software (€2,500 to €7,000, paid once) or a custom tool (€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance). Initial advice is free."
+    "customSoftwareOffer": "With my company, Dibodev, I build what off-the-shelf software does not do: an extension connected to your software (€2,500 to €7,000, paid once) or a custom tool (€5,000 to €15,000 paid once, plus €100 to €300 per month for maintenance). Initial advice is free. Prices exclude VAT (20% in France)."
   },
   "sourcedFacts": {
     "source": "Source: {name}"

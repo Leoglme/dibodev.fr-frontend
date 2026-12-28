@@ -31,7 +31,7 @@ export const SITE_ATELIER_ACKNOWLEDGEMENT_TEXTS: Record<MailLocale, SiteAtelierA
       },
       {
         title: 'Si elle vous plaît',
-        description: `Le site est en ligne sous 48${NBSP}h${NBSP}: 290${NBSP}€ une seule fois, nom de domaine et hébergement compris. Sans engagement d’ici là.`,
+        description: `Le site est en ligne sous 48${NBSP}h${NBSP}: 290${NBSP}€ HT (348${NBSP}€ TTC), une seule fois, nom de domaine et hébergement compris. Sans engagement d’ici là.`,
       },
     ],
     requestTitle: 'Votre demande',
@@ -74,7 +74,7 @@ export const SITE_ATELIER_ACKNOWLEDGEMENT_TEXTS: Record<MailLocale, SiteAtelierA
       {
         title: 'If you like it',
         description:
-          'The website goes online within 48 hours: €290, paid once, domain name and hosting included. No commitment until then.',
+          'The website goes online within 48 hours: €290 excl. VAT (€348 incl. VAT), paid once, domain name and hosting included. No commitment until then.',
       },
     ],
     requestTitle: 'Your request',
@@ -117,7 +117,7 @@ export const SITE_ATELIER_ACKNOWLEDGEMENT_TEXTS: Record<MailLocale, SiteAtelierA
       {
         title: 'Si te gusta',
         description:
-          'La web está en línea en 48 horas: 290 € en un solo pago, dominio y alojamiento incluidos. Sin compromiso hasta entonces.',
+          'La web está en línea en 48 horas: 290 € sin IVA (348 € con IVA), en un solo pago, dominio y alojamiento incluidos. Sin compromiso hasta entonces.',
       },
     ],
     requestTitle: 'Tu solicitud',

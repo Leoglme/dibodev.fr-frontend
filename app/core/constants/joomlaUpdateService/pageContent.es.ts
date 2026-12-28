@@ -41,14 +41,16 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Subida de versión sencilla',
-        price: '190 €',
+        price: '190 € sin IVA',
+        priceIncludingTax: '228 € con IVA',
         description:
           'Una web Joomla 4 o 5 cuya plantilla y extensiones son compatibles con Joomla 6: copia de seguridad fuera del servidor, prueba en una copia, última versión de Joomla 5, PHP 8.3 y luego Joomla 6, extensiones actualizadas, páginas y formularios comprobados, informe escrito.',
         isHighlighted: true,
       },
       {
         title: 'Plantilla, extensiones o seguridad que rehacer',
-        price: '390 €',
+        price: '390 € sin IVA',
+        priceIncludingTax: '468 € con IVA',
         description:
           'Todo el paquete básico, más la adaptación de una plantilla hecha a medida, la sustitución de las extensiones que bloquean (formulario, galería, editor) o la puesta en orden tras un fallo conocido: cuentas sospechosas eliminadas, versión corregida.',
         isHighlighted: false,
@@ -57,7 +59,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       'Joomla 3 o web que reconstruir: el paso requiere varias etapas (3.10, 4.4, 5.4 y luego 6) o trasladar los contenidos a un Joomla 6 nuevo. El precio se anuncia tras el diagnóstico gratuito, antes de cualquier intervención.',
       'Seguimiento: actualizaciones mensuales y vigilancia por 100 € al mes, sin permanencia.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia y Europa.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia y Europa.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Paquete básico',
@@ -228,7 +230,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         question: '¿Cómo es el pago?',
         answer:
-          'El diagnóstico es gratuito, el precio se anuncia por escrito antes de la intervención y la factura se paga por transferencia. Precios netos, IVA no aplicable. Sin suscripción obligatoria: el seguimiento mensual es una opción que puedes cancelar cuando quieras.',
+          'El diagnóstico es gratuito, el precio se anuncia por escrito antes de la intervención y la factura se paga por transferencia. Precios sin IVA (20 % en Francia). Sin suscripción obligatoria: el seguimiento mensual es una opción que puedes cancelar cuando quieras.',
       },
     ],
   },

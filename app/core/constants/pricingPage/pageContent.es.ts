@@ -6,24 +6,24 @@ import { NBSP } from '~/core/constants/typography'
 export const PRICING_PAGE_ES: DibodevPricingPageContent = {
   numberLocale: 'es-ES',
   meta: {
-    title: 'Tarifas 2026 de un desarrollador freelance: web, software, IA',
-    description: `Todos los precios de Léo Guillaume (Dibodev) a 21 de diciembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
+    title: 'Tarifas 2027 de un desarrollador freelance: web, software, IA',
+    description: `Todos los precios de Léo Guillaume (Dibodev) a 28 de diciembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
     serviceName:
       'Creación de páginas web, software a medida y automatizaciones con IA, actualizaciones y recuperación de proyectos',
   },
   breadcrumbLabel: 'Tarifas',
   shareImage: {
-    titleLines: ['Tarifas 2026', 'web, software, IA'],
-    highlight: 'Tarifas 2026',
+    titleLines: ['Tarifas 2027', 'web, software, IA'],
+    highlight: 'Tarifas 2027',
     subtitle: 'Precios cerrados, anunciados antes de empezar',
     badge: 'Presupuesto gratis',
-    alt: 'Tarifas 2026 de Léo Guillaume, desarrollador freelance: páginas web, software, IA e intervenciones, a precio cerrado',
+    alt: 'Tarifas 2027 de Léo Guillaume, desarrollador freelance: páginas web, software, IA e intervenciones, a precio cerrado',
   },
   hero: {
-    titlePart1: 'Tarifas 2026 de un desarrollador freelance: ',
+    titlePart1: 'Tarifas 2027 de un desarrollador freelance: ',
     titleHighlight1: 'web, software, IA',
     titlePart2: ' e intervenciones',
-    description: `Soy Léo Guillaume, desarrollador freelance en Saint-Erblon, cerca de Rennes (Francia): trabajo a distancia, a precio cerrado, y el precio se anuncia antes de empezar. Los precios de Dibodev van de 90${NBSP}€, precio de partida para configurar una dirección profesional en Gmail, a 15.000${NBSP}€, la parte alta del rango de un software de gestión a medida. En Dibodev, la primera conversación y el presupuesto son gratuitos, y los precios son netos: IVA no aplicable (art. 293 B del CGI francés).`,
+    description: `Soy Léo Guillaume, desarrollador freelance en Saint-Erblon, cerca de Rennes (Francia): trabajo a distancia, a precio cerrado, y el precio se anuncia antes de empezar. Los precios de Dibodev van de 90${NBSP}€, precio de partida para configurar una dirección profesional en Gmail, a 15.000${NBSP}€, la parte alta del rango de un software de gestión a medida. En Dibodev, la primera conversación y el presupuesto son gratuitos, y los precios no incluyen el IVA (20${NBSP}% en Francia).`,
     ctaText: 'Pedir un presupuesto gratis',
     secondaryCtaText: 'Ver todos los precios',
     reassurances: ['Precio anunciado antes de empezar', 'Primera conversación y presupuesto gratis', 'A distancia'],
@@ -48,7 +48,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Actualización de PHP y de WordPress, web corporativa',
             coverage:
               'Copia de seguridad fuera del servidor, prueba en una copia, cambio de versión de PHP en el alojamiento, actualización de WordPress, del tema y de los plugins, informe escrito.',
-            price: `190${NBSP}€`,
+            price: `190${NBSP}€ sin IVA (228${NBSP}€ con IVA)`,
             priceCondition: 'Precio fijo, tras un diagnóstico gratuito.',
             linkLabel: 'La oferta de actualización de PHP',
           },
@@ -57,7 +57,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Actualización de PHP, tienda o web cargada',
             coverage:
               'El paquete de web corporativa, más los plugins numerosos, los módulos de pago y de envío, y la prueba de un pedido y de los formularios.',
-            price: `390${NBSP}€`,
+            price: `390${NBSP}€ sin IVA (468${NBSP}€ con IVA)`,
             priceCondition: 'Precio fijo, tras un diagnóstico gratuito.',
             linkLabel: 'La oferta de actualización de PHP',
           },
@@ -66,7 +66,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Actualización de PHP, software de gestión o intranet',
             coverage:
               'Auditoría del código y de las dependencias, subida de versión de PHP y del framework, pruebas en una copia, puesta en producción acompañada.',
-            price: `Desde 690${NBSP}€`,
+            price: `Desde 690${NBSP}€ sin IVA`,
             priceCondition: 'Con presupuesto, tras una conversación.',
             linkLabel: 'La oferta de actualización de PHP',
           },
@@ -75,7 +75,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Paso a Joomla 6, actualización sencilla',
             coverage:
               'Una web Joomla 4 o 5 cuya plantilla y extensiones siguen a Joomla 6: copia de seguridad, prueba en una copia, PHP 8.3 y luego Joomla 6, páginas y formularios comprobados, informe escrito.',
-            price: `190${NBSP}€`,
+            price: `190${NBSP}€ sin IVA (228${NBSP}€ con IVA)`,
             priceCondition: 'Precio fijo, tras un diagnóstico gratuito.',
             linkLabel: 'La oferta Joomla',
           },
@@ -84,7 +84,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Paso a Joomla 6, plantilla o extensiones por rehacer',
             coverage:
               'El paquete básico, más la adaptación de una plantilla hecha a medida, la sustitución de las extensiones que bloquean o la puesta en orden tras una vulnerabilidad conocida.',
-            price: `390${NBSP}€`,
+            price: `390${NBSP}€ sin IVA (468${NBSP}€ con IVA)`,
             priceCondition: 'Joomla 3: precio anunciado tras el diagnóstico gratuito.',
             linkLabel: 'La oferta Joomla',
           },
@@ -93,7 +93,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Aceleración de una web lenta, web corporativa',
             coverage:
               'Medición en el móvil antes y después con PageSpeed Insights, imágenes comprimidas, caché, plugins pesados retirados o sustituidos, copia de la web antes de nada, informe escrito.',
-            price: `190${NBSP}€`,
+            price: `190${NBSP}€ sin IVA (228${NBSP}€ con IVA)`,
             priceCondition:
               'Precio fijo, tras un diagnóstico gratuito. La actualización de PHP, si hace falta, tiene su propio precio.',
             linkLabel: 'La oferta de aceleración',
@@ -103,7 +103,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Aceleración de una web lenta, tienda o web cargada',
             coverage:
               'El paquete de web corporativa, más los plugins numerosos y un pedido de prueba: el carrito y el pago siguen funcionando con la caché.',
-            price: `390${NBSP}€`,
+            price: `390${NBSP}€ sin IVA (468${NBSP}€ con IVA)`,
             priceCondition:
               'Precio fijo, tras un diagnóstico gratuito. La actualización de PHP, si hace falta, tiene su propio precio.',
             linkLabel: 'La oferta de aceleración',
@@ -113,7 +113,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Dirección profesional en Gmail, con un reenvío',
             coverage:
               'Gmail sigue siendo gratuito: reenvío creado en el alojamiento, pruebas de envío y de recepción, control de los registros SPF, DKIM y DMARC, informe escrito.',
-            price: `Desde 90${NBSP}€`,
+            price: `Desde 90${NBSP}€ sin IVA (108${NBSP}€ con IVA)`,
             priceCondition:
               'Precio de partida para una dirección; el precio definitivo se anuncia tras el diagnóstico gratuito.',
             linkLabel: 'La oferta de dirección profesional',
@@ -123,7 +123,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Dirección profesional en Gmail, con Google Workspace',
             coverage:
               'Gmail pasa a ser profesional: nombre de dominio validado, direcciones creadas de nuevo, recepción pasada a Google, envíos autenticados y probados.',
-            price: `Desde 190${NBSP}€`,
+            price: `Desde 190${NBSP}€ sin IVA (228${NBSP}€ con IVA)`,
             priceCondition: 'La suscripción de Google Workspace se paga aparte, a Google.',
             linkLabel: 'La oferta de dirección profesional',
           },
@@ -132,7 +132,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Correos en spam: configuración de SPF, DKIM y DMARC',
             coverage:
               'Apunto todo lo que envía en tu nombre: un solo SPF, DKIM activado en cada programa, DMARC, correos de prueba e informe escrito.',
-            price: `90${NBSP}€`,
+            price: `90${NBSP}€ sin IVA (108${NBSP}€ con IVA)`,
             priceCondition: 'Precio fijo, tras una primera opinión gratuita.',
             linkLabel: 'La oferta de correos en spam',
           },
@@ -141,7 +141,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Web caída: reparación a distancia',
             coverage:
               'Error crítico de WordPress, página en blanco, error 500: copia de la web fuera del servidor, búsqueda de la causa, corrección e informe escrito.',
-            price: `Desde 190${NBSP}€`,
+            price: `Desde 190${NBSP}€ sin IVA (228${NBSP}€ con IVA)`,
             priceCondition:
               'El precio exacto está escrito en un presupuesto tras el diagnóstico gratuito: depende de la causa.',
             linkLabel: 'La oferta de reparación',
@@ -167,7 +167,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Web sobre plantilla, por oficio',
             coverage:
               'Una web hecha a partir de una plantilla pensada para un oficio, con tus textos, tus fotos y tus datos de contacto. Nombre de dominio y alojamiento incluidos.',
-            price: `290${NBSP}€`,
+            price: `290${NBSP}€ sin IVA (348${NBSP}€ con IVA)`,
             priceCondition: 'Se paga una sola vez, sin mantenimiento mensual.',
             linkLabel: 'Las webs por oficio',
           },
@@ -176,7 +176,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Web corporativa a medida',
             coverage:
               'Una web de unas pocas páginas, rápida y bien posicionada, que actualizas tú mismo. El código es tuyo.',
-            price: `Desde 1.500${NBSP}€`,
+            price: `Desde 1.500${NBSP}€ sin IVA`,
             priceCondition: 'A precio cerrado, en un presupuesto gratuito.',
             linkLabel: 'La oferta de webs y aplicaciones',
           },
@@ -191,7 +191,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             id: 'mobileApp',
             name: 'Aplicación móvil',
             coverage: 'Una app iOS y Android para tus equipos sobre el terreno o para tus clientes.',
-            price: `Desde 3.500${NBSP}€`,
+            price: `Desde 3.500${NBSP}€ sin IVA`,
             priceCondition: 'A precio cerrado, en un presupuesto gratuito.',
             linkLabel: 'La oferta de aplicación móvil',
           },
@@ -200,7 +200,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Aplicación de gestión, software a medida',
             coverage:
               'Planificación, stock, presupuestos y facturas, control horario, reservas en línea: una herramienta que sustituye a los archivos Excel.',
-            price: `De 5.000 a 15.000${NBSP}€`,
+            price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
             priceCondition: 'Para la mayoría de las herramientas de pymes; más para una plataforma completa.',
             linkLabel: 'La oferta de software a medida',
           },
@@ -209,7 +209,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Complemento conectado a un software existente',
             coverage:
               'Un enlace entre dos programas que conservas, por ejemplo el stock y la facturación: exportación, importación automática o conexión directa.',
-            price: `De 2500 a 7000${NBSP}€`,
+            price: `De 2500 a 7000${NBSP}€ sin IVA`,
             priceCondition: 'Se paga una sola vez, según lo que permitan tus dos programas.',
             linkLabel: 'La oferta para conectar dos programas',
           },
@@ -225,7 +225,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Automatización, asistente de IA o pequeña herramienta',
             coverage:
               'Una necesidad concreta: una automatización, un panel de control o una integración de IA en una herramienta existente.',
-            price: `Desde 2.500${NBSP}€`,
+            price: `Desde 2.500${NBSP}€ sin IVA`,
             priceCondition: 'A precio cerrado, en un presupuesto gratuito.',
             linkLabel: 'La oferta de webs y aplicaciones',
           },
@@ -250,7 +250,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Web recuperada, por actualizar',
             coverage:
               'Una web WordPress o Joomla, o una versión de PHP por cambiar: copia de seguridad fuera del servidor, prueba en una copia, actualización, informe escrito.',
-            price: `De 190 a 390${NBSP}€`,
+            price: `De 190 a 390${NBSP}€ sin IVA (228 a 468${NBSP}€ con IVA)`,
             priceCondition: 'Según el tamaño de la web y lo que bloquee.',
             linkLabel: 'La oferta de recuperación',
           },
@@ -259,7 +259,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Aplicación hecha con una herramienta de IA, puesta en seguridad',
             coverage:
               'Para una aplicación hecha con Lovable, Bolt, v0 o Cursor: reglas de acceso de la base de datos, claves retiradas del navegador, copias de seguridad, cuentas y permisos.',
-            price: `De 900 a 1.500${NBSP}€`,
+            price: `De 900 a 1.500${NBSP}€ sin IVA`,
             priceCondition: 'De tres a siete días, tras una auditoría gratuita.',
             linkLabel: 'La oferta de aplicaciones hechas con IA',
           },
@@ -268,7 +268,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Aplicación hecha con una herramienta de IA, recuperación y puesta en producción',
             coverage:
               'Errores bloqueantes corregidos, duplicados eliminados, pruebas en los recorridos sensibles, despliegue limpio.',
-            price: `De 2.500 a 6.000${NBSP}€`,
+            price: `De 2.500 a 6.000${NBSP}€ sin IVA`,
             priceCondition: 'De dos a cuatro semanas.',
             linkLabel: 'La oferta de aplicaciones hechas con IA',
           },
@@ -284,7 +284,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Mantenimiento de una web o de una herramienta a medida',
             coverage:
               'Alojamiento, copias de seguridad, actualizaciones y correcciones. Las mejoras más importantes se presupuestan aparte.',
-            price: `De 100 a 300${NBSP}€ al mes`,
+            price: `De 100 a 300${NBSP}€ sin IVA al mes`,
             priceCondition: 'Según lo que haya que seguir.',
             linkLabel: 'La oferta de mantenimiento',
           },
@@ -293,16 +293,16 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             name: 'Seguimiento mensual de una web actualizada',
             coverage:
               'Actualizaciones mensuales y vigilancia, después de una actualización de PHP, de WordPress o de Joomla.',
-            price: `100${NBSP}€ al mes`,
+            price: `100${NBSP}€ sin IVA al mes`,
             priceCondition: 'Sin compromiso de permanencia.',
             linkLabel: 'La oferta de actualización de PHP',
           },
         ],
       },
     ],
-    vatNoteEmphasizedIntro: 'Precios netos, IVA no aplicable (art. 293 B del CGI francés).',
+    vatNoteEmphasizedIntro: 'Precios sin IVA (20 % en Francia).',
     vatNoteText:
-      'El importe indicado es el de la factura. La primera conversación y el presupuesto son gratuitos, y todos los trabajos se hacen a distancia.',
+      'Para los precios fijos de 90, 190, 290 y 390 €, el precio con IVA figura al lado. La primera conversación y el presupuesto son gratuitos, y todos los trabajos se hacen a distancia.',
   },
   included: {
     eyebrow: 'Siempre incluido',
@@ -420,7 +420,7 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
       {
         question: '¿Tus precios llevan IVA?',
         answer:
-          'Los precios de Dibodev son precios netos: IVA no aplicable (art. 293 B del CGI francés). A 29 de noviembre de 2026, el importe indicado en esta página es por tanto el de la factura, sin IVA que añadir.',
+          'Los precios de Dibodev se muestran sin IVA: desde el 21 de diciembre de 2026, el IVA francés del 20 % se añade en el presupuesto y en la factura. Para los precios fijos de 90, 190, 290 y 390 €, el precio con IVA figura al lado: 108, 228, 348 y 468 €. A una empresa de otro país de la Unión Europea con número de IVA válido se le factura sin IVA francés (inversión del sujeto pasivo).',
       },
       {
         question: '¿Hay gastos después de la puesta en línea?',

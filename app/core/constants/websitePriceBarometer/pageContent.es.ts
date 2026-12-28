@@ -121,7 +121,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
         'marine-et-mots':
           'Ofertas Projecteur y Performance de 2000 a 3500 € sin IVA según las opciones; web sobre plantilla «llave en mano» 549 €; oferta de una página sin precio publicado.',
         dibodev:
-          'Soy yo: web sobre plantilla 290 € una sola vez, generada con DevLeadHunter (mi producto), dominio y alojamiento incluidos; web corporativa a medida desde 1500 €; mantenimiento de las webs a medida 100 a 300 € al mes.',
+          'Soy yo: web sobre plantilla 290 € una sola vez, generada con DevLeadHunter (mi producto), dominio y alojamiento incluidos; web corporativa a medida desde 1500 €; mantenimiento de las webs a medida 100 a 300 € al mes. Precios netos el día del registro, sin IVA desde el 21 de diciembre de 2026.',
         fenxi: 'Webs corporativas desde 2000 € sin IVA; diagnóstico UX/UI 1300 € sin IVA, descontado de un rediseño.',
         'la-taniere-numerique':
           'Essentiel desde 2500 € sin IVA (5 páginas, un año de alojamiento incluido), Business desde 4500 € (hasta 10 páginas, blog), Premium desde 7500 €.',
@@ -158,7 +158,10 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
         label: 'Precio de partida',
         cells: [
           { state: 'yes', text: '{builderMonthly}, del plan más barato al más caro de los seis creadores recogidos' },
-          { state: 'yes', text: '{templatePrice} una sola vez, dominio y alojamiento incluidos' },
+          {
+            state: 'yes',
+            text: '{templatePrice} sin IVA (348 € con IVA) una sola vez, dominio y alojamiento incluidos',
+          },
           {
             state: 'partial',
             text: '{showcaseRange} a precio cerrado (medianas de las fuentes que cifran la web corporativa)',
@@ -169,7 +172,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
         label: 'Coste a tres años',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice}' },
+          { state: 'yes', text: '{templatePrice} sin IVA (348 € con IVA)' },
           { state: 'partial', text: '{customThreeYears}, mantenimiento de {maintenanceMonthly} incluido' },
         ],
       },
@@ -316,7 +319,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_ES: DibodevWebsitePriceBaromet
       {
         question: '¿Los precios son con o sin IVA?',
         answer:
-          'Cada ficha lo dice. Los freelances franceses exentos de IVA publican precios netos, sin IVA que añadir: es mi caso (IVA no aplicable, artículo 293 B del código fiscal francés). Las agencias publican precios sin IVA, a los que se añade un 20 % que recuperas si estás sujeto a IVA. Los creadores de webs publican unas veces sin IVA (Webnode, IONOS, Simplébo) y otras con IVA (Wix, Jimdo).',
+          'Cada ficha lo dice. Los freelances franceses exentos de IVA publican precios netos, sin IVA que añadir: era mi caso el día del registro, y mis precios no incluyen el IVA desde el 21 de diciembre de 2026. Las agencias publican precios sin IVA, a los que se añade un 20 % que recuperas si estás sujeto a IVA. Los creadores de webs publican unas veces sin IVA (Webnode, IONOS, Simplébo) y otras con IVA (Wix, Jimdo).',
       },
       {
         question: '¿Pagar una vez o suscribirse?',

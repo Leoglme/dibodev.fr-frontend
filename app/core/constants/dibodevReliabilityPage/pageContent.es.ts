@@ -180,7 +180,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_ES: DibodevReliabilityPageContent 
       },
       {
         question: '¿Cómo se fija el precio?',
-        answer: `En un presupuesto, después de una primera conversación: no se empieza nada antes de tu acuerdo. La primera opinión es gratis, en 48${NBSP}h. Como referencia, un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€, una automatización o un agente de IA desde 2.500${NBSP}€, el mantenimiento de 100 a 300${NBSP}€ al mes y, por días, mi tarifa es de 400${NBSP}€ al día. Precios netos, IVA no aplicable (artículo 293 B del CGI francés).`,
+        answer: `En un presupuesto, después de una primera conversación: no se empieza nada antes de tu acuerdo. La primera opinión es gratis, en 48${NBSP}h. Como referencia, un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€, una automatización o un agente de IA desde 2.500${NBSP}€, el mantenimiento de 100 a 300${NBSP}€ al mes y, por días, mi tarifa es de 400${NBSP}€ al día. Precios sin IVA (20 % en Francia).`,
       },
     ],
   },

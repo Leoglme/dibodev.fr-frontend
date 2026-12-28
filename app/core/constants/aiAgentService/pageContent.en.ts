@@ -46,14 +46,14 @@ export const AI_AGENT_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Custom AI agent or chatbot',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'An assistant that answers from your documents and your rules, on one channel (website chat, mailbox or WhatsApp), and hands over to a person when it does not know. This is the starting price, for a clearly defined need.',
         isHighlighted: false,
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: I read the conversations where the assistant got stuck, update what it knows, fix what breaks and adapt it when an AI model changes. Otherwise, the code and the access are yours.',
         isHighlighted: false,
@@ -64,7 +64,7 @@ export const AI_AGENT_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'On WhatsApp, the messages sent by the business are also paid on top, to Meta, according to the type of message and the recipient’s country (official WhatsApp Business Platform documentation, read on 6 December 2026).',
       'If a form or the chat of software you already have is enough, I tell you so in the first opinion: you do not need any development.',
       'These are guide prices, not a quote: the price of your assistant is written in the quote by options, before anything is built.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

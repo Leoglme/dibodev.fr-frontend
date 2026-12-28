@@ -45,21 +45,22 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Actualización de WordPress y de PHP',
-        price: `De 190 a 390${NBSP}€`,
+        price: `De 190 a 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 a 468${NBSP}€ con IVA`,
         description: `WordPress, el tema, las extensiones y la versión de PHP: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Copia de seguridad fuera del servidor, prueba en una copia e informe escrito incluidos.`,
         isHighlighted: false,
         link: { label: 'La oferta de actualización y sus precios', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Web corporativa por rehacer',
-        price: `Desde 1.500${NBSP}€`,
+        price: `Desde 1.500${NBSP}€ sin IVA`,
         description:
           'Cuando la web es demasiado antigua para salvarla a un precio razonable, la rehago conservando tus textos, tus fotos, tu nombre de dominio y las direcciones de tus páginas.',
         isHighlighted: false,
       },
       {
         title: 'Seguimiento y mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Después de la limpieza, si quieres: las actualizaciones hechas cada mes y una vigilancia de la web, para que la puerta siga cerrada. El precio depende de lo que haya que seguir.',
         isHighlighted: false,
@@ -68,7 +69,7 @@ export const HACKED_WORDPRESS_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     notes: [
       'Limpieza y puesta en seguridad: con presupuesto, después del diagnóstico, porque el precio depende de lo que se haya tocado.',
       'Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier modificación.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',

@@ -44,7 +44,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Aplicación web a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es el precio de la mayoría de las herramientas de pequeñas y medianas empresas. Depende del número de pantallas, de usuarios y de conexiones con tus otros programas, y se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -52,7 +52,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Complemento conectado a un programa del mercado',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Cuando un programa del mercado hace lo esencial de lo que hacía la base, y queda un hueco por cubrir: una pequeña herramienta a medida conectada a ese programa, pagada una sola vez.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     notes: [
       'Si tu base hace algo muy habitual (facturas, stock, planificación, fichero de clientes), te diré en la primera opinión si basta con un programa del mercado: no necesitas forzosamente un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después de ver la base.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi base Access',
     highlightLabel: 'Siempre el primer paso',
@@ -221,7 +221,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       {
         question:
           'Nuestra empresa funciona con una base Access antigua (o un gran Excel con macros): ¿quién puede sustituirla por una aplicación web, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, sustituye bases Access y archivos Excel con macros por aplicaciones web, a distancia, en toda Francia. Recupero las tablas y los datos, los formularios y los informes más usados, añado permisos por persona y copias de seguridad automáticas, y la herramienta se abre desde un navegador. Un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas de pequeñas y medianas empresas, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, sustituye bases Access y archivos Excel con macros por aplicaciones web, a distancia, en toda Francia. Recupero las tablas y los datos, los formularios y los informes más usados, añado permisos por persona y copias de seguridad automáticas, y la herramienta se abre desde un navegador. Un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas de pequeñas y medianas empresas, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Microsoft ha abandonado Access?',

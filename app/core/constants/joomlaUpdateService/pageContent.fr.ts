@@ -38,13 +38,15 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Montée de version simple',
-        price: '190 €',
+        price: '190 € HT',
+        priceIncludingTax: 'soit 228 € TTC',
         description: `Un site Joomla 4 ou 5 dont le modèle et les extensions suivent Joomla 6${NBSP}: sauvegarde hors du serveur, test sur une copie, dernière version de Joomla 5, PHP 8.3 puis Joomla 6, extensions mises à jour, pages et formulaires vérifiés, compte rendu écrit.`,
         isHighlighted: true,
       },
       {
         title: 'Modèle, extensions ou sécurité à reprendre',
-        price: '390 €',
+        price: '390 € HT',
+        priceIncludingTax: 'soit 468 € TTC',
         description: `Tout le forfait de base, plus l’adaptation d’un modèle graphique fait sur mesure, le remplacement des extensions qui bloquent (formulaire, galerie, éditeur) ou la remise en ordre après une faille connue${NBSP}: comptes suspects supprimés, version corrigée.`,
         isHighlighted: false,
       },
@@ -52,7 +54,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     notes: [
       `Joomla 3 ou site à reconstruire${NBSP}: le passage demande plusieurs étapes (3.10, 4.4, 5.4, puis 6) ou une reprise des contenus dans un Joomla 6 neuf. Le prix est annoncé après le diagnostic gratuit, avant toute intervention.`,
       `Suivi${NBSP}: mises à jour mensuelles et surveillance pour 100 € par mois, sans engagement de durée.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Forfait de base',
@@ -213,7 +215,7 @@ export const JOOMLA_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Comment se passe le paiement${NBSP}?`,
-        answer: `Le diagnostic est gratuit, le prix est annoncé par écrit avant l’intervention, et la facture se règle par virement. Prix nets, TVA non applicable. Pas d’abonnement imposé${NBSP}: le suivi mensuel est une option, résiliable quand vous voulez.`,
+        answer: `Le diagnostic est gratuit, le prix est annoncé par écrit avant l’intervention, et la facture se règle par virement. Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Pas d’abonnement imposé${NBSP}: le suivi mensuel est une option, résiliable quand vous voulez.`,
       },
     ],
   },

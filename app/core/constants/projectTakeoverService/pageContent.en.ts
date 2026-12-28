@@ -46,7 +46,8 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Existing website to update',
-        price: '€190 to €390',
+        price: '€190 to €390 excl. VAT',
+        priceIncludingTax: '€228 to €468 incl. VAT',
         description:
           'A WordPress or Joomla site, or a PHP version to change: off-server backup, test on a copy, update, written report. The price depends on the size of the site and on what gets in the way.',
         isHighlighted: false,
@@ -54,14 +55,14 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Brochure website to rebuild',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'When the site is too old to be repaired at a reasonable price, I rebuild it and keep your texts, your photos, your domain name and the addresses of your pages.',
         isHighlighted: false,
       },
       {
         title: 'Application built with an AI tool',
-        price: '€900 to €1,500',
+        price: '€900 to €1,500 excl. VAT',
         description:
           'This is the price for securing an application built with Lovable, Bolt or Cursor. A full takeover and launch in production costs €2,500 to €6,000.',
         isHighlighted: false,
@@ -72,7 +73,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       'Custom business tool or application, to take over or to rebuild: €5,000 to €15,000 for most small and medium businesses.',
       'Maintenance afterwards, if you wish: €100 to €300 per month.',
       'These are guide prices, not a quote: the price of your takeover is written in the quote by options, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

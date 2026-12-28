@@ -47,7 +47,8 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'Connection repair',
-        price: 'From €190',
+        price: 'From €190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Copy of the files and the database, check of the credentials and the database server, table repair if needed, check of the site and the admin, written report. Exact price in the quote, after the diagnosis.',
         isHighlighted: false,
@@ -55,7 +56,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'Business software, intranet, application',
-        price: 'From €690',
+        price: 'From €690 excl. VAT',
         description:
           'When a custom PHP tool can no longer reach its database, often after a server or version change: diagnosis, fix, tests on a copy, supported return to service.',
         isHighlighted: false,
@@ -63,7 +64,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'Follow-up and maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'After the repair, if you wish: updates done every month, a backup of the files and the database stored off the server and checked, and an eye on the space the database takes up.',
         isHighlighted: false,
@@ -73,7 +74,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_EN: DibodevUpdateServicePage
     notes: [
       'Repair of a broken website: from €190. The exact price is written in a quote after the diagnosis, because it depends on the cause.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change. If the outage comes from a site that is too old, the WordPress and PHP update costs €190 to €390.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -214,7 +215,7 @@ export const DATABASE_CONNECTION_ERROR_SERVICE_PAGE_EN: DibodevUpdateServicePage
       {
         question: 'How much does it cost to fix a database connection error?',
         answer:
-          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. For business software, an intranet or a PHP application, the work starts at €690. If the site is too old, the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site. Maintenance costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. For business software, an intranet or a PHP application, the work starts at €690. If the site is too old, the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site. Maintenance costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Have I lost my website and my data?',

@@ -47,7 +47,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Add-on connected to your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your invoicing software stays in place: a small custom tool works out the quote with your rules, then creates it in that software through its API or an import, when the software allows it. Paid once.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Custom quoting software',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When quotes are the heart of your work: price list, pricing rules, quotes in your format, follow-up of the quotes sent, and accepted quotes passed on to your invoicing. That is the price of most business tools, more for a complete platform.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. You change a price or a discount yourself, without me; a larger new pricing rule is priced separately. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       'If your prices fit in a list of items with a few discounts, your invoicing software can probably already produce your quotes: I will tell you in the first opinion, and you will not need a custom build.',
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, after our first exchange.',
       'The usage fees of the AI model, if you take that option, are not included: they are paid directly to the model provider, on an account in your name, according to the volume processed.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my quotes',
     highlightLabel: 'Always the first step',
@@ -211,7 +211,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'Who can build quoting software with our own pricing rules, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom quoting software, remotely, anywhere in France. We write down your pricing rules together (price lists, quantities, options, discounts, margins); the software applies them to every quote, lays it out in your format and sends the accepted quote to your invoicing software when that software allows it. An add-on connected to the software you already use costs €2,500 to €7,000, custom quoting software €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom quoting software, remotely, anywhere in France. We write down your pricing rules together (price lists, quantities, options, discounts, margins); the software applies them to every quote, lays it out in your format and sends the accepted quote to your invoicing software when that software allows it. An add-on connected to the software you already use costs €2,500 to €7,000, custom quoting software €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Who can automate the preparation of our quotes with AI?',

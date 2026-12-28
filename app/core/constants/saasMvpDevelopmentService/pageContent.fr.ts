@@ -44,21 +44,21 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         title: 'Première version sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `L’application web de vos clients et votre espace d’administration${NBSP}: comptes, parcours principal, paiement si le produit se vend en ligne. C’est la fourchette d’une application sur mesure chez moi, davantage pour une plateforme complète. Le prix est fixé dans le devis avant de commencer.`,
         isHighlighted: false,
         link: { label: 'L’offre application sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Reprise d’un prototype fait avec une IA',
-        price: `De 2${NBSP}500 à 6${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 6${NBSP}000${NBSP}€ HT`,
         description: `Vous avez déjà un début avec Lovable, Bolt ou Cursor${NBSP}: je corrige ce qui bloque et je le mets en production, si le code vaut la peine d’être gardé. La mise en sécurité seule coûte de 900 à 1${NBSP}500${NBSP}€.`,
         isHighlighted: false,
         link: { label: 'L’offre de reprise d’une application IA', to: '/reprendre-application-lovable-bolt' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les nouvelles fonctions sont chiffrées à part. Le produit reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -70,6 +70,7 @@ export const SAAS_MVP_DEVELOPMENT_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       `Une application web s’ouvre sur ordinateur et sur téléphone, et suffit souvent pour commencer. S’il vous faut une application mobile dans les boutiques, le repère affiché sur ce site est à partir de 3${NBSP}500${NBSP}€ pour des écrans et des fonctions bien délimités, et de 5${NBSP}000 à 15${NBSP}000${NBSP}€ avec un espace de gestion complet.`,
       `Les services que vous payez directement ne sont pas compris${NBSP}: commissions de paiement, frais des boutiques, envoi d’e-mails en nombre ou modèle d’IA, selon le produit.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre première version est écrit dans le devis par options. Intervention à distance, partout en France.`,
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     ],
     ctaLabel: 'Décrire mon projet',
     highlightLabel: 'Toujours la première étape',

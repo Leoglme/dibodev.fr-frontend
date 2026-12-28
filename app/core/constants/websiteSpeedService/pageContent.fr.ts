@@ -39,14 +39,15 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Accélération',
-        price: `190 ou 390${NBSP}€`,
+        price: `190 ou 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 ou 468${NBSP}€ TTC`,
         description: `190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé, prix fixe annoncé après le diagnostic. Compris${NBSP}: la mesure avant et après, les images compressées, le cache, les extensions lourdes retirées ou remplacées, une copie du site et le compte rendu écrit. La mise à jour de PHP, si elle est nécessaire, a son propre prix.`,
         isHighlighted: false,
         link: { label: 'La mise à jour de PHP et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Site vitrine à refaire',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description:
           'Quand le site est trop ancien ou trop lourd pour être accéléré à un prix raisonnable, je le refais en gardant vos textes, vos photos, votre nom de domaine et les adresses de vos pages.',
         isHighlighted: false,
@@ -54,7 +55,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Suivi et maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Après l’accélération, si vous le souhaitez${NBSP}: les mises à jour faites chaque mois et une surveillance du site, pour qu’il reste rapide. Le prix dépend de ce qu’il y a à suivre.`,
         isHighlighted: false,
       },
@@ -62,7 +63,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     notes: [
       `Accélération${NBSP}: prix fixe, annoncé après le diagnostic gratuit et avant toute modification. Une licence payante, par exemple pour une extension de cache, reste à votre charge.`,
       `À part, avec un prix annoncé dès le diagnostic${NBSP}: la mise à jour de PHP (190 ou 390${NBSP}€), et sur devis un thème ou un constructeur de pages à remplacer, du code sur mesure ou un changement d’hébergeur.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -191,7 +192,7 @@ export const WEBSITE_SPEED_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Combien coûte l’accélération d’un site lent${NBSP}?`,
-        answer: `L’accélération coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}: un prix fixe, annoncé après le diagnostic gratuit et avant toute modification. Il comprend la mesure avant et après, les images compressées, le cache, les extensions lourdes retirées ou remplacées, une copie du site avant tout et le compte rendu écrit. Si la lenteur vient aussi d’une vieille version de PHP, la mise à jour a son propre prix, 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte ensuite de 100 à 300${NBSP}€ par mois, si vous le souhaitez. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `L’accélération coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}: un prix fixe, annoncé après le diagnostic gratuit et avant toute modification. Il comprend la mesure avant et après, les images compressées, le cache, les extensions lourdes retirées ou remplacées, une copie du site avant tout et le compte rendu écrit. Si la lenteur vient aussi d’une vieille version de PHP, la mise à jour a son propre prix, 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé${NBSP}; un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte ensuite de 100 à 300${NBSP}€ par mois, si vous le souhaitez. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Mon site est devenu très lent depuis que mon hébergeur a changé de serveur. Qui peut regarder${NBSP}?`,

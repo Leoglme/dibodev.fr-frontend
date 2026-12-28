@@ -488,7 +488,7 @@
         "aiAutomation": {
           "title": "Automatización e IA",
           "description": "Clasificación de solicitudes, extracción de datos de tus documentos, respuestas automáticas: la IA integrada en tus herramientas.",
-          "price": "Desde 2.500 €"
+          "price": "Desde 2.500 € sin IVA"
         },
         "seo": {
           "title": "SEO",
@@ -497,17 +497,17 @@
         "software": {
           "title": "Software de gestión a medida",
           "description": "Planificación, presupuestos y facturas, stock, control horario: una herramienta que sustituye tus hojas de Excel y se adapta a tu forma de trabajar.",
-          "price": "Desde 5.000 €"
+          "price": "Desde 5.000 € sin IVA"
         },
         "website": {
           "title": "Sitio web profesional",
           "description": "Un sitio claro y rápido, bien posicionado en Google, que puedes actualizar tú mismo.",
-          "price": "Desde 1.500 €"
+          "price": "Desde 1.500 € sin IVA"
         },
         "mobile": {
           "title": "Aplicación móvil",
           "description": "Una app iOS y Android para tus equipos sobre el terreno o para tus clientes.",
-          "price": "Desde 3.500 €"
+          "price": "Desde 3.500 € sin IVA"
         }
       },
       "eyebrow": "Servicios"
@@ -551,28 +551,28 @@
       "offers": {
         "website": {
           "title": "Sitio web",
-          "price": "Desde 1.500 €",
+          "price": "Desde 1.500 € sin IVA",
           "description": "Sitio de presentación de unas pocas páginas, rápido y bien posicionado, que actualizas tú mismo."
         },
         "automation": {
           "title": "Automatización o pequeña herramienta",
-          "price": "Desde 2.500 €",
+          "price": "Desde 2.500 € sin IVA",
           "description": "Una necesidad concreta: una automatización, un panel de control o una integración de IA en una herramienta existente."
         },
         "software": {
           "title": "Software de gestión a medida",
-          "price": "De 5.000 a 15.000 €",
+          "price": "De 5.000 a 15.000 € sin IVA",
           "description": "Planificación, stock, presupuestos, control horario: la mayoría de las herramientas de pymes están en este rango."
         },
         "maintenance": {
           "title": "Mantenimiento y mejoras",
-          "price": "De 100 a 300 € al mes",
+          "price": "De 100 a 300 € sin IVA al mes",
           "description": "Alojamiento, copias de seguridad, actualizaciones y correcciones. Las mejoras más importantes se presupuestan aparte."
         }
       },
       "dailyRateNote": "También trabajo por días, en modalidad de tiempo y materiales: 400 € al día.",
       "freeQuoteNote": "La primera conversación y el presupuesto son gratuitos.",
-      "vatNote": "Precios netos: IVA no aplicable (artículo 293 B del Código General de Impuestos francés).",
+      "vatNote": "Precios sin IVA (20 % en Francia).",
       "cta": "Pedir un presupuesto gratuito",
       "highlightLabel": "El más solicitado",
       "estimatorLink": "Estimar el presupuesto de mi proyecto"
@@ -1325,7 +1325,8 @@
       "addressLine2": "35230 Saint-Erblon",
       "addressLine3": "Francia",
       "contact": "Contacto:",
-      "siret": "SIRET: 988 307 906 00020"
+      "siret": "SIRET: 988 307 906 00020",
+      "vatNumber": "Número de IVA intracomunitario: FR02988307906"
     },
     "host": {
       "title": "Alojamiento",
@@ -1620,16 +1621,16 @@
       "marketNoteB2bLink": "proyectos de aplicaciones de gestión B2B",
       "project": {
         "title": "Aplicación de gestión a precio cerrado",
-        "price": "De 5.000 a 15.000 €",
+        "price": "De 5.000 a 15.000 € sin IVA",
         "description": "El precio depende del número de pantallas, de usuarios y de conexiones con tus programas actuales. La mayoría de las herramientas de pymes están en este rango; una plataforma más completa puede costar más. El precio se fija en el presupuesto, antes de empezar."
       },
       "maintenance": {
         "title": "Mantenimiento y mejoras",
-        "price": "De 100 a 300 € al mes",
+        "price": "De 100 a 300 € sin IVA al mes",
         "description": "Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las mejoras más importantes se presupuestan aparte."
       },
       "note": "La primera conversación y el presupuesto son gratuitos.",
-      "vatNote": "Precios netos: IVA no aplicable (artículo 293 B del Código General de Impuestos francés).",
+      "vatNote": "Precios sin IVA (20 % en Francia).",
       "eyebrow": "Tarifas"
     },
     "projects": {
@@ -1801,7 +1802,7 @@
       "title": "Lo que me preguntan antes de empezar",
       "rate": {
         "question": "¿Cuánto cobra un desarrollador web freelance en Rennes?",
-        "answer": "Trabajo a precio cerrado: un sitio escaparate empieza en 1.500 €, una aplicación móvil en 3.500 €, una aplicación de gestión se sitúa entre 5.000 y 15.000 € y una automatización con IA empieza en 2.500 €. Por días, mi tarifa es de 400 € al día. Precios netos, IVA no aplicable (artículo 293 B del código fiscal francés)."
+        "answer": "Trabajo a precio cerrado: un sitio escaparate empieza en 1.500 €, una aplicación móvil en 3.500 €, una aplicación de gestión se sitúa entre 5.000 y 15.000 € y una automatización con IA empieza en 2.500 €. Por días, mi tarifa es de 400 € al día. Precios sin IVA (20 % en Francia)."
       },
       "delay": {
         "question": "¿Cuánto tiempo lleva un proyecto?",
@@ -2182,7 +2183,7 @@
       "mobileApp": "Aplicación móvil",
       "ai": "Inteligencia artificial"
     },
-    "note": "Rangos basados en los proyectos ya entregados. Precios netos, IVA no aplicable (artículo 293 B del Código General de Impuestos francés).",
+    "note": "Rangos basados en los proyectos ya entregados. Precios sin IVA (20 % en Francia).",
     "resultLabel": "Estimación orientativa",
     "priceRange": "{min} a {max}",
     "durationLabel": "Duración",
@@ -2241,7 +2242,7 @@
   "toolPage": {
     "updatedOn": "Actualizado el",
     "aboutTitle": "Sobre este test",
-    "customSoftwareOffer": "Con mi empresa, Dibodev, desarrollo lo que los programas del mercado no hacen: un complemento conectado a tu programa (2500 a 7000 €, una sola vez) o una herramienta a medida (5000 a 15 000 €, más 100 a 300 € al mes de mantenimiento). El primer consejo es gratuito."
+    "customSoftwareOffer": "Con mi empresa, Dibodev, desarrollo lo que los programas del mercado no hacen: un complemento conectado a tu programa (2500 a 7000 €, una sola vez) o una herramienta a medida (5000 a 15 000 €, más 100 a 300 € al mes de mantenimiento). El primer consejo es gratuito. Precios sin IVA (20 % en Francia)."
   },
   "sourcedFacts": {
     "source": "Fuente: {name}"

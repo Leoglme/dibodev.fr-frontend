@@ -44,21 +44,21 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Complément relié à votre logiciel',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre logiciel de facturation reste en place${NBSP}: un petit outil sur mesure calcule le devis avec vos règles, puis le crée dans ce logiciel par son API ou par un import, quand il le permet. Payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Logiciel de devis sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand le devis est le cœur de votre travail${NBSP}: catalogue, règles de prix, devis à votre format, suivi des devis envoyés et transmission des devis acceptés à votre facturation. C’est le prix de la plupart des outils métier, davantage pour une plateforme complète.`,
         isHighlighted: false,
         link: { label: 'L’offre application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Un tarif ou une remise se change sans moi${NBSP}; une nouvelle règle de calcul plus importante est chiffrée à part. L’outil reste à vous, avec ou sans maintenance.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -68,7 +68,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       `Si vos prix tiennent dans une liste d’articles avec quelques remises, votre logiciel de facturation sait sans doute déjà faire vos devis${NBSP}: je vous le dirai au premier avis, et vous n’aurez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après le premier échange.`,
       `Les frais d’usage du modèle d’IA, si vous prenez cette option, ne sont pas compris${NBSP}: ils se paient directement au fournisseur du modèle, sur un compte à votre nom, selon le volume traité.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mes devis',
     highlightLabel: 'Toujours la première étape',
@@ -197,7 +197,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: `Qui peut développer un logiciel de devis avec nos propres règles de calcul des prix, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, développe des logiciels de devis sur mesure, à distance, partout en France. On écrit ensemble vos règles de prix (tarifs, quantités, options, remises, marges)${NBSP}; le logiciel les applique à chaque devis, le présente à votre format et transmet le devis accepté à votre logiciel de facturation quand celui-ci le permet. Un complément relié au logiciel que vous utilisez déjà coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, un logiciel de devis sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, développe des logiciels de devis sur mesure, à distance, partout en France. On écrit ensemble vos règles de prix (tarifs, quantités, options, remises, marges)${NBSP}; le logiciel les applique à chaque devis, le présente à votre format et transmet le devis accepté à votre logiciel de facturation quand celui-ci le permet. Un complément relié au logiciel que vous utilisez déjà coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€, un logiciel de devis sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Qui peut automatiser la préparation de nos devis avec l’IA${NBSP}?`,

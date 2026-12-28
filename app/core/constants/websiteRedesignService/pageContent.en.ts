@@ -47,7 +47,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Custom brochure website, rebuilt',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'A site of a few pages, fast, readable on a phone, that you edit yourself. Your texts and photos are carried over, your old addresses kept or redirected. The exact price is written in a quote, before we start.',
         isHighlighted: false,
@@ -55,7 +55,8 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Template website, by trade',
-        price: '€290',
+        price: '€290 excl. VAT',
+        priceIncludingTax: '€348 incl. VAT',
         description:
           'Paid once, domain name and hosting included, online within 48 hours. It suits a small site that presents your business. If several of your pages get visits from Google, I tell you in the first opinion whether the template is enough.',
         isHighlighted: false,
@@ -63,7 +64,8 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       },
       {
         title: 'Keep the site and put it back in shape',
-        price: '€190 or €390',
+        price: '€190 or €390 excl. VAT',
+        priceIncludingTax: '€228 or €468 incl. VAT',
         description:
           '€190 for a brochure website, €390 for a shop or a heavy site: that is the price of an update, and also the price of a speed-up. When you still like the site, it is often enough.',
         isHighlighted: false,
@@ -74,6 +76,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       'Maintenance of a custom website: €100 to €300 per month, optional. The site stays yours, with or without it. The template website has no monthly maintenance.',
       'An online shop, a booking system or a client area takes more work: I give you the price after the first opinion, before we start.',
       'These are guide prices, not a quote: the price of your site is written in a quote by options. Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France).',
     ],
     ctaLabel: 'Send the link to my site',
     highlightLabel: 'Always the first step',

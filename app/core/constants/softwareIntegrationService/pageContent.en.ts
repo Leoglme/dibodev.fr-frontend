@@ -42,7 +42,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Custom add-on plugged into your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'This is the price range given by the inventory software test on this site: €2,500 to €4,000 for a team of 2 to 4 people on a single warehouse, €4,000 to €7,000 for a larger team or several warehouses. Paid once, on top of your current subscription.',
         isHighlighted: false,
@@ -50,14 +50,14 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       },
       {
         title: 'Automation with AI',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'When what has to be copied does not arrive in a software tool but in an email or a PDF: a purchase order, a supplier invoice, a delivery note. The tool reads it, shows it to you, and you approve before it writes it into your software.',
         isHighlighted: false,
       },
       {
         title: 'Custom business tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the real problem is the spreadsheet that acts as a bridge between all your tools. A tool built for you replaces it and stays connected to your invoicing and your accounting. This is the price of most tools for small and medium businesses.',
         isHighlighted: false,
@@ -68,7 +68,7 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       'If a ready-made connector is enough, from the publisher of one of your tools or elsewhere, I tell you so in the first opinion: you do not need any development.',
       'Maintenance afterwards, if you wish: €100 to €300 per month.',
       'These are guide prices, not a quote: the price of your link is written in the quote by options, after I have seen both tools.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

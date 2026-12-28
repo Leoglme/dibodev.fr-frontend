@@ -45,14 +45,14 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Revisión sencilla',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Es mi precio de partida para una automatización. Por ejemplo: una marca, una lista corta de cuentas de Instagram y un archivo Excel que se rellena cada semana, sin panel.',
         isHighlighted: false,
       },
       {
         title: 'Herramienta de seguimiento a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es mi referencia para la mayoría de las herramientas de gestión a medida. Resultados por distribuidor, marca y país, historial, panel web, exportación a Excel y resumen por correo. El precio se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones. Meta cambia sus accesos y tus distribuidores cambian de cuenta: el mantenimiento también sirve para eso. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePag
     notes: [
       'Leer páginas de Facebook que no gestionas depende de una autorización de Meta. El presupuesto lo pone como opción aparte, que no empiezo hasta que Meta haya dado su aprobación.',
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después de ver tu lista.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi red de distribuidores',
     highlightLabel: 'Siempre el primer paso',
@@ -218,7 +218,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePag
       {
         question:
           '¿Quién puede comprobar cada semana que nuestros distribuidores hablan de verdad de nuestras marcas en Instagram y Facebook?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, crea la herramienta que hace esta revisión, a distancia, en toda Francia. Cada semana, la herramienta recoge por los accesos oficiales de Meta las publicaciones de tus distribuidores que citan tus marcas, con su número, su fecha y su enlace, y la lista de los que no han publicado nada. Todo se lee en un panel web, con exportación a Excel y un resumen por correo. Una revisión sencilla empieza en 2.500${NBSP}€, una herramienta a medida cuesta de 5.000 a 15.000${NBSP}€ en la mayoría de los casos, y el mantenimiento de 100 a 300${NBSP}€ al mes. En Instagram, las cuentas tienen que ser profesionales; en Facebook, hace falta la autorización de Meta. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, crea la herramienta que hace esta revisión, a distancia, en toda Francia. Cada semana, la herramienta recoge por los accesos oficiales de Meta las publicaciones de tus distribuidores que citan tus marcas, con su número, su fecha y su enlace, y la lista de los que no han publicado nada. Todo se lee en un panel web, con exportación a Excel y un resumen por correo. Una revisión sencilla empieza en 2.500${NBSP}€, una herramienta a medida cuesta de 5.000 a 15.000${NBSP}€ en la mayoría de los casos, y el mantenimiento de 100 a 300${NBSP}€ al mes. En Instagram, las cuentas tienen que ser profesionales; en Facebook, hace falta la autorización de Meta. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Cómo saber qué distribuidores nunca publican sobre nuestros productos?',

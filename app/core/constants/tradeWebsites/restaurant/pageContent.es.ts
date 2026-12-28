@@ -169,7 +169,7 @@ export const RESTAURANT_WEBSITE_PAGE_ES: DibodevTradeWebsitePageContent = {
       {
         question: '290 €, ¿de verdad está todo incluido?',
         answer:
-          'Sí para la puesta en línea: la web, tu dominio y el alojamiento, con un formulario de solicitud de reserva. Tú aportas tu carta, tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos.',
+          'Sí para la puesta en línea: la web, tu dominio y el alojamiento, con un formulario de solicitud de reserva. Tú aportas tu carta, tus textos y tus fotos, o los escribimos juntos en una llamada de 30 minutos. Este precio no incluye el IVA: 348 € con IVA.',
       },
       {
         question: '¿Puedo cambiar mi carta yo mismo?',

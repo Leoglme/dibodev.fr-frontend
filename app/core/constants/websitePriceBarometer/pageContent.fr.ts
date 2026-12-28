@@ -121,7 +121,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
         'marine-et-mots':
           'Offres Projecteur et Performance de 2 000 à 3 500 € HT selon les options ; site sur modèle « clé en main » 549 € ; offre une page sans prix affiché.',
         dibodev:
-          'C’est moi : site sur modèle 290 € une seule fois, généré avec DevLeadHunter (mon produit), domaine et hébergement compris ; site vitrine sur mesure dès 1 500 € ; maintenance des sites sur mesure 100 à 300 € par mois.',
+          'C’est moi : site sur modèle 290 € une seule fois, généré avec DevLeadHunter (mon produit), domaine et hébergement compris ; site vitrine sur mesure dès 1 500 € ; maintenance des sites sur mesure 100 à 300 € par mois. Prix nets le jour du relevé, hors taxes depuis le 21 décembre 2026.',
         fenxi: 'Sites vitrines dès 2 000 € HT ; diagnostic UX/UI 1 300 € HT, déduit d’une refonte.',
         'la-taniere-numerique':
           'Essentiel dès 2 500 € HT (5 pages, hébergement un an compris), Business dès 4 500 € HT (jusqu’à 10 pages, blog), Premium dès 7 500 € HT.',
@@ -158,7 +158,10 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
         label: 'Prix de départ',
         cells: [
           { state: 'yes', text: '{builderMonthly}, du forfait le moins cher au plus cher des six créateurs relevés' },
-          { state: 'yes', text: '{templatePrice} une seule fois, nom de domaine et hébergement compris' },
+          {
+            state: 'yes',
+            text: '{templatePrice} HT (348 € TTC) une seule fois, nom de domaine et hébergement compris',
+          },
           { state: 'partial', text: '{showcaseRange} au forfait (médianes des sources qui chiffrent le site vitrine)' },
         ],
       },
@@ -166,7 +169,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
         label: 'Coût sur trois ans',
         cells: [
           { state: 'partial', text: '{builderThreeYears}' },
-          { state: 'yes', text: '{templatePrice}' },
+          { state: 'yes', text: '{templatePrice} HT (348 € TTC)' },
           { state: 'partial', text: '{customThreeYears}, maintenance de {maintenanceMonthly} comprise' },
         ],
       },
@@ -313,7 +316,7 @@ export const WEBSITE_PRICE_BAROMETER_PAGE_CONTENT_FR: DibodevWebsitePriceBaromet
       {
         question: `Les prix sont-ils HT ou TTC${NBSP}?`,
         answer:
-          'Chaque fiche le dit. Les freelances en franchise de TVA affichent des prix nets, sans TVA à ajouter : c’est mon cas (TVA non applicable, article 293 B du CGI). Les agences affichent des prix hors taxes, auxquels s’ajoutent 20 % de TVA que vous récupérez si vous y êtes assujetti. Les créateurs de sites affichent tantôt du HT (Webnode, IONOS, Simplébo), tantôt du TTC (Wix, Jimdo).',
+          'Chaque fiche le dit. Les freelances en franchise de TVA affichent des prix nets, sans TVA à ajouter : c’était mon cas le jour du relevé, et mes prix sont hors taxes depuis le 21 décembre 2026. Les agences affichent des prix hors taxes, auxquels s’ajoutent 20 % de TVA que vous récupérez si vous y êtes assujetti. Les créateurs de sites affichent tantôt du HT (Webnode, IONOS, Simplébo), tantôt du TTC (Wix, Jimdo).',
       },
       {
         question: `Payer une fois ou s’abonner${NBSP}?`,

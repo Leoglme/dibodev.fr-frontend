@@ -155,21 +155,22 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_EN: DibodevAiAppTakeoverPageContent = 
       },
       {
         title: 'Written diagnosis',
-        price: '€400',
+        price: '€400 excl. VAT',
+        priceIncludingTax: '€480 incl. VAT',
         description:
           'The full list of flaws, bugs and fixes, sorted by urgency, with a fixed price per step. Deducted if you continue.',
         isHighlighted: false,
       },
       {
         title: 'Security hardening',
-        price: '€900 to €1,500',
+        price: '€900 to €1,500 excl. VAT',
         description:
           'Database access rules, keys removed from the browser, backups, accounts and permissions. Three to seven days.',
         isHighlighted: false,
       },
       {
         title: 'Takeover and production release',
-        price: '€2,500 to €6,000',
+        price: '€2,500 to €6,000 excl. VAT',
         description:
           'Blocking bugs fixed, duplicates removed, tests on the sensitive flows, clean deployment. Two to four weeks.',
         isHighlighted: true,
@@ -178,7 +179,7 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_EN: DibodevAiAppTakeoverPageContent = 
     notes: [
       'A full rebuild is priced after the diagnosis: most small-business tools fall between €5,000 and €15,000.',
       'Maintenance afterwards, if you want it: €100 to €300 per month.',
-      'Net prices: VAT not applicable (article 293 B of the French tax code).',
+      'Prices exclude VAT (20% in France).',
     ],
     highlightLabel: 'Most common',
     cta: 'Request my free audit',

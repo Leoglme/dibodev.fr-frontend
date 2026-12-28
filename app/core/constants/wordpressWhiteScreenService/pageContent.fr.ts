@@ -43,21 +43,23 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
       },
       {
         title: 'Réparation de la page blanche',
-        price: `À partir de 190${NBSP}€`,
+        price: `À partir de 190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Copie du site, lecture des journaux d’erreurs, correction de ce qui bloque (extension, thème, mémoire, fichier modifié), vérification du site et de l’administration, compte rendu écrit. Prix exact dans le devis, après le diagnostic.`,
         isHighlighted: false,
         link: { label: 'Le dépannage de site en panne', to: '/depannage-site-internet' },
       },
       {
         title: 'Mise à jour de WordPress et de PHP',
-        price: `De 190 à 390${NBSP}€`,
+        price: `De 190 à 390${NBSP}€ HT`,
+        priceIncludingTax: `soit 228 à 468${NBSP}€ TTC`,
         description: `Quand la page blanche vient d’un site trop ancien pour la version de PHP de l’hébergeur${NBSP}: WordPress, le thème, les extensions et PHP, 190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Suivi et maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Après la réparation, si vous le souhaitez${NBSP}: les mises à jour faites chaque mois, testées, avec une sauvegarde hors du serveur, pour que la page blanche ne revienne pas à la prochaine mise à jour.`,
         isHighlighted: false,
         link: { label: 'L’offre de maintenance', to: '/maintenance-site-internet-application' },
@@ -66,7 +68,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
     notes: [
       `Réparation d’un site en panne${NBSP}: à partir de 190${NBSP}€. Le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification. Si le site est trop ancien pour être réparé à un prix raisonnable, un site vitrine refait commence à 1${NBSP}500${NBSP}€.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -191,7 +193,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
       },
       {
         question: `Combien coûte la réparation d’un site WordPress tout blanc${NBSP}?`,
-        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Si la page blanche vient d’un site trop ancien pour la version de PHP de l’hébergeur, la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. La réparation commence à 190${NBSP}€${NBSP}; le prix exact est écrit dans un devis après le diagnostic, parce qu’il dépend de la cause. Si la page blanche vient d’un site trop ancien pour la version de PHP de l’hébergeur, la mise à jour de WordPress, du thème, des extensions et de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Un site vitrine refait commence à 1${NBSP}500${NBSP}€, et la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Mon site est tout blanc${NBSP}: que faire en premier${NBSP}?`,

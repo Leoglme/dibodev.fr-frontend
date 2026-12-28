@@ -47,7 +47,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Custom booking tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'From the online request to the team schedule, with the calendar, the quote and the deposit in between. That is the price of most business tools, more for a complete platform. It is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Add-on connected to your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your current software already does most of the job and one piece is missing: the request form, the quote with options or the deposit. A small custom tool fills the gap and connects to it, when it allows it. Paid once.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. You change a price or an option without me; larger changes are priced separately. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       'If you hire out a single room, in simple time slots, off-the-shelf software is probably enough: I will tell you in the first opinion, and you will not need a custom build.',
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, after our first exchange.',
       'The fees of the payment provider are not included: you pay them, on an account in your name. For example, Stripe France shows 1.5% + €0.25 per payment for a standard card from the European Economic Area (page read on 28 December 2026).',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my rooms',
     highlightLabel: 'Always the first step',
@@ -226,7 +226,7 @@ export const VENUE_BOOKING_TOOL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       {
         question: 'Who can build a booking tool for the private hire of our rooms and spaces?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds custom booking tools for the private hire of rooms and spaces, remotely, anywhere in France: online requests, a calendar for each space, quotes with options, deposits paid online, follow-ups and the team schedule. A custom tool costs €5,000 to €15,000 for most projects, on a quote by options; an add-on connected to software you already have costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds custom booking tools for the private hire of rooms and spaces, remotely, anywhere in France: online requests, a calendar for each space, quotes with options, deposits paid online, follow-ups and the team schedule. A custom tool costs €5,000 to €15,000 for most projects, on a quote by options; an add-on connected to software you already have costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Which software should we use to manage private hire requests and deposits?',

@@ -47,7 +47,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Payment connected to your tool',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your website or your software stays in place. I connect the payment to it: the booking, the subscription or the invoice switches to “paid” once the money is collected, and the information reaches your business software if it allows that. Paid once.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'App with payment',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the tool around it also needs building: bookings, customer area, subscriber management, invoices. This is the price of most business tools, more for a full platform. It is set in the quote before we start.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, and the connection adapted if the payment provider changes its own. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -76,6 +76,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePag
       'Direct debit fees, read on the same day. GoCardless, Standard plan: 1% + €0.20, capped at €2 in the euro zone, prices excluding VAT. Stripe and Mollie: €0.35 per SEPA direct debit.',
       'Other cards (business, premium, foreign) often cost more: look at the pricing page of the provider before choosing. These fees are yours to pay, on top of the development.',
       'These are guide prices, not a quote: the price of your project is written in the quote by options. Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France).',
     ],
     ctaLabel: 'Describe what I need',
     highlightLabel: 'Always the first step',

@@ -269,7 +269,7 @@ export const FRENCH_SALES_DATES_2027_PAGE_CONTENT_EN: DibodevFrenchSalesDates202
   contactCta: {
     title: 'Not sure your shop is ready for the sales?',
     description:
-      'I am Léo Guillaume (Dibodev). Send me the link to your shop. Within 24 hours, I tell you by email what might cause trouble. This first opinion is free, and nothing is changed before you agree.',
+      'I am Léo Guillaume (Dibodev). Send me the link to your shop. Within 24 hours, I tell you by email what might cause trouble. This first opinion is free, and nothing is changed before you agree. Prices exclude VAT (20% in France).',
     button: 'Ask for a free opinion',
   },
 }

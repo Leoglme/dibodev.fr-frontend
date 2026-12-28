@@ -40,21 +40,23 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Mantener tu Gmail gratuito',
-        price: `Desde 90${NBSP}€`,
+        price: `Desde 90${NBSP}€ sin IVA`,
+        priceIncludingTax: `108${NBSP}€ con IVA`,
         description:
           'Creo en tu proveedor de hosting el reenvío de tu dirección profesional a tu Gmail, compruebo que los correos llegan y no acaban en spam, y te enseño desde dónde escribir con tu dirección profesional. Sin suscripción. Recibes como antes, y sigues escribiendo con tu dirección profesional desde Gmail: «Enviar como» se mantiene.',
         isHighlighted: true,
       },
       {
         title: 'Pasar tu Gmail a Google Workspace',
-        price: `Desde 190${NBSP}€`,
+        price: `Desde 190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description: `Tu Gmail pasa a ser profesional: mismo buzón, mismos correos, y sigues escribiendo con tu dirección profesional. Valido tu nombre de dominio, vuelvo a crear tus direcciones, paso la recepción a Google, configuro la autenticación de los envíos y hago las pruebas. La suscripción de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes y por buzón) se paga a Google, a tu nombre.`,
         isHighlighted: false,
       },
     ],
     notes: [
       '«Desde»: el precio de partida vale para una dirección, en un nombre de dominio del que tienes los accesos. Sube con el número de direcciones, los correos que envía tu web (formularios, tienda) y los ajustes que haya que corregir. El precio definitivo se anuncia después del diagnóstico, antes de cualquier modificación.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar mi dirección',
     highlightLabel: 'Para no cambiar tus costumbres',
@@ -234,7 +236,7 @@ export const GMAIL_BUSINESS_EMAIL_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         question: '¿Cómo se paga?',
         answer:
-          'Un diagnóstico gratuito, un precio anunciado antes de la intervención y una factura al terminar, pagada por transferencia. Precios netos, IVA no aplicable. La suscripción de Google Workspace, si la contratas, está a tu nombre y se paga directamente a Google.',
+          'Un diagnóstico gratuito, un precio anunciado antes de la intervención y una factura al terminar, pagada por transferencia. Precios sin IVA (20 % en Francia). La suscripción de Google Workspace, si la contratas, está a tu nombre y se paga directamente a Google.',
       },
     ],
   },

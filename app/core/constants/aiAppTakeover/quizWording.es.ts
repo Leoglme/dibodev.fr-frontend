@@ -146,7 +146,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_ES: DibodevAiAppCheckQuizWording = {
       title: 'Hay que asegurarla antes de seguir',
       explanation:
         'Tus datos o tus usuarios merecen una revisión rápida de los accesos, las claves y las copias de seguridad. En general, unos días de trabajo, sin tocar lo que funciona.',
-      price: '900 a 1.500 €',
+      price: '900 a 1.500 € sin IVA',
       priceSuffix: 'precio cerrado, tras la auditoría gratuita',
       nextStep: 'Puesta en seguridad en 3 a 7 días',
       leadBudget: 'Puesta en seguridad, 900 a 1.500 €',
@@ -155,7 +155,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_ES: DibodevAiAppCheckQuizWording = {
       title: 'Hace falta una recuperación',
       explanation:
         'Varias señales se suman: datos sensibles, usuarios reales, correcciones en bucle o código fuera de tu control. Hay que asegurar, luego estabilizar, antes de cualquier función nueva.',
-      price: '2.500 a 6.000 €',
+      price: '2.500 a 6.000 € sin IVA',
       priceSuffix: 'precio cerrado, tras la auditoría gratuita',
       nextStep: 'Recuperación y puesta en producción en 2 a 4 semanas',
       leadBudget: 'Recuperación, 2.500 a 6.000 €',
@@ -167,8 +167,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_ES: DibodevAiAppCheckQuizWording = {
   firstOpinionLabel: 'Primera opinión',
   firstOpinionValue: 'En menos de 48 h',
   nextStepLabel: 'Después',
-  priceFootnote:
-    'Precios netos, IVA no aplicable (artículo 293 B del código fiscal francés). Cada etapa tiene un precio cerrado, anunciado antes de empezar.',
+  priceFootnote: 'Precios sin IVA (20 % en Francia). Cada etapa tiene un precio cerrado, anunciado antes de empezar.',
   priceFootnoteLinkLabel: 'Ver las fórmulas',
   adviceTitle: 'Lo que revisaría primero',
   advice: {

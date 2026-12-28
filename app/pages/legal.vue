@@ -33,6 +33,7 @@
             <a href="mailto:contact@dibodev.fr" class="text-primary font-medium underline">contact@dibodev.fr</a>
           </p>
           <p class="text-gray-200">{{ $t('legal.publisher.siret') }}</p>
+          <p class="text-gray-200">{{ $t('legal.publisher.vatNumber') }}</p>
         </section>
 
         <section

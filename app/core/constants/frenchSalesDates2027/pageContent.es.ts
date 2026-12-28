@@ -267,7 +267,7 @@ export const FRENCH_SALES_DATES_2027_PAGE_CONTENT_ES: DibodevFrenchSalesDates202
   },
   contactCta: {
     title: '¿Dudas sobre tu tienda antes de las rebajas?',
-    description: `Soy Léo Guillaume (Dibodev). Envíame el enlace de tu tienda. En 24${NBSP}h te digo por correo qué puede dar problemas. Esta primera opinión es gratuita, y no se modifica nada antes de que aceptes.`,
+    description: `Soy Léo Guillaume (Dibodev). Envíame el enlace de tu tienda. En 24${NBSP}h te digo por correo qué puede dar problemas. Esta primera opinión es gratuita, y no se modifica nada antes de que aceptes. Precios sin IVA (20${NBSP}% en Francia).`,
     button: 'Pedir una opinión gratuita',
   },
 }

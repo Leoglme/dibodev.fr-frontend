@@ -44,14 +44,14 @@ export const MAINTENANCE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mantenimiento de una web o una herramienta a medida',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones. Las evoluciones más importantes se presupuestan aparte. El precio depende de lo que haya que seguir.',
         isHighlighted: false,
       },
       {
         title: 'Seguimiento mensual de una web actualizada',
-        price: `100${NBSP}€ al mes`,
+        price: `100${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones mensuales y vigilancia, después de una actualización de PHP, WordPress o Joomla. Sin permanencia.',
         isHighlighted: false,
@@ -59,7 +59,8 @@ export const MAINTENANCE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Puesta al día antes del seguimiento',
-        price: `190 o 390${NBSP}€`,
+        price: `190 o 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 o 468${NBSP}€ con IVA`,
         description: `Cuando la web se ha quedado atrás, la ponemos al día una vez antes de seguirla: actualización de PHP y WordPress, 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Copia de seguridad fuera del servidor, prueba en una copia, informe escrito.`,
         isHighlighted: false,
         link: { label: 'La oferta de actualización y sus precios', to: '/es/actualizacion-php-web-software' },
@@ -68,7 +69,7 @@ export const MAINTENANCE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       'Lo que el mantenimiento no cubre: una función nueva, una evolución importante o un rediseño. Se presupuestan aparte, antes de empezar.',
       'Son precios orientativos, no un presupuesto: el precio mensual de tu mantenimiento está escrito en el presupuesto por opciones, antes de cualquier intervención.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',
@@ -207,7 +208,7 @@ export const MAINTENANCE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: '¿Cuánto cuesta al mes el mantenimiento de una web?',
-        answer: `En Dibodev, el mantenimiento de una web o una herramienta a medida cuesta de 100 a 300${NBSP}€ al mes, según lo que haya que seguir. Después de una actualización de PHP, WordPress o Joomla, el seguimiento mensual cuesta 100${NBSP}€ al mes, sin permanencia. Si antes hay que poner la web al día, la actualización de PHP y WordPress cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `En Dibodev, el mantenimiento de una web o una herramienta a medida cuesta de 100 a 300${NBSP}€ al mes, según lo que haya que seguir. Después de una actualización de PHP, WordPress o Joomla, el seguimiento mensual cuesta 100${NBSP}€ al mes, sin permanencia. Si antes hay que poner la web al día, la actualización de PHP y WordPress cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Qué incluye una tarifa de mantenimiento y qué no incluye?',

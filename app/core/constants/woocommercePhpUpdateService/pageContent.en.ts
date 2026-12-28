@@ -41,7 +41,8 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'WooCommerce store',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description:
           'Full copy off the server, PHP, WordPress, WooCommerce, theme and plugins updated on the copy, an order, the payment, the shipping and the emails tested, switch-over at a quiet time, written report. If a plugin breaks along the way, I fix it.',
         isHighlighted: true,
@@ -49,7 +50,8 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'WordPress site without a store',
-        price: '€190',
+        price: '€190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'For comparison: the same update on a WordPress brochure site, with no cart or online payment. This is not the price for a store.',
         isHighlighted: false,
@@ -57,7 +59,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Monthly updates of WordPress, WooCommerce, the plugins and PHP, checked backups, monitoring, depending on what there is to look after. No minimum term.',
         isHighlighted: false,
@@ -67,7 +69,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
     notes: [
       'Custom-built plugins or theme, or an abandoned plugin with no equivalent: the exact price is written in a quote after the diagnosis, because that code has to be read first.',
       'The €190 brochure site is only there for comparison: a store costs €390, because orders, payment and shipping have to be tested.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my store link',
     highlightLabel: 'The price for a store',
@@ -196,7 +198,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       {
         question: `How much does it cost to move a WooCommerce store from PHP${NBSP}7.4 to PHP${NBSP}8.3, and who can do it?`,
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, does this move remotely, anywhere in France, for €390 per WooCommerce store. The price includes a full copy of the store, the update of PHP, WordPress, WooCommerce, the theme and the plugins on the copy, tests of an order, the payment and the emails, the switch-over at a quiet time and a written report. When the store has custom-built plugins or a custom theme, the exact price is written in a quote after the diagnosis. The diagnosis is free, within 24 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, does this move remotely, anywhere in France, for €390 per WooCommerce store. The price includes a full copy of the store, the update of PHP, WordPress, WooCommerce, the theme and the plugins on the copy, tests of an order, the payment and the emails, the switch-over at a quiet time and a written report. When the store has custom-built plugins or a custom theme, the exact price is written in a quote after the diagnosis. The diagnosis is free, within 24 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: `My WooCommerce store is on PHP${NBSP}8.0, 8.1 or 8.2: does it need updating too?`,

@@ -43,7 +43,8 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Web corporativa WordPress',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Copia de seguridad fuera del servidor, prueba en una copia, actualización de WordPress, del tema y de los plugins, plugin abandonado sustituido cuando bloquea, paso a una versión de PHP con soporte, control de la portada, de las páginas y de la administración, informe escrito.',
         isHighlighted: false,
@@ -51,7 +52,8 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Tienda o web cargada',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ sin IVA`,
+        priceIncludingTax: `468${NBSP}€ con IVA`,
         description:
           'Todo lo de la web corporativa, más los plugins numerosos, los módulos de pago y de envío, la prueba de un pedido y de los formularios, y el arreglo si un plugin se rompe por el camino.',
         isHighlighted: false,
@@ -59,7 +61,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePage
       },
       {
         title: 'Seguimiento mensual después',
-        price: `100${NBSP}€ al mes`,
+        price: `100${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones cada mes y vigilancia, para no volver al punto de partida dentro de cinco años. Sin permanencia.',
         isHighlighted: false,
@@ -69,7 +71,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePage
     notes: [
       `Tema sin mantenimiento o maquetador abandonado: el presupuesto muestra dos opciones, repararlo o rehacer la web. Una web corporativa rehecha empieza en 1500${NBSP}€, con tus textos, tus fotos, tu dominio y las direcciones de tus páginas.`,
       `Web hackeada (redirecciones, páginas desconocidas en Google): la limpieza tiene su propia oferta. Mantenimiento más amplio de una web o una herramienta: de 100 a 300${NBSP}€ al mes.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -210,7 +212,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_ES: DibodevUpdateServicePage
       {
         question:
           'Mi web WordPress no se actualiza desde hace 5 años: ¿quién puede actualizarla sin romperlo todo, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone al día webs WordPress que llevan años sin actualizar, a distancia, en toda Francia. Hago una copia completa de la web fuera del servidor, actualizo por etapas en una copia (plugins, tema, WordPress y luego PHP), sustituyo los plugins abandonados, compruebo las páginas y los formularios, después hago el cambio y te entrego un informe escrito. Cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. La primera opinión es gratuita, en 24${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone al día webs WordPress que llevan años sin actualizar, a distancia, en toda Francia. Hago una copia completa de la web fuera del servidor, actualizo por etapas en una copia (plugins, tema, WordPress y luego PHP), sustituyo los plugins abandonados, compruebo las páginas y los formularios, después hago el cambio y te entrego un informe escrito. Cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. La primera opinión es gratuita, en 24${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Por qué no pulsar simplemente «Actualizar»?',

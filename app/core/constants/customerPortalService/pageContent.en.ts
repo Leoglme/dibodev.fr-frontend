@@ -47,7 +47,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Add-on connected to your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'Your management software stays in place: the portal reads its orders and invoices, through its API or an automatic export, and shows them to each customer. Paid once.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Custom customer portal',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the portal does more than show: messages per order, documents uploaded by your customers, requests to approve, several software tools to connect. That is the price of most business tools, more for a complete platform.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, security updates and fixes, and the connection adapted if your software changes its API or its export. The portal stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -73,7 +73,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
     notes: [
       'Some management or invoicing software already offers a customer portal: if yours shows what your customers need, I will tell you in the first opinion, and you will not need a custom build.',
       'These are guide prices, not a quote: the price of your portal is written in the quote by options, after our first exchange.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my customer portal',
     highlightLabel: 'Always the first step',
@@ -210,7 +210,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
         question:
           'Who can build an online customer portal where my customers track their orders and download their invoices, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom online customer portals, remotely, anywhere in France. Each customer has an account, with one login per person: they track their orders, read from your management software, download their invoices and documents, and write to you about an order. An add-on connected to your software costs €2,500 to €7,000, a custom customer portal €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom online customer portals, remotely, anywhere in France. Each customer has an account, with one login per person: they track their orders, read from your management software, download their invoices and documents, and write to you about an order. An add-on connected to your software costs €2,500 to €7,000, a custom customer portal €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Can the portal read the orders from our management software?',

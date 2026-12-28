@@ -85,6 +85,7 @@ export type DibodevTradeWebsiteSharedWording = {
     highlightLabel: string
     templateOfferTitle: string
     templateOfferPrice: string
+    templateOfferPriceIncludingTax: string
     customOfferTitle: string
     customOfferPrice: string
     notes: string[]

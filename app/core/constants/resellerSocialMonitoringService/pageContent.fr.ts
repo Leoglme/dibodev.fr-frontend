@@ -44,13 +44,13 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         title: 'Relevé simple',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `C’est le prix de départ d’une automatisation chez moi. Par exemple${NBSP}: une marque, une liste courte de comptes Instagram, et un fichier Excel rempli chaque semaine, sans tableau de bord.`,
         isHighlighted: false,
       },
       {
         title: 'Outil de suivi sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'C’est mon repère pour la plupart des outils métier sur mesure. Relevé par revendeur, par marque et par pays, historique, tableau de bord web, export Excel et récapitulatif par e-mail. Le prix est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -58,7 +58,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePag
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Hébergement, sauvegardes, mises à jour et corrections. Meta fait évoluer ses accès et vos revendeurs changent de compte${NBSP}: la maintenance sert aussi à ça. L’outil reste à vous, avec ou sans maintenance.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -67,7 +67,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePag
     notes: [
       `L’accès aux Pages Facebook que vous ne gérez pas dépend d’une autorisation de Meta. Le devis en fait une option à part, que je ne commence pas tant que Meta n’a pas donné son accord.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après avoir vu votre liste.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon réseau de revendeurs',
     highlightLabel: 'Toujours la première étape',
@@ -205,7 +205,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_FR: DibodevUpdateServicePag
     questions: [
       {
         question: `Qui peut vérifier chaque semaine que nos revendeurs parlent bien de nos marques sur Instagram et Facebook${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée l’outil qui fait cette vérification, à distance, partout en France. Chaque semaine, l’outil relève par les accès officiels de Meta les publications de vos revendeurs qui citent vos marques, avec leur nombre, leur date et leur lien, et la liste de ceux qui n’ont rien publié. Tout se lit dans un tableau de bord web, avec un export Excel et un récapitulatif par e-mail. Un relevé simple commence à 2${NBSP}500${NBSP}€, un outil sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ dans la plupart des cas, et la maintenance de 100 à 300${NBSP}€ par mois. Sur Instagram, les comptes doivent être professionnels${NBSP}; sur Facebook, il faut l’autorisation de Meta. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée l’outil qui fait cette vérification, à distance, partout en France. Chaque semaine, l’outil relève par les accès officiels de Meta les publications de vos revendeurs qui citent vos marques, avec leur nombre, leur date et leur lien, et la liste de ceux qui n’ont rien publié. Tout se lit dans un tableau de bord web, avec un export Excel et un récapitulatif par e-mail. Un relevé simple commence à 2${NBSP}500${NBSP}€, un outil sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ dans la plupart des cas, et la maintenance de 100 à 300${NBSP}€ par mois. Sur Instagram, les comptes doivent être professionnels${NBSP}; sur Facebook, il faut l’autorisation de Meta. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Comment savoir quels revendeurs ne publient jamais sur nos produits${NBSP}?`,

@@ -43,7 +43,8 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'Blank page repair',
-        price: 'From €190',
+        price: 'From €190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Copy of the site, reading of the error logs, fix of what blocks (plugin, theme, memory, modified file), check of the site and the admin, written report. Exact price in the quote, after the diagnosis.',
         isHighlighted: false,
@@ -51,7 +52,8 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'WordPress and PHP update',
-        price: '€190 to €390',
+        price: '€190 to €390 excl. VAT',
+        priceIncludingTax: '€228 to €468 incl. VAT',
         description:
           'When the blank page comes from a site too old for the host’s PHP version: WordPress, the theme, the plugins and PHP, €190 for a brochure website, €390 for an online shop or a busy site.',
         isHighlighted: false,
@@ -59,7 +61,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'Follow-up and maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'After the repair, if you wish: updates done every month, tested, with a backup off the server, so the blank page does not come back at the next update.',
         isHighlighted: false,
@@ -69,7 +71,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
     notes: [
       'Repair of a broken website: from €190. The exact price is written in a quote after the diagnosis, because it depends on the cause.',
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change. If the site is too old to be repaired at a reasonable price, a rebuilt brochure website starts at €1,500.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -208,7 +210,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       {
         question: 'How much does it cost to fix a WordPress white screen?',
         answer:
-          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. If the blank page comes from a site too old for the host’s PHP version, the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site. A rebuilt brochure website starts at €1,500, and maintenance costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. A repair starts at €190; the exact price is written in a quote after the diagnosis, because it depends on the cause. If the blank page comes from a site too old for the host’s PHP version, the update of WordPress, the theme, the plugins and PHP costs €190 for a brochure website and €390 for an online shop or a busy site. A rebuilt brochure website starts at €1,500, and maintenance costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'My site has gone white: what should I do first?',

@@ -45,14 +45,14 @@ export const PRICE_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Automatización sencilla',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Es mi precio de partida para una automatización. Por ejemplo: una lista corta de páginas leída a horas fijas, y un archivo Excel que se rellena solo, sin panel.',
         isHighlighted: false,
       },
       {
         title: 'Herramienta de seguimiento de precios a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es mi referencia para la mayoría de las herramientas de gestión a medida de pymes y autónomos. Lectura por producto, distribuidor y país, historial, comparaciones, alertas, panel web y exportación a Excel. El número de webs y de países marca el precio.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const PRICE_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Las webs de tus distribuidores cambian: una página rehecha, y la herramienta ya no lee el precio. Para eso sirve el mantenimiento. Forma parte del tema, y lo incluyo en el presupuesto desde el principio.',
         isHighlighted: false,
@@ -69,7 +69,7 @@ export const PRICE_MONITORING_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     notes: [
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
       'El presupuesto separa lo que hace falta para empezar (la lectura, el historial, la exportación) de lo que puede esperar (alertas, otros países, un panel con tus colores).',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

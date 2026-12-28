@@ -44,21 +44,21 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       },
       {
         title: 'Application sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Elle remplace l’outil${NBSP}: vos données, vos écrans utiles, vos règles, des droits par personne. C’est le prix de la plupart des outils de TPE et PME. Il dépend du nombre d’écrans et de règles, et il est fixé dans le devis avant de commencer.`,
         isHighlighted: false,
         link: { label: 'Les prix du marché du logiciel sur mesure', to: '/prix-logiciel-sur-mesure' },
       },
       {
         title: 'Complément branché sur votre outil',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Votre outil fait l’essentiel et il manque une seule chose${NBSP}: un lien avec votre facturation, un calcul, un document à produire, un écran pour vos clients. Vous gardez l’outil, et le complément est payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. L’application reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -69,6 +69,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent 
       'Avec un complément, vous continuez à payer l’abonnement de votre outil à son éditeur. Avec une application sur mesure, cet abonnement s’arrête quand vous le résiliez.',
       `Ce qui fait monter le prix${NBSP}: plusieurs types d’utilisateurs avec des droits différents, beaucoup d’automatisations à refaire, des données en désordre, plusieurs logiciels à relier.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre application est écrit dans le devis par options. Intervention à distance, partout en France.`,
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     ],
     ctaLabel: 'Décrire notre outil',
     highlightLabel: 'Toujours la première étape',

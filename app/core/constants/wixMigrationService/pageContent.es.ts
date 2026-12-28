@@ -45,7 +45,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Web corporativa a medida',
-        price: `Desde 1500${NBSP}€`,
+        price: `Desde 1500${NBSP}€ sin IVA`,
         description:
           'Una web de pocas páginas, rápida, que actualizas tú: tus contenidos traspasados, cada dirección antigua redirigida, el código tuyo. El precio exacto está escrito en un presupuesto, después de un primer intercambio.',
         isHighlighted: false,
@@ -53,14 +53,15 @@ export const WIX_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Web sobre plantilla, por oficio',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ sin IVA`,
+        priceIncludingTax: `348${NBSP}€ con IVA`,
         description: `Un solo pago, dominio y alojamiento incluidos, en línea en 48${NBSP}h. Cambias tus textos, tus fotos y tus precios desde un editor sencillo. Una plantilla por oficio, y una que sirve para todos los demás.`,
         isHighlighted: false,
         link: { label: 'Las webs por oficio', to: '/es/pagina-web-por-oficio' },
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Para una web a medida: alojamiento, copias de seguridad, actualizaciones y pequeños cambios, según la web. Es opcional: la web sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -70,7 +71,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       'Si tu web de Wix te sirve y solo te molesta un detalle, te lo diré en la primera opinión: no tienes por qué rehacerla.',
       'Son precios orientativos, no un presupuesto: el precio de tu web está escrito en el presupuesto por opciones, después de un primer intercambio. La web sobre plantilla no tiene mantenimiento mensual.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi web de Wix',
     highlightLabel: 'Siempre el primer paso',
@@ -204,7 +205,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: '¿Cuánto cuesta rehacer una web de Wix?',
-        answer: `La primera opinión es gratuita. Una web corporativa a medida empieza en 1500${NBSP}€, con el precio exacto escrito en un presupuesto después de un primer intercambio, porque depende del número de páginas, artículos y productos que traspasar. Para la web pequeña de un artesano o de un comercio, la web sobre plantilla cuesta 290${NBSP}€ en un solo pago, dominio y alojamiento incluidos, en línea en 48${NBSP}h. El mantenimiento de una web a medida es opcional y cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. Una web corporativa a medida empieza en 1500${NBSP}€, con el precio exacto escrito en un presupuesto después de un primer intercambio, porque depende del número de páginas, artículos y productos que traspasar. Para la web pequeña de un artesano o de un comercio, la web sobre plantilla cuesta 290${NBSP}€ en un solo pago, dominio y alojamiento incluidos, en línea en 48${NBSP}h. El mantenimiento de una web a medida es opcional y cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Wix o una web hecha por un freelance: qué le conviene a un artesano?',

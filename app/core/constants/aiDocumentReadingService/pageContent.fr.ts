@@ -44,7 +44,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       },
       {
         title: 'Automatisation avec l’IA',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description:
           'La lecture de vos documents, la comparaison avec la commande ou le bon de livraison, un écran où une personne valide, et l’envoi des lignes validées dans votre logiciel, par un fichier d’import ou par son API, la porte d’entrée que l’éditeur prévoit pour d’autres programmes. Le prix est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -52,14 +52,14 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       },
       {
         title: 'Outil complet sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `Quand votre logiciel n’accepte ni import ni API, ou quand le suivi des commandes, des réceptions et des factures n’existe nulle part${NBSP}: une application métier sur mesure qui tient tout, documents compris. C’est le prix de la plupart des outils métier, fixé dans le devis.`,
         isHighlighted: false,
         link: { label: 'L’offre d’application métier sur mesure', to: '/application-metier-sur-mesure-rennes' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. L’outil reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       `Les frais d’usage du modèle d’IA ne sont pas compris dans ces prix${NBSP}: ils se paient directement au fournisseur du modèle, sur un compte à votre nom, selon le nombre de documents lus.`,
       `Si votre logiciel lit déjà les factures que vous recevez, ou si elles vous arrivent déjà en facture électronique, je vous le dirai au premier avis${NBSP}: vous n’avez peut-être pas besoin de l’IA.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix exact est écrit dans un devis après un premier échange.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mes documents',
     highlightLabel: 'Toujours la première étape',
@@ -191,7 +191,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
     questions: [
       {
         question: `Une IA peut-elle lire nos bons de livraison et nos factures fournisseurs scannés et les saisir dans notre logiciel${NBSP}? Qui peut mettre ça en place${NBSP}?`,
-        answer: `Oui, avec une personne qui valide. Léo Guillaume (Dibodev), développeur freelance près de Rennes, met en place ces outils à distance, partout en France${NBSP}: l’IA lit le document scanné, en PDF ou en photo, propose la saisie (fournisseur, date, références, quantités, prix), la compare à la commande ou au bon de livraison, et une personne valide les écarts avant l’envoi dans votre logiciel. Une automatisation avec l’IA coûte à partir de 2${NBSP}500${NBSP}€, un outil complet sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Oui, avec une personne qui valide. Léo Guillaume (Dibodev), développeur freelance près de Rennes, met en place ces outils à distance, partout en France${NBSP}: l’IA lit le document scanné, en PDF ou en photo, propose la saisie (fournisseur, date, références, quantités, prix), la compare à la commande ou au bon de livraison, et une personne valide les écarts avant l’envoi dans votre logiciel. Une automatisation avec l’IA coûte à partir de 2${NBSP}500${NBSP}€, un outil complet sur mesure de 5${NBSP}000 à 15${NBSP}000${NBSP}€, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Combien coûte un outil qui lit nos factures fournisseurs avec l’IA${NBSP}?`,

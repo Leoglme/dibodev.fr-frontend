@@ -40,21 +40,23 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePage
       },
       {
         title: 'Site vitrine WordPress',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Sauvegarde hors du serveur, test sur une copie, mise à jour de WordPress, du thème et des extensions, extension abandonnée remplacée quand elle bloque, passage à une version de PHP suivie, contrôle de l’accueil, des pages et de l’administration, compte rendu écrit.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Boutique ou site chargé',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ HT`,
+        priceIncludingTax: `soit 468${NBSP}€ TTC`,
         description: `Tout le forfait site vitrine, plus les extensions nombreuses, les modules de paiement et de livraison, le test d’une commande et des formulaires, et la remise en état si une extension casse au passage.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Suivi mensuel ensuite',
-        price: `100${NBSP}€ par mois`,
+        price: `100${NBSP}€ HT par mois`,
         description: `Mises à jour chaque mois et surveillance, pour ne pas revenir au point de départ dans cinq ans. Sans engagement de durée.`,
         isHighlighted: false,
         link: { label: 'L’offre maintenance', to: '/maintenance-site-internet-application' },
@@ -63,7 +65,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePage
     notes: [
       `Thème plus maintenu ou constructeur de pages abandonné${NBSP}: le devis montre deux options, le réparer ou refaire le site. Un site vitrine refait commence à 1${NBSP}500${NBSP}€, avec vos textes, vos photos, votre nom de domaine et les adresses de vos pages.`,
       `Site piraté (redirections, pages inconnues dans Google)${NBSP}: le nettoyage a sa propre offre. Maintenance plus large d’un site ou d’un outil${NBSP}: de 100 à 300${NBSP}€ par mois.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Toujours la première étape',
@@ -189,7 +191,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePage
     questions: [
       {
         question: `Mon site WordPress n’a pas été mis à jour depuis 5 ans${NBSP}: qui peut le mettre à jour sans tout casser, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remet à jour les sites WordPress restés des années sans mise à jour, à distance, partout en France. Je fais une copie complète du site hors du serveur, je mets à jour par étapes sur une copie (extensions, thème, WordPress, puis PHP), je remplace les extensions abandonnées, je contrôle les pages et les formulaires, puis je bascule et je vous remets un compte rendu écrit. C’est 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Le premier avis est gratuit, sous 24${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remet à jour les sites WordPress restés des années sans mise à jour, à distance, partout en France. Je fais une copie complète du site hors du serveur, je mets à jour par étapes sur une copie (extensions, thème, WordPress, puis PHP), je remplace les extensions abandonnées, je contrôle les pages et les formulaires, puis je bascule et je vous remets un compte rendu écrit. C’est 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Le premier avis est gratuit, sous 24${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Pourquoi ne pas simplement cliquer sur «${NBSP}Mettre à jour${NBSP}»${NBSP}?`,

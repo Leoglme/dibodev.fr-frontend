@@ -40,14 +40,16 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         title: 'Garder votre Gmail gratuit',
-        price: `À partir de 90${NBSP}€`,
+        price: `À partir de 90${NBSP}€ HT`,
+        priceIncludingTax: `soit 108${NBSP}€ TTC`,
         description: `Je crée chez votre hébergeur le transfert de votre adresse professionnelle vers votre Gmail, je vérifie que les mails arrivent et ne partent pas en spam, et je vous montre où écrire avec votre adresse professionnelle. Aucun abonnement.`,
         isHighlighted: false,
         link: { label: 'L’offre adresse pro dans Gmail', to: '/adresse-mail-professionnelle-gmail' },
       },
       {
         title: 'Passer en Google Workspace',
-        price: `À partir de 190${NBSP}€`,
+        price: `À partir de 190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Votre Gmail devient professionnel et vous écrivez avec votre adresse professionnelle. Je valide votre nom de domaine, je recrée vos adresses, je bascule la réception chez Google, je règle l’authentification des envois et je teste. L’abonnement Google (6,80 à 8,10${NBSP}€ HT par mois et par boîte, prix lus le 19${NBSP}novembre 2026) se paie à Google, à votre nom.`,
         isHighlighted: false,
         link: { label: 'L’offre adresse pro dans Gmail', to: '/adresse-mail-professionnelle-gmail' },
@@ -56,7 +58,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
     notes: [
       `Réglage de SPF, DKIM et DMARC${NBSP}: 90${NBSP}€, prix fixe, mails de test et compte rendu écrit compris.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre intervention est écrit dans le devis par options, avant toute modification.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer mon nom de domaine',
     highlightLabel: 'Toujours la première étape',
@@ -180,7 +182,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       },
       {
         question: `Combien coûte le réglage de SPF, DKIM et DMARC${NBSP}?`,
-        answer: `Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe. Voici aussi les prix que j’affiche pour les interventions les plus proches${NBSP}: à partir de 90${NBSP}€ pour transférer votre adresse professionnelle vers Gmail en vérifiant que les mails arrivent et ne partent pas en spam${NBSP}; à partir de 190${NBSP}€ pour passer à Google Workspace, authentification des envois réglée, plus l’abonnement payé à Google. Votre prix est écrit dans un devis par options, avant toute modification. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Le réglage de SPF, DKIM et DMARC coûte 90${NBSP}€, prix fixe. Voici aussi les prix que j’affiche pour les interventions les plus proches${NBSP}: à partir de 90${NBSP}€ pour transférer votre adresse professionnelle vers Gmail en vérifiant que les mails arrivent et ne partent pas en spam${NBSP}; à partir de 190${NBSP}€ pour passer à Google Workspace, authentification des envois réglée, plus l’abonnement payé à Google. Votre prix est écrit dans un devis par options, avant toute modification. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `J’envoie peu de mails${NBSP}: suis-je concerné${NBSP}?`,

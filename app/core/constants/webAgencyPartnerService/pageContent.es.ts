@@ -46,7 +46,8 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Web corporativa',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Una web corporativa WordPress, o un Joomla 4 o 5 cuya plantilla y extensiones son compatibles con Joomla 6: copia de seguridad fuera del servidor, prueba en una copia, versión de PHP cambiada, actualizaciones hechas, páginas y formularios comprobados, informe escrito.',
         isHighlighted: false,
@@ -54,7 +55,8 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Tienda, web cargada o Joomla que retomar',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ sin IVA`,
+        priceIncludingTax: `468${NBSP}€ con IVA`,
         description:
           'Todo el paquete de web corporativa, más las extensiones numerosas, los módulos de pago y de envío y la prueba de un pedido; o, para Joomla, la adaptación de una plantilla hecha a medida, la sustitución de las extensiones que bloquean o la puesta en orden tras un fallo de seguridad conocido.',
         isHighlighted: false,
@@ -62,7 +64,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Las actualizaciones hechas cada mes y una vigilancia de la web, para que no vuelva a quedarse atrás. El precio depende de lo que haya que seguir, sin permanencia.',
         isHighlighted: false,
@@ -73,7 +75,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       'Web WordPress hackeada: la limpieza y la vuelta a la seguridad se presupuestan después del diagnóstico, porque el precio depende de lo que se haya tocado.',
       'Joomla 3: el precio se anuncia después del diagnóstico gratuito, antes de cualquier intervención.',
       'Son precios por web: el precio exacto de cada web se escribe después del diagnóstico, y tu cliente lo conoce antes de que empiece.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar los enlaces de las webs',
     highlightLabel: 'Siempre el primer paso',
@@ -210,7 +212,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       {
         question:
           'Webmaster o agencia web: ¿a quién confiar las actualizaciones de PHP, Joomla y WordPress, y la seguridad, de las webs de tus clientes?',
-        answer: `A Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, que trabaja a distancia, en toda Francia. Me envías a tus clientes, trato directamente con ellos, solo para la parte técnica: actualización de la versión de PHP, paso a Joomla 6, actualizaciones de WordPress, seguridad y limpieza de una web hackeada. El diseño, los contenidos y la comunicación siguen contigo. Cada web empieza con un diagnóstico gratuito en 24${NBSP}h, y después una actualización cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `A Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, que trabaja a distancia, en toda Francia. Me envías a tus clientes, trato directamente con ellos, solo para la parte técnica: actualización de la versión de PHP, paso a Joomla 6, actualizaciones de WordPress, seguridad y limpieza de una web hackeada. El diseño, los contenidos y la comunicación siguen contigo. Cada web empieza con un diagnóstico gratuito en 24${NBSP}h, y después una actualización cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Precios sin IVA (20 % en Francia).`,
       },
       {
         question:
@@ -223,7 +225,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         question: '¿Cuánto cuesta actualizar la web de un cliente?',
-        answer: `El diagnóstico es gratuito. Después, una actualización cuesta 190${NBSP}€ para una web corporativa (WordPress, o Joomla 4 o 5 cuya plantilla y extensiones son compatibles con Joomla 6) y 390${NBSP}€ para una tienda, una web cargada o un Joomla que retomar. La limpieza de una web hackeada se presupuesta después del diagnóstico, y el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `El diagnóstico es gratuito. Después, una actualización cuesta 190${NBSP}€ para una web corporativa (WordPress, o Joomla 4 o 5 cuya plantilla y extensiones son compatibles con Joomla 6) y 390${NBSP}€ para una tienda, una web cargada o un Joomla que retomar. La limpieza de una web hackeada se presupuesta después del diagnóstico, y el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'Han hackeado la web de uno de mis clientes. ¿Puedes limpiarla?',

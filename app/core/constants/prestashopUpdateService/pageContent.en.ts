@@ -40,14 +40,15 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Update of a shop that keeps its version',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description: `For a shop already on PrestaShop${NBSP}8 or 9: PHP, modules and theme updated, payment and shipping modules checked, a test order, backup and report included. This is not the price of an upgrade from 1.7 to 8 or 9.`,
         isHighlighted: false,
         link: { label: 'The update offer and its prices', to: '/en/php-update-website-software' },
       },
       {
         title: 'Maintenance after the upgrade',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Monthly updates of PrestaShop, the modules and PHP, checked backups, monitoring, depending on what there is to look after. No minimum term.',
         isHighlighted: false,
@@ -57,7 +58,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
     notes: [
       `Upgrade from PrestaShop${NBSP}1.7 to 8 or 9: quoted after the diagnosis. When too many modules do not exist for the target version, the quote shows two options with their price, and you choose.`,
       'These are guide prices, not a quote: the price of your job is written in the quote by options, before any change.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my shop link',
     highlightLabel: 'Always the first step',
@@ -201,7 +202,7 @@ export const PRESTASHOP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       {
         question: `How much does it cost to upgrade a PrestaShop${NBSP}1.7 shop?`,
         answer:
-          'The first opinion is free. The upgrade from 1.7 to 8 or 9 is priced in a quote after the diagnosis, because it depends on the theme, the number of modules and the overrides. To give you an idea, here are the prices I show for the closest services: updating PHP, the modules and the theme of a shop that keeps its version costs €390; maintenance costs €100 to €300 per month. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'The first opinion is free. The upgrade from 1.7 to 8 or 9 is priced in a quote after the diagnosis, because it depends on the theme, the number of modules and the overrides. To give you an idea, here are the prices I show for the closest services: updating PHP, the modules and the theme of a shop that keeps its version costs €390; maintenance costs €100 to €300 per month. Prices exclude VAT (20% in France).',
       },
       {
         question: 'My 1.7 shop still works: why change?',

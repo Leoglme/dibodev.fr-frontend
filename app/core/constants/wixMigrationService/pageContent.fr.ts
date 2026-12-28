@@ -44,21 +44,22 @@ export const WIX_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Site vitrine sur mesure',
-        price: `À partir de 1${NBSP}500${NBSP}€`,
+        price: `À partir de 1${NBSP}500${NBSP}€ HT`,
         description: `Un site de quelques pages, rapide, que vous mettez à jour vous-même${NBSP}: vos contenus repris, chaque ancienne adresse redirigée, le code à vous. Le prix exact est écrit dans un devis, après un premier échange.`,
         isHighlighted: false,
         link: { label: 'Le baromètre des prix d’un site internet', to: '/prix-site-internet' },
       },
       {
         title: 'Site sur modèle, par métier',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ HT`,
+        priceIncludingTax: `soit 348${NBSP}€ TTC`,
         description: `Payé une seule fois, nom de domaine et hébergement compris, en ligne sous 48${NBSP}h. Vous changez vos textes, vos photos et vos prix depuis un éditeur simple. Un modèle par métier, et un modèle qui convient à tous les autres.`,
         isHighlighted: false,
         link: { label: 'Les sites par métier', to: '/site-internet-par-metier' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Pour un site sur mesure${NBSP}: hébergement, sauvegardes, mises à jour et petites évolutions, selon le site. Elle est facultative${NBSP}: le site reste à vous, avec ou sans maintenance.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -67,7 +68,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     notes: [
       `Si votre site Wix vous convient et qu’un seul détail vous gêne, je vous le dirai au premier avis${NBSP}: vous n’avez pas forcément besoin de le refaire.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre site est écrit dans le devis par options, après un premier échange. Le site sur modèle n’a pas de maintenance mensuelle.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon site Wix',
     highlightLabel: 'Toujours la première étape',
@@ -194,7 +195,7 @@ export const WIX_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: `Combien coûte la refonte d’un site Wix${NBSP}?`,
-        answer: `Le premier avis est gratuit. Un site vitrine sur mesure commence à 1${NBSP}500${NBSP}€, avec le prix exact écrit dans un devis après un premier échange, parce qu’il dépend du nombre de pages, d’articles et de produits à reprendre. Pour le petit site d’un artisan ou d’un commerçant, le site sur modèle coûte 290${NBSP}€ une seule fois, nom de domaine et hébergement compris, en ligne sous 48${NBSP}h. La maintenance d’un site sur mesure est facultative et coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le premier avis est gratuit. Un site vitrine sur mesure commence à 1${NBSP}500${NBSP}€, avec le prix exact écrit dans un devis après un premier échange, parce qu’il dépend du nombre de pages, d’articles et de produits à reprendre. Pour le petit site d’un artisan ou d’un commerçant, le site sur modèle coûte 290${NBSP}€ une seule fois, nom de domaine et hébergement compris, en ligne sous 48${NBSP}h. La maintenance d’un site sur mesure est facultative et coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Wix ou un site fait par un freelance${NBSP}: que choisir pour un artisan${NBSP}?`,

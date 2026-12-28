@@ -45,7 +45,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Software a medida para Windows y Mac',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es el precio de la mayoría de las herramientas de pymes. Depende del número de pantallas, de las personas que lo usan, de la sincronización y de las conexiones con tus otros programas. Se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Pequeña herramienta o automatización',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Una sola tarea, bien delimitada: leer archivos, preparar un documento, rellenar una tabla. La herramienta puede crecer más tarde, pantalla a pantalla, sin empezar de cero.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones, correcciones y, según la herramienta, alojamiento y copias de seguridad. Las evoluciones más importantes se presupuestan aparte. El programa sigue siendo tuyo, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       `Si también necesitas una aplicación móvil, el precio orientativo de esta web es desde 3.500${NBSP}€. Cuando comparte el código del programa, tiene su propia línea en el presupuesto. Un complemento conectado a un programa que conservas cuesta de 2.500 a 7.000${NBSP}€.`,
       'La firma, que demuestra a Windows y al Mac de dónde viene el programa, se paga aparte, directamente a Apple y a Microsoft o a un vendedor de certificados. Los importes oficiales están en las preguntas frecuentes.',
       'Son precios orientativos, no un presupuesto: el precio de tu programa está escrito en el presupuesto por opciones.',
-      'Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi programa',
     highlightLabel: 'Siempre el primer paso',

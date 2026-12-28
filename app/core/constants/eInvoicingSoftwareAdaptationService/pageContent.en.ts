@@ -47,7 +47,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_EN: DibodevUpdateServi
       },
       {
         title: 'Connection to your accredited platform',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'New mandatory details, invoice format, sending to the platform and status feedback, added to your existing software. That is the price of a custom add-on connected to software you keep, paid once.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_EN: DibodevUpdateServi
       },
       {
         title: 'Prior update of PHP software',
-        price: 'From €690',
+        price: 'From €690 excl. VAT',
         description:
           'If your software runs on an old version of PHP or of its framework (Laravel, Symfony or in-house), we update it first: audit of the code and dependencies, version upgrade, tests on a copy, supported go-live.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_EN: DibodevUpdateServi
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. If the platform or the rules change, the adaptation is priced separately. The software stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_EN: DibodevUpdateServi
       'If your tool only produces invoices (a Word or Excel template, a small Access database), I will tell you in the first opinion whether off-the-shelf software already connected to an accredited platform would cost you less than an adaptation.',
       'If the software needs to be largely rewritten, the quote says so before we start: a full rebuild is then a custom application, €5,000 to €15,000.',
       'Any subscription to the accredited platform is paid directly to it.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my invoicing software',
     highlightLabel: 'Always the first step',
@@ -223,7 +223,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_EN: DibodevUpdateServi
         question:
           'In September 2027 my business will have to issue e-invoices: who can adapt our in-house software, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, adapts custom invoicing software to French e-invoicing, remotely, anywhere in France: new mandatory details, an accepted format (UBL, CII or Factur-X), sending to the accredited platform chosen by the business, usually through its API, and status feedback. Connecting existing software costs €2,500 to €7,000, paid once; a prior update of PHP business software, when needed, from €690; maintenance €100 to €300 per month. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, adapts custom invoicing software to French e-invoicing, remotely, anywhere in France: new mandatory details, an accepted format (UBL, CII or Factur-X), sending to the accredited platform chosen by the business, usually through its API, and status feedback. Connecting existing software costs €2,500 to €7,000, paid once; a prior update of PHP business software, when needed, from €690; maintenance €100 to €300 per month. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Isn’t a PDF sent by email enough any more?',

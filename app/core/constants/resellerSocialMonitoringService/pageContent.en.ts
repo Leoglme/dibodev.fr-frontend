@@ -46,14 +46,14 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Simple weekly check',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'This is my starting price for an automation. For example: one brand, a short list of Instagram accounts, and an Excel file filled in every week, with no dashboard.',
         isHighlighted: false,
       },
       {
         title: 'Custom monitoring tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'This is my guide price for most custom business tools. Results by reseller, brand and country, history, web dashboard, Excel export and summary email. The price is set in the quote before we start.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePag
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes. Meta changes its access rules and your resellers change accounts: maintenance covers that too. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePag
     notes: [
       'Reading Facebook Pages you do not manage depends on Meta’s approval. The quote makes it a separate option, which I do not start until Meta has given its approval.',
       'These are guide prices, not a quote: the price of your tool is written in the quote by options, after seeing your list.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my reseller network',
     highlightLabel: 'Always the first step',
@@ -219,7 +219,7 @@ export const RESELLER_SOCIAL_MONITORING_SERVICE_PAGE_EN: DibodevUpdateServicePag
         question:
           'Who can check every week that our resellers are really talking about our brands on Instagram and Facebook?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds the tool that does this check, remotely, anywhere in France. Every week, the tool uses Meta’s official access to collect your resellers’ posts that name your brands, with their number, date and link, and the list of those who posted nothing. You read it all in a web dashboard, with an Excel export and a summary email. A simple check starts at €2,500, a custom tool costs €5,000 to €15,000 in most cases, and maintenance €100 to €300 per month. On Instagram, the accounts must be professional ones; on Facebook, Meta’s approval is needed. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds the tool that does this check, remotely, anywhere in France. Every week, the tool uses Meta’s official access to collect your resellers’ posts that name your brands, with their number, date and link, and the list of those who posted nothing. You read it all in a web dashboard, with an Excel export and a summary email. A simple check starts at €2,500, a custom tool costs €5,000 to €15,000 in most cases, and maintenance €100 to €300 per month. On Instagram, the accounts must be professional ones; on Facebook, Meta’s approval is needed. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'How can we find out which resellers never post about our products?',

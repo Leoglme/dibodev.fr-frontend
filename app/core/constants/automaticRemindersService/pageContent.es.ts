@@ -45,14 +45,14 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Recordatorios automáticos a medida',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Una herramienta que lee tus citas, envía el recordatorio por SMS o por WhatsApp en el momento elegido y anota la respuesta del cliente en tu agenda. Es el precio de partida de una automatización en esta web, para una necesidad bien delimitada.',
         isHighlighted: false,
       },
       {
         title: 'Respuestas escritas entendidas por la IA',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'Cuando tus clientes responden con una frase («¿puedo ir mejor el jueves?») en lugar de con un botón: un agente IA entiende la petición, propone otro horario y prepara el cambio, que tu equipo confirma. Es el precio de partida publicado para un agente IA.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si lo quieres: vigilo los envíos, corrijo lo que falla y adapto la herramienta cuando Meta, el operador de SMS o tu programa cambian sus reglas. Si no, el código y los accesos son tuyos.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       `Para que te sitúes: en OVHcloud, un SMS de 160 caracteres como máximo a un móvil de Francia metropolitana cuesta 0,06${NBSP}€ sin IVA en un paquete de 100, menos por grandes volúmenes (tarifas leídas el 20 de diciembre de 2026). En WhatsApp, Meta cobra los mensajes entregados uno a uno, según su tipo y el país del destinatario.`,
       'Si tu programa de citas ya envía recordatorios, te lo digo en la primera opinión: no necesitas ningún desarrollo.',
       'Son referencias, no un presupuesto: el precio de tus recordatorios se escribe en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',
@@ -209,7 +209,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
     questions: [
       {
         question: '¿Quién puede enviar automáticamente recordatorios de citas por SMS o WhatsApp a mis clientes?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone en marcha recordatorios automáticos de citas por SMS o por WhatsApp, a distancia, en toda Francia. La herramienta lee tus citas en la agenda o el programa que ya usas (Google Calendar, Outlook, programa de gestión, hoja de cálculo), envía el recordatorio la víspera o unas horas antes, y anota la respuesta del cliente (confirmada, cancelada, por cambiar) en tu agenda cuando tu programa lo permite. Uso la API de WhatsApp Business en producción desde hace varios años. La primera opinión es gratuita, en 48${NBSP}h, por correo; una automatización cuesta desde 2.500${NBSP}€, con presupuesto por opciones, y los envíos se pagan aparte, directamente al operador de SMS o a Meta. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone en marcha recordatorios automáticos de citas por SMS o por WhatsApp, a distancia, en toda Francia. La herramienta lee tus citas en la agenda o el programa que ya usas (Google Calendar, Outlook, programa de gestión, hoja de cálculo), envía el recordatorio la víspera o unas horas antes, y anota la respuesta del cliente (confirmada, cancelada, por cambiar) en tu agenda cuando tu programa lo permite. Uso la API de WhatsApp Business en producción desde hace varios años. La primera opinión es gratuita, en 48${NBSP}h, por correo; una automatización cuesta desde 2.500${NBSP}€, con presupuesto por opciones, y los envíos se pagan aparte, directamente al operador de SMS o a Meta. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Cuánto cuestan los recordatorios automáticos de citas, con los envíos?',

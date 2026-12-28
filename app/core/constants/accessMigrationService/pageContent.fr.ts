@@ -44,21 +44,21 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Application web sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description: `C’est le prix de la plupart des outils de TPE et PME. Il dépend du nombre d’écrans, d’utilisateurs et de liens avec vos autres logiciels, et il est fixé dans le devis avant de commencer.`,
         isHighlighted: false,
         link: { label: 'Les prix du marché du logiciel sur mesure', to: '/prix-logiciel-sur-mesure' },
       },
       {
         title: 'Complément branché sur un logiciel du marché',
-        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+        price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
         description: `Quand un logiciel du marché fait l’essentiel de ce que faisait la base, et qu’il reste un trou à combler${NBSP}: un petit outil sur mesure relié à ce logiciel, payé une seule fois.`,
         isHighlighted: false,
         link: { label: 'L’offre pour relier deux logiciels', to: '/relier-deux-logiciels' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Hébergement, sauvegardes, mises à jour et corrections, selon l’outil. Les évolutions plus importantes sont chiffrées à part. L’outil reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -68,7 +68,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     notes: [
       `Si votre base fait quelque chose de très courant (factures, stock, planning, fichier clients), je vous dirai au premier avis si un logiciel du marché suffit${NBSP}: vous n’avez pas forcément besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre outil est écrit dans le devis par options, après avoir vu la base.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire ma base Access',
     highlightLabel: 'Toujours la première étape',
@@ -208,7 +208,7 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
     questions: [
       {
         question: `Notre entreprise tourne sur une vieille base Access (ou un gros fichier Excel avec macros)${NBSP}: qui peut la remplacer par une application web, et combien ça coûte${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remplace les bases Access et les fichiers Excel à macros par des applications web, à distance, partout en France. Je reprends les tables et les données, les formulaires et les états les plus utilisés, j’ajoute des droits par personne et des sauvegardes automatiques, et l’outil s’ouvre depuis un navigateur. Une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils de TPE et PME, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remplace les bases Access et les fichiers Excel à macros par des applications web, à distance, partout en France. Je reprends les tables et les données, les formulaires et les états les plus utilisés, j’ajoute des droits par personne et des sauvegardes automatiques, et l’outil s’ouvre depuis un navigateur. Une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils de TPE et PME, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Microsoft Access est-il abandonné${NBSP}?`,

@@ -41,21 +41,23 @@ export const PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'WordPress showcase site',
-        price: '€190',
+        price: '€190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Backup outside the server, test on a copy, PHP version change at the host, WordPress, theme and plugin updates, fix check, test of the home page and the admin, written report.',
         isHighlighted: true,
       },
       {
         title: 'Online store or heavy site',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description:
           'The whole showcase package, plus the many plugins, the payment and shipping modules, a test order and the forms, and the repair when a plugin breaks along the way.',
         isHighlighted: false,
       },
       {
         title: 'Business software, intranet, application',
-        price: 'From €690',
+        price: 'From €690 excl. VAT',
         description:
           'Audit of the code and dependencies, PHP and framework upgrade (Laravel, Symfony or custom), tests on a copy, assisted release. Quote within 48 hours after a call.',
         isHighlighted: false,
@@ -63,7 +65,7 @@ export const PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
     ],
     notes: [
       'Follow-up: monthly updates and monitoring for €100 a month, no minimum term.',
-      'Net prices, VAT not applicable (French art. 293 B). Remote work, anywhere in France and Europe.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France and Europe.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Most requested',
@@ -229,7 +231,7 @@ export const PHP_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How does payment work?',
         answer:
-          'A free diagnosis, a price announced before the work, then an invoice afterwards, paid by bank transfer. Net prices, VAT not applicable. No subscription imposed: the monthly follow-up is an option you can cancel whenever you want.',
+          'A free diagnosis, a price announced before the work, then an invoice afterwards, paid by bank transfer. Prices exclude VAT (20% in France). No subscription imposed: the monthly follow-up is an option you can cancel whenever you want.',
       },
     ],
   },

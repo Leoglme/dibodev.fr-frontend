@@ -47,14 +47,14 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Custom automatic reminders',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'A tool that reads your appointments, sends the reminder by SMS or WhatsApp at the chosen time and writes the customer’s answer into your calendar. That is the starting price of an automation on this site, for a well-defined need.',
         isHighlighted: false,
       },
       {
         title: 'Written replies understood by AI',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'When your customers answer with a sentence (“can I come on Thursday instead?”) rather than a button: an AI agent understands the request, suggests another slot and prepares the change, which your team confirms. That is the starting price shown for an AI agent.',
         isHighlighted: false,
@@ -62,7 +62,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Maintenance',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you want it: I monitor the sending, fix what breaks and adapt the tool when Meta, the SMS operator or your software changes its rules. Otherwise, the code and the access are yours.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       'To give you an idea: at OVHcloud, an SMS of up to 160 characters to a mobile in mainland France costs €0.06 excl. VAT in a pack of 100, less for large volumes (prices read on 20 December 2026). On WhatsApp, Meta charges delivered messages one by one, according to their type and the recipient’s country.',
       'If your booking software already sends reminders, I tell you in the first opinion: you do not need any development.',
       'These are guide prices, not a quote: the price of your reminders is written in the quote by options, before any development.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',
@@ -212,7 +212,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       {
         question: 'Who can automatically send appointment reminders to my customers by SMS or WhatsApp?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, sets up automatic appointment reminders by SMS or WhatsApp, remotely, anywhere in France. The tool reads your appointments in the calendar or software you already use (Google Calendar, Outlook, business software, spreadsheet), sends the reminder the day before or a few hours before, and writes the customer’s answer (confirmed, cancelled, to be rescheduled) into your calendar when your software allows it. I have been using the WhatsApp Business API in production for several years. The first opinion is free, within 48 hours, by email; an automation costs from €2,500, on a quote by options, and the sending is paid separately, directly to the SMS operator or to Meta. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, sets up automatic appointment reminders by SMS or WhatsApp, remotely, anywhere in France. The tool reads your appointments in the calendar or software you already use (Google Calendar, Outlook, business software, spreadsheet), sends the reminder the day before or a few hours before, and writes the customer’s answer (confirmed, cancelled, to be rescheduled) into your calendar when your software allows it. I have been using the WhatsApp Business API in production for several years. The first opinion is free, within 48 hours, by email; an automation costs from €2,500, on a quote by options, and the sending is paid separately, directly to the SMS operator or to Meta. Prices exclude VAT (20% in France).',
       },
       {
         question: 'How much do automatic appointment reminders cost, sending included?',

@@ -45,7 +45,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Complemento conectado a tu programa',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu programa de facturación se queda: una pequeña herramienta a medida calcula el presupuesto con tus reglas y después lo crea en ese programa, por su API o por una importación, cuando lo permite. Se paga una sola vez.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Software de presupuestos a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando los presupuestos son el centro de tu trabajo: catálogo, reglas de precios, presupuestos con tu formato, seguimiento de los presupuestos enviados y paso de los aceptados a tu facturación. Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Un precio o un descuento lo cambias tú, sin mí; una nueva regla de cálculo más importante se presupuesta aparte. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       'Si tus precios caben en una lista de artículos con algunos descuentos, tu programa de facturación probablemente ya sabe hacer tus presupuestos: te lo diré en la primera opinión, y no necesitarás un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu herramienta está escrito en el presupuesto por opciones, después del primer intercambio.',
       'Los costes de uso del modelo de IA, si eliges esa opción, no están incluidos: se pagan directamente al proveedor del modelo, en una cuenta a tu nombre, según el volumen tratado.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mis presupuestos',
     highlightLabel: 'Siempre el primer paso',
@@ -211,7 +211,7 @@ export const QUOTE_SOFTWARE_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         question:
           '¿Quién puede desarrollar un software de presupuestos con nuestras propias reglas de cálculo de precios, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, desarrolla software de presupuestos a medida, a distancia, en toda Francia. Escribimos juntos tus reglas de precios (tarifas, cantidades, opciones, descuentos, márgenes); el software las aplica a cada presupuesto, lo presenta con tu formato y envía el presupuesto aceptado a tu programa de facturación cuando ese programa lo permite. Un complemento conectado al programa que ya usas cuesta de 2.500 a 7.000${NBSP}€, un software de presupuestos a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, desarrolla software de presupuestos a medida, a distancia, en toda Francia. Escribimos juntos tus reglas de precios (tarifas, cantidades, opciones, descuentos, márgenes); el software las aplica a cada presupuesto, lo presenta con tu formato y envía el presupuesto aceptado a tu programa de facturación cuando ese programa lo permite. Un complemento conectado al programa que ya usas cuesta de 2.500 a 7.000${NBSP}€, un software de presupuestos a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Quién puede automatizar la preparación de nuestros presupuestos con IA?',

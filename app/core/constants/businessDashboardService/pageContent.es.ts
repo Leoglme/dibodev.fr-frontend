@@ -45,7 +45,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Cuadro de mando conectado a uno o dos programas',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Es el precio de un complemento conectado a programas existentes. Por ejemplo, la facturación y la contabilidad reunidas en una pantalla: ventas, margen, tesorería y facturas impagadas, comparadas con el mes pasado y con el año pasado. Se paga una sola vez, además de tus suscripciones actuales.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       },
       {
         title: 'Herramienta de gestión a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando las cifras vienen de varios programas y de varios establecimientos: permisos de acceso por persona, comparación con el presupuesto, histórico, alertas. Es el precio de una aplicación de gestión, un software de gestión a medida, para la mayoría de las pymes.',
         isHighlighted: false,
@@ -64,7 +64,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
       'Si basta con una hoja de cálculo bien llevada o con la pantalla de estadísticas de tu programa, te lo digo en la primera opinión: no tienes nada que encargarme.',
       `Mantenimiento después, si quieres: de 100 a 300${NBSP}€ al mes.`,
       'Son precios orientativos, no un presupuesto: el precio de tu cuadro de mando está escrito en el presupuesto por opciones, después de haber visto tus programas.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

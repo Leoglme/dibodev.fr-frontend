@@ -154,21 +154,22 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_ES: DibodevAiAppTakeoverPageContent = 
       },
       {
         title: 'Diagnóstico escrito',
-        price: '400 €',
+        price: '400 € sin IVA',
+        priceIncludingTax: '480 € con IVA',
         description:
           'Lista completa de fallos, errores y correcciones, ordenada por urgencia, con un precio cerrado por etapa. Se descuenta si continúas.',
         isHighlighted: false,
       },
       {
         title: 'Puesta en seguridad',
-        price: 'De 900 a 1.500 €',
+        price: 'De 900 a 1.500 € sin IVA',
         description:
           'Reglas de acceso de la base, claves fuera del navegador, copias de seguridad, cuentas y permisos. De tres a siete días.',
         isHighlighted: false,
       },
       {
         title: 'Recuperación y puesta en producción',
-        price: 'De 2.500 a 6.000 €',
+        price: 'De 2.500 a 6.000 € sin IVA',
         description:
           'Errores bloqueantes corregidos, duplicados eliminados, pruebas en los recorridos sensibles, despliegue limpio. De dos a cuatro semanas.',
         isHighlighted: true,
@@ -177,7 +178,7 @@ export const AI_APP_TAKEOVER_PAGE_CONTENT_ES: DibodevAiAppTakeoverPageContent = 
     notes: [
       'Una reconstrucción completa se presupuesta tras el diagnóstico: la mayoría de las herramientas de pymes están entre 5.000 y 15.000 €.',
       'Mantenimiento después, si lo quieres: de 100 a 300 € al mes.',
-      'Precios netos: IVA no aplicable (artículo 293 B del código fiscal francés).',
+      'Precios sin IVA (20 % en Francia).',
     ],
     highlightLabel: 'El más habitual',
     cta: 'Pedir mi auditoría gratuita',

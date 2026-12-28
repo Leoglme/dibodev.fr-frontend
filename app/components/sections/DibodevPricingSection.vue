@@ -17,7 +17,8 @@
             {{ props.highlightLabel }}
           </span>
           <h3 class="text-base font-medium text-gray-200">{{ offer.title }}</h3>
-          <p class="text-2xl font-medium text-gray-100 sm:text-[26px]">{{ offer.price }}</p>
+          <p class="text-2xl font-medium text-balance text-gray-100 sm:text-[26px]">{{ offer.price }}</p>
+          <p v-if="offer.priceIncludingTax" class="text-muted -mt-2 text-sm leading-6">{{ offer.priceIncludingTax }}</p>
           <p class="text-[15px] leading-6 text-gray-200">{{ offer.description }}</p>
           <NuxtLink
             v-if="offer.link"

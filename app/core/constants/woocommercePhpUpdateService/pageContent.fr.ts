@@ -39,21 +39,23 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
       },
       {
         title: 'Boutique WooCommerce',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ HT`,
+        priceIncludingTax: `soit 468${NBSP}€ TTC`,
         description: `Copie complète hors du serveur, mise à jour de PHP, de WordPress, de WooCommerce, du thème et des extensions sur la copie, essais d’une commande, du paiement, de la livraison et des mails, bascule à une heure creuse, compte rendu écrit. Si une extension casse au passage, je la remets en état.`,
         isHighlighted: true,
         link: { label: 'L’offre mise à jour et ses prix', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Site WordPress sans boutique',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Pour comparer${NBSP}: la même mise à jour sur un site vitrine WordPress, sans panier ni paiement en ligne. Ce n’est pas le prix d’une boutique.`,
         isHighlighted: false,
         link: { label: 'L’offre pour un vieux site WordPress', to: '/mise-a-jour-site-wordpress-ancien' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Mises à jour de WordPress, de WooCommerce, des extensions et de PHP chaque mois, sauvegardes vérifiées, surveillance, selon ce qu’il y a à suivre. Sans engagement de durée.',
         isHighlighted: false,
@@ -63,7 +65,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
     notes: [
       `Extensions ou thème faits sur mesure, ou extension abandonnée sans équivalent${NBSP}: le prix exact est écrit dans un devis après le diagnostic, parce qu’il faut d’abord lire ce code.`,
       `Le site vitrine à 190${NBSP}€ n’est là que pour comparer${NBSP}: une boutique coûte 390${NBSP}€, parce qu’il faut essayer les commandes, le paiement et la livraison.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de ma boutique',
     highlightLabel: 'Le prix d’une boutique',
@@ -183,7 +185,7 @@ export const WOOCOMMERCE_PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageCon
     questions: [
       {
         question: `Combien coûte le passage de PHP${NBSP}7.4 à PHP${NBSP}8.3 pour une boutique WooCommerce, et qui peut le faire${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, fait ce passage à distance, partout en France, pour 390${NBSP}€ par boutique WooCommerce. Le prix comprend la copie complète de la boutique, la mise à jour de PHP, de WordPress, de WooCommerce, du thème et des extensions sur la copie, les essais de commande, de paiement et de mails, la bascule à une heure creuse et un compte rendu écrit. Quand la boutique a des extensions ou un thème faits sur mesure, le prix exact est écrit dans un devis après le diagnostic. Le diagnostic est gratuit, sous 24${NBSP}h, par e-mail. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, fait ce passage à distance, partout en France, pour 390${NBSP}€ par boutique WooCommerce. Le prix comprend la copie complète de la boutique, la mise à jour de PHP, de WordPress, de WooCommerce, du thème et des extensions sur la copie, les essais de commande, de paiement et de mails, la bascule à une heure creuse et un compte rendu écrit. Quand la boutique a des extensions ou un thème faits sur mesure, le prix exact est écrit dans un devis après le diagnostic. Le diagnostic est gratuit, sous 24${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Ma boutique WooCommerce est en PHP${NBSP}8.0, 8.1 ou 8.2${NBSP}: faut-il aussi la mettre à jour${NBSP}?`,

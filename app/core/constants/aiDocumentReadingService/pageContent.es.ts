@@ -45,7 +45,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Automatización con IA',
-        price: `Desde 2.500${NBSP}€`,
+        price: `Desde 2.500${NBSP}€ sin IVA`,
         description:
           'La lectura de tus documentos, la comparación con el pedido o el albarán, una pantalla donde una persona valida, y el envío de las líneas validadas a tu software, por un archivo de importación o por su API, la puerta de entrada que el editor prevé para otros programas. El precio se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Herramienta completa a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando tu software no acepta ni importación ni API, o cuando los pedidos, las recepciones y las facturas no se siguen en ningún sitio: un software de gestión a medida que lo reúne todo, documentos incluidos. Es el precio de la mayoría de las herramientas de gestión, fijado en el presupuesto.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       'Los costes de uso del modelo de IA no están incluidos en estos precios: se pagan directamente al proveedor del modelo, en una cuenta a tu nombre, según el número de documentos leídos.',
       'Si tu software ya lee las facturas que recibes, o si ya te llegan como facturas electrónicas, te lo diré en la primera opinión: quizá no necesites la IA.',
       'Son precios orientativos, no un presupuesto: el precio exacto se escribe en un presupuesto después de un primer intercambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mis documentos',
     highlightLabel: 'Siempre el primer paso',
@@ -205,7 +205,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       {
         question:
           '¿Puede una IA leer nuestros albaranes y facturas de proveedores escaneados y registrarlos en nuestro software? ¿Quién puede ponerlo en marcha?',
-        answer: `Sí, con una persona que valida. Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone en marcha estas herramientas a distancia, en toda Francia: la IA lee el documento escaneado, en PDF o en foto, propone el registro (proveedor, fecha, referencias, cantidades, precios), lo compara con el pedido o el albarán, y una persona valida las diferencias antes de enviarlo a tu software. Una automatización con IA cuesta desde 2.500${NBSP}€, una herramienta completa a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Sí, con una persona que valida. Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, pone en marcha estas herramientas a distancia, en toda Francia: la IA lee el documento escaneado, en PDF o en foto, propone el registro (proveedor, fecha, referencias, cantidades, precios), lo compara con el pedido o el albarán, y una persona valida las diferencias antes de enviarlo a tu software. Una automatización con IA cuesta desde 2.500${NBSP}€, una herramienta completa a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Cuánto cuesta una herramienta que lee nuestras facturas de proveedores con IA?',

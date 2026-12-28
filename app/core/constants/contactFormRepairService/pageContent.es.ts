@@ -39,14 +39,16 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Reparación del formulario',
-        price: `Desde 190${NBSP}€`,
+        price: `Desde 190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Búsqueda del punto donde se pierde el mensaje, corrección (envío por SMTP autenticado, dirección de remitente, plugin, reCAPTCHA), copia de los mensajes guardada en la web cuando es posible, envíos de prueba e informe escrito.',
         isHighlighted: false,
       },
       {
         title: 'Configuración de SPF, DKIM y DMARC',
-        price: `90${NBSP}€, precio fijo`,
+        price: `90${NBSP}€ sin IVA, precio fijo`,
+        priceIncludingTax: `108${NBSP}€ con IVA`,
         description:
           'Cuando los mensajes salen pero son rechazados o clasificados como spam: los tres ajustes de tu dominio, en tu hosting y en cada programa que envía en tu nombre, con correos de prueba.',
         isHighlighted: false,
@@ -54,7 +56,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         title: 'Mantenimiento de la web',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones, copias de seguridad, vigilancia y correcciones cada mes, con un envío de prueba del formulario, para que la avería no vuelva sin que nadie se dé cuenta.',
         isHighlighted: false,
@@ -64,7 +66,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
     notes: [
       `Reparación de un formulario de contacto: desde 190${NBSP}€. El precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa.`,
       'Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -205,7 +207,7 @@ export const CONTACT_FORM_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageConten
       },
       {
         question: '¿Cuánto cuesta reparar un formulario de contacto?',
-        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para que te sitúes: la configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo, cuando los mensajes salen pero llegan a spam; la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para que te sitúes: la configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo, cuando los mensajes salen pero llegan a spam; la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Cómo sé si mi formulario sigue funcionando?',

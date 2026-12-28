@@ -38,26 +38,28 @@ export const PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Site vitrine WordPress',
-        price: '190 €',
+        price: '190 € HT',
+        priceIncludingTax: 'soit 228 € TTC',
         description: `Sauvegarde hors du serveur, test sur une copie, changement de version de PHP chez l’hébergeur, mise à jour de WordPress, du thème et des extensions, contrôle du correctif, test de l’accueil et de l’administration, compte rendu écrit.`,
         isHighlighted: true,
       },
       {
         title: 'Boutique ou site chargé',
-        price: '390 €',
+        price: '390 € HT',
+        priceIncludingTax: 'soit 468 € TTC',
         description: `Tout le forfait site vitrine, plus les extensions nombreuses, les modules de paiement et de livraison, le test d’une commande et des formulaires, et la remise en état si une extension casse au passage.`,
         isHighlighted: false,
       },
       {
         title: 'Logiciel métier, intranet, application',
-        price: 'Dès 690 €',
+        price: 'Dès 690 € HT',
         description: `Audit du code et des dépendances, montée de version de PHP et du framework (Laravel, Symfony ou maison), tests sur une copie, mise en production accompagnée. Devis sous 48${NBSP}h après un échange.`,
         isHighlighted: false,
       },
     ],
     notes: [
       `Suivi${NBSP}: mises à jour mensuelles et surveillance pour 100 € par mois, sans engagement de durée.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien de mon site',
     highlightLabel: 'Le plus demandé',
@@ -225,8 +227,7 @@ export const PHP_UPDATE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         question: 'Comment se passe le paiement ?',
-        answer:
-          'Un diagnostic gratuit, un prix annoncé avant l’intervention, puis une facture à l’issue, réglée par virement. Prix nets, TVA non applicable. Pas d’abonnement imposé : le suivi mensuel est une option, résiliable quand vous voulez.',
+        answer: `Un diagnostic gratuit, un prix annoncé avant l’intervention, puis une facture à l’issue, réglée par virement. Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Pas d’abonnement imposé : le suivi mensuel est une option, résiliable quand vous voulez.`,
       },
     ],
   },

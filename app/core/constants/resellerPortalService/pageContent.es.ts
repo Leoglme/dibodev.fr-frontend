@@ -45,7 +45,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Portal de distribuidores a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Es el precio de la mayoría de las herramientas de pequeñas y medianas empresas. Depende del número de pantallas, de tus reglas de precios y de las conexiones con tus programas, y se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complemento conectado a tus programas',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Cuando tu tienda en línea o tu ERP ya hace lo esencial: una mediateca para tus distribuidores, un formulario de pedido en línea o una importación automática de los pedidos, conectado a lo que ya tienes, pagado una sola vez.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. El portal sigue siendo tuyo, con o sin mantenimiento.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
     notes: [
       'Si tus distribuidores piden en un catálogo sencillo, con una sola tabla de descuentos, te diré en la primera opinión si basta con el módulo B2B de tu tienda en línea o de tu ERP: no necesitas forzosamente un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu portal está escrito en el presupuesto por opciones, después de una primera conversación.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi proyecto de portal',
     highlightLabel: 'Siempre el primer paso',
@@ -222,7 +222,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       {
         question:
           '¿Quién puede crear un portal donde nuestros distribuidores hagan pedidos, vean sus condiciones y descarguen nuestras imágenes, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea portales de distribuidores a medida, a distancia, en toda Francia: una cuenta por distribuidor, su catálogo y sus precios, el pedido en línea enviado a tu administración de ventas o a tu ERP, el seguimiento de pedidos y facturas, una mediateca de imágenes y fichas de producto siempre al día, y estadísticas por distribuidor. Un portal a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de los proyectos de pequeñas y medianas empresas, con presupuesto por opciones; un complemento conectado a tu tienda en línea o a tu ERP cuesta de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea portales de distribuidores a medida, a distancia, en toda Francia: una cuenta por distribuidor, su catálogo y sus precios, el pedido en línea enviado a tu administración de ventas o a tu ERP, el seguimiento de pedidos y facturas, una mediateca de imágenes y fichas de producto siempre al día, y estadísticas por distribuidor. Un portal a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de los proyectos de pequeñas y medianas empresas, con presupuesto por opciones; un complemento conectado a tu tienda en línea o a tu ERP cuesta de 2.500 a 7.000${NBSP}€. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿No bastaría con el módulo B2B de nuestra tienda en línea?',

@@ -262,7 +262,7 @@ export const FRENCH_SALES_DATES_2027_PAGE_CONTENT_FR: DibodevFrenchSalesDates202
   },
   contactCta: {
     title: `Un doute sur votre boutique avant les soldes${NBSP}?`,
-    description: `Je suis Léo Guillaume (Dibodev). Envoyez-moi le lien de votre boutique. Je vous dis par e-mail, sous 24${NBSP}h, ce qui risque de bloquer. Ce premier avis est gratuit, et rien n’est modifié avant votre accord.`,
+    description: `Je suis Léo Guillaume (Dibodev). Envoyez-moi le lien de votre boutique. Je vous dis par e-mail, sous 24${NBSP}h, ce qui risque de bloquer. Ce premier avis est gratuit, et rien n’est modifié avant votre accord. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
     button: 'Demander un avis gratuit',
   },
 }

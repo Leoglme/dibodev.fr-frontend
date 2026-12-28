@@ -43,21 +43,21 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Web corporativa rehecha',
-        price: `Desde 1500${NBSP}€`,
+        price: `Desde 1500${NBSP}€ sin IVA`,
         description:
           'La web rehecha en WordPress o a medida, más fácil de mantener al día, conservando tus textos, tus imágenes, tu dominio y las direcciones de tus páginas, con redirecciones 301 cuando una dirección cambia.',
         isHighlighted: false,
       },
       {
         title: 'Herramienta de trabajo como aplicación a medida',
-        price: `De 5000 a 15${NBSP}000${NBSP}€`,
+        price: `De 5000 a 15${NBSP}000${NBSP}€ sin IVA`,
         description: `Cuando Drupal${NBSP}7 sirve de herramienta interna (fichas, solicitudes, área de socios, seguimiento): la reconstruyo como aplicación web a medida y traslado tus datos.`,
         isHighlighted: false,
         link: { label: 'La oferta de aplicación a medida', to: '/es/software-de-gestion-a-medida-rennes' },
       },
       {
         title: 'Mantenimiento de la nueva web',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones, copias de seguridad comprobadas y vigilancia cada mes, para no volver a quedarte bloqueado en una versión abandonada. Sin permanencia.',
         isHighlighted: false,
@@ -67,7 +67,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
     notes: [
       'Copia de la web e inventario de los contenidos y de los módulos: presupuestados después de la primera opinión. Cuando dos caminos se equiparan, el presupuesto muestra los dos con su precio, y tú eliges.',
       'Son precios orientativos, no un presupuesto: el precio de tu proyecto está escrito en el presupuesto por opciones, antes de cualquier trabajo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Trabajo a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Trabajo a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -211,7 +211,7 @@ export const DRUPAL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         question: `¿Cuánto cuesta salir de Drupal${NBSP}7?`,
-        answer: `La primera opinión es gratuita. Después, el precio depende del camino y se escribe en un presupuesto por opciones: una web corporativa rehecha empieza en 1500${NBSP}€, una aplicación de gestión a medida cuesta de 5000 a 15${NBSP}000${NBSP}€, y el mantenimiento de la nueva web cuesta de 100 a 300${NBSP}€ al mes. La migración a un Drupal actual se presupuesta por opciones después del inventario, porque el precio depende del número de tipos de contenido, de módulos y de idiomas. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. Después, el precio depende del camino y se escribe en un presupuesto por opciones: una web corporativa rehecha empieza en 1500${NBSP}€, una aplicación de gestión a medida cuesta de 5000 a 15${NBSP}000${NBSP}€, y el mantenimiento de la nueva web cuesta de 100 a 300${NBSP}€ al mes. La migración a un Drupal actual se presupuesta por opciones después del inventario, porque el precio depende del número de tipos de contenido, de módulos y de idiomas. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: `Mi web en Drupal${NBSP}7 todavía se muestra: ¿es grave?`,

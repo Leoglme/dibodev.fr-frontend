@@ -45,21 +45,21 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       },
       {
         title: 'Rappels automatiques sur mesure',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description:
           'Un outil qui lit vos rendez-vous, envoie le rappel par SMS ou par WhatsApp au moment choisi et inscrit la réponse du client dans votre agenda. C’est le prix de départ d’une automatisation sur ce site, pour un besoin bien délimité.',
         isHighlighted: false,
       },
       {
         title: 'Réponses écrites comprises par l’IA',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `Quand vos clients répondent par une phrase («${NBSP}je peux venir jeudi plutôt${NBSP}?${NBSP}») plutôt que par un bouton${NBSP}: un agent IA comprend la demande, propose un autre créneau et prépare le changement, que votre équipe confirme. C’est le prix de départ affiché pour un agent IA.`,
         isHighlighted: false,
         link: { label: 'L’offre agent IA ou chatbot', to: '/agent-ia-chatbot-entreprise' },
       },
       {
         title: 'Maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Si vous le souhaitez${NBSP}: je surveille les envois, je corrige ce qui casse et j’adapte l’outil quand Meta, l’opérateur SMS ou votre logiciel change ses règles. Sinon, le code et les accès sont à vous.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -70,7 +70,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
       `Pour vous situer${NBSP}: chez OVHcloud, un SMS de 160 caractères au plus vers un mobile de France métropolitaine coûte 0,06${NBSP}€${NBSP}HT dans un pack de 100, moins par gros volume (tarifs lus le 20${NBSP}décembre 2026). Sur WhatsApp, Meta facture les messages délivrés, à l’unité, selon leur type et le pays du destinataire.`,
       `Si votre logiciel de rendez-vous envoie déjà des rappels, je vous le dis au premier avis${NBSP}: vous n’avez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de vos rappels est écrit dans le devis par options, avant tout développement.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Demander un premier avis',
     highlightLabel: 'Toujours la première étape',
@@ -201,7 +201,7 @@ export const AUTOMATIC_REMINDERS_SERVICE_PAGE_FR: DibodevUpdateServicePageConten
     questions: [
       {
         question: `Qui peut envoyer automatiquement des rappels de rendez-vous par SMS ou WhatsApp à mes clients${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, met en place des rappels automatiques de rendez-vous par SMS ou par WhatsApp, à distance, partout en France. L’outil lit vos rendez-vous dans l’agenda ou le logiciel que vous utilisez déjà (Google Agenda, Outlook, logiciel métier, tableur), envoie le rappel la veille ou quelques heures avant, et inscrit la réponse du client (confirmé, annulé, à déplacer) dans votre agenda quand votre logiciel le permet. J’utilise l’API WhatsApp Business en production depuis plusieurs années. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail${NBSP}; une automatisation coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options, et les envois se paient à part, directement à l’opérateur SMS ou à Meta. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, met en place des rappels automatiques de rendez-vous par SMS ou par WhatsApp, à distance, partout en France. L’outil lit vos rendez-vous dans l’agenda ou le logiciel que vous utilisez déjà (Google Agenda, Outlook, logiciel métier, tableur), envoie le rappel la veille ou quelques heures avant, et inscrit la réponse du client (confirmé, annulé, à déplacer) dans votre agenda quand votre logiciel le permet. J’utilise l’API WhatsApp Business en production depuis plusieurs années. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail${NBSP}; une automatisation coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options, et les envois se paient à part, directement à l’opérateur SMS ou à Meta. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Combien coûtent des rappels de rendez-vous automatiques, envois compris${NBSP}?`,

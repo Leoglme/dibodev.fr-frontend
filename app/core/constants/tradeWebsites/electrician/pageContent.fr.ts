@@ -168,7 +168,7 @@ export const ELECTRICIAN_WEBSITE_PAGE_FR: DibodevTradeWebsitePageContent = {
       },
       {
         question: `290${NBSP}€, c’est vraiment tout compris${NBSP}?`,
-        answer: `Oui pour la mise en ligne${NBSP}: le site, votre nom de domaine et l’hébergement. Vous fournissez vos textes et vos photos, ou on les écrit ensemble lors d’un appel de 30 minutes.`,
+        answer: `Oui pour la mise en ligne${NBSP}: le site, votre nom de domaine et l’hébergement. Vous fournissez vos textes et vos photos, ou on les écrit ensemble lors d’un appel de 30 minutes. Ce prix est hors taxes, soit 348${NBSP}€ TTC.`,
       },
       {
         question: `Puis-je modifier mon site moi-même${NBSP}?`,

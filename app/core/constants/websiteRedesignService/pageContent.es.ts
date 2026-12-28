@@ -45,7 +45,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Web corporativa rehecha a medida',
-        price: `Desde 1.500${NBSP}€`,
+        price: `Desde 1.500${NBSP}€ sin IVA`,
         description:
           'Una web de pocas páginas, rápida, legible en el móvil, que modificas tú. Tus textos y tus fotos se traspasan, tus direcciones antiguas se conservan o se redirigen. El precio exacto está escrito en un presupuesto, antes de empezar.',
         isHighlighted: false,
@@ -53,14 +53,16 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Web con plantilla, por oficio',
-        price: `290${NBSP}€`,
+        price: `290${NBSP}€ sin IVA`,
+        priceIncludingTax: `348${NBSP}€ con IVA`,
         description: `Un solo pago, dominio y alojamiento incluidos, en línea en 48${NBSP}h. Sirve para una web pequeña de presentación. Si varias de tus páginas reciben visitas de Google, te digo en la primera opinión si la plantilla basta.`,
         isHighlighted: false,
         link: { label: 'Las webs por oficio', to: '/es/pagina-web-por-oficio' },
       },
       {
         title: 'Conservar la web y ponerla a punto',
-        price: `190 o 390${NBSP}€`,
+        price: `190 o 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 o 468${NBSP}€ con IVA`,
         description: `190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada: es el precio de una actualización, y también el de una aceleración. Cuando la web todavía te gusta, suele bastar.`,
         isHighlighted: false,
         link: { label: 'Todos los precios públicos de Dibodev', to: '/es/tarifas' },
@@ -70,6 +72,7 @@ export const WEBSITE_REDESIGN_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       `Mantenimiento de una web a medida: de 100 a 300${NBSP}€ al mes, opcional. La web sigue siendo tuya, con o sin él. La web con plantilla no tiene mantenimiento mensual.`,
       'Una tienda en línea, un sistema de reservas o un área de clientes piden más trabajo: el precio se anuncia después de la primera opinión, antes de empezar.',
       'Son precios orientativos, no un presupuesto: el precio de tu web está escrito en un presupuesto por opciones. Trabajo a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia).',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',

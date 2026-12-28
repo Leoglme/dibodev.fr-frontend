@@ -44,7 +44,8 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Conservar tu Gmail gratuito',
-        price: `Desde 90${NBSP}€`,
+        price: `Desde 90${NBSP}€ sin IVA`,
+        priceIncludingTax: `108${NBSP}€ con IVA`,
         description:
           'Configuro en tu hosting el reenvío de tu dirección profesional a tu Gmail, compruebo que los correos llegan y no van a spam, y te enseño dónde escribir con tu dirección profesional. Sin suscripción.',
         isHighlighted: false,
@@ -52,7 +53,8 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         title: 'Pasar a Google Workspace',
-        price: `Desde 190${NBSP}€`,
+        price: `Desde 190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description: `Tu Gmail se vuelve profesional y escribes con tu dirección profesional. Valido tu dominio, vuelvo a crear tus direcciones, paso la recepción a Google, configuro la autenticación de los envíos y hago pruebas. La suscripción de Google (de 6,80 a 8,10${NBSP}€ sin IVA al mes por buzón, precios leídos el 19${NBSP}de${NBSP}noviembre de 2026) se paga a Google, a tu nombre.`,
         isHighlighted: false,
         link: { label: 'La oferta de correo profesional en Gmail', to: '/es/correo-profesional-gmail' },
@@ -61,7 +63,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
     notes: [
       `Configuración de SPF, DKIM y DMARC: 90${NBSP}€, precio fijo, correos de prueba e informe escrito incluidos.`,
       'Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar mi dominio',
     highlightLabel: 'Siempre el primer paso',
@@ -198,7 +200,7 @@ export const EMAIL_DELIVERABILITY_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       },
       {
         question: '¿Cuánto cuesta configurar SPF, DKIM y DMARC?',
-        answer: `La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo. Estos son también los precios que muestro para las intervenciones más parecidas: desde 90${NBSP}€ para reenviar tu dirección profesional a Gmail comprobando que los correos llegan y no van a spam; desde 190${NBSP}€ para pasar a Google Workspace, con la autenticación de los envíos configurada, más la suscripción que se paga a Google. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La configuración de SPF, DKIM y DMARC cuesta 90${NBSP}€, precio fijo. Estos son también los precios que muestro para las intervenciones más parecidas: desde 90${NBSP}€ para reenviar tu dirección profesional a Gmail comprobando que los correos llegan y no van a spam; desde 190${NBSP}€ para pasar a Google Workspace, con la autenticación de los envíos configurada, más la suscripción que se paga a Google. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'Envío pocos correos: ¿me afecta?',

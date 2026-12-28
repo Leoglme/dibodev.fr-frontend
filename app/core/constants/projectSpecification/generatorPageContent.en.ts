@@ -165,27 +165,28 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_EN: DibodevProjectSpecificatio
     offers: [
       {
         title: 'Template website',
-        price: '€290, paid once',
+        price: '€290 excl. VAT, paid once',
+        priceIncludingTax: '€348 incl. VAT',
         description:
           'Domain name and hosting included. For this website, you do not need a project brief: a 30-minute call is enough.',
         isHighlighted: false,
       },
       {
         title: 'Custom website',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description: 'Unique design, online booking, quotes or online store: the price follows your project brief.',
         isHighlighted: true,
       },
       {
         title: 'AI and automation',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'A repetitive task handed over to AI: sorting requests, a document that fills itself in, an assistant.',
         isHighlighted: false,
       },
       {
         title: 'Business software',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'At a fixed price, after a free first conversation. A mobile app is priced on quote, based on your project brief.',
         isHighlighted: false,
@@ -193,7 +194,7 @@ export const PROJECT_SPECIFICATION_GENERATOR_PAGE_EN: DibodevProjectSpecificatio
     ],
     notes: [
       'Maintenance from €100 to €300 per month, if you want it.',
-      'Net prices: VAT not applicable (article 293 B of the French tax code).',
+      'Prices exclude VAT (20% in France).',
       'You own the website, the code and the domain name.',
     ],
     ctaLabel: 'Ask for a quote',

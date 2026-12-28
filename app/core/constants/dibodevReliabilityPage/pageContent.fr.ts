@@ -174,7 +174,7 @@ export const DIBODEV_RELIABILITY_PAGE_CONTENT_FR: DibodevReliabilityPageContent 
       },
       {
         question: `Comment le prix est-il fixé${NBSP}?`,
-        answer: `Dans un devis, après un premier échange${NBSP}: rien n’est commencé avant votre accord. Le premier avis est gratuit, sous 48${NBSP}h. Pour vous situer, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, une automatisation ou un agent IA à partir de 2${NBSP}500${NBSP}€, la maintenance de 100 à 300${NBSP}€ par mois, et en régie, mon tarif est de 400${NBSP}€ par jour. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Dans un devis, après un premier échange${NBSP}: rien n’est commencé avant votre accord. Le premier avis est gratuit, sous 48${NBSP}h. Pour vous situer, une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€, une automatisation ou un agent IA à partir de 2${NBSP}500${NBSP}€, la maintenance de 100 à 300${NBSP}€ par mois, et en régie, mon tarif est de 400${NBSP}€ par jour. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
     ],
   },

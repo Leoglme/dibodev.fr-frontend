@@ -45,7 +45,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Aplicación a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Reemplaza la herramienta: tus datos, las pantallas que usas de verdad, tus reglas, permisos por persona. Es el precio de la mayoría de las herramientas de pequeñas empresas. Depende del número de pantallas y de reglas, y se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Complemento conectado a tu herramienta',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu herramienta hace lo esencial y falta una sola cosa: un enlace con tu facturación, un cálculo, un documento que generar, una pantalla para tus clientes. Conservas la herramienta, y el complemento se paga una sola vez.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. La aplicación sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,6 +72,7 @@ export const NO_CODE_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       'Con un complemento, sigues pagando la suscripción de tu herramienta a su proveedor. Con una aplicación a medida, esa suscripción termina cuando la cancelas.',
       'Lo que sube el precio: varios tipos de usuarios con permisos distintos, muchas automatizaciones que rehacer, datos desordenados, varios programas que conectar.',
       'Son precios orientativos, no un presupuesto: el precio de tu aplicación está escrito en el presupuesto por opciones. Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia).',
     ],
     ctaLabel: 'Describir nuestra herramienta',
     highlightLabel: 'Siempre el primer paso',

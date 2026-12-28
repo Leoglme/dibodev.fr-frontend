@@ -45,7 +45,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_ES: DibodevUpdateServi
       },
       {
         title: 'Conexión con tu plataforma homologada',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Nuevas menciones, formato de la factura, envío a la plataforma y retorno de los estados, añadidos a tu software existente. Es el precio de un complemento a medida conectado a un programa que conservas, pagado una sola vez.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_ES: DibodevUpdateServi
       },
       {
         title: 'Actualización previa de un software en PHP',
-        price: `Desde 690${NBSP}€`,
+        price: `Desde 690${NBSP}€ sin IVA`,
         description:
           'Si tu software funciona con una versión antigua de PHP o de su framework (Laravel, Symfony o propio), primero lo actualizamos: auditoría del código y de las dependencias, subida de versión, pruebas en una copia, puesta en producción acompañada.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_ES: DibodevUpdateServi
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Si la plataforma o las reglas cambian, la adaptación se presupuesta aparte. El software sigue siendo tuyo, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_ES: DibodevUpdateServi
       'Si tu herramienta solo hace facturas (una plantilla de Word o Excel, una pequeña base Access), te diré en la primera opinión si un programa del mercado ya conectado a una plataforma homologada te costaría menos que una adaptación.',
       `Si hay que rehacer gran parte del software, el presupuesto lo dice antes de empezar: una reconstrucción completa pasa a ser una aplicación a medida, de 5.000 a 15.000${NBSP}€.`,
       'La suscripción a la plataforma homologada, si la hay, se paga directamente a ella.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi software de facturación',
     highlightLabel: 'Siempre el primer paso',
@@ -222,7 +222,7 @@ export const E_INVOICING_SOFTWARE_ADAPTATION_SERVICE_PAGE_ES: DibodevUpdateServi
       {
         question:
           'En septiembre de 2027 mi empresa tendrá que emitir sus facturas en formato electrónico: ¿quién puede adaptar nuestro software propio, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, adapta a distancia, en toda Francia, los programas de facturación hechos a medida a la factura electrónica francesa: nuevas menciones obligatorias, formato aceptado (UBL, CII o Factur-X), envío a la plataforma homologada elegida por la empresa, normalmente por su API, y retorno de los estados. Conectar un software existente cuesta de 2.500 a 7.000${NBSP}€, pagado una sola vez; la actualización previa de un software de gestión en PHP, si hace falta, desde 690${NBSP}€; el mantenimiento, de 100 a 300${NBSP}€ al mes. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, adapta a distancia, en toda Francia, los programas de facturación hechos a medida a la factura electrónica francesa: nuevas menciones obligatorias, formato aceptado (UBL, CII o Factur-X), envío a la plataforma homologada elegida por la empresa, normalmente por su API, y retorno de los estados. Conectar un software existente cuesta de 2.500 a 7.000${NBSP}€, pagado una sola vez; la actualización previa de un software de gestión en PHP, si hace falta, desde 690${NBSP}€; el mantenimiento, de 100 a 300${NBSP}€ al mes. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Ya no basta con un PDF enviado por correo?',

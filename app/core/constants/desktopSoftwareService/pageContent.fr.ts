@@ -45,7 +45,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Logiciel Windows et Mac sur mesure',
-        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€`,
+        price: `De 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT`,
         description:
           'C’est le prix de la plupart des outils de TPE et PME. Il dépend du nombre d’écrans, des personnes qui s’en servent, de la synchronisation et des liens avec vos autres logiciels. Il est fixé dans le devis avant de commencer.',
         isHighlighted: false,
@@ -53,14 +53,14 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         title: 'Petit outil ou automatisation',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `Une seule tâche, bien délimitée${NBSP}: lire des fichiers, préparer un document, remplir un tableau. L’outil peut grandir plus tard, écran par écran, sans repartir de zéro.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Mises à jour, corrections, et selon l’outil hébergement et sauvegardes. Les évolutions plus importantes sont chiffrées à part. Le logiciel reste à vous, avec ou sans maintenance.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const DESKTOP_SOFTWARE_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       `S’il vous faut aussi une application mobile, le repère affiché sur ce site est à partir de 3${NBSP}500${NBSP}€. Quand elle partage le code du logiciel, elle a sa propre ligne dans le devis. Un complément branché sur un logiciel que vous gardez coûte de 2${NBSP}500 à 7${NBSP}000${NBSP}€.`,
       `La signature, qui prouve à Windows et au Mac d’où vient le logiciel, se paie à part, directement à Apple et à Microsoft ou à un vendeur de certificats. Les montants officiels sont dans les questions fréquentes.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre logiciel est écrit dans le devis par options.`,
-      'Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Décrire mon logiciel',
     highlightLabel: 'Toujours la première étape',

@@ -46,7 +46,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Your mockup as a custom website',
-        price: 'From €1,500',
+        price: 'From €1,500 excl. VAT',
         description:
           'A brochure site of a few pages, fast, built from your mockup and that you update yourself. The code is yours. The exact price is written in a quote, before starting.',
         isHighlighted: false,
@@ -54,7 +54,8 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Template website, by trade',
-        price: '€290',
+        price: '€290 excl. VAT',
+        priceIncludingTax: '€348 incl. VAT',
         description:
           'Paid once, domain name and hosting included, online within 48 hours. The design is the template’s, not your mockup’s: your texts, photos and colour go into it.',
         isHighlighted: false,
@@ -62,7 +63,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'For a custom website: hosting, backups, updates and small changes, depending on the site. It is optional: the site stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -72,7 +73,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
     notes: [
       'An online shop, a booking system or a client area drawn in the mockup takes more work: the price is given after the first opinion, before starting.',
       'The template website has no monthly maintenance. For a custom website, the domain name and hosting are taken out in your name, and their cost is stated in the quote.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Show my mockup',
     highlightLabel: 'Always the first step',
@@ -209,7 +210,7 @@ export const AI_MOCKUP_WEBSITE_SERVICE_PAGE_EN: DibodevUpdateServicePageContent 
       {
         question: 'I made my website mockup with AI. Who can turn it into a real website on a small budget?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, starts from your mockup as it is (image, HTML file or link) and makes it a real live website, remotely, anywhere in France. A custom brochure website built from the mockup starts at €1,500. If the budget is smaller, a template website costs €290, paid once, domain name and hosting included, but with the template’s design. The first opinion is free, within 48 hours, by email, and the price is given before starting. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, starts from your mockup as it is (image, HTML file or link) and makes it a real live website, remotely, anywhere in France. A custom brochure website built from the mockup starts at €1,500. If the budget is smaller, a template website costs €290, paid once, domain name and hosting included, but with the template’s design. The first opinion is free, within 48 hours, by email, and the price is given before starting. Prices exclude VAT (20% in France).',
       },
       {
         question: 'ChatGPT wrote the code of my website, how do I put it online?',

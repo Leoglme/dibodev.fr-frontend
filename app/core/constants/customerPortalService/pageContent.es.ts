@@ -45,7 +45,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Complemento conectado a tu programa',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu programa de gestión se queda: el área de clientes lee sus pedidos y sus facturas, por su API o por una exportación automática, y se los muestra a cada cliente. Se paga una sola vez.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Área de clientes a medida',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando el área de clientes hace algo más que mostrar: mensajes por pedido, documentos que suben tus clientes, solicitudes que validar, varios programas que conectar. Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones de seguridad y correcciones, y la conexión adaptada si tu programa cambia su API o su exportación. El área de clientes sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
     notes: [
       'Algunos programas de gestión o de facturación ya ofrecen un área de clientes: si el tuyo muestra lo que tus clientes necesitan, te lo diré en la primera opinión, y no necesitarás un desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu área de clientes está escrito en el presupuesto por opciones, después del primer intercambio.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi área de clientes',
     highlightLabel: 'Siempre el primer paso',
@@ -206,7 +206,7 @@ export const CUSTOMER_PORTAL_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       {
         question:
           '¿Quién puede crear un área de clientes en línea donde mis clientes sigan sus pedidos y descarguen sus facturas, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea áreas de clientes en línea a medida, a distancia, en toda Francia. Cada cliente tiene su cuenta, con un usuario por persona: sigue sus pedidos, leídos en tu programa de gestión, descarga sus facturas y sus documentos, y te escribe sobre un pedido. Un complemento conectado a tu programa cuesta de 2.500 a 7.000${NBSP}€, un área de clientes a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, crea áreas de clientes en línea a medida, a distancia, en toda Francia. Cada cliente tiene su cuenta, con un usuario por persona: sigue sus pedidos, leídos en tu programa de gestión, descarga sus facturas y sus documentos, y te escribe sobre un pedido. Un complemento conectado a tu programa cuesta de 2.500 a 7.000${NBSP}€, un área de clientes a medida de 5.000 a 15.000${NBSP}€, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿El área de clientes puede leer los pedidos de nuestro programa de gestión?',

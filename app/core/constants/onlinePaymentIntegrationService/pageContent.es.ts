@@ -45,7 +45,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Pago conectado a tu herramienta',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu web o tu programa se queda como está. Le conecto el pago: la reserva, la suscripción o la factura pasa a «pagada» cuando se cobra el dinero, y la información llega a tu programa de gestión si este lo permite. Pagado una sola vez.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Aplicación con pago',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando también hay que construir la herramienta que lo rodea: reservas, área de clientes, gestión de suscriptores, facturas. Es el precio de la mayoría de las herramientas de gestión, más para una plataforma completa. Se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, y la conexión adaptada si el proveedor de pago cambia la suya. La herramienta sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -74,6 +74,7 @@ export const ONLINE_PAYMENT_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePag
       `Comisiones por domiciliación, leídas el mismo día. GoCardless, oferta Standard: 1${NBSP}% + 0,20${NBSP}€, con un máximo de 2${NBSP}€ en la zona euro, precios sin IVA. Stripe y Mollie: 0,35${NBSP}€ por adeudo SEPA.`,
       'Las demás tarjetas (de empresa, premium, extranjeras) suelen costar más: mira la página de tarifas del proveedor antes de elegir. Estas comisiones corren de tu cuenta, además del desarrollo.',
       'Son precios orientativos, no un presupuesto: el precio de tu proyecto está escrito en el presupuesto por opciones. Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia).',
     ],
     ctaLabel: 'Describir lo que necesito',
     highlightLabel: 'Siempre el primer paso',

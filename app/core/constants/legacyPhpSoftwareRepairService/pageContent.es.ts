@@ -45,7 +45,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Volver a poner en marcha un software de gestión en PHP',
-        price: `Desde 690${NBSP}€`,
+        price: `Desde 690${NBSP}€ sin IVA`,
         description:
           'Copia del código y de la base, arranque en una copia, sustitución de lo que PHP ha retirado, configuración del nuevo servidor, subida de versión de PHP y del framework si lo hay, puesta en producción acompañada.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Reescribir el software',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando el código es demasiado antiguo para repararlo a un precio razonable: un software de gestión a medida que recupera las reglas y los datos del antiguo. Es el precio de la mayoría de las herramientas de gestión, fijado en un presupuesto por opciones.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Actualizaciones de PHP y de las librerías, copias de seguridad comprobadas, vigilancia y pequeñas correcciones, según el software. Sin permanencia. El software sigue siendo tuyo, con o sin mantenimiento.',
         isHighlighted: false,
@@ -71,7 +71,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
     notes: [
       `Puesta en marcha de un software de gestión en PHP: desde 690${NBSP}€. El precio exacto se escribe en un presupuesto después del diagnóstico, porque depende de la edad del código, de su tamaño y de lo que bloquea.`,
       'Son precios orientativos, no un presupuesto: cuando reparar y reescribir son posibles, el presupuesto muestra las dos opciones con su precio, y tú eliges.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir mi software',
     highlightLabel: 'Siempre el primer paso',
@@ -211,7 +211,7 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
       },
       {
         question: '¿Cuánto cuesta volver a poner en marcha un software PHP antiguo?',
-        answer: `El diagnóstico es gratuito. Vuelvo a poner en marcha un software de gestión en PHP desde 690${NBSP}€; el precio exacto se escribe en un presupuesto después del diagnóstico, porque depende de la edad del código, de su tamaño y de lo que bloquea. Si hay que reescribir el software, un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas. Después, si quieres, el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `El diagnóstico es gratuito. Vuelvo a poner en marcha un software de gestión en PHP desde 690${NBSP}€; el precio exacto se escribe en un presupuesto después del diagnóstico, porque depende de la edad del código, de su tamaño y de lo que bloquea. Si hay que reescribir el software, un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas. Después, si quieres, el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Hay que reparar nuestro software PHP antiguo o reescribirlo?',

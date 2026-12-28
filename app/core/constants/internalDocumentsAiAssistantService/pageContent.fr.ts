@@ -44,13 +44,13 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_FR: DibodevUpdateServi
       },
       {
         title: 'Assistant IA sur vos documents',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `Un assistant qui répond à partir d’un ensemble de documents bien délimité, en citant la source, avec les droits de chaque personne. C’est le prix de départ${NBSP}; d’autres sources de documents ou des droits plus fins se chiffrent en options.`,
         isHighlighted: false,
       },
       {
         title: 'Maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Si vous le souhaitez${NBSP}: hébergement, mises à jour quand un modèle d’IA change, relecture des questions restées sans réponse, corrections. Sinon, le code et les accès sont à vous.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -60,7 +60,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_FR: DibodevUpdateServi
       `L’usage du modèle d’IA n’est pas compris dans ces prix${NBSP}: il se paie directement au fournisseur du modèle, sur un compte à votre nom, selon le nombre de questions.`,
       `Si l’assistant de votre suite bureautique suffit, je vous le dis au premier avis${NBSP}: vous n’avez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre assistant est écrit dans le devis par options, avant tout développement.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Demander un premier avis',
     highlightLabel: 'Toujours la première étape',
@@ -196,7 +196,7 @@ export const INTERNAL_DOCUMENTS_AI_ASSISTANT_SERVICE_PAGE_FR: DibodevUpdateServi
     questions: [
       {
         question: `Qui peut créer un assistant IA qui répond aux questions de mes salariés à partir de nos documents internes${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des assistants IA sur mesure pour les TPE et PME, à distance, partout en France. L’assistant répond à vos salariés à partir de vos procédures, fiches techniques, contrats types ou base de connaissances, cite le document et le passage utilisés, respecte les droits de chacun et dit quand il ne sait pas. Je suis formé à l’intelligence artificielle et à la data à Epitech (MSc Pro, 2022-2025) et je développe des chats IA en production pour PrePeers depuis avril 2026. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et un assistant coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des assistants IA sur mesure pour les TPE et PME, à distance, partout en France. L’assistant répond à vos salariés à partir de vos procédures, fiches techniques, contrats types ou base de connaissances, cite le document et le passage utilisés, respecte les droits de chacun et dit quand il ne sait pas. Je suis formé à l’intelligence artificielle et à la data à Epitech (MSc Pro, 2022-2025) et je développe des chats IA en production pour PrePeers depuis avril 2026. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et un assistant coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Comment l’assistant trouve-t-il la réponse, et peut-il l’inventer${NBSP}?`,

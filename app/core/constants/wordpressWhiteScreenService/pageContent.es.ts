@@ -43,7 +43,8 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Reparación de la página en blanco',
-        price: `Desde 190${NBSP}€`,
+        price: `Desde 190${NBSP}€ sin IVA`,
+        priceIncludingTax: `228${NBSP}€ con IVA`,
         description:
           'Copia de la web, lectura de los registros de errores, corrección de lo que bloquea (plugin, tema, memoria, archivo modificado), comprobación de la web y de la administración, informe escrito. Precio exacto en el presupuesto, después del diagnóstico.',
         isHighlighted: false,
@@ -51,14 +52,15 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         title: 'Actualización de WordPress y PHP',
-        price: `De 190 a 390${NBSP}€`,
+        price: `De 190 a 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 a 468${NBSP}€ con IVA`,
         description: `Cuando la página en blanco viene de una web demasiado antigua para la versión de PHP del hosting: WordPress, el tema, los plugins y PHP, 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada.`,
         isHighlighted: false,
         link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Seguimiento y mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Después de la reparación, si quieres: las actualizaciones hechas cada mes, probadas, con una copia de seguridad fuera del servidor, para que la página en blanco no vuelva en la próxima actualización.',
         isHighlighted: false,
@@ -68,7 +70,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
     notes: [
       `Reparación de una web caída: desde 190${NBSP}€. El precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa.`,
       `Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio. Si la web es demasiado antigua para repararla a un precio razonable, una web corporativa rehecha empieza en 1500${NBSP}€.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -203,7 +205,7 @@ export const WORDPRESS_WHITE_SCREEN_SERVICE_PAGE_ES: DibodevUpdateServicePageCon
       },
       {
         question: '¿Cuánto cuesta reparar un WordPress en pantalla blanca?',
-        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Si la página en blanco viene de una web demasiado antigua para la versión de PHP del hosting, la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Si la página en blanco viene de una web demasiado antigua para la versión de PHP del hosting, la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada. Una web corporativa rehecha empieza en 1500${NBSP}€, y el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: 'Mi web está en blanco: ¿qué hago primero?',

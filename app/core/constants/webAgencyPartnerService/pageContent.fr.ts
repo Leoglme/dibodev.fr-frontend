@@ -44,21 +44,23 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       },
       {
         title: 'Site vitrine',
-        price: `190${NBSP}€`,
+        price: `190${NBSP}€ HT`,
+        priceIncludingTax: `soit 228${NBSP}€ TTC`,
         description: `Un site vitrine WordPress, ou un Joomla 4 ou 5 dont le modèle et les extensions suivent Joomla 6${NBSP}: sauvegarde hors du serveur, test sur une copie, version de PHP changée, mises à jour faites, pages et formulaires vérifiés, compte rendu écrit.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour PHP', to: '/mise-a-jour-php-site-logiciel' },
       },
       {
         title: 'Boutique, site chargé ou Joomla à reprendre',
-        price: `390${NBSP}€`,
+        price: `390${NBSP}€ HT`,
+        priceIncludingTax: `soit 468${NBSP}€ TTC`,
         description: `Tout le forfait site vitrine, plus les extensions nombreuses, les modules de paiement et de livraison et le test d’une commande${NBSP}; ou, pour Joomla, l’adaptation d’un modèle fait sur mesure, le remplacement des extensions qui bloquent ou la remise en ordre après une faille connue.`,
         isHighlighted: false,
         link: { label: 'L’offre mise à jour Joomla', to: '/mise-a-jour-site-joomla' },
       },
       {
         title: 'Maintenance ensuite',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description:
           'Les mises à jour faites chaque mois et une surveillance du site, pour qu’il ne reprenne pas de retard. Le prix dépend de ce qu’il y a à suivre, sans engagement de durée.',
         isHighlighted: false,
@@ -69,7 +71,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       `Site WordPress piraté${NBSP}: le nettoyage et la remise en sécurité sont sur devis, après le diagnostic, parce que le prix dépend de ce qui a été touché.`,
       `Joomla 3${NBSP}: le prix est annoncé après le diagnostic gratuit, avant toute intervention.`,
       `Ce sont des prix par site${NBSP}: le prix exact de chaque site est écrit après le diagnostic, et votre client le connaît avant que je commence.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Envoyer le lien des sites',
     highlightLabel: 'Toujours la première étape',
@@ -198,7 +200,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
     questions: [
       {
         question: `Webmaster ou agence web${NBSP}: à qui confier les mises à jour PHP, Joomla et WordPress, et la sécurité, des sites de vos clients${NBSP}?`,
-        answer: `À Léo Guillaume (Dibodev), développeur freelance près de Rennes, qui travaille à distance, partout en France. Vous m’envoyez vos clients, je vois directement avec eux, pour la technique seulement${NBSP}: montée de version de PHP, passage à Joomla 6, mises à jour de WordPress, sécurité et nettoyage d’un site piraté. Le graphisme, les contenus et la communication restent chez vous. Chaque site commence par un diagnostic gratuit sous 24${NBSP}h, puis une montée de version coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `À Léo Guillaume (Dibodev), développeur freelance près de Rennes, qui travaille à distance, partout en France. Vous m’envoyez vos clients, je vois directement avec eux, pour la technique seulement${NBSP}: montée de version de PHP, passage à Joomla 6, mises à jour de WordPress, sécurité et nettoyage d’un site piraté. Le graphisme, les contenus et la communication restent chez vous. Chaque site commence par un diagnostic gratuit sous 24${NBSP}h, puis une montée de version coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Agence web${NBSP}: je cherche un développeur Joomla pour migrer des sites de clients vers Joomla 6. Qui peut le faire${NBSP}?`,
@@ -210,7 +212,7 @@ export const WEB_AGENCY_PARTNER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
       },
       {
         question: `Combien coûte la mise à jour d’un site client${NBSP}?`,
-        answer: `Le diagnostic est gratuit. Ensuite, une montée de version coûte 190${NBSP}€ pour un site vitrine (WordPress, ou Joomla 4 ou 5 dont le modèle et les extensions suivent Joomla 6) et 390${NBSP}€ pour une boutique, un site chargé ou un Joomla à reprendre. Le nettoyage d’un site piraté est sur devis, après le diagnostic, et la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Le diagnostic est gratuit. Ensuite, une montée de version coûte 190${NBSP}€ pour un site vitrine (WordPress, ou Joomla 4 ou 5 dont le modèle et les extensions suivent Joomla 6) et 390${NBSP}€ pour une boutique, un site chargé ou un Joomla à reprendre. Le nettoyage d’un site piraté est sur devis, après le diagnostic, et la maintenance coûte de 100 à 300${NBSP}€ par mois. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `Le site d’un de mes clients a été piraté. Pouvez-vous le nettoyer${NBSP}?`,

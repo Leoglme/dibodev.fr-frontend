@@ -47,7 +47,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'AI automation',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'Reading your documents, comparing them with the order or the delivery note, a screen where a person approves, and sending the approved lines into your software, through an import file or through its API, the entry point the publisher provides for other programs. The price is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Complete custom tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When your software accepts neither an import nor an API, or when orders, deliveries and invoices are tracked nowhere: custom business software that holds everything, documents included. That is the price of most business tools, set in the quote.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. Larger changes are priced separately. The tool stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -74,7 +74,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
       'The usage fees of the AI model are not included in these prices: they are paid directly to the model provider, on an account in your name, according to the number of documents read.',
       'If your software already reads the invoices you receive, or if they already reach you as e-invoices, I will tell you in the first opinion: you may not need AI at all.',
       'These are guide prices, not a quote: the exact price is written in a quote after a first conversation.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my documents',
     highlightLabel: 'Always the first step',
@@ -210,7 +210,7 @@ export const AI_DOCUMENT_READING_SERVICE_PAGE_EN: DibodevUpdateServicePageConten
         question:
           'Can AI read our scanned delivery notes and supplier invoices and enter them into our software? Who can set it up?',
         answer:
-          'Yes, with a person who approves. Léo Guillaume (Dibodev), a freelance developer near Rennes, sets up these tools remotely, anywhere in France: AI reads the document, scanned, in PDF or photographed, proposes the entry (supplier, date, references, quantities, prices), compares it with the order or the delivery note, and a person reviews the discrepancies before anything is sent into your software. An AI automation costs from €2,500, a complete custom tool €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Yes, with a person who approves. Léo Guillaume (Dibodev), a freelance developer near Rennes, sets up these tools remotely, anywhere in France: AI reads the document, scanned, in PDF or photographed, proposes the entry (supplier, date, references, quantities, prices), compares it with the order or the delivery note, and a person reviews the discrepancies before anything is sent into your software. An AI automation costs from €2,500, a complete custom tool €5,000 to €15,000, on a quote by options. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'How much does a tool that reads our supplier invoices with AI cost?',

@@ -42,7 +42,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Dashboard plugged into one or two software tools',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'This is the price of an add-on plugged into existing software. For example, invoicing and accounting on one screen: revenue, margin, cash and late invoices, compared with last month and last year. Paid once, on top of your current subscriptions.',
         isHighlighted: false,
@@ -50,7 +50,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       },
       {
         title: 'Custom management tool',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When the figures come from several software tools and several sites: access rights per person, comparison with the budget, history, alerts. This is the price of a business application, custom management software, for most small and medium businesses.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
       'If a well-kept spreadsheet or the statistics screen of your software is enough, I tell you so in the first opinion: you have nothing to order from me.',
       'Maintenance afterwards, if you wish: €100 to €300 per month.',
       'These are guide prices, not a quote: the price of your dashboard is written in the quote by options, after I have seen your software.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Ask for a first opinion',
     highlightLabel: 'Always the first step',

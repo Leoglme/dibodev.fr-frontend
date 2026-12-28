@@ -141,7 +141,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_EN: DibodevAiAppCheckQuizWording = {
       title: 'Secure it before going further',
       explanation:
         'Your data or your users deserve a quick check of the access rules, the keys and the backups. Usually a few days of work, without touching what works.',
-      price: '€900 to €1,500',
+      price: '€900 to €1,500 excl. VAT',
       priceSuffix: 'fixed price, after the free audit',
       nextStep: 'Security hardening in 3 to 7 days',
       leadBudget: 'Security hardening, €900 to €1,500',
@@ -150,7 +150,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_EN: DibodevAiAppCheckQuizWording = {
       title: 'A takeover is needed',
       explanation:
         'Several signals add up: sensitive data, real users, fixes going round in circles or code outside your control. Secure first, then stabilise, before any new feature.',
-      price: '€2,500 to €6,000',
+      price: '€2,500 to €6,000 excl. VAT',
       priceSuffix: 'fixed price, after the free audit',
       nextStep: 'Takeover and production release in 2 to 4 weeks',
       leadBudget: 'Takeover, €2,500 to €6,000',
@@ -162,8 +162,7 @@ export const AI_APP_CHECK_QUIZ_WORDING_EN: DibodevAiAppCheckQuizWording = {
   firstOpinionLabel: 'First opinion',
   firstOpinionValue: 'Within 48 hours',
   nextStepLabel: 'Then',
-  priceFootnote:
-    'Net prices, VAT not applicable (article 293 B of the French tax code). Every step has a fixed price, announced before starting.',
+  priceFootnote: 'Prices exclude VAT (20% in France). Every step has a fixed price, announced before starting.',
   priceFootnoteLinkLabel: 'See the formulas',
   adviceTitle: 'What I would check first',
   advice: {

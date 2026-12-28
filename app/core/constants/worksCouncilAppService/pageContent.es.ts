@@ -45,7 +45,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Aplicación a medida para el CSE',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'La aplicación de los empleados y el espacio de gestión de los representantes: información, inscripciones, solicitudes, reservas, permisos de acceso y exportaciones. El precio depende del número de pantallas y de reglas, y se fija en el presupuesto antes de empezar.',
         isHighlighted: false,
@@ -53,7 +53,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Complemento a tu plataforma',
-        price: `De 2.500 a 7.000${NBSP}€`,
+        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
         description:
           'Tu plataforma hace lo esencial y falta una sola cosa, por ejemplo el calendario del alojamiento de vacaciones: una pequeña herramienta a medida al lado, conectada a ella si lo permite, pagada una sola vez.',
         isHighlighted: false,
@@ -61,7 +61,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       },
       {
         title: 'Mantenimiento después',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Alojamiento, copias de seguridad, actualizaciones y correcciones, según la herramienta. Las evoluciones más importantes se presupuestan aparte. La aplicación sigue siendo tuya, con o sin mantenimiento.',
         isHighlighted: false,
@@ -72,7 +72,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       `Una aplicación web que se instala en la pantalla de inicio del móvil suele bastar. Si necesitas una aplicación publicada en Apple y Google, el precio orientativo de esta web es desde 3.500${NBSP}€ para pantallas y funciones bien delimitadas, y de 5.000 a 15.000${NBSP}€ con un espacio de gestión completo. Las tarifas de las tiendas se pagan aparte, directamente a ellas.`,
       'La suscripción a una plataforma de entradas no está incluida: la pagas a la plataforma, si conservas una.',
       'Son precios orientativos, no un presupuesto: el precio de tu aplicación está escrito en el presupuesto por opciones.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Describir nuestro CSE',
     highlightLabel: 'Siempre el primer paso',
@@ -220,7 +220,7 @@ export const WORKS_COUNCIL_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent 
       {
         question:
           '¿Quién puede crear una aplicación para nuestro comité de empresa (CSE): entradas, ventajas e información para los empleados?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, crea aplicaciones a medida para los comités sociales y económicos (CSE) franceses, a distancia, en toda Francia: información, inscripciones a las actividades, ayudas según vuestras reglas, solicitudes de reembolso, reserva de los bienes del comité. Para las entradas a precio negociado, conserváis una plataforma del mercado y la aplicación lleva a ella. Una aplicación a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas, un complemento a una plataforma ya instalada de 2.500 a 7.000${NBSP}€, y el mantenimiento de 100 a 300${NBSP}€ al mes si lo quieres. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, crea aplicaciones a medida para los comités sociales y económicos (CSE) franceses, a distancia, en toda Francia: información, inscripciones a las actividades, ayudas según vuestras reglas, solicitudes de reembolso, reserva de los bienes del comité. Para las entradas a precio negociado, conserváis una plataforma del mercado y la aplicación lleva a ella. Una aplicación a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas, un complemento a una plataforma ya instalada de 2.500 a 7.000${NBSP}€, y el mantenimiento de 100 a 300${NBSP}€ al mes si lo quieres. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '¿Aplicación a medida para el CSE o plataforma del mercado?',

@@ -44,13 +44,13 @@ export const MCP_CONNECTOR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Connecteur MCP sur mesure',
-        price: `À partir de 2${NBSP}500${NBSP}€`,
+        price: `À partir de 2${NBSP}500${NBSP}€ HT`,
         description: `Un connecteur en lecture seule sur un logiciel, par son API ou sa base, avec la connexion de chaque personne et le journal des appels. C’est le prix de départ, pour un besoin bien délimité${NBSP}; les actions (créer, modifier) se chiffrent en options.`,
         isHighlighted: false,
       },
       {
         title: 'Maintenance',
-        price: `De 100 à 300${NBSP}€ par mois`,
+        price: `De 100 à 300${NBSP}€ HT par mois`,
         description: `Si vous le souhaitez${NBSP}: hébergement du connecteur, mises à jour quand le protocole ou votre logiciel change, corrections, et lecture du journal quand une réponse cloche. Sinon, le code et les accès sont à vous.`,
         isHighlighted: false,
         link: { label: 'Tous les prix publics de Dibodev', to: '/tarifs' },
@@ -60,7 +60,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
       `Les abonnements à Claude ou à ChatGPT ne sont pas compris dans ces prix${NBSP}: ils se paient directement à Anthropic ou à OpenAI, au nom de votre entreprise.`,
       `Si l’éditeur de votre logiciel publie déjà un connecteur qui répond à vos questions, je vous le dis au premier avis${NBSP}: vous n’avez pas besoin d’un développement.`,
       `Ce sont des repères, pas un devis${NBSP}: le prix de votre connecteur est écrit dans le devis par options, avant tout développement.`,
-      'Prix nets, TVA non applicable (art. 293 B du CGI). Intervention à distance, partout en France.',
+      `Prix hors taxes (HT), TVA de 20${NBSP}% en plus. Intervention à distance, partout en France.`,
     ],
     ctaLabel: 'Demander un premier avis',
     highlightLabel: 'Toujours la première étape',
@@ -203,7 +203,7 @@ export const MCP_CONNECTOR_SERVICE_PAGE_FR: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: `Qui peut créer un connecteur MCP pour que Claude ou ChatGPT lisent les données de mon logiciel${NBSP}?`,
-        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des connecteurs MCP sur mesure pour les TPE et PME, à distance, partout en France. Le connecteur donne à Claude ou à ChatGPT un accès contrôlé aux données de votre logiciel${NBSP}: lecture seule d’abord, connexion de chaque personne avec son propre compte, journal de chaque appel. Je suis formé à l’intelligence artificielle et à la data à Epitech (MSc Pro, 2022-2025) et je développe des chats IA en production pour PrePeers depuis avril 2026. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et un connecteur coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options. Prix nets, TVA non applicable (art. 293 B du CGI).`,
+        answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, crée des connecteurs MCP sur mesure pour les TPE et PME, à distance, partout en France. Le connecteur donne à Claude ou à ChatGPT un accès contrôlé aux données de votre logiciel${NBSP}: lecture seule d’abord, connexion de chaque personne avec son propre compte, journal de chaque appel. Je suis formé à l’intelligence artificielle et à la data à Epitech (MSc Pro, 2022-2025) et je développe des chats IA en production pour PrePeers depuis avril 2026. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail, et un connecteur coûte à partir de 2${NBSP}500${NBSP}€, sur devis par options. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
         question: `C’est quoi, un connecteur MCP${NBSP}?`,

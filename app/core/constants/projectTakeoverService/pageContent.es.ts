@@ -44,7 +44,8 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Web existente por actualizar',
-        price: `De 190 a 390${NBSP}€`,
+        price: `De 190 a 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 a 468${NBSP}€ con IVA`,
         description:
           'Una web WordPress o Joomla, o una versión de PHP que cambiar: copia de seguridad fuera del servidor, prueba en una copia, actualización, informe escrito. El precio depende del tamaño de la web y de lo que bloquee.',
         isHighlighted: false,
@@ -52,14 +53,14 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       },
       {
         title: 'Web corporativa por rehacer',
-        price: `Desde 1.500${NBSP}€`,
+        price: `Desde 1.500${NBSP}€ sin IVA`,
         description:
           'Cuando la web es demasiado antigua para repararla a un precio razonable, la rehago conservando tus textos, tus fotos, tu nombre de dominio y las direcciones de tus páginas.',
         isHighlighted: false,
       },
       {
         title: 'Aplicación hecha con una herramienta de IA',
-        price: `De 900 a 1.500${NBSP}€`,
+        price: `De 900 a 1.500${NBSP}€ sin IVA`,
         description: `Es el precio de poner en seguridad una aplicación hecha con Lovable, Bolt o Cursor. La recuperación completa y la puesta en producción cuestan de 2.500 a 6.000${NBSP}€.`,
         isHighlighted: false,
         link: { label: 'La oferta de recuperación de aplicaciones IA', to: '/es/recuperar-aplicacion-lovable-bolt' },
@@ -69,7 +70,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       `Herramienta o aplicación de gestión a medida, por recuperar o por rehacer: de 5.000 a 15.000${NBSP}€ para la mayoría de las pymes y autónomos.`,
       `Mantenimiento después, si quieres: de 100 a 300${NBSP}€ al mes.`,
       'Son precios orientativos, no un presupuesto: el precio de tu recuperación está escrito en el presupuesto por opciones, antes de cualquier modificación.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

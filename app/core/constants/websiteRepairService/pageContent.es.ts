@@ -43,14 +43,15 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Actualización de WordPress y PHP',
-        price: `De 190 a 390${NBSP}€`,
+        price: `De 190 a 390${NBSP}€ sin IVA`,
+        priceIncludingTax: `228 a 468${NBSP}€ con IVA`,
         description: `WordPress, el tema, los plugins y la versión de PHP: 190${NBSP}€ para una web corporativa, 390${NBSP}€ para una tienda o una web cargada. Copia de seguridad fuera del servidor, prueba en una copia e informe escrito incluidos.`,
         isHighlighted: false,
         link: { label: 'Precios de la actualización', to: '/es/actualizacion-php-web-software' },
       },
       {
         title: 'Software de gestión, intranet, aplicación',
-        price: `Desde 690${NBSP}€`,
+        price: `Desde 690${NBSP}€ sin IVA`,
         description:
           'Cuando una herramienta a medida ya no arranca tras un cambio de versión: actualización de PHP y del framework, pruebas en una copia, puesta en producción acompañada.',
         isHighlighted: false,
@@ -58,7 +59,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Web corporativa que rehacer',
-        price: `Desde 1500${NBSP}€`,
+        price: `Desde 1500${NBSP}€ sin IVA`,
         description:
           'Cuando la web es demasiado antigua para repararla a un precio razonable, la rehago conservando tus textos, tus fotos, tu dominio y las direcciones de tus páginas.',
         isHighlighted: false,
@@ -67,7 +68,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       `Reparación de una web caída: desde 190${NBSP}€. El precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa.`,
       `Son precios orientativos, no un presupuesto: el precio de tu intervención está escrito en el presupuesto por opciones, antes de cualquier cambio. Después, si quieres, el mantenimiento cuesta de 100 a 300${NBSP}€ al mes.`,
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Enviar el enlace de mi web',
     highlightLabel: 'Siempre el primer paso',
@@ -205,7 +206,7 @@ export const WEBSITE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: '¿Cuánto cuesta reparar una web caída?',
-        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; la actualización de un software de gestión, una intranet o una aplicación empieza en 690${NBSP}€; una web corporativa rehecha empieza en 1500${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios netos, IVA no aplicable (art. 293 B del CGI francés).`,
+        answer: `La primera opinión es gratuita. La reparación empieza en 190${NBSP}€; el precio exacto está escrito en un presupuesto después del diagnóstico, porque depende de la causa. Para que te sitúes, estos son los precios que muestro para las intervenciones más parecidas: la actualización de WordPress, del tema, de los plugins y de PHP cuesta 190${NBSP}€ para una web corporativa y 390${NBSP}€ para una tienda o una web cargada; la actualización de un software de gestión, una intranet o una aplicación empieza en 690${NBSP}€; una web corporativa rehecha empieza en 1500${NBSP}€; el mantenimiento cuesta de 100 a 300${NBSP}€ al mes. Tu precio está escrito en un presupuesto por opciones, antes de cualquier cambio. Precios sin IVA (20 % en Francia).`,
       },
       {
         question: '«Ha habido un error crítico en esta web»: ¿qué hago primero?',

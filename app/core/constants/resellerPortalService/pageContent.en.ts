@@ -47,7 +47,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Custom reseller portal',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'That is the price of most tools of small and medium businesses. It depends on the number of screens, your pricing rules and the links with your software, and it is set in the quote before we start.',
         isHighlighted: false,
@@ -55,7 +55,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Add-on connected to your software',
-        price: '€2,500 to €7,000',
+        price: '€2,500 to €7,000 excl. VAT',
         description:
           'When your online shop or your ERP already does most of the work: an image library for your resellers, an online order form or an automatic import of the orders, connected to what you have, paid once.',
         isHighlighted: false,
@@ -63,7 +63,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'Hosting, backups, updates and fixes, depending on the tool. Larger changes are priced separately. The portal stays yours, with or without maintenance.',
         isHighlighted: false,
@@ -73,7 +73,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
     notes: [
       'If your resellers order from a simple catalogue, with a single discount grid, I will tell you in the first opinion whether the B2B module of your online shop or your ERP is enough: you do not necessarily need a custom build.',
       'These are guide prices, not a quote: the price of your portal is written in the quote by options, after a first exchange.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Describe my portal project',
     highlightLabel: 'Always the first step',
@@ -223,7 +223,7 @@ export const RESELLER_PORTAL_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
         question:
           'Who can build a portal where our resellers place orders, see their terms and download our images, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom reseller portals, remotely, anywhere in France: one account per reseller, their catalogue and their prices, online orders sent to your sales administration team or to your ERP, order and invoice tracking, a library of images and product sheets that is always up to date, and statistics per reseller. A custom portal costs €5,000 to €15,000 for most projects of small and medium businesses, on a quote by options; an add-on connected to your online shop or your ERP costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, builds custom reseller portals, remotely, anywhere in France: one account per reseller, their catalogue and their prices, online orders sent to your sales administration team or to your ERP, order and invoice tracking, a library of images and product sheets that is always up to date, and statistics per reseller. A custom portal costs €5,000 to €15,000 for most projects of small and medium businesses, on a quote by options; an add-on connected to your online shop or your ERP costs €2,500 to €7,000. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Wouldn’t the B2B module of our online shop be enough?',

@@ -44,7 +44,7 @@ export const MOBILE_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aplicación móvil',
-        price: `Desde 3.500${NBSP}€`,
+        price: `Desde 3.500${NBSP}€ sin IVA`,
         description:
           'Una aplicación para tu equipo o tus clientes, en iPhone y Android, y en la web si quieres, escrita una sola vez. Es el precio de partida, para una aplicación con pantallas y funciones bien delimitadas.',
         isHighlighted: false,
@@ -52,7 +52,7 @@ export const MOBILE_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aplicación con un espacio de gestión completo',
-        price: `De 5.000 a 15.000${NBSP}€`,
+        price: `De 5.000 a 15.000${NBSP}€ sin IVA`,
         description:
           'Cuando la aplicación móvil tiene también su software de gestión detrás: un espacio para la oficina, cuentas y permisos de acceso, un historial, exportaciones, un enlace con tus programas. Es el precio de la mayoría de las aplicaciones de gestión de pymes.',
         isHighlighted: false,
@@ -60,7 +60,7 @@ export const MOBILE_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Mantenimiento',
-        price: `De 100 a 300${NBSP}€ al mes`,
+        price: `De 100 a 300${NBSP}€ sin IVA al mes`,
         description:
           'Si quieres: vigilo la aplicación, corrijo lo que se rompe y la actualizo cuando Apple, Google o tus programas cambian sus reglas. Si no, el código y los accesos son tuyos, y sigues sin mí.',
         isHighlighted: false,
@@ -70,7 +70,7 @@ export const MOBILE_APP_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
       'Las tarifas de las tiendas no están incluidas en estos precios: se pagan a Apple y a Google, en cuentas a tu nombre. El 6 de diciembre de 2026, la página oficial de Apple indica 99 dólares estadounidenses por año de membresía del programa de desarrolladores (precio variable según la región), y la ayuda oficial de Google Play una tarifa de registro única de 25 dólares estadounidenses.',
       'Si basta una aplicación web que se instala en la pantalla de inicio, te lo digo en la primera opinión: cuesta menos y no pasa por ninguna tienda.',
       'Son precios orientativos, no un presupuesto: el precio de tu aplicación está escrito en el presupuesto por opciones, antes de cualquier desarrollo.',
-      'Precios netos, IVA no aplicable (art. 293 B del CGI francés). Intervención a distancia, en toda Francia.',
+      'Precios sin IVA (20 % en Francia). Intervención a distancia, en toda Francia.',
     ],
     ctaLabel: 'Pedir una primera opinión',
     highlightLabel: 'Siempre el primer paso',

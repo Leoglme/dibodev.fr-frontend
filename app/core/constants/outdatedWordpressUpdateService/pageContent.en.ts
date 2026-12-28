@@ -43,7 +43,8 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'WordPress brochure website',
-        price: '€190',
+        price: '€190 excl. VAT',
+        priceIncludingTax: '€228 incl. VAT',
         description:
           'Off-server backup, test on a copy, update of WordPress, the theme and the plugins, abandoned plugin replaced when it blocks, move to a supported PHP version, check of the home page, the pages and the admin, written report.',
         isHighlighted: false,
@@ -51,7 +52,8 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'Online shop or busy site',
-        price: '€390',
+        price: '€390 excl. VAT',
+        priceIncludingTax: '€468 incl. VAT',
         description:
           'Everything in the brochure website package, plus many plugins, payment and shipping modules, a test order and form tests, and the fix if a plugin breaks along the way.',
         isHighlighted: false,
@@ -59,7 +61,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePage
       },
       {
         title: 'Monthly follow-up afterwards',
-        price: '€100 per month',
+        price: '€100 per month excl. VAT',
         description:
           'Updates every month and monitoring, so you do not end up back at square one in five years. No minimum term.',
         isHighlighted: false,
@@ -69,7 +71,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePage
     notes: [
       'Theme no longer maintained or abandoned page builder: the quote shows two options, repair it or rebuild the site. A rebuilt brochure website starts at €1,500, with your texts, your photos, your domain name and the addresses of your pages.',
       'Hacked site (redirects, unknown pages in Google): the cleanup has its own offer. Broader maintenance of a site or a tool: €100 to €300 per month.',
-      'Prices net, VAT not applicable (art. 293 B of the French tax code). Remote work, anywhere in France.',
+      'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
     ctaLabel: 'Send my website link',
     highlightLabel: 'Always the first step',
@@ -210,7 +212,7 @@ export const OUTDATED_WORDPRESS_UPDATE_SERVICE_PAGE_EN: DibodevUpdateServicePage
         question:
           'My WordPress site has not been updated for 5 years: who can update it without breaking everything, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, brings WordPress sites left for years without updates back up to date, remotely, anywhere in France. I make a full copy of the site off the server, update step by step on a copy (plugins, theme, WordPress, then PHP), replace abandoned plugins, check the pages and forms, then switch over and give you a written report. It costs €190 for a brochure website and €390 for an online shop or a busy site. The first opinion is free, within 24 hours, by email. Prices net, VAT not applicable (art. 293 B of the French tax code).',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, brings WordPress sites left for years without updates back up to date, remotely, anywhere in France. I make a full copy of the site off the server, update step by step on a copy (plugins, theme, WordPress, then PHP), replace abandoned plugins, check the pages and forms, then switch over and give you a written report. It costs €190 for a brochure website and €390 for an online shop or a busy site. The first opinion is free, within 24 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Why not just click “Update”?',

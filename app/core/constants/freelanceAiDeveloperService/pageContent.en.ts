@@ -48,7 +48,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'AI assistant, agent or automation',
-        price: 'From €2,500',
+        price: 'From €2,500 excl. VAT',
         description:
           'One precise, clearly defined need: answering questions, preparing a recurring task, reading documents, connecting AI to a software tool. This is the starting price, yours is written in the quote.',
         isHighlighted: false,
@@ -56,7 +56,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'Business software with AI inside',
-        price: '€5,000 to €15,000',
+        price: '€5,000 to €15,000 excl. VAT',
         description:
           'When you also need screens for the team, a history and access rights. This is the price of most business tools for small companies, set in the quote before we start.',
         isHighlighted: false,
@@ -64,7 +64,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       },
       {
         title: 'Maintenance afterwards',
-        price: '€100 to €300 per month',
+        price: '€100 to €300 per month excl. VAT',
         description:
           'If you wish: hosting, backups, fixes, and changes when an AI model changes. Otherwise, the code and the access are yours, and you carry on without me.',
         isHighlighted: false,
@@ -75,6 +75,7 @@ export const FREELANCE_AI_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServicePageCon
       'An add-on connected to software you keep costs €2,500 to €7,000, paid once, depending on what that software allows.',
       'The usage of the AI model is not included: it is paid directly to the model provider, on an account in your name, according to volume.',
       'These are guide prices, not a quote: the price of your project is written in the quote by options, before anything is built.',
+      'Prices exclude VAT (20% in France).',
     ],
     ctaLabel: 'Describe my need',
     highlightLabel: 'Always the first step',
