@@ -114,6 +114,7 @@ export class WeeklyStatsUtils {
         return [
           {
             key: metricKey,
+            channelKey: definition.channel,
             title,
             hint: DASHBOARD_WEEKLY_METRICS[metricKey].hint,
             color,
@@ -213,7 +214,7 @@ export class WeeklyStatsUtils {
           },
         )
 
-        return rows.length > 0 ? [{ channelKey: channel.key, label: channel.label, color: channel.color, rows }] : []
+        return rows.length > 0 ? [{ channelKey: channel.key, label: channel.label, rows }] : []
       },
     )
   }
@@ -288,7 +289,14 @@ export class WeeklyStatsUtils {
 
         return value === null || value <= 0
           ? []
-          : [{ label: source.label, color: WeeklyStatsUtils.resolveChannelColor(source.channel), value }]
+          : [
+              {
+                label: source.label,
+                channelKey: source.channel,
+                color: WeeklyStatsUtils.resolveChannelColor(source.channel),
+                value,
+              },
+            ]
       },
     )
     const total: number = visitCounts.reduce(
@@ -299,6 +307,7 @@ export class WeeklyStatsUtils {
     return visitCounts.map(
       (visitCount: DashboardWeeklyStatVisitCount): DashboardShareBarSegment => ({
         label: visitCount.label,
+        channelKey: visitCount.channelKey,
         color: visitCount.color,
         valueLabel: DashboardFormatUtils.formatNumber(visitCount.value),
         percent: Math.round((visitCount.value / total) * 100),

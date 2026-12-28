@@ -3,11 +3,7 @@
     <div class="flex-1 px-4 pt-4 sm:px-5 sm:pt-[18px]">
       <div class="flex items-start justify-between gap-3">
         <h3 class="flex min-w-0 items-center gap-2 text-sm font-medium text-gray-200">
-          <span
-            class="h-2.5 w-2.5 shrink-0 rounded-[3px]"
-            :style="{ background: props.chart.color }"
-            aria-hidden="true"
-          />
+          <DashboardChannelLogo :channel="props.chart.channelKey" size="sm" aria-hidden="true" />
           <span class="min-w-0">{{ props.chart.title }}</span>
         </h3>
         <DashboardDeltaBadge
@@ -64,6 +60,7 @@ import DashboardChartLegend from '~/components/dashboard/charts/DashboardChartLe
 import DashboardDotMatrix from '~/components/dashboard/charts/DashboardDotMatrix.vue'
 import DashboardSeriesChart from '~/components/dashboard/charts/DashboardSeriesChart.vue'
 import DashboardSeriesChartFigures from '~/components/dashboard/charts/DashboardSeriesChartFigures.vue'
+import DashboardChannelLogo from '~/components/dashboard/logos/DashboardChannelLogo.vue'
 import DashboardCard from '~/components/dashboard/ui/DashboardCard.vue'
 import DashboardDeltaBadge from '~/components/dashboard/ui/DashboardDeltaBadge.vue'
 import DashboardIcon from '~/components/dashboard/ui/DashboardIcon.vue'

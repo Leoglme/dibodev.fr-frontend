@@ -12,6 +12,9 @@ import { PHP_VULNERABILITY_CHECK_TEASER } from '~/core/constants/tools/toolTease
 /** Day the dates of the calendar were last read on their official pages: move it at each re-read. */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT: string = '2026-12-13'
 
+/** Route name of the page (`app/pages/software-end-of-life-calendar.vue`). */
+export const SOFTWARE_END_OF_LIFE_CALENDAR_ROUTE_NAME: string = 'software-end-of-life-calendar'
+
 /** Tables of the page, in display order. */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_KEYS: DibodevSoftwareEndOfLifePeriodKey[] = [
   'endedOrEndingIn2026',

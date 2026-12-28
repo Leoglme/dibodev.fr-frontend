@@ -1,6 +1,6 @@
 import type { SupportedLocale } from '~/core/constants/categorySlugs'
 import type { DibodevResourceCard, DibodevResourceCardLink } from '~/core/types/DibodevResourceCardsSection'
-import type { DibodevTeamPlanningResources } from '~/core/types/DibodevTeamPlanningResources'
+import type { DibodevReferenceDatesResources } from '~/core/types/DibodevReferenceDatesPage'
 import { CALENDAR_2027_TEMPLATE_ROUTE_NAME } from '~/core/constants/freeTemplates/calendar2027/pageShared'
 import { LEAVE_REQUEST_TEMPLATE_ROUTE_NAME } from '~/core/constants/freeTemplates/leaveRequest/pageShared'
 import { WEEKLY_SCHEDULE_TEMPLATE_ROUTE_NAME } from '~/core/constants/freeTemplates/weeklySchedule/pageShared'
@@ -52,7 +52,7 @@ function buildCards(
 }
 
 /** Free templates and test shown at the bottom of the pages about public and school holidays. */
-export const TEAM_PLANNING_RESOURCES: Record<SupportedLocale, DibodevTeamPlanningResources> = {
+export const TEAM_PLANNING_RESOURCES: Record<SupportedLocale, DibodevReferenceDatesResources> = {
   fr: {
     eyebrow: 'Outils gratuits',
     title: 'Pour préparer le planning de votre équipe',

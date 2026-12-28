@@ -55,6 +55,7 @@ export type DashboardWeeklyStatVisitSource = {
 /** Visits one origin brought at a point. */
 export type DashboardWeeklyStatVisitCount = {
   label: string
+  channelKey: DashboardWeeklyChannelKey
   color: string
   value: number
 }
@@ -62,6 +63,7 @@ export type DashboardWeeklyStatVisitCount = {
 /** One evolution chart, ready to draw: its headline for the selected point, its series and its goal. */
 export type DashboardWeeklyStatChart = {
   key: DashboardWeeklyMetricKey
+  channelKey: DashboardWeeklyChannelKey
   title: string
   hint: string | null
   color: string
@@ -104,7 +106,6 @@ export type DashboardWeeklyRecapRow = {
 export type DashboardWeeklyRecapGroup = {
   channelKey: DashboardWeeklyChannelKey
   label: string
-  color: string
   rows: DashboardWeeklyRecapRow[]
 }
 

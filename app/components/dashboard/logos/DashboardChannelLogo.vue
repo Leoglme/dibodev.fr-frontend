@@ -34,11 +34,13 @@ const props: DashboardChannelLogoProps = defineProps({
 })
 
 const TILE_SIZE_CLASSES: Record<DashboardChannelLogoSize, string> = {
+  sm: 'h-[22px] w-[22px] rounded-md',
   md: 'h-7 w-7 rounded-lg @2xl/page:h-8 @2xl/page:w-8 @2xl/page:rounded-[9px]',
   lg: 'h-9 w-9 rounded-[10px]',
 }
 
 const LOGO_SIZES: Record<DashboardChannelLogoSize, number> = {
+  sm: 13,
   md: 17,
   lg: 20,
 }

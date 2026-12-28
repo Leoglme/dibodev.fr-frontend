@@ -12,6 +12,8 @@ export type ShareImagePage =
   | 'publicHolidays2027'
   | 'schoolHolidays2027'
   | 'weekNumbers2027'
+  | 'frenchSalesDates2027'
+  | 'digitalDeadlines2027'
   | 'publicAid'
   | 'projects'
   | 'blog'

@@ -7,7 +7,7 @@
     :description="props.page.hero.description"
     :ctaText="props.page.hero.cta"
     :ctaTarget="`#${props.firstTableAnchorId}`"
-    :secondaryCta="calendarTemplateCta"
+    :secondaryCta="heroSecondaryCta"
     :stats="props.page.hero.stats"
     compactTitle
     align="center"
@@ -41,10 +41,10 @@
     :questions="props.page.faq.questions"
   />
   <DibodevResourceCardsSection
-    :eyebrow="resources.eyebrow"
-    :title="resources.title"
-    :cards="resources.cards"
-    :pillsTitle="resources.pillsTitle"
+    :eyebrow="displayedResources.eyebrow"
+    :title="displayedResources.title"
+    :cards="displayedResources.cards"
+    :pillsTitle="displayedResources.pillsTitle"
     :pills="props.relatedPages"
     :trackingLocation="props.trackingLocation"
   />
@@ -64,10 +64,10 @@ import type { DibodevLandingSecondaryCta } from '~/core/types/DibodevLandingSect
 import type {
   DibodevReferenceDatesPageContent,
   DibodevReferenceDatesPageSectionsProps,
+  DibodevReferenceDatesResources,
 } from '~/core/types/DibodevReferenceDatesPage'
 import type { DibodevResourcePill } from '~/core/types/DibodevResourceCardsSection'
 import type { ShareImagePage } from '~/core/types/ShareImagePage'
-import type { DibodevTeamPlanningResources } from '~/core/types/DibodevTeamPlanningResources'
 import { computed } from 'vue'
 import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
@@ -109,13 +109,21 @@ const props: DibodevReferenceDatesPageSectionsProps = defineProps({
     type: String as PropType<string>,
     required: true,
   },
+  secondaryCtaAnchorId: {
+    type: String as PropType<string | null>,
+    default: null,
+  },
+  resources: {
+    type: Object as PropType<DibodevReferenceDatesResources | null>,
+    default: null,
+  },
 })
 
 const { locale }: { locale: WritableComputedRef<string> } = useI18n()
 const route: ReturnType<typeof useRoute> = useRoute()
 const localePath: ReturnType<typeof useLocalePath> = useLocalePath()
-const resources: DibodevTeamPlanningResources =
-  TEAM_PLANNING_RESOURCES[locale.value as SupportedLocale] ?? TEAM_PLANNING_RESOURCES.fr
+const displayedResources: DibodevReferenceDatesResources =
+  props.resources ?? TEAM_PLANNING_RESOURCES[locale.value as SupportedLocale] ?? TEAM_PLANNING_RESOURCES.fr
 usePageShareImage(props.shareImagePage)
 
 const webPageSchemaJson: string = JSON.stringify({
@@ -132,12 +140,15 @@ const webPageSchemaJson: string = JSON.stringify({
   about: { '@type': 'Thing', name: props.page.meta.schemaAbout },
 })
 
-const calendarTemplateCta: ComputedRef<DibodevLandingSecondaryCta> = computed(
-  (): DibodevLandingSecondaryCta => ({
-    text: props.page.hero.ctaSecondary,
-    to: localePath({ name: CALENDAR_2027_TEMPLATE_ROUTE_NAME }),
-    trackedToolId: CALENDAR_2027_TEMPLATE_ROUTE_NAME,
-  }),
+const heroSecondaryCta: ComputedRef<DibodevLandingSecondaryCta> = computed(
+  (): DibodevLandingSecondaryCta =>
+    props.secondaryCtaAnchorId
+      ? { text: props.page.hero.ctaSecondary, target: `#${props.secondaryCtaAnchorId}` }
+      : {
+          text: props.page.hero.ctaSecondary,
+          to: localePath({ name: CALENDAR_2027_TEMPLATE_ROUTE_NAME }),
+          trackedToolId: CALENDAR_2027_TEMPLATE_ROUTE_NAME,
+        },
 )
 
 const breadcrumbs: ComputedRef<DibodevBreadcrumbItem[]> = useBreadcrumbTrail((): DibodevBreadcrumbItem[] => [

@@ -1,0 +1,351 @@
+import type { DibodevDigitalDeadlines2027PageContent } from '~/core/types/DibodevDigitalDeadlines2027Page'
+import { DIGITAL_DEADLINES_2027_SOURCES } from '~/core/constants/digitalDeadlines2027/pageShared'
+import { NBSP } from '~/core/constants/typography'
+
+/** French content of the 2027 digital deadlines page; official pages read on 28 December 2026 (addresses in `pageShared.ts`). */
+export const DIGITAL_DEADLINES_2027_PAGE_CONTENT_FR: DibodevDigitalDeadlines2027PageContent = {
+  meta: {
+    title: `Que prévoir en 2027 pour le site et les logiciels d’une TPE${NBSP}?`,
+    description: `Fin de PHP${NBSP}8.2, Gmail en janvier, facture électronique en septembre, Joomla${NBSP}5 en octobre${NBSP}: les 13${NBSP}dates de 2027 pour une TPE, quoi faire et à quel prix.`,
+    inLanguage: 'fr-FR',
+    schemaAbout:
+      'Échéances numériques de 2027 pour le site internet et les logiciels d’une petite entreprise en France',
+  },
+  breadcrumbLabel: 'Échéances numériques 2027',
+  hero: {
+    titlePart1: `Site et logiciels${NBSP}: `,
+    titleHighlight: 'ce qui change',
+    titlePart2: ' en 2027',
+    description: `Treize dates à connaître en 2027. Les trois principales${NBSP}: PHP${NBSP}8.2 n’est plus corrigé dès le 1er${NBSP}janvier, Gmail change en janvier, et la facture électronique s’impose aux petites entreprises en septembre.\n\nCette page est écrite pour un dirigeant qui n’est pas informaticien. Pour chaque date${NBSP}: êtes-vous concerné, que faire, et à quel prix.`,
+    cta: 'Voir les dates',
+    ctaSecondary: 'Voir les prix',
+    reassurances: [`Dates vérifiées le 28${NBSP}décembre 2026`, 'Sources officielles', 'Prix publics'],
+    stats: [
+      { value: '13', label: 'échéances à connaître' },
+      { value: `1er${NBSP}janvier`, label: `PHP${NBSP}8.2 n’est plus corrigé` },
+      { value: `1er${NBSP}septembre`, label: 'factures électroniques à émettre' },
+    ],
+  },
+  deadlines: {
+    php82: {
+      name: `Fin de PHP${NBSP}8.2`,
+      dateNote: `Plus de correctif dès le 1er${NBSP}janvier 2027`,
+      change:
+        'PHP est le langage qui fait tourner WordPress, Joomla, PrestaShop et beaucoup de logiciels en ligne. La version 8.2 ne reçoit plus de correctifs de sécurité.',
+      audience: `Les sites et les logiciels en PHP${NBSP}8.2 ou plus ancien.`,
+      selfCheck: 'La version est écrite dans l’espace client de votre hébergeur.',
+      action: `Faire une sauvegarde, mettre à jour le site sur une copie, puis passer en PHP${NBSP}8.4.`,
+      provider: 'La personne qui suit votre site, ou Dibodev.',
+      price: `190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé, dès 690${NBSP}€ pour un logiciel métier`,
+    },
+    gmailMailFetching: {
+      name: 'Gmail ne va plus chercher les mails des autres boîtes',
+      dateNote: 'Google ne donne pas de jour précis',
+      change: `Le réglage «${NBSP}Consulter d’autres comptes de messagerie${NBSP}» s’arrête dans Gmail sur ordinateur. Gmailify s’arrête aussi. «${NBSP}Envoyer en tant que${NBSP}» reste${NBSP}: vous pouvez toujours écrire avec votre adresse professionnelle.`,
+      audience: 'Ceux qui lisent dans Gmail une adresse hébergée ailleurs, grâce à ce réglage.',
+      selfCheck: `Dans Gmail sur ordinateur${NBSP}: tous les paramètres, onglet «${NBSP}Comptes et importation${NBSP}».`,
+      action: 'Créer chez l’hébergeur de l’adresse un transfert automatique vers Gmail, puis envoyer un mail d’essai.',
+      provider: 'Vous-même, votre hébergeur, ou Dibodev pour une adresse à votre nom de domaine.',
+      price: `À partir de 90${NBSP}€ pour le transfert, à partir de 190${NBSP}€ pour passer à Google Workspace`,
+    },
+    windowsServer2016: {
+      name: 'Fin de Windows Server 2016',
+      dateNote: 'Correctifs payants possibles jusqu’en janvier 2030',
+      change:
+        'Ce système équipe des serveurs de bureau, où sont rangés les fichiers ou le logiciel de gestion. Il ne reçoit plus de correctifs gratuits.',
+      audience: 'Les entreprises qui ont un serveur dans leurs locaux, installé il y a plusieurs années.',
+      selfCheck: 'Demandez la version à votre prestataire informatique.',
+      action: 'Prévoir le remplacement ou la migration du serveur, ou acheter les correctifs prolongés de Microsoft.',
+      provider: 'Votre prestataire informatique. Dibodev ne s’occupe pas des serveurs de bureau.',
+      price: '',
+    },
+    microsoft365PasswordSending: {
+      name: `Microsoft${NBSP}365 bloque l’envoi de mails par simple mot de passe`,
+      dateNote: 'Vers la fin du mois, puis progressivement',
+      change: `Un site, un logiciel ou un scanner qui envoie des mails par une boîte Microsoft${NBSP}365, avec seulement une adresse et un mot de passe, sera refusé.`,
+      audience: `Ceux dont le site, le logiciel ou le copieur envoie des mails par Microsoft${NBSP}365.`,
+      selfCheck: `Votre administrateur Microsoft${NBSP}365 a un rapport qui liste les boîtes concernées.`,
+      action: `Passer à la connexion moderne de Microsoft ou à un autre service d’envoi. Une dispense peut être demandée jusqu’au 31${NBSP}mars 2027.`,
+      provider: `La personne qui gère votre Microsoft${NBSP}365. Pour le formulaire de votre site, Dibodev.`,
+      price: `Formulaire de contact à réparer${NBSP}: à partir de 190${NBSP}€`,
+    },
+    securityCertificates: {
+      name: `Certificats de sécurité limités à 100${NBSP}jours`,
+      dateNote: 'Pour les certificats émis à partir de ce jour',
+      change: `Le certificat est ce qui permet l’adresse en https. Sa durée maximale passe de 200 à 100${NBSP}jours. Il faudra donc le renouveler plus souvent.`,
+      audience: 'Les sites dont le certificat est acheté et installé à la main.',
+      selfCheck: 'Demandez à votre hébergeur si le renouvellement est automatique. Si oui, rien à faire.',
+      action: 'Demander un certificat renouvelé automatiquement.',
+      provider: 'Votre hébergeur, ou la personne qui suit votre site.',
+      price: '',
+    },
+    microsoft365EwsConnection: {
+      name: `Microsoft${NBSP}365 ferme son ancienne connexion EWS`,
+      dateNote: 'Fermeture commencée en octobre 2026',
+      change: `EWS permet à un autre logiciel de lire vos mails, vos contacts ou votre agenda Microsoft${NBSP}365. Cette connexion est coupée définitivement.`,
+      audience: `Ceux qui ont relié un logiciel (clients, rendez-vous, sauvegarde) à Microsoft${NBSP}365.`,
+      selfCheck: `Demandez à l’éditeur du logiciel${NBSP}: «${NBSP}utilisez-vous encore EWS${NBSP}?${NBSP}»`,
+      action: 'Installer la version du logiciel qui utilise la nouvelle connexion, appelée Microsoft Graph.',
+      provider: 'L’éditeur du logiciel ou votre prestataire informatique.',
+      price: '',
+    },
+    node22: {
+      name: `Fin de Node.js${NBSP}22`,
+      dateNote: '',
+      change:
+        'Node.js fait tourner des applications web faites sur mesure. La version 22 ne reçoit plus de correctifs.',
+      audience: 'Ceux qui ont une application développée pour eux avec Node.js.',
+      selfCheck: 'Demandez la version à votre développeur.',
+      action: `Passer à Node.js${NBSP}24 ou 26, après un test.`,
+      provider: 'Le développeur de l’application. S’il n’est plus là, Dibodev peut la suivre.',
+      price: `Premier avis gratuit, puis maintenance de 100 à 300${NBSP}€ par mois`,
+    },
+    ubuntu2204: {
+      name: `Fin d’Ubuntu${NBSP}22.04`,
+      dateNote: 'L’éditeur ne donne que le mois',
+      change:
+        'Ubuntu est le système de nombreux serveurs internet. La version 22.04 ne reçoit plus les correctifs standard. Ils continuent jusqu’en mai 2032 avec l’abonnement Ubuntu Pro.',
+      audience: 'Ceux qui louent leur propre serveur. Sur un hébergement partagé, c’est l’hébergeur qui s’en charge.',
+      selfCheck: 'Demandez la version à la personne qui gère le serveur.',
+      action: `Passer à Ubuntu${NBSP}24.04, suivi jusqu’en mai 2029.`,
+      provider: 'La personne ou l’entreprise qui gère votre serveur.',
+      price: '',
+    },
+    eInvoicing: {
+      name: `Facture électronique${NBSP}: émission obligatoire`,
+      dateNote: `Réception obligatoire depuis le 1er${NBSP}septembre 2026`,
+      change:
+        'Un PDF envoyé par mail ne suffira plus entre entreprises. La facture passera par une plateforme agréée par l’État.',
+      audience: 'Les PME, TPE et micro-entreprises, pour leurs factures à d’autres entreprises en France.',
+      selfCheck: 'Le test gratuit de ce site vous dit si vous êtes concerné, et quand.',
+      action:
+        'Vérifier que votre logiciel de facturation est agréé ou relié à une plateforme agréée. Sinon, en choisir un autre.',
+      provider: 'L’éditeur de votre logiciel. Pour un logiciel fait sur mesure, Dibodev.',
+      price: `Logiciel sur mesure à relier à une plateforme${NBSP}: de 2${NBSP}500 à 7${NBSP}000${NBSP}€`,
+    },
+    joomla5: {
+      name: `Fin de Joomla${NBSP}5`,
+      dateNote: '',
+      change: `Joomla est un outil pour créer et gérer un site. La version 5 ne reçoit plus de correctifs de sécurité. Joomla${NBSP}4 n’en reçoit déjà plus.`,
+      audience: `Les sites faits avec Joomla${NBSP}5 ou plus ancien.`,
+      selfCheck: 'La version s’affiche dans l’administration du site.',
+      action: `Passer à Joomla${NBSP}6, suivi jusqu’au 16${NBSP}octobre 2029, en vérifiant le modèle graphique et les extensions.`,
+      provider: 'La personne qui suit votre site, ou Dibodev.',
+      price: `190${NBSP}€ pour une montée de version simple, 390${NBSP}€ si le modèle ou des extensions sont à reprendre`,
+    },
+    windows10ConsumerEsu: {
+      name: `Fin des correctifs prolongés de Windows${NBSP}10`,
+      dateNote: 'Programme grand public',
+      change: `Windows${NBSP}10 n’est plus suivi depuis le 14${NBSP}octobre 2025. Les PC inscrits au programme de correctifs prolongés n’en recevront plus.`,
+      audience: `Ceux qui ont gardé un PC sous Windows${NBSP}10 inscrit à ce programme.`,
+      selfCheck: `Sur le PC${NBSP}: Paramètres, Système, Informations système.`,
+      action: `Passer le PC à Windows${NBSP}11 s’il est compatible, sinon le remplacer.`,
+      provider: 'Votre prestataire informatique ou votre revendeur.',
+      price: '',
+    },
+    windows11Version25h2: {
+      name: `Fin de Windows${NBSP}11 version 25H2`,
+      dateNote: 'Éditions Famille et Pro',
+      change: `Windows${NBSP}11 reste suivi, mais chaque version a sa date de fin. La 25H2 ne reçoit plus de mises à jour.`,
+      audience: `Les PC sous Windows${NBSP}11 restés en version 25H2.`,
+      selfCheck: `Sur le PC${NBSP}: Paramètres, Système, Informations système.`,
+      action: 'Laisser Windows Update installer la version suivante.',
+      provider: 'Vous-même, ou votre prestataire informatique.',
+      price: '',
+    },
+    php83: {
+      name: `Fin de PHP${NBSP}8.3`,
+      dateNote: 'Encore corrigé toute l’année 2027',
+      change: 'La version 8.3 de PHP ne reçoit plus de correctifs de sécurité après cette date.',
+      audience: `Les sites et les logiciels en PHP${NBSP}8.3.`,
+      selfCheck: 'La version est écrite dans l’espace client de votre hébergeur.',
+      action: `Passer en PHP${NBSP}8.4 lors de la prochaine mise à jour du site.`,
+      provider: 'La personne qui suit votre site, ou Dibodev.',
+      price: `Mêmes prix que pour PHP${NBSP}8.2`,
+    },
+  },
+  calendar: {
+    eyebrow: 'Le calendrier',
+    title: `Les 13${NBSP}échéances numériques de 2027`,
+    intro: `Dans l’ordre des dates. La première tombe le dernier jour de 2026, et son effet commence le 1er${NBSP}janvier 2027.`,
+    nameColumnLabel: 'Échéance',
+    dateColumnLabel: 'Date',
+    changeColumnLabel: 'Ce qui change',
+    audienceColumnLabel: 'Qui est concerné',
+    dateTemplate: `{date}${NBSP}{year}`,
+    startCallout: {
+      emphasizedIntro: `Par où commencer${NBSP}:`,
+      text: `1.${NBSP}Gmail, parce que vos nouveaux mails n’y arriveront plus si vous utilisez ce réglage. 2.${NBSP}La version de PHP de votre site, parce que PHP${NBSP}8.2 n’est plus corrigé dès le 1er${NBSP}janvier. 3.${NBSP}Votre logiciel de facturation, parce que c’est une obligation légale et qu’en changer prend du temps.`,
+      footnote: `Joomla${NBSP}5 vient juste après${NBSP}: vous avez jusqu’à octobre.`,
+    },
+  },
+  actions: {
+    eyebrow: 'Quoi faire',
+    title: 'Le geste à faire pour chaque échéance',
+    intro: 'Le prix est indiqué quand Dibodev a un service pour cela. Sinon, vous savez à qui vous adresser.',
+    nameColumnLabel: 'Échéance',
+    actionColumnLabel: 'Que faire',
+    providerColumnLabel: 'Qui peut le faire, et à quel prix',
+    undatedCallout: {
+      emphasizedIntro: `Et WordPress ou PrestaShop${NBSP}?`,
+      text: `WordPress ne publie pas de date de fin par version${NBSP}: seule la dernière est officiellement suivie, gardez-la à jour. Pour PrestaShop${NBSP}8.2, les correctifs s’arrêteront à la sortie de PrestaShop${NBSP}10. La fin est annoncée, la date n’est pas fixée.`,
+      footnote:
+        'Les autres logiciels, avec leurs dates jusqu’en 2028, sont dans le calendrier des fins de support, en lien en bas de page.',
+    },
+  },
+  services: {
+    eyebrow: 'Services et prix',
+    title: 'Ce que Dibodev peut faire pour vous',
+    intro:
+      'Je suis Léo Guillaume, développeur freelance près de Rennes. Je travaille à distance, partout en France. Le premier avis est gratuit, et le prix est annoncé avant de commencer.',
+    items: {
+      phpUpdate: {
+        title: 'Mettre à jour PHP',
+        description: `190${NBSP}€ pour un site vitrine, 390${NBSP}€ pour une boutique ou un site chargé, dès 690${NBSP}€ pour un logiciel métier. Avec sauvegarde et test sur une copie.`,
+        linkLabel: 'Voir la mise à jour PHP',
+      },
+      gmailBusinessEmail: {
+        title: 'Garder votre adresse professionnelle dans Gmail',
+        description: `Pour une adresse à votre nom de domaine${NBSP}: transfert vers Gmail à partir de 90${NBSP}€, ou passage à Google Workspace à partir de 190${NBSP}€.`,
+        linkLabel: 'Voir l’offre Gmail',
+      },
+      joomlaUpdate: {
+        title: `Passer à Joomla${NBSP}6`,
+        description: `190${NBSP}€ pour une montée de version simple, 390${NBSP}€ si le modèle graphique ou des extensions sont à reprendre. Le site garde son apparence.`,
+        linkLabel: 'Voir la mise à jour Joomla',
+      },
+      eInvoicingSoftwareAdaptation: {
+        title: 'Adapter un logiciel de facturation maison',
+        description: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ pour relier votre logiciel sur mesure à la plateforme agréée que vous avez choisie.`,
+        linkLabel: 'Voir l’adaptation',
+      },
+      websiteRepair: {
+        title: 'Réparer un site en panne',
+        description: `Page blanche ou message d’erreur après un changement chez l’hébergeur${NBSP}: réparation à partir de 190${NBSP}€.`,
+        linkLabel: 'Voir le dépannage',
+      },
+      maintenance: {
+        title: 'Ne plus suivre ces dates vous-même',
+        description: `Maintenance de 100 à 300${NBSP}€ par mois${NBSP}: mises à jour, sauvegardes, surveillance et corrections.`,
+        linkLabel: 'Voir la maintenance',
+      },
+    },
+  },
+  freeTools: {
+    eyebrow: 'Outils gratuits',
+    title: 'Vérifiez où vous en êtes en une minute',
+    pillsTitle: 'À lire aussi',
+  },
+  sources: {
+    eyebrow: 'Sources',
+    title: 'Ce que disent les pages officielles',
+    intro: 'Les principales échéances, chacune avec sa page. Plusieurs de ces pages sont en anglais.',
+    facts: [
+      {
+        contextLabel: `31${NBSP}décembre 2026`,
+        title: `PHP${NBSP}8.2, puis PHP${NBSP}8.3 un an après`,
+        text: `PHP${NBSP}8.2 reçoit des correctifs de sécurité jusqu’au 31${NBSP}décembre 2026, PHP${NBSP}8.3 jusqu’au 31${NBSP}décembre 2027 et PHP${NBSP}8.4 jusqu’au 31${NBSP}décembre 2028.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.php.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.php.url,
+      },
+      {
+        contextLabel: 'Janvier 2027',
+        title: 'Gmail arrête la relève, pas l’envoi',
+        text: `Google supprime Gmailify et la relève des autres boîtes dans Gmail sur ordinateur. Depuis sa mise à jour du 16${NBSP}décembre 2026, la page dit que «${NBSP}Envoyer en tant que${NBSP}» reste disponible.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.gmail.name,
+        sourceUrl: `${DIGITAL_DEADLINES_2027_SOURCES.gmail.url}?hl=fr`,
+      },
+      {
+        contextLabel: 'Fin janvier 2027',
+        title: 'L’envoi par simple mot de passe',
+        text: `Microsoft annonce un blocage lent et progressif. Une dispense existe jusqu’au 31${NBSP}mars 2027, pour 50${NBSP}boîtes au plus.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.microsoftPasswordSending.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.microsoftPasswordSending.url,
+      },
+      {
+        contextLabel: `15${NBSP}mars 2027`,
+        title: `Des certificats de 100${NBSP}jours au plus`,
+        text: `La règle vaut pour les certificats émis à partir de cette date. La limite passera à 47${NBSP}jours le 15${NBSP}mars 2029.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.certificates.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.certificates.url,
+      },
+      {
+        contextLabel: `1er${NBSP}avril 2027`,
+        title: 'La connexion EWS est coupée',
+        text: `Microsoft écrit que EWS sera désactivé totalement et définitivement dans Exchange Online, la messagerie de Microsoft${NBSP}365.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.microsoftEws.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.microsoftEws.url,
+      },
+      {
+        contextLabel: `1er${NBSP}septembre 2027`,
+        title: 'La facture électronique pour les petites entreprises',
+        text: `L’émission devient obligatoire pour les PME et les micro-entreprises. La réception l’est pour toutes les entreprises concernées depuis le 1er${NBSP}septembre 2026.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.eInvoicing.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.eInvoicing.url,
+      },
+      {
+        contextLabel: `12${NBSP}octobre 2027`,
+        title: `Joomla${NBSP}5`,
+        text: `Joomla${NBSP}5 ne reçoit plus que des correctifs de sécurité depuis le 13${NBSP}octobre 2026, et ils s’arrêtent le 12${NBSP}octobre 2027.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.joomla.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.joomla.url,
+      },
+      {
+        contextLabel: 'Dès janvier 2027',
+        title: `Facture électronique${NBSP}: des sanctions non automatiques`,
+        text: `D’après le guide de l’administration fiscale mis à jour en décembre 2026, les sanctions ne seront pas automatiques à partir du 1er${NBSP}janvier 2027. L’administration distinguera les entreprises qui agissent de celles qui n’ont rien engagé.`,
+        sourceName: DIGITAL_DEADLINES_2027_SOURCES.eInvoicingFines.name,
+        sourceUrl: DIGITAL_DEADLINES_2027_SOURCES.eInvoicingFines.url,
+      },
+    ],
+    author: {
+      emphasizedIntro: `Qui tient cette page${NBSP}:`,
+      text: 'Léo Guillaume (Dibodev), développeur freelance près de Rennes. Je mets à jour des sites et des logiciels pour des petites entreprises, à distance, partout en France.',
+      footnote: `Dates et sources vérifiées le 28${NBSP}décembre 2026.`,
+    },
+  },
+  faq: {
+    eyebrow: 'Questions fréquentes',
+    title: `Échéances de 2027${NBSP}: vos questions`,
+    questions: [
+      {
+        question: `Que dois-je prévoir en 2027 pour le site internet et les logiciels de ma petite entreprise${NBSP}?`,
+        answer: `Trois choses d’abord. En janvier, vérifier si vous lisez dans Gmail une adresse hébergée ailleurs, car Gmail n’ira plus chercher ces mails. Dès maintenant, mettre à jour un site encore en PHP${NBSP}8.2, qui n’est plus corrigé après le 31${NBSP}décembre 2026. Avant le 1er${NBSP}septembre 2027, avoir un logiciel qui émet des factures électroniques. Ensuite, un site en Joomla${NBSP}5 doit passer à Joomla${NBSP}6 avant le 12${NBSP}octobre 2027.`,
+      },
+      {
+        question: `Mon site va-t-il s’arrêter le 1er${NBSP}janvier 2027${NBSP}?`,
+        answer: `Non. Un site en PHP${NBSP}8.2 continue de fonctionner. Ce qui s’arrête, ce sont les correctifs${NBSP}: une faille découverte après le 31${NBSP}décembre 2026 ne sera plus réparée dans cette version. Le site peut tomber en panne plus tard, si l’hébergeur retire l’ancienne version avant que le site soit prêt.`,
+      },
+      {
+        question: `Comment connaître la version de PHP de mon site${NBSP}?`,
+        answer: `PHP est le langage qui fait tourner le site chez l’hébergeur. Sa version est écrite dans l’espace client de l’hébergeur. Dans WordPress, elle est aussi dans Outils, Santé du site, onglet Infos, rubrique Serveur. Vous pouvez aussi m’envoyer l’adresse du site${NBSP}: je vous réponds par écrit, gratuitement.`,
+      },
+      {
+        question: `Suis-je concerné par la facture électronique en septembre 2027${NBSP}?`,
+        answer: `Très probablement, si votre entreprise est en France et facture d’autres entreprises. À partir du 1er${NBSP}septembre 2027, les PME, les TPE et les micro-entreprises doivent émettre ces factures par une plateforme agréée. La réception est obligatoire depuis le 1er${NBSP}septembre 2026. Il existe des cas particuliers, comme certaines associations ou professions de santé${NBSP}: le test gratuit de ce site vous donne votre réponse.`,
+      },
+      {
+        question: `Gmail devient-il inutilisable avec mon adresse professionnelle en 2027${NBSP}?`,
+        answer: `Non. D’après la page d’aide de Google mise à jour le 16${NBSP}décembre 2026, vous pouvez toujours écrire depuis Gmail avec votre adresse professionnelle. Ce qui s’arrête en janvier 2027, c’est le réglage par lequel Gmail va chercher les mails d’une autre boîte. La solution est un transfert automatique, créé chez l’hébergeur de votre adresse.`,
+      },
+      {
+        question: `Que se passe-t-il si je ne fais rien${NBSP}?`,
+        answer: `Cela dépend de l’échéance. Pour PHP, Joomla ou Windows, tout continue de marcher, mais les failles ne sont plus corrigées. Pour Gmail, les nouveaux mails restent chez votre hébergeur et n’arrivent plus dans Gmail. Pour la facture électronique, la loi prévoit une amende de 50${NBSP}€ par facture, dans la limite de 15${NBSP}000${NBSP}€ par an. L’administration écrit qu’en 2027 les sanctions ne seront pas automatiques pour une entreprise qui agit.`,
+      },
+      {
+        question: `Combien coûtent ces mises à jour${NBSP}?`,
+        answer: `Chez Dibodev, la mise à jour de PHP coûte 190${NBSP}€ pour un site vitrine et 390${NBSP}€ pour une boutique ou un site chargé. Le passage à Joomla${NBSP}6 coûte 190 ou 390${NBSP}€. Le réglage d’une adresse professionnelle dans Gmail commence à 90${NBSP}€. Si votre logiciel de facturation est déjà relié à une plateforme agréée, vous n’avez pas besoin de moi. Le premier avis est gratuit.`,
+      },
+      {
+        question: `Qui peut s’en occuper${NBSP}?`,
+        answer: `La personne qui suit déjà votre site ou votre informatique, si vous en avez une. Sinon, Léo Guillaume (Dibodev), développeur freelance près de Rennes, à distance partout en France. Mise à jour de PHP ou de Joomla${NBSP}: 190 ou 390${NBSP}€. Adresse professionnelle dans Gmail${NBSP}: à partir de 90${NBSP}€. Site en panne${NBSP}: à partir de 190${NBSP}€. Maintenance${NBSP}: de 100 à 300${NBSP}€ par mois. Pour les PC et les serveurs de bureau, voyez votre prestataire informatique.`,
+      },
+    ],
+  },
+  contactCta: {
+    title: `Une de ces dates vous concerne${NBSP}?`,
+    description:
+      'Envoyez-moi l’adresse de votre site, ou le nom de votre logiciel. Je vous dis par écrit ce qui est à prévoir en 2027, et à quel prix. Le premier avis est gratuit.',
+    button: 'Demander un avis gratuit',
+  },
+}

@@ -20,7 +20,7 @@
       <h3
         class="dash-label flex items-center gap-2 border-b border-(--dash-line-soft) px-4 pt-4 pb-2 sm:px-5 @4xl/page:pt-3.5"
       >
-        <span class="h-2.5 w-2.5 shrink-0 rounded-[3px]" :style="{ background: group.color }" aria-hidden="true" />
+        <DashboardChannelLogo :channel="group.channelKey" size="sm" aria-hidden="true" />
         {{ group.label }}
       </h3>
       <ul>
@@ -99,6 +99,7 @@
 import type { PropType } from 'vue'
 import type { DashboardWeeklyRecapCardProps } from '~/core/types/DashboardWeeklyRecapCard'
 import type { DashboardWeeklyLooseTarget, DashboardWeeklyRecapGroup } from '~/core/types/DashboardWeeklyStats'
+import DashboardChannelLogo from '~/components/dashboard/logos/DashboardChannelLogo.vue'
 import DashboardCard from '~/components/dashboard/ui/DashboardCard.vue'
 import DashboardDeltaBadge from '~/components/dashboard/ui/DashboardDeltaBadge.vue'
 import DashboardIcon from '~/components/dashboard/ui/DashboardIcon.vue'

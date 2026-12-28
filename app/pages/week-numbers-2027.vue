@@ -76,6 +76,7 @@ import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
 import DibodevDataTableSection from '~/components/sections/DibodevDataTableSection.vue'
 import DibodevReferenceDatesPageSections from '~/components/sections/DibodevReferenceDatesPageSections.vue'
 import DibodevWeekCalendarSection from '~/components/sections/DibodevWeekCalendarSection.vue'
+import { FRENCH_SALES_DATES_2027_ROUTE_NAME } from '~/core/constants/frenchSalesDates2027/pageShared'
 import { PUBLIC_HOLIDAYS_2027_ROUTE_NAME } from '~/core/constants/publicHolidays2027/pageShared'
 import { PUBLIC_HOLIDAYS_2027_PAGES } from '~/core/constants/publicHolidays2027Page'
 import { SCHOOL_HOLIDAYS_2027_ROUTE_NAME } from '~/core/constants/schoolHolidays2027/pageShared'
@@ -116,6 +117,11 @@ const relatedPages: DibodevResourcePill[] = [
     label: t('footer.schoolHolidays2027'),
     routeName: SCHOOL_HOLIDAYS_2027_ROUTE_NAME,
     toolId: SCHOOL_HOLIDAYS_2027_ROUTE_NAME,
+  },
+  {
+    label: t('footer.frenchSalesDates2027'),
+    routeName: FRENCH_SALES_DATES_2027_ROUTE_NAME,
+    toolId: FRENCH_SALES_DATES_2027_ROUTE_NAME,
   },
 ]
 

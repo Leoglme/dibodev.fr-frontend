@@ -43,11 +43,13 @@ const AI_ASSISTANT_BRANDS: DashboardAiAssistantBrand[] = [
 ]
 
 const DISC_SIZE_CLASSES: Record<DashboardAiAssistantsLogoSize, string> = {
+  sm: 'h-[22px] w-[22px]',
   md: 'h-7 w-7 @2xl/page:h-8 @2xl/page:w-8',
   lg: 'h-9 w-9',
 }
 
 const BRAND_LOGO_SIZES: Record<DashboardAiAssistantsLogoSize, number> = {
+  sm: 11,
   md: 14,
   lg: 17,
 }

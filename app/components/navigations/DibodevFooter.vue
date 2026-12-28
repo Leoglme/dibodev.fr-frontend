@@ -288,6 +288,8 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.publicHolidays2027'), to: localePath('french-public-holidays-2027') },
   { title: t('footer.schoolHolidays2027'), to: localePath('french-school-holidays-2027') },
   { title: t('footer.weekNumbers2027'), to: localePath('week-numbers-2027') },
+  { title: t('footer.frenchSalesDates2027'), to: localePath('french-sales-dates-2027') },
+  { title: t('footer.digitalDeadlines2027'), to: localePath('digital-deadlines-2027') },
   { title: t('footer.eInvoicingCheck'), to: localePath('tools-e-invoicing-software-check') },
   { title: t('footer.myProjects'), to: localePath('projects') },
   { title: t('footer.blog'), to: localePath('/blog') },

@@ -88,6 +88,7 @@ import DibodevCallout from '~/components/data-displays/DibodevCallout.vue'
 import DibodevDataTableSection from '~/components/sections/DibodevDataTableSection.vue'
 import DibodevGuaranteesSection from '~/components/sections/DibodevGuaranteesSection.vue'
 import DibodevReferenceDatesPageSections from '~/components/sections/DibodevReferenceDatesPageSections.vue'
+import { FRENCH_SALES_DATES_2027_ROUTE_NAME } from '~/core/constants/frenchSalesDates2027/pageShared'
 import { PUBLIC_HOLIDAYS_2027_ROUTE_NAME } from '~/core/constants/publicHolidays2027/pageShared'
 import {
   LEAVE_PLANNING_STEP_KEYS,
@@ -128,6 +129,11 @@ const relatedPages: DibodevResourcePill[] = [
     label: t('footer.weekNumbers2027'),
     routeName: WEEK_NUMBERS_2027_ROUTE_NAME,
     toolId: WEEK_NUMBERS_2027_ROUTE_NAME,
+  },
+  {
+    label: t('footer.frenchSalesDates2027'),
+    routeName: FRENCH_SALES_DATES_2027_ROUTE_NAME,
+    toolId: FRENCH_SALES_DATES_2027_ROUTE_NAME,
   },
 ]
 const zoneLabels: string[] = SCHOOL_ZONES.map((zone: DibodevSchoolZone): string => formatZone(zone))

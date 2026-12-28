@@ -1,5 +1,5 @@
 import type { DibodevFaqQuestion } from '~/core/types/DibodevFaqSection'
-import type { DibodevResourcePill } from '~/core/types/DibodevResourceCardsSection'
+import type { DibodevResourceCardsSectionProps, DibodevResourcePill } from '~/core/types/DibodevResourceCardsSection'
 import type { DibodevSectionHeadingContent } from '~/core/types/DibodevSectionHeading'
 import type { DibodevSourcedFact } from '~/core/types/DibodevSourcedFactsSection'
 import type { DibodevStatItemProps } from '~/core/types/DibodevStat'
@@ -46,7 +46,17 @@ export type DibodevReferenceDatesPageContent = {
   }
 }
 
-/** `updatedAt` is the day the official pages were last read; `relatedPages` are the sister pages shown as pills. The second button of the hero always leads to the 2027 calendar template. */
+/** Headings and cards of the resources section at the bottom of a page of dates, in one language. */
+export type DibodevReferenceDatesResources = Pick<
+  DibodevResourceCardsSectionProps,
+  'eyebrow' | 'title' | 'cards' | 'pillsTitle'
+>
+
+/**
+ * `updatedAt` is the day the official pages were last read; `relatedPages` are the sister pages shown as pills.
+ * The second button of the hero leads to the 2027 calendar template, or scrolls to `secondaryCtaAnchorId` when it is given.
+ * `resources` replaces the team planning cards on a page about another subject.
+ */
 export type DibodevReferenceDatesPageSectionsProps = {
   page: DibodevReferenceDatesPageContent
   shareImagePage: ShareImagePage
@@ -54,4 +64,6 @@ export type DibodevReferenceDatesPageSectionsProps = {
   firstTableAnchorId: string
   relatedPages: DibodevResourcePill[]
   trackingLocation: string
+  secondaryCtaAnchorId: string | null
+  resources: DibodevReferenceDatesResources | null
 }
