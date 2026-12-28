@@ -264,6 +264,12 @@
     "worksCouncilApp": "Application pour votre CSE",
     "venueBookingTool": "Outil de privatisation de salles",
     "volunteerApp": "Application pour les bénévoles",
+    "saasMvpDevelopment": "Création de SaaS et MVP",
+    "freelanceAiDeveloper": "Développeur IA freelance",
+    "websiteRedesign": "Refonte de site internet",
+    "desktopSoftware": "Logiciel Windows et Mac",
+    "onlinePayment": "Paiement en ligne",
+    "noCodeMigration": "Remplacer Airtable ou Bubble",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "publicHolidays2027": "Jours fériés et ponts 2027",
     "schoolHolidays2027": "Vacances scolaires 2027",
@@ -927,6 +933,21 @@
       },
       "volunteerApp": {
         "message": "Bonjour,\nje cherche quelqu'un pour créer une application pour les bénévoles de notre association : planning des sorties, inscriptions et adhésions.\nNotre association et ce que nous organisons (sorties, missions, événements) : \nLe nombre de bénévoles et d'adhérents : \nNos outils aujourd'hui (tableur, groupe WhatsApp, HelloAsso, AssoConnect…) : \nLes règles à respecter (niveaux, binômes, matériel, antennes) et ce qui coince : "
+      },
+      "saasMvpDevelopment": {
+        "message": "Bonjour,\nje cherche quelqu'un pour développer mon SaaS ou la première version de mon application.\nÀ qui s'adresse le produit, et quel problème il règle : \nCe que la première version doit permettre de faire : \nCe qui existe déjà (maquette, prototype, cahier des charges, premiers clients…) : \nMon budget et la date visée, si je les connais : "
+      },
+      "freelanceAiDeveloper": {
+        "message": "Bonjour,\nje cherche un développeur freelance en IA pour mon entreprise.\nCe que je voudrais confier à l'IA (répondre, trier, lire des documents, préparer une tâche…) : \nLes logiciels et les documents concernés : \nL'IA que nous utilisons déjà, s'il y en a une : \nCe qui nous prend du temps aujourd'hui : "
+      },
+      "desktopSoftware": {
+        "message": "Bonjour,\nje cherche quelqu'un pour créer un logiciel sur mesure à installer sur nos ordinateurs.\nCe que le logiciel doit faire : \nNos ordinateurs (Windows, Mac, combien de postes) : \nCe qui doit marcher sans connexion internet : \nL'outil que nous utilisons aujourd'hui (Excel, Access, ancien logiciel, outil en ligne…) : "
+      },
+      "onlinePayment": {
+        "message": "Bonjour,\nje cherche quelqu'un pour ajouter le paiement en ligne à mon site ou à mon application.\nL'adresse du site, et avec quoi il est fait si vous le savez : \nCe que je veux encaisser (acompte, abonnement, factures, vente…) : \nLe nombre de paiements par mois et le montant habituel : \nMes outils aujourd'hui (réservation, facturation, compte Stripe ou autre) : "
+      },
+      "noCodeMigration": {
+        "message": "Bonjour,\nnotre outil fait sans code (Airtable, Notion, Bubble, Glide, Softr…) atteint ses limites et nous cherchons quelqu'un pour le compléter ou le remplacer.\nL'outil que nous utilisons et ce qu'il fait : \nNombre de personnes qui s'en servent, et de lignes à peu près : \nCe qui nous bloque aujourd'hui (prix, lenteur, droits d'accès, lien avec un autre logiciel…) : \nLes autres logiciels à relier : "
       },
       "dibodevReliability": {
         "message": "Bonjour,\nje vais peut-être vous confier un projet et j'ai quelques questions avant de me décider.\nMon projet (site, logiciel, automatisation, reprise d'un site existant) : \nCe que je voudrais vérifier (devis, propriété du code, suivi après la livraison) : \nMon échéance, s'il y en a une : "

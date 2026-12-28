@@ -245,7 +245,7 @@ const joomlaVersionPrefill: DibodevSiteCheckContactPrefill<DibodevJoomlaVersionV
 /** `?topic=google-update` comes from the Google update checker, with the verdict when the export was read. */
 const googleUpdatePrefill: DibodevSiteCheckContactPrefill<DibodevGoogleUpdateImpactVerdict> | null =
   SiteCheckContactUtils.readSitePrefill(route.query, GOOGLE_UPDATE_CONTACT_TOPIC, GOOGLE_UPDATE_IMPACT_VERDICTS)
-/** `?topic=website-redesign` comes from the redesign prompt of the PHP and WordPress pages. */
+/** `?topic=website-redesign` comes from the redesign prompt of the PHP and WordPress pages, and from the redesign service page. */
 const isWebsiteRedesignVisit: boolean = String(route.query.topic ?? '') === WEBSITE_REDESIGN_CONTACT_TOPIC
 /** `?topic=joomla-update` comes from the Joomla update service page. */
 const isJoomlaUpdateVisit: boolean = String(route.query.topic ?? '') === JOOMLA_UPDATE_CONTACT_TOPIC

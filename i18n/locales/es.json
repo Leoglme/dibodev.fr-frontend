@@ -263,6 +263,12 @@
     "worksCouncilApp": "Aplicación para un CSE francés",
     "venueBookingTool": "Privatización de salas",
     "volunteerApp": "App para voluntarios de asociaciones",
+    "saasMvpDevelopment": "Desarrollo de SaaS y MVP",
+    "freelanceAiDeveloper": "Desarrollador IA freelance",
+    "websiteRedesign": "Rediseño de sitio web",
+    "desktopSoftware": "Software para Windows y Mac",
+    "onlinePayment": "Integrar el pago en línea",
+    "noCodeMigration": "Reemplazar Airtable o Bubble",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "publicHolidays2027": "Festivos en Francia 2027",
     "schoolHolidays2027": "Vacaciones escolares Francia 2027",
@@ -927,6 +933,21 @@
       },
       "volunteerApp": {
         "message": "Hola,\nbusco a alguien que cree una aplicación para los voluntarios de nuestra asociación: calendario de salidas, inscripciones y altas de socios.\nNuestra asociación y lo que organizamos (salidas, misiones, eventos): \nCuántos voluntarios y socios somos: \nNuestras herramientas de hoy (hoja de cálculo, grupo de WhatsApp, herramienta de socios…): \nLas reglas que seguir (niveles, parejas, material, sedes) y lo que no funciona: "
+      },
+      "saasMvpDevelopment": {
+        "message": "Hola,\nbusco a alguien que desarrolle mi SaaS o la primera versión de mi aplicación.\nA quién se dirige el producto, y qué problema resuelve: \nLo que debe permitir hacer la primera versión: \nLo que ya existe (maqueta, prototipo, pliego de condiciones, primeros clientes…): \nMi presupuesto y la fecha prevista, si los conozco: "
+      },
+      "freelanceAiDeveloper": {
+        "message": "Hola,\nbusco un desarrollador freelance de IA para mi empresa.\nLo que me gustaría confiar a la IA (responder, ordenar, leer documentos, preparar una tarea…): \nLos programas y documentos implicados: \nLa IA que ya usamos, si hay alguna: \nLo que nos quita tiempo hoy: "
+      },
+      "desktopSoftware": {
+        "message": "Hola,\nbusco a alguien que cree un programa a medida para instalar en nuestros ordenadores.\nLo que tiene que hacer el programa: \nNuestros ordenadores (Windows, Mac, cuántos): \nLo que debe funcionar sin conexión a internet: \nLa herramienta que usamos hoy (Excel, Access, programa antiguo, herramienta en línea…): "
+      },
+      "onlinePayment": {
+        "message": "Hola,\nbusco a alguien para añadir el pago en línea a mi web o a mi aplicación.\nLa dirección de la web, y con qué está hecha si lo sabes: \nLo que quiero cobrar (anticipo, suscripción, facturas, ventas…): \nEl número de pagos al mes y el importe habitual: \nMis herramientas hoy (reservas, facturación, cuenta de Stripe u otra): "
+      },
+      "noCodeMigration": {
+        "message": "Hola,\nnuestra herramienta sin código (Airtable, Notion, Bubble, Glide, Softr…) ha llegado a su límite y buscamos a alguien para completarla o reemplazarla.\nLa herramienta que usamos y lo que hace: \nNúmero de personas que la usan, y de filas aproximadamente: \nLo que nos bloquea hoy (precio, lentitud, permisos de acceso, enlace con otro programa…): \nLos otros programas que hay que conectar: "
       },
       "dibodevReliability": {
         "message": "Hola,\nquizá te confíe un proyecto y tengo algunas preguntas antes de decidirme.\nMi proyecto (web, software, automatización, retomar una web existente): \nLo que me gustaría comprobar (presupuesto, propiedad del código, seguimiento después de la entrega): \nMi plazo, si lo hay: "

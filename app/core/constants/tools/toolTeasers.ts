@@ -637,7 +637,7 @@ export const TIME_TRACKING_SOFTWARE_TEASER: DibodevToolTeaserContent = {
   },
 }
 
-const BUSINESS_AI_ASSISTANT_TEASER: DibodevToolTeaserContent = {
+export const BUSINESS_AI_ASSISTANT_TEASER: DibodevToolTeaserContent = {
   toolId: 'business-ai-assistant',
   routeName: 'tools-business-ai-assistant',
   icon: 'MessageCircle',

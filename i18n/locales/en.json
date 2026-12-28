@@ -263,6 +263,12 @@
     "worksCouncilApp": "Works council app (CSE)",
     "venueBookingTool": "Private hire booking tool",
     "volunteerApp": "Volunteer app for nonprofits",
+    "saasMvpDevelopment": "SaaS and MVP development",
+    "freelanceAiDeveloper": "Freelance AI developer",
+    "websiteRedesign": "Website redesign",
+    "desktopSoftware": "Windows and Mac software",
+    "onlinePayment": "Online payment integration",
+    "noCodeMigration": "Replace Airtable or Bubble",
     "endOfLifeCalendar": "End of support calendar",
     "publicHolidays2027": "French public holidays 2027",
     "schoolHolidays2027": "French school holidays 2027",
@@ -927,6 +933,21 @@
       },
       "volunteerApp": {
         "message": "Hello,\nI am looking for someone to build an app for the volunteers of our nonprofit: outing schedule, sign-ups and memberships.\nOur nonprofit and what we run (outings, missions, events): \nHow many volunteers and members we have: \nOur tools today (spreadsheet, WhatsApp group, membership tool…): \nThe rules to follow (levels, pairs, equipment, branches) and what gets in the way: "
+      },
+      "saasMvpDevelopment": {
+        "message": "Hello,\nI am looking for someone to build my SaaS or the first version of my app.\nWho the product is for, and which problem it solves: \nWhat the first version should let people do: \nWhat already exists (mockup, prototype, specification, first customers…): \nMy budget and target date, if I know them: "
+      },
+      "freelanceAiDeveloper": {
+        "message": "Hello,\nI am looking for a freelance AI developer for my business.\nWhat I would like to hand over to AI (answering, sorting, reading documents, preparing a task…): \nThe software and documents involved: \nThe AI we already use, if any: \nWhat takes up our time today: "
+      },
+      "desktopSoftware": {
+        "message": "Hello,\nI am looking for someone to build custom software to install on our computers.\nWhat the software has to do: \nOur computers (Windows, Mac, how many): \nWhat must work without an internet connection: \nThe tool we use today (Excel, Access, old software, online tool…): "
+      },
+      "onlinePayment": {
+        "message": "Hello,\nI am looking for someone to add online payment to my website or app.\nThe website address, and what it is built with if you know: \nWhat I want to collect (deposit, subscription, invoices, sales…): \nThe number of payments per month and the usual amount: \nMy tools today (booking, invoicing, Stripe or another account): "
+      },
+      "noCodeMigration": {
+        "message": "Hello,\nour no-code tool (Airtable, Notion, Bubble, Glide, Softr…) has reached its limits and we are looking for someone to extend it or replace it.\nThe tool we use and what it does: \nNumber of people who use it, and of rows roughly: \nWhat is blocking us today (price, slowness, access rights, link to another software tool…): \nThe other software to connect: "
       },
       "dibodevReliability": {
         "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "
