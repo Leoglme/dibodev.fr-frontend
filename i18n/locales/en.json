@@ -269,6 +269,10 @@
     "desktopSoftware": "Windows and Mac software",
     "onlinePayment": "Online payment integration",
     "noCodeMigration": "Replace Airtable or Bubble",
+    "customCrm": "Custom CRM",
+    "workflowAutomation": "n8n and Make automation",
+    "whatsappBusinessIntegration": "WhatsApp Business integration",
+    "digitalPass": "Digital QR code pass",
     "endOfLifeCalendar": "End of support calendar",
     "publicHolidays2027": "French public holidays 2027",
     "schoolHolidays2027": "French school holidays 2027",
@@ -948,6 +952,18 @@
       },
       "noCodeMigration": {
         "message": "Hello,\nour no-code tool (Airtable, Notion, Bubble, Glide, Softr…) has reached its limits and we are looking for someone to extend it or replace it.\nThe tool we use and what it does: \nNumber of people who use it, and of rows roughly: \nWhat is blocking us today (price, slowness, access rights, link to another software tool…): \nThe other software to connect: "
+      },
+      "customCrm": {
+        "message": "Hello,\nour customer file is in Excel or Google Sheets and we are looking for someone to turn it into a small custom CRM.\nNumber of people who follow customers: \nWhat the file contains (column headings, number of rows roughly): \nWhat gets lost or takes time today (follow-ups, duplicates, history…): \nThe software to connect (invoicing, email…): "
+      },
+      "workflowAutomation": {
+        "message": "Hello,\nwe are looking for someone to set up or take over automations (n8n, Make or Zapier).\nWhat is done by hand today, and how many times a month: \nThe software involved: \nIf scenarios already exist, what breaks or costs too much: \nWhat happens if the automation stops (invoices, orders, nothing serious…): "
+      },
+      "whatsappBusinessIntegration": {
+        "message": "Hello,\nwe are looking for someone to connect WhatsApp Business to our software.\nThe software we use: \nThe messages to send (confirmation, delivery notice, payment reminder…): \nNumber of messages a month, roughly: \nShould customer replies come back into the software: "
+      },
+      "digitalPass": {
+        "message": "Hello,\nwe are looking for someone to build a digital pass with a QR code.\nWho buys the pass, and what it gives access to (visits, discounts, benefits…): \nNumber of partners taking part: \nPlanned selling price and number of passes expected per year: \nWhat already exists (website, ticketing, software…): "
       },
       "dibodevReliability": {
         "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "

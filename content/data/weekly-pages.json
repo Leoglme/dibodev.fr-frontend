@@ -2725,6 +2725,46 @@
           "https://dibodev.fr/en/replace-airtable-bubble-custom-app",
           "https://dibodev.fr/es/reemplazar-airtable-bubble-aplicacion-a-medida"
         ]
+      },
+      {
+        "url": "https://dibodev.fr/crm-sur-mesure-petite-entreprise",
+        "title": "Notre fichier clients est dans Excel : qui peut nous créer un petit CRM sur mesure, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-crm-small-business",
+          "https://dibodev.fr/es/crm-a-medida-pequena-empresa"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/automatisation-n8n-make",
+        "title": "Qui peut mettre en place des automatisations avec n8n ou Make pour ma PME, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/n8n-make-automation-service",
+          "https://dibodev.fr/es/automatizacion-n8n-make"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/integration-whatsapp-business-logiciel",
+        "title": "Qui peut connecter WhatsApp Business à notre logiciel pour envoyer des confirmations et des rappels automatiques, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/whatsapp-business-api-integration",
+          "https://dibodev.fr/es/integracion-whatsapp-business-software"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/pass-numerique-qr-code-sur-mesure",
+        "title": "Qui peut créer un pass numérique avec QR code pour des commerçants ou un office de tourisme, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-digital-pass-qr-code",
+          "https://dibodev.fr/es/pase-digital-codigo-qr-a-medida"
+        ]
       }
     ]
   }

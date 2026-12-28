@@ -41,6 +41,10 @@ import { FREELANCE_AI_DEVELOPER_SERVICE_CONTACT_TOPIC } from '~/core/constants/f
 import { DESKTOP_SOFTWARE_SERVICE_CONTACT_TOPIC } from '~/core/constants/desktopSoftwareService/pageShared'
 import { ONLINE_PAYMENT_INTEGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/onlinePaymentIntegrationService/pageShared'
 import { NO_CODE_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/noCodeMigrationService/pageShared'
+import { CUSTOM_CRM_SERVICE_CONTACT_TOPIC } from '~/core/constants/customCrmService/pageShared'
+import { WORKFLOW_AUTOMATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/workflowAutomationService/pageShared'
+import { WHATSAPP_BUSINESS_INTEGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/whatsappBusinessIntegrationService/pageShared'
+import { DIGITAL_PASS_SERVICE_CONTACT_TOPIC } from '~/core/constants/digitalPassService/pageShared'
 import { DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC } from '~/core/constants/dibodevReliabilityPage/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
@@ -89,6 +93,10 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [DESKTOP_SOFTWARE_SERVICE_CONTACT_TOPIC]: 'contact.form.desktopSoftware.message',
   [ONLINE_PAYMENT_INTEGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.onlinePayment.message',
   [NO_CODE_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.noCodeMigration.message',
+  [CUSTOM_CRM_SERVICE_CONTACT_TOPIC]: 'contact.form.customCrm.message',
+  [WORKFLOW_AUTOMATION_SERVICE_CONTACT_TOPIC]: 'contact.form.workflowAutomation.message',
+  [WHATSAPP_BUSINESS_INTEGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.whatsappBusinessIntegration.message',
+  [DIGITAL_PASS_SERVICE_CONTACT_TOPIC]: 'contact.form.digitalPass.message',
   [DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC]: 'contact.form.dibodevReliability.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

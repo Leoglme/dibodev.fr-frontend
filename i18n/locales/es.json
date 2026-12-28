@@ -269,6 +269,10 @@
     "desktopSoftware": "Software para Windows y Mac",
     "onlinePayment": "Integrar el pago en línea",
     "noCodeMigration": "Reemplazar Airtable o Bubble",
+    "customCrm": "CRM a medida",
+    "workflowAutomation": "Automatización n8n y Make",
+    "whatsappBusinessIntegration": "WhatsApp en tu software",
+    "digitalPass": "Pase digital QR",
     "endOfLifeCalendar": "Calendario de fin de soporte",
     "publicHolidays2027": "Festivos en Francia 2027",
     "schoolHolidays2027": "Vacaciones escolares Francia 2027",
@@ -948,6 +952,18 @@
       },
       "noCodeMigration": {
         "message": "Hola,\nnuestra herramienta sin código (Airtable, Notion, Bubble, Glide, Softr…) ha llegado a su límite y buscamos a alguien para completarla o reemplazarla.\nLa herramienta que usamos y lo que hace: \nNúmero de personas que la usan, y de filas aproximadamente: \nLo que nos bloquea hoy (precio, lentitud, permisos de acceso, enlace con otro programa…): \nLos otros programas que hay que conectar: "
+      },
+      "customCrm": {
+        "message": "Hola,\nnuestro fichero de clientes está en Excel o Google Sheets y buscamos a alguien para convertirlo en un pequeño CRM a medida.\nNúmero de personas que siguen a los clientes: \nLo que contiene el fichero (títulos de las columnas, número de filas aproximadamente): \nLo que se pierde o lleva tiempo hoy (seguimientos, duplicados, historial…): \nLos programas que hay que conectar (facturación, correo…): "
+      },
+      "workflowAutomation": {
+        "message": "Hola,\nbuscamos a alguien para poner en marcha o retomar automatizaciones (n8n, Make o Zapier).\nLo que se hace a mano hoy, y cuántas veces al mes: \nLos programas implicados: \nSi ya hay escenarios, lo que falla o cuesta demasiado: \nLo que pasa si la automatización se para (facturas, pedidos, nada grave…): "
+      },
+      "whatsappBusinessIntegration": {
+        "message": "Hola,\nbuscamos a alguien para conectar WhatsApp Business a nuestro software.\nEl software que usamos: \nLos mensajes que hay que enviar (confirmación, aviso de entrega, recordatorio de pago…): \nNúmero de mensajes al mes, aproximadamente: \nLas respuestas de los clientes deben volver al software: "
+      },
+      "digitalPass": {
+        "message": "Hola,\nbuscamos a alguien para crear un pase digital con código QR.\nQuién compra el pase y a qué da acceso (visitas, descuentos, ventajas…): \nNúmero de colaboradores que participan: \nPrecio de venta previsto y número de pases esperados al año: \nLo que ya existe (web, venta de entradas, software…): "
       },
       "dibodevReliability": {
         "message": "Hola,\nquizá te confíe un proyecto y tengo algunas preguntas antes de decidirme.\nMi proyecto (web, software, automatización, retomar una web existente): \nLo que me gustaría comprobar (presupuesto, propiedad del código, seguimiento después de la entrega): \nMi plazo, si lo hay: "
