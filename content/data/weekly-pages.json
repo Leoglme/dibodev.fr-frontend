@@ -2668,6 +2668,63 @@
         "kind": "page",
         "publishedAt": "2026-12-28",
         "alternateUrls": ["https://dibodev.fr/en/french-sales-dates-2027", "https://dibodev.fr/es/rebajas-francia-2027"]
+      },
+      {
+        "url": "https://dibodev.fr/creation-saas-mvp-developpeur-freelance",
+        "title": "Qui peut développer mon SaaS ou la première version de mon application (MVP), et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/saas-mvp-development-freelance",
+          "https://dibodev.fr/es/desarrollo-saas-mvp-freelance"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/developpeur-ia-freelance",
+        "title": "Développeur IA freelance pour les PME : qui peut créer un assistant, un agent ou une automatisation, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/freelance-ai-developer",
+          "https://dibodev.fr/es/desarrollador-ia-freelance"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/refonte-site-internet",
+        "title": "Mon site internet a vieilli : qui peut le refaire sans perdre mon référencement Google, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": ["https://dibodev.fr/en/website-redesign-service", "https://dibodev.fr/es/rediseno-sitio-web"]
+      },
+      {
+        "url": "https://dibodev.fr/logiciel-windows-mac-sur-mesure",
+        "title": "Qui peut créer un logiciel sur mesure pour Windows et Mac, qui fonctionne aussi sans connexion internet, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/custom-desktop-software-windows-mac",
+          "https://dibodev.fr/es/software-escritorio-windows-mac-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/paiement-en-ligne-site-application",
+        "title": "Qui peut ajouter le paiement en ligne à mon site ou à mon application, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/online-payment-integration-website-app",
+          "https://dibodev.fr/es/pago-en-linea-sitio-web-aplicacion"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/remplacer-airtable-bubble-application-sur-mesure",
+        "title": "Notre outil Airtable, Bubble ou Glide atteint ses limites : qui peut le remplacer par une application sur mesure, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/replace-airtable-bubble-custom-app",
+          "https://dibodev.fr/es/reemplazar-airtable-bubble-aplicacion-a-medida"
+        ]
       }
     ]
   }
