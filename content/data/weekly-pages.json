@@ -2651,6 +2651,23 @@
         "kind": "page",
         "publishedAt": "2026-12-28",
         "alternateUrls": ["https://dibodev.fr/en/week-numbers-2027", "https://dibodev.fr/es/numeros-de-semana-2027"]
+      },
+      {
+        "url": "https://dibodev.fr/echeances-numeriques-2027",
+        "title": "Site et logiciels : ce qui change en 2027",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": [
+          "https://dibodev.fr/en/digital-deadlines-2027",
+          "https://dibodev.fr/es/fechas-clave-digitales-2027"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/soldes-2027",
+        "title": "Soldes 2027 : les dates d'hiver et d'été",
+        "kind": "page",
+        "publishedAt": "2026-12-28",
+        "alternateUrls": ["https://dibodev.fr/en/french-sales-dates-2027", "https://dibodev.fr/es/rebajas-francia-2027"]
       }
     ]
   }
