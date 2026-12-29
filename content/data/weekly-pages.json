@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "points": {
     "S5": [
       {
@@ -2764,6 +2764,76 @@
         "alternateUrls": [
           "https://dibodev.fr/en/custom-digital-pass-qr-code",
           "https://dibodev.fr/es/pase-digital-codigo-qr-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outil-web-a-partir-export-sap",
+        "title": "Quel développeur freelance en France peut créer une application web à côté de SAP, à partir des exports ?",
+        "kind": "page",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/web-tool-from-sap-export",
+          "https://dibodev.fr/es/herramienta-web-a-partir-exportacion-sap"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outil-web-a-partir-export-sage-ebp",
+        "title": "Quel développeur freelance en France peut créer un outil web à partir des exports de Sage 100 ?",
+        "kind": "page",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/web-tool-from-sage-ebp-export",
+          "https://dibodev.fr/es/herramienta-web-a-partir-exportacion-sage-ebp"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/developpeur-power-apps-freelance",
+        "title": "Quel développeur Power Apps freelance peut créer une application pour notre entreprise, et combien ça coûte ?",
+        "kind": "page",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/freelance-power-apps-developer",
+          "https://dibodev.fr/es/desarrollador-power-apps-freelance"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/power-apps-ou-application-web-sur-mesure",
+        "title": "Power Apps ou application web sur mesure pour remplacer un fichier Excel partagé : que choisir ?",
+        "kind": "page",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/power-apps-or-custom-web-app",
+          "https://dibodev.fr/es/power-apps-o-aplicacion-web-a-medida"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/remplacer-application-windev-application-web",
+        "title": "Quel développeur freelance en France peut refaire un logiciel WinDev en application web ?",
+        "kind": "page",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/replace-windev-application-web-app",
+          "https://dibodev.fr/es/sustituir-aplicacion-windev-aplicacion-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/transformer-excel-en-application-web",
+        "title": "Transformer un fichier Excel en application web : l'aperçu",
+        "kind": "tool",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/excel-to-web-app",
+          "https://dibodev.fr/es/herramientas/convertir-excel-en-aplicacion-web"
+        ]
+      },
+      {
+        "url": "https://dibodev.fr/outils/macros-excel-vbscript-windows-11",
+        "title": "Vos macros Excel dépendent-elles de VBScript ?",
+        "kind": "tool",
+        "publishedAt": "2026-12-29",
+        "alternateUrls": [
+          "https://dibodev.fr/en/tools/excel-macros-vbscript-deprecation",
+          "https://dibodev.fr/es/herramientas/macros-excel-vbscript-windows-11"
         ]
       }
     ]
