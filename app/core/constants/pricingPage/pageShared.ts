@@ -2,7 +2,7 @@ import type { LocationQueryRaw } from 'vue-router'
 import type { DibodevPricingLineId, DibodevPricingLineSource } from '~/core/types/DibodevPricingPage'
 
 /** Day the prices of the page were last checked against the pages that publish them. */
-export const PRICING_PAGE_UPDATED_ON: string = '2026-12-28'
+export const PRICING_PAGE_UPDATED_ON: string = '2026-12-29'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const PRICING_PAGE_PATH: string = '/tarifs'
@@ -38,7 +38,7 @@ export const PRICING_PAGE_SOFTWARE_BAROMETER_ROUTE_NAME: string = 'custom-softwa
 
 /**
  * The page that publishes each price and the amount declared in the JSON-LD. The page creates no price: every amount
- * below was read again on 21 December 2026 in the content file named next to it, and must be changed there first.
+ * below was read again on 29 December 2026 in the content file named next to it, and must be changed there first.
  */
 export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPricingLineSource> = {
   // app/core/constants/phpUpdateService/pageContent.fr.ts (offers.cards)
@@ -70,6 +70,8 @@ export const PRICING_PAGE_LINE_SOURCES: Record<DibodevPricingLineId, DibodevPric
   businessSoftware: { routeName: 'custom-business-software', priceInEuros: 5000, isStartingPrice: true },
   // app/core/constants/softwareIntegrationService/pageContent.fr.ts (same range as the trade tests)
   softwareAddOn: { routeName: 'software-integration-service', priceInEuros: 2500, isStartingPrice: true },
+  // app/core/constants/freelancePowerAppsDeveloperService/pageContent.fr.ts (offers.cards), range set on 29 December 2026
+  powerAppsApp: { routeName: 'freelance-power-apps-developer-service', priceInEuros: 1500, isStartingPrice: true },
   // i18n/locales/fr.json (home.pricing.offers.automation)
   aiAutomation: { routeName: 'ai-automation-service', priceInEuros: 2500, isStartingPrice: true },
   // app/core/constants/projectTakeoverService/pageContent.fr.ts (offers.cards)

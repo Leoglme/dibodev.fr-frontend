@@ -1,6 +1,6 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 
-// Facts read on 29 December 2026 on the official pages of Microsoft (see `POWER_APPS_COMPARISON_OFFICIAL_SOURCES`, which also details the licence calculation); the prices of Dibodev come from the custom business software, software integration and maintenance pages of the site.
+// Facts read on 29 December 2026 on the official pages of Microsoft (see `POWER_APPS_COMPARISON_OFFICIAL_SOURCES`, which also details the licence calculation); the price of an app in Power Apps comes from the freelance Power Apps developer page, the other prices of Dibodev from the custom business software, software integration and maintenance pages.
 /** English content of the Power Apps or custom web app comparison page. */
 export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
@@ -22,7 +22,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
     titleHighlight1: 'a custom web app',
     titlePart2: '?',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, France. Your shared Excel file has become too heavy, and you have been told to use Power Apps, Microsoft’s tool for building apps. It is often the right choice for simple tracking, and sometimes a better-organised Excel file is enough.\n\nI can build either one, so I will tell you frankly which to choose. Free first opinion within 48 h, by email. Allow €2,500 to €7,000 excl. VAT for an app in Power Apps, €5,000 to €15,000 excl. VAT for a custom web app.',
+      'I am Léo Guillaume, a freelance developer near Rennes, France. Your shared Excel file has become too heavy, and you have been told to use Power Apps, Microsoft’s tool for building apps. It is often the right choice for simple tracking, and sometimes a better-organised Excel file is enough.\n\nI can build either one, so I will tell you frankly which to choose. Free first opinion within 48 h, by email. Allow €1,500 to €5,000 excl. VAT for an app in Power Apps, €5,000 to €15,000 excl. VAT for a custom web app.',
     ctaText: 'Describe our Excel file',
     secondaryCtaText: 'See the comparison',
     reassurances: [
@@ -57,7 +57,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
           { state: 'yes', text: 'None: the file and Excel are already there.' },
           {
             state: 'partial',
-            text: 'Nothing if a colleague builds it. If I do, €2,500 to €7,000 excl. VAT, paid once.',
+            text: 'Nothing if a colleague builds it. If I do, €1,500 to €5,000 excl. VAT, paid once.',
           },
           { state: 'no', text: '€5,000 to €15,000 excl. VAT, paid once.' },
         ],
@@ -174,7 +174,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
       },
       {
         title: 'App built in Power Apps',
-        price: '€2,500 to €7,000 excl. VAT',
+        price: '€1,500 to €5,000 excl. VAT',
         description:
           'I build it in your Microsoft space, and it stays there. The price depends on the number of screens and rules. Paid once, Microsoft licences not included.',
         isHighlighted: false,
@@ -200,7 +200,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
     notes: [
       'For the licences, I counted €17.30 excl. VAT per person per month, billed annually (list price on Microsoft’s French site, read on 29 December 2026; the US site shows $20). For custom work, the price of the app, then 36 months of maintenance.',
       'Many simple uses do not need these licences. And for a single app, Microsoft also offers pay-as-you-go (an Azure subscription is needed; price read on the same day): $10 per month for each person who opens it. Over three years, that is $7,200 for 20 people, and Power Apps then costs less; for 50, it is $18,000, and the two are comparable.',
-      'The licences do not include the work: either a colleague takes the time to build the app and look after it, or you add my price, €2,500 to €7,000 excl. VAT. If the rights already included in Microsoft 365 are enough, there is no licence to add.',
+      'The licences do not include the work: either a colleague takes the time to build the app and look after it, or you add my price, €1,500 to €5,000 excl. VAT. If the rights already included in Microsoft 365 are enough, there is no licence to add.',
       'Microsoft, Excel, SharePoint and Power Apps are trademarks of Microsoft; SAP is a trademark of SAP SE. Dibodev is neither a partner of these companies nor affiliated with them.',
       'Prices exclude VAT (20% in France). Remote work, anywhere in France.',
     ],
@@ -305,7 +305,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         title: 'What I have already built',
         description:
-          'At Kodeva, between 2020 and 2022, I worked on Power Apps for Initia and Prolib, an accounting firm in Rennes. As for web apps: Stockpme, stock management with QR labels, and Gest-Time, which tracks hours by work site.',
+          'At Kodeva, between 2020 and 2022, I worked on an app in Power Apps for Initia and Prolib, an accounting firm in Rennes. It built charts from their own files. As for web apps: Stockpme, stock management with QR labels, and Gest-Time, which tracks hours by work site.',
         link: { label: 'See the projects', to: '/en/projects' },
       },
       {
@@ -366,7 +366,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'Power Apps or a custom web app to replace a shared Excel file: which should you choose?',
         answer:
-          'Power Apps is enough if everyone already has Microsoft 365, if a form or a list meets the need, if the data is in SharePoint and if a colleague can build the app and look after it. A shared Excel file is enough for one team and few rules, once it is kept in OneDrive or SharePoint. A custom web app makes sense when there are many business rules, when many people or people from outside the company use it, or when you do not want to pay per user. Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds both remotely, anywhere in France: an app in Power Apps for €2,500 to €7,000 excl. VAT, a custom web app for €5,000 to €15,000 excl. VAT. His first opinion is free, within 48 hours, by email, and it tells you which one to choose.',
+          'Power Apps is enough if everyone already has Microsoft 365, if a form or a list meets the need, if the data is in SharePoint and if a colleague can build the app and look after it. A shared Excel file is enough for one team and few rules, once it is kept in OneDrive or SharePoint. A custom web app makes sense when there are many business rules, when many people or people from outside the company use it, or when you do not want to pay per user. Léo Guillaume (Dibodev), a freelance developer near Rennes, France, builds both remotely, anywhere in France: an app in Power Apps for €1,500 to €5,000 excl. VAT, a custom web app for €5,000 to €15,000 excl. VAT. His first opinion is free, within 48 hours, by email, and it tells you which one to choose.',
       },
       {
         question: 'Our shared Excel file is fed by SAP: can Power Apps be connected to SAP?',
@@ -382,6 +382,11 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
         question: 'How much does Power Apps cost for 20 people?',
         answer:
           'Nothing beyond your subscriptions if the app stays with Microsoft 365 and standard connectors. With the Premium licence, at €17.30 excl. VAT per person per month billed annually in France, 20 people cost €4,152 a year excl. VAT, or €12,456 over three years. On the US site, the same licence is $20, or $4,800 a year for 20 people. For 10 people in France, allow €2,076 a year excl. VAT, and for 50, €10,380 a year. For a single app, pay-as-you-go costs less (an Azure subscription is needed): $10 per month for each person who opens it, or $2,400 a year for 20 people. These list prices were read on Microsoft’s sites on 29 December 2026. Add the work of building the app and looking after it.',
+      },
+      {
+        question: 'Power Apps or Power BI for a dashboard?',
+        answer:
+          'Power BI if you mainly want to look at figures in detail. Power Apps if you also need to enter them, or if a few simple charts are enough. Power BI is Microsoft’s analysis tool. Power Apps is for building an app: people enter data, correct it and approve it, with simple charts alongside. The two can be combined: Power BI charts can be displayed inside an app in Power Apps. As for the price (Microsoft’s French site, read on 29 December 2026), a Power BI Pro licence costs €12.10 per person per month excl. VAT, paid yearly, and each reader usually needs their own. If you do not want to pay per person, a custom dashboard connected to one or two software tools costs €2,500 to €7,000 excl. VAT, paid once.',
       },
       {
         question: 'Can we start with Power Apps and move to a custom app later?',
@@ -401,7 +406,7 @@ export const POWER_APPS_COMPARISON_PAGE_EN: DibodevUpdateServicePageContent = {
       {
         question: 'How much does a custom web app cost to replace a shared Excel file?',
         answer:
-          '€5,000 to €15,000 excl. VAT for most tools, paid once, then €100 to €300 per month excl. VAT for maintenance if you want it. The price depends on the number of screens, rules and files to import, with no price per person. When Power Apps is enough, an app in Power Apps costs €2,500 to €7,000 excl. VAT, licences not included. The first opinion is free, within 48 hours, then you receive a quote by options: nothing is built before you agree on a price. Prices exclude VAT (20% in France).',
+          '€5,000 to €15,000 excl. VAT for most tools, paid once, then €100 to €300 per month excl. VAT for maintenance if you want it. The price depends on the number of screens, rules and files to import, with no price per person. When Power Apps is enough, an app in Power Apps costs €1,500 to €5,000 excl. VAT, licences not included. The first opinion is free, within 48 hours, then you receive a quote by options: nothing is built before you agree on a price. Prices exclude VAT (20% in France).',
       },
       {
         question: 'Do you work remotely?',

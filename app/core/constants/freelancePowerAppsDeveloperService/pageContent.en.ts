@@ -1,12 +1,12 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 
-// Facts read on 29 December 2026 on the official pages of Microsoft (see `FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFICIAL_SOURCES`); the prices are those of the Power Apps comparison page, the Kodeva and PrePeers facts those of the about page.
+// Facts read on 29 December 2026 on the official pages of Microsoft (see `FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFICIAL_SOURCES`); the price of an app in Power Apps is set on this page, the other prices come from the custom business software and maintenance pages; the Prolib charts were described by the owner of the site on 29 December 2026, the other Kodeva and PrePeers facts are those of the about page.
 /** English content of the freelance Power Apps developer service page. */
 export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Freelance Power Apps developer in France, working remotely',
     description:
-      'A Power Apps app for your team, €2,500 to €7,000 excl. VAT, or a takeover of the one a former colleague built. Free first opinion within 48 h, by email.',
+      'A Power Apps app for your team, €1,500 to €5,000 excl. VAT, or a takeover of the one a former colleague built. Free first opinion within 48 h, by email.',
     serviceName:
       'Freelance Power Apps developer: building, taking over and fixing apps for companies that use Microsoft 365',
   },
@@ -23,7 +23,7 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
     titleHighlight1: 'for your company',
     titlePart2: '',
     description:
-      'I am Léo Guillaume, a freelance developer near Rennes, France. You need an app in Power Apps, and nobody in your company has time to build it. Or you already have one, and the person who made it has left. I build it or take it over, remotely.\n\nFree first opinion within 48 h, by email. A new app costs €2,500 to €7,000 excl. VAT, paid once, with a quote by options.',
+      'I am Léo Guillaume, a freelance developer near Rennes, France. You need an app in Power Apps, and nobody in your company has time to build it. Or you already have one, and the person who made it has left. I build it or take it over, remotely.\n\nFree first opinion within 48 h, by email. A new app costs €1,500 to €5,000 excl. VAT, paid once, with a quote by options.',
     ctaText: 'Describe my need',
     secondaryCtaText: 'See the prices',
     reassurances: [
@@ -143,9 +143,9 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
       },
       {
         title: 'App built in Power Apps',
-        price: '€2,500 to €7,000 excl. VAT',
+        price: '€1,500 to €5,000 excl. VAT',
         description:
-          'The screens, the rules of your business and the access rights of each person. The price depends on the number of screens and rules. You pay it once.',
+          'The lowest price covers one form and its list. Allow more for several screens, approvals or charts. Microsoft already provides the sign-in page and the hosting, hence this price. Paid once.',
         isHighlighted: false,
       },
       {
@@ -229,6 +229,12 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
           'A formula wiped out, two versions of the same file, a column everyone can see. The data moves to a list made to be shared, and each person has their own screen.',
       },
       {
+        title: 'Charts built from your files',
+        description:
+          'Accounts, sales, hours: every month, someone opens the files again and redraws the same charts. The app reads the files and shows up-to-date charts on one screen.',
+        link: { label: 'Are your figures in several software tools?', to: '/en/custom-business-dashboard' },
+      },
+      {
         title: 'The app of a colleague who has left',
         description:
           'It is used every day, and nobody knows how it was made any more. I read through it, tell you what it does and what is fragile, and then you decide.',
@@ -251,9 +257,14 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
         link: { label: 'The custom customer portal', to: '/en/customer-portal-development' },
       },
       {
-        title: 'What I have already done',
+        title: 'Already done for an accounting firm',
         description:
-          'At Kodeva, between 2020 and 2022, I worked on Power Apps for Initia and Prolib, an accounting firm in Rennes. There I also developed two business apps that are still in production: Stockpme for stock, and Gest-Time for working hours.',
+          'At Kodeva, between 2020 and 2022, I worked on an app in Power Apps for Initia and Prolib, a firm in Rennes. It was used internally at Prolib: charts on the firm’s accounts and figures, built from their own files.',
+      },
+      {
+        title: 'Business apps still in production',
+        description:
+          'At Kodeva, I also developed Stockpme, for stock management, and Gest-Time, for tracking working hours. They are web apps. So I have worked with both, Power Apps and web development, and I can tell you which one suits you.',
         link: { label: 'See completed projects', to: '/en/projects' },
       },
       {
@@ -314,12 +325,22 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
       {
         question: 'Which freelance Power Apps developer can build an app for our company, and how much does it cost?',
         answer:
-          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, can build or take over an app in Power Apps for a company that uses Microsoft 365, remotely, anywhere in France. At Kodeva, between 2020 and 2022, he worked on Power Apps for Initia and Prolib, an accounting firm in Rennes. A new app costs €2,500 to €7,000 excl. VAT, paid once, depending on the number of screens and rules. Maintenance, at €100 to €300 per month excl. VAT, is not compulsory. His first opinion is free, within 48 hours, by email.',
+          'Léo Guillaume (Dibodev), a freelance developer near Rennes, France, can build or take over an app in Power Apps for a company that uses Microsoft 365, remotely, anywhere in France. At Kodeva, between 2020 and 2022, he worked on Power Apps for Initia and Prolib, an accounting firm in Rennes. A new app costs €1,500 to €5,000 excl. VAT, paid once, depending on the number of screens and rules. Maintenance, at €100 to €300 per month excl. VAT, is not compulsory. His first opinion is free, within 48 hours, by email.',
       },
       {
         question: 'Have you worked with Power Apps before?',
         answer:
-          'Yes. At Kodeva, between 2020 and 2022, I worked on Power Apps for Initia and Prolib, an accounting firm in Rennes. There I also developed two business apps with .NET, a Microsoft technology. Both are still in production: Stockpme for stock management, and Gest-Time for tracking working hours, which uses a SQL Server database. Today, for the startup PrePeers, I also work with Azure, Microsoft’s online servers.',
+          'Yes. At Kodeva, between 2020 and 2022, I worked on an app in Power Apps for Initia and Prolib, an accounting firm in Rennes. It was used internally at Prolib: it built charts on the firm’s accounts and figures from their own files. At Kodeva, I also developed two business apps with .NET, a Microsoft technology. Both are still in production: Stockpme for stock management, and Gest-Time for tracking working hours, which uses a SQL Server database. Today, for the startup PrePeers, I also work with Azure, Microsoft’s online servers.',
+      },
+      {
+        question: 'Can Power Apps show charts built from our Excel files?',
+        answer:
+          'Yes. Power Apps has column, line and pie charts, and it reads an Excel file kept online, in OneDrive or SharePoint. According to Microsoft (pages read on 29 December 2026), the data must be formatted as a table in Excel (the button is called “Format as Table”), and a column or line chart shows nine series of figures at most, so nine colours. Be careful with large files: the app usually stops at the first 500 rows, 10,000 with a setting. If the file has more, a total calculated in the app would be wrong: I then have Excel calculate it, or I move the data to Dataverse, Microsoft’s database, with a paid licence for each person. For more advanced charts, those of Power BI, Microsoft’s analysis tool, can be displayed inside the app. Each reader then usually needs a Power BI Pro licence, at €12.10 per month excl. VAT, paid yearly (price in France).',
+      },
+      {
+        question: 'Can you build a tool in Power Apps for an accounting firm?',
+        answer:
+          'Yes. At Kodeva, between 2020 and 2022, I worked on an app in Power Apps for Initia and Prolib, an accounting firm in Rennes: internal charts, built from their own files. The same idea can be used to track fees, hours spent per client file or overdue invoices, from the Excel exports of your software. The data stays in your Microsoft space. If each person must only see their own client files, an Excel file does not work, because it is shared as a whole: the data then goes into Dataverse, with access rights for each person and a paid licence for each of them. An app costs €1,500 to €5,000 excl. VAT, paid once, and the first opinion is free, within 48 hours.',
       },
       {
         question: 'Who can take over an app in Power Apps when the person who made it has left?',
@@ -332,9 +353,9 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_EN: DibodevUpdateServic
           'When rows are missing, look at the searches first. If the data source cannot run a search itself, Power Apps works on the first 500 rows only (10,000 at most, with a setting), and the result can be incomplete. The warning shows in the design tool, where users do not see it. When the app is slow, Microsoft names three causes among others (pages read on 29 December 2026): too much data loaded at the start, too many calculations on opening, and a search run again for every row displayed. Depending on the case, a formula has to be rewritten, less data loaded, or the data kept elsewhere.',
       },
       {
-        question: 'What does the price depend on, and how much does it cost to take over an existing app?',
+        question: 'How much does an app in Power Apps cost, to build or to take over?',
         answer:
-          'A new app in Power Apps costs €2,500 to €7,000 excl. VAT. The price goes up with the number of screens, the rules (who approves, from what amount) and the old data to put in order. For an existing app, I do not give a price without having read through it: I need access, then you get the price before anything is changed. If Power Apps is not enough, a custom web app costs €5,000 to €15,000 excl. VAT. Microsoft licences are separate, and VAT is added (20% in France).',
+          'A new app in Power Apps costs €1,500 to €5,000 excl. VAT. The lowest price is for one form, the list it fills in and the access rights of each person. The price goes up with the number of screens, the rules (who approves, from what amount), the charts and the old data to put in order. For an existing app, I do not give a price without having read through it: I need access, then you get the price before anything is changed. If Power Apps is not enough, a custom web app costs €5,000 to €15,000 excl. VAT. Microsoft licences are separate, and VAT is added (20% in France).',
       },
       {
         question: 'Do we have to pay for licences on top of Microsoft 365?',

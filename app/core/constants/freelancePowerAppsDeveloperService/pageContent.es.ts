@@ -1,12 +1,12 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 import { NBSP } from '~/core/constants/typography'
 
-// Facts read on 29 December 2026 on the official pages of Microsoft (see `FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFICIAL_SOURCES`); the prices are those of the Power Apps comparison page, the Kodeva and PrePeers facts those of the about page.
+// Facts read on 29 December 2026 on the official pages of Microsoft (see `FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFICIAL_SOURCES`); the price of an app in Power Apps is set on this page, the other prices come from the custom business software and maintenance pages; the Prolib charts were described by the owner of the site on 29 December 2026, the other Kodeva and PrePeers facts are those of the about page.
 /** Spanish content of the freelance Power Apps developer service page. */
 export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
     title: 'Desarrollador Power Apps freelance en Francia y a distancia',
-    description: `Una aplicación de Power Apps para tu equipo, de 2.500 a 7.000${NBSP}€ sin IVA, o me hago cargo de la que dejó un compañero. Primera opinión gratis en 48${NBSP}h.`,
+    description: `Una aplicación de Power Apps para tu equipo, de 1.500 a 5.000${NBSP}€ sin IVA, o me hago cargo de la que dejó un compañero. Primera opinión gratis en 48${NBSP}h.`,
     serviceName:
       'Desarrollador Power Apps freelance: creación, recuperación y corrección de aplicaciones para empresas con Microsoft 365',
   },
@@ -22,7 +22,7 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
     titlePart1: 'Desarrollador Power Apps freelance ',
     titleHighlight1: 'para tu empresa',
     titlePart2: '',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, en Francia. Necesitas una aplicación de Power Apps y nadie en tu empresa tiene tiempo para construirla. O ya tienes una, y la persona que la hizo se ha ido. La construyo o me hago cargo de ella, a distancia.\n\nPrimera opinión gratuita en 48${NBSP}h, por correo. Una aplicación nueva cuesta de 2.500 a 7.000${NBSP}€ sin IVA, que se pagan una sola vez, con un presupuesto por opciones.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, en Francia. Necesitas una aplicación de Power Apps y nadie en tu empresa tiene tiempo para construirla. O ya tienes una, y la persona que la hizo se ha ido. La construyo o me hago cargo de ella, a distancia.\n\nPrimera opinión gratuita en 48${NBSP}h, por correo. Una aplicación nueva cuesta de 1.500 a 5.000${NBSP}€ sin IVA, que se pagan una sola vez, con un presupuesto por opciones.`,
     ctaText: 'Describir mi necesidad',
     secondaryCtaText: 'Ver los precios',
     reassurances: [
@@ -152,9 +152,9 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
       },
       {
         title: 'Aplicación de Power Apps',
-        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
+        price: `De 1.500 a 5.000${NBSP}€ sin IVA`,
         description:
-          'Las pantallas, las reglas de tu negocio y los permisos de cada persona. El precio depende del número de pantallas y de reglas. Se paga una sola vez.',
+          'El precio más bajo cubre un formulario y su lista. Calcula más con varias pantallas, validaciones o gráficos. Microsoft ya pone la página de acceso y el alojamiento, de ahí este precio. Se paga una sola vez.',
         isHighlighted: false,
       },
       {
@@ -238,6 +238,12 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
           'Una fórmula borrada, dos versiones del mismo archivo, una columna que todo el mundo puede ver. Los datos pasan a una lista pensada para compartirse, y cada persona tiene su pantalla.',
       },
       {
+        title: 'Gráficos a partir de tus archivos',
+        description:
+          'Contabilidad, ventas, horas: cada mes, alguien vuelve a abrir los archivos y rehace los mismos gráficos. La aplicación lee los archivos y muestra los gráficos al día en una pantalla.',
+        link: { label: '¿Tus cifras están en varios programas?', to: '/es/cuadro-de-mando-a-medida' },
+      },
+      {
         title: 'La aplicación de un compañero que se ha ido',
         description:
           'Se usa todos los días y ya nadie sabe cómo está hecha. La reviso, te digo qué hace y qué es frágil, y después decides.',
@@ -259,9 +265,14 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
         link: { label: 'El área de clientes a medida', to: '/es/area-de-clientes-a-medida' },
       },
       {
-        title: 'Lo que ya he hecho',
+        title: 'Ya lo he hecho para un despacho contable',
         description:
-          'En Kodeva, entre 2020 y 2022, trabajé con Power Apps para Initia y Prolib, un despacho contable de Rennes. Allí también desarrollé dos programas de gestión que siguen en producción: Stockpme para el stock y Gest-Time para las horas.',
+          'En Kodeva, entre 2020 y 2022, trabajé en una aplicación de Power Apps para Initia y Prolib, un despacho de Rennes. Se usaba dentro de Prolib: gráficos sobre la contabilidad y las cifras del despacho, creados a partir de sus archivos.',
+      },
+      {
+        title: 'Programas de gestión que siguen en producción',
+        description:
+          'En Kodeva también desarrollé Stockpme, para la gestión de stock, y Gest-Time, para el seguimiento de las horas. Son aplicaciones web. He trabajado con ambos, Power Apps y el desarrollo web, así que puedo decirte cuál te conviene.',
         link: { label: 'Ver los proyectos realizados', to: '/es/proyectos' },
       },
       {
@@ -321,12 +332,20 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
       {
         question:
           '¿Qué desarrollador Power Apps freelance puede crear una aplicación para nuestra empresa, y cuánto cuesta?',
-        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, puede crear una aplicación de Power Apps, o hacerse cargo de una que ya existe, para una empresa que tiene Microsoft${NBSP}365, a distancia, en toda Francia. En Kodeva, entre 2020 y 2022, trabajó con Power Apps para Initia y Prolib, un despacho contable de Rennes. Una aplicación nueva cuesta de 2.500 a 7.000${NBSP}€ sin IVA, que se pagan una sola vez, según el número de pantallas y de reglas. El mantenimiento, de 100 a 300${NBSP}€ sin IVA al mes, no es obligatorio. Su primera opinión es gratuita, en 48${NBSP}h, por correo.`,
+        answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, puede crear una aplicación de Power Apps, o hacerse cargo de una que ya existe, para una empresa que tiene Microsoft${NBSP}365, a distancia, en toda Francia. En Kodeva, entre 2020 y 2022, trabajó con Power Apps para Initia y Prolib, un despacho contable de Rennes. Una aplicación nueva cuesta de 1.500 a 5.000${NBSP}€ sin IVA, que se pagan una sola vez, según el número de pantallas y de reglas. El mantenimiento, de 100 a 300${NBSP}€ sin IVA al mes, no es obligatorio. Su primera opinión es gratuita, en 48${NBSP}h, por correo.`,
       },
       {
         question: '¿Ya has trabajado con Power Apps?',
         answer:
-          'Sí. En Kodeva, entre 2020 y 2022, trabajé con Power Apps para Initia y Prolib, un despacho contable de Rennes. Allí también desarrollé dos programas de gestión con .NET, una tecnología de Microsoft. Los dos siguen en producción: Stockpme para la gestión de stock, y Gest-Time para el seguimiento de las horas, que usa una base de datos SQL Server. Hoy, para la startup PrePeers, también trabajo con Azure, los servidores en línea de Microsoft.',
+          'Sí. En Kodeva, entre 2020 y 2022, trabajé en una aplicación de Power Apps para Initia y Prolib, un despacho contable de Rennes. Se usaba dentro de Prolib: creaba gráficos sobre la contabilidad y las cifras del despacho, a partir de sus archivos. En Kodeva también desarrollé dos programas de gestión con .NET, una tecnología de Microsoft. Los dos siguen en producción: Stockpme para la gestión de stock, y Gest-Time para el seguimiento de las horas, que usa una base de datos SQL Server. Hoy, para la startup PrePeers, también trabajo con Azure, los servidores en línea de Microsoft.',
+      },
+      {
+        question: '¿Se pueden hacer gráficos en Power Apps a partir de nuestros archivos de Excel?',
+        answer: `Sí. Power Apps tiene gráficos de columnas, de líneas y circulares, y lee un archivo de Excel guardado en línea, en OneDrive o SharePoint. Según Microsoft (páginas leídas el 29 de diciembre de 2026), los datos deben tener formato de tabla en Excel (el botón se llama «Dar formato como tabla»), y un gráfico de columnas o de líneas muestra nueve series de cifras como máximo, es decir, nueve colores. Cuidado con los archivos grandes: la aplicación suele quedarse en las 500 primeras filas, 10.000 con un ajuste. Si el archivo tiene más, un total calculado en la aplicación sería incorrecto: entonces lo calcula Excel, o paso los datos a Dataverse, la base de datos de Microsoft, con una licencia de pago por persona. Para gráficos más avanzados, los de Power BI, la herramienta de análisis de Microsoft, pueden mostrarse dentro de la aplicación. En ese caso, cada lector suele necesitar una licencia Power BI Pro, a 12,10${NBSP}€ sin IVA al mes, con pago anual (precio en Francia).`,
+      },
+      {
+        question: '¿Puedes crear una herramienta en Power Apps para un despacho contable?',
+        answer: `Sí. En Kodeva, entre 2020 y 2022, trabajé en una aplicación de Power Apps para Initia y Prolib, un despacho contable de Rennes: gráficos internos, creados a partir de sus archivos. La misma idea puede servir para seguir los honorarios, las horas dedicadas a cada cliente o las facturas atrasadas, a partir de las exportaciones a Excel de tu programa. Los datos se quedan en tu espacio de Microsoft. Si cada persona solo debe ver sus propios expedientes, un archivo de Excel no sirve, porque se comparte entero: los datos van entonces a Dataverse, con permisos por persona y una licencia de pago para cada una. Una aplicación cuesta de 1.500 a 5.000${NBSP}€ sin IVA, que se pagan una sola vez, y la primera opinión es gratuita, en 48${NBSP}h.`,
       },
       {
         question: '¿Quién puede hacerse cargo de una aplicación de Power Apps cuando su creador se ha ido?',
@@ -339,8 +358,8 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_PAGE_ES: DibodevUpdateServic
           'Cuando faltan filas, mira primero las búsquedas. Si la fuente de datos no sabe hacer una búsqueda por sí misma, Power Apps trabaja solo con las 500 primeras filas (10.000 como máximo, con un ajuste), y el resultado puede ser incompleto. El aviso aparece en la herramienta de creación, donde el usuario no lo ve. Cuando la aplicación es lenta, Microsoft cita, entre otras, tres causas (páginas leídas el 29 de diciembre de 2026): demasiados datos cargados al principio, demasiados cálculos al abrir y una búsqueda que se repite para cada fila que se muestra. Según el caso, hay que reescribir una fórmula, cargar menos datos o guardarlos en otro sitio.',
       },
       {
-        question: '¿De qué depende el precio, y cuánto cuesta recuperar una aplicación que ya existe?',
-        answer: `Una aplicación nueva de Power Apps cuesta de 2.500 a 7.000${NBSP}€ sin IVA. El precio sube con el número de pantallas, con las reglas (quién valida, a partir de qué importe) y con los datos antiguos que hay que ordenar. Para una aplicación que ya existe, no doy un precio sin haberla revisado: necesito un acceso, y después recibes el precio antes de cualquier cambio. Si Power Apps no basta, una aplicación web a medida cuesta de 5.000 a 15.000${NBSP}€ sin IVA. Las licencias de Microsoft van aparte, y se añade el IVA (20${NBSP}% en Francia).`,
+        question: '¿Cuánto cuesta crear una aplicación de Power Apps, o hacerse cargo de una que ya existe?',
+        answer: `Una aplicación nueva de Power Apps cuesta de 1.500 a 5.000${NBSP}€ sin IVA. El precio más bajo es para un formulario, la lista que rellena y los permisos de cada persona. El precio sube con el número de pantallas, con las reglas (quién valida, a partir de qué importe), con los gráficos y con los datos antiguos que hay que ordenar. Para una aplicación que ya existe, no doy un precio sin haberla revisado: necesito un acceso, y después recibes el precio antes de cualquier cambio. Si Power Apps no basta, una aplicación web a medida cuesta de 5.000 a 15.000${NBSP}€ sin IVA. Las licencias de Microsoft van aparte, y se añade el IVA (20${NBSP}% en Francia).`,
       },
       {
         question: `¿Hay que pagar licencias además de Microsoft${NBSP}365?`,

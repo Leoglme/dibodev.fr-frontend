@@ -133,6 +133,17 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
           'The balance expected at the end of the month and the invoices that are slow to be paid sit in invoicing and accounting. Nobody looks at them together. The dashboard puts them side by side, with the list of late customers.',
       },
       {
+        title: 'Your figures arrive in Excel files',
+        description:
+          'An export of the accounts, a sales tracker, a timesheet: every month, someone opens the files and redraws the same charts. You drop in the new file, and the dashboard updates the charts.',
+        link: { label: 'With Microsoft 365: an app in Power Apps', to: '/en/freelance-power-apps-developer' },
+      },
+      {
+        title: 'Already done for an accounting firm',
+        description:
+          'At Kodeva, between 2020 and 2022, I worked on an app in Power Apps for Initia and Prolib, a firm in Rennes: charts on the firm’s accounts and figures, built from their own files.',
+      },
+      {
         title: 'What I have already built',
         description:
           'Gest-Time tracks working time, with timesheets, hours per worksite and real-time reporting. Stockpme tracks inventory movements and turns them into statistics. I worked on Izidoor, a booking software whose back office handles scheduling, payments and invoicing, adopted by around thirty organisations. Three business applications I created are still in production in small and medium businesses.',
@@ -150,7 +161,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_EN: DibodevUpdateServicePageContent
         isOutOfScope: true,
       },
       {
-        title: 'Not for: large groups, or accounting',
+        title: 'Not for: large groups, or bookkeeping',
         description:
           'A large group that already has a management control team and an analytics tool in place does not need me. And the dashboard shows management figures: it replaces neither your accountant nor your tax return.',
         isOutOfScope: true,

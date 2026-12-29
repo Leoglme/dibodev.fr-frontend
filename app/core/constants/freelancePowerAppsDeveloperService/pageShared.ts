@@ -20,13 +20,14 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_CONTACT_QUERY: LocationQuery
 export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_TYPES: string[] = [
   'Freelance Power Apps development',
   'Canvas app development in Microsoft 365',
+  'Charts built from Excel files in Power Apps',
   'Takeover of an existing Power Apps app',
   'Correction of a slow Power Apps app',
   'Power Apps app maintenance',
 ]
 
 /** Starting prices of the JSON-LD offers in euros, in the order of the cards of the page (0 = free first opinion). */
-export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFER_PRICES_EUR: number[] = [0, 2500, 5000, 100]
+export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFER_PRICES_EUR: number[] = [0, 1500, 5000, 100]
 
 /** Articles listed at the bottom of the page; the untranslated or unpublished ones are left out automatically. */
 export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_RELATED_ARTICLE_SLUGS: string[] = [
@@ -59,6 +60,13 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_RELATED_ARTICLE_SLUGS: strin
  *
  * Licences:
  * Microsoft 365 service description ("Power Apps for Microsoft 365" included in Business Basic, Standard and Premium, E1, E3, E5 and F3, not in F1), licensing overview (rights meant for Microsoft 365 data and standard connectors), licensing FAQ (a standalone licence is needed by every user of an app that runs on Dataverse or uses a premium connector), list of premium connectors (SAP, SQL Server, Dataverse; SharePoint and Excel Online are not on it).
+ *
+ * Charts:
+ * creating an app from Excel data (the file must be kept online and its data formatted as a table);
+ * column and line chart controls (nine series at most) and pie chart control;
+ * Dataverse connection (sums and averages are calculated by the database, over 50,000 rows at most; with Excel only the first rows count, see the delegation overview);
+ * Power BI tile control (a Power BI dashboard inside an app, to be shared with its readers as well) and its licensing page (each reader needs Power BI Pro or Premium Per User, unless the report is kept on a Premium capacity);
+ * French Power BI pricing page (Pro: €12.10 excl. VAT per user per month, paid yearly).
  *
  * Accounts, owners and versions:
  * inviting guests (a guest can create apps once the administrator has set guest access to the most inclusive level, turned on `enableGuestsToMake` and given the Environment Maker role; a licence is needed to build with Dataverse), tenant settings (`enableGuestsToMake` is false by default) and guest access to Dataverse (restricted at first in new environments);
@@ -103,4 +111,11 @@ export const FREELANCE_POWER_APPS_DEVELOPER_SERVICE_OFFICIAL_SOURCES: string[] =
   'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/fast-app-page-load',
   'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/optimized-query-data-patterns',
   'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/small-data-payloads',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections/connection-excel',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-column-line-chart',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-pie-chart',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections/connection-common-data-service',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-power-bi-tile',
+  'https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-embed-secure',
+  'https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing',
 ]

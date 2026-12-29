@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 import { NBSP } from '~/core/constants/typography'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 29 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_ES: DibodevPricingPageContent = {
   numberLocale: 'es-ES',
   meta: {
     title: 'Tarifas 2027 de un desarrollador freelance: web, software, IA',
-    description: `Todos los precios de Léo Guillaume (Dibodev) a 28 de diciembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
+    description: `Todos los precios de Léo Guillaume (Dibodev) a 29 de diciembre de 2026: de 90${NBSP}€ por un correo en Gmail a 15.000${NBSP}€ por un software a medida. Presupuesto gratis.`,
     serviceName:
       'Creación de páginas web, software a medida y automatizaciones con IA, actualizaciones y recuperación de proyectos',
   },
@@ -212,6 +212,15 @@ export const PRICING_PAGE_ES: DibodevPricingPageContent = {
             price: `De 2500 a 7000${NBSP}€ sin IVA`,
             priceCondition: 'Se paga una sola vez, según lo que permitan tus dos programas.',
             linkLabel: 'La oferta para conectar dos programas',
+          },
+          {
+            id: 'powerAppsApp',
+            name: 'Aplicación de Power Apps, en tu Microsoft 365',
+            coverage:
+              'Un formulario, un seguimiento de equipo o gráficos a partir de tus archivos, con los permisos de cada persona. La aplicación se crea en el espacio de Microsoft de tu empresa.',
+            price: `De 1.500 a 5.000${NBSP}€ sin IVA`,
+            priceCondition: 'Se paga una sola vez, licencias de Microsoft aparte.',
+            linkLabel: 'La oferta de desarrollador Power Apps',
           },
         ],
       },

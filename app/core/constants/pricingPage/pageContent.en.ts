@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 29 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_EN: DibodevPricingPageContent = {
   numberLocale: 'en-GB',
   meta: {
     title: 'Freelance developer prices 2027: websites, software, AI',
     description:
-      'All the prices of Léo Guillaume (Dibodev) on 28 December 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
+      'All the prices of Léo Guillaume (Dibodev) on 29 December 2026: from €90 for a Gmail business address to €15,000 for custom business software. Free quote.',
     serviceName: 'Websites, custom software and AI automation, updates and takeovers of existing projects',
   },
   breadcrumbLabel: 'Pricing',
@@ -210,6 +210,15 @@ export const PRICING_PAGE_EN: DibodevPricingPageContent = {
             price: '€2,500 to €7,000 excl. VAT',
             priceCondition: 'Paid once, depending on what your two tools allow.',
             linkLabel: 'The offer to connect two software tools',
+          },
+          {
+            id: 'powerAppsApp',
+            name: 'App in Power Apps, in your Microsoft 365',
+            coverage:
+              'A form, team tracking or charts built from your files, with access rights for each person. The app is created in your company’s Microsoft space.',
+            price: '€1,500 to €5,000 excl. VAT',
+            priceCondition: 'Paid once, Microsoft licences not included.',
+            linkLabel: 'The Power Apps developer offer',
           },
         ],
       },

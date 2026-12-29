@@ -1,7 +1,7 @@
 import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdateServicePage'
 import { NBSP } from '~/core/constants/typography'
 
-// Facts read on 29 December 2026 on the official pages of Microsoft (see `POWER_APPS_COMPARISON_OFFICIAL_SOURCES`, which also details the licence calculation); the prices of Dibodev come from the custom business software, software integration and maintenance pages of the site.
+// Facts read on 29 December 2026 on the official pages of Microsoft (see `POWER_APPS_COMPARISON_OFFICIAL_SOURCES`, which also details the licence calculation); the price of an app in Power Apps comes from the freelance Power Apps developer page, the other prices of Dibodev from the custom business software, software integration and maintenance pages.
 /** Spanish content of the Power Apps or custom web app comparison page. */
 export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
   meta: {
@@ -22,7 +22,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
     titlePart1: '¿Power Apps o ',
     titleHighlight1: 'aplicación web a medida',
     titlePart2: '?',
-    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, en Francia. Tu archivo de Excel compartido pesa demasiado y te aconsejan Power Apps, la herramienta de Microsoft para crear aplicaciones. Suele ser una buena elección para un seguimiento sencillo, y a veces basta con un Excel mejor organizado.\n\nPuedo hacer cualquiera de las dos, así que te diré con franqueza cuál elegir. Primera opinión gratuita en 48${NBSP}h, por correo. Calcula de 2.500 a 7.000${NBSP}€ sin IVA para una aplicación de Power Apps y de 5.000 a 15.000${NBSP}€ sin IVA para una aplicación web a medida.`,
+    description: `Soy Léo Guillaume, desarrollador freelance cerca de Rennes, en Francia. Tu archivo de Excel compartido pesa demasiado y te aconsejan Power Apps, la herramienta de Microsoft para crear aplicaciones. Suele ser una buena elección para un seguimiento sencillo, y a veces basta con un Excel mejor organizado.\n\nPuedo hacer cualquiera de las dos, así que te diré con franqueza cuál elegir. Primera opinión gratuita en 48${NBSP}h, por correo. Calcula de 1.500 a 5.000${NBSP}€ sin IVA para una aplicación de Power Apps y de 5.000 a 15.000${NBSP}€ sin IVA para una aplicación web a medida.`,
     ctaText: 'Describir nuestro Excel',
     secondaryCtaText: 'Ver la comparación',
     reassurances: [
@@ -60,7 +60,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
           { state: 'yes', text: 'Ninguno: el archivo y Excel ya están ahí.' },
           {
             state: 'partial',
-            text: `Nada si la construye un compañero. Si la hago yo, de 2.500 a 7.000${NBSP}€ sin IVA, que se pagan una sola vez.`,
+            text: `Nada si la construye un compañero. Si la hago yo, de 1.500 a 5.000${NBSP}€ sin IVA, que se pagan una sola vez.`,
           },
           { state: 'no', text: `De 5.000 a 15.000${NBSP}€ sin IVA, que se pagan una sola vez.` },
         ],
@@ -184,7 +184,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         title: 'Aplicación de Power Apps',
-        price: `De 2.500 a 7.000${NBSP}€ sin IVA`,
+        price: `De 1.500 a 5.000${NBSP}€ sin IVA`,
         description:
           'La construyo en tu espacio de Microsoft, y ahí se queda. El precio depende del número de pantallas y de reglas. Se paga una sola vez, licencias de Microsoft aparte.',
         isHighlighted: false,
@@ -210,7 +210,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
     notes: [
       `Para las licencias he contado 17,30${NBSP}€ sin IVA por persona y mes, con pago anual (precio público en la web francesa de Microsoft, leída el 29 de diciembre de 2026). Para la aplicación a medida, su precio y 36 meses de mantenimiento.`,
       'Muchos usos sencillos no necesitan estas licencias. Y para una sola aplicación, Microsoft también ofrece un pago por uso (hace falta una suscripción de Azure; precio leído el mismo día): 10 dólares al mes por cada persona que la abre. En tres años son 7.200 dólares para 20 personas, y entonces Power Apps sale más barato; para 50 son 18.000 dólares, y las dos opciones son comparables.',
-      `Las licencias no incluyen el trabajo: un compañero dedica tiempo a construir la aplicación y a ocuparse de ella, o sumas mi precio, de 2.500 a 7.000${NBSP}€ sin IVA. Si bastan los derechos ya incluidos en Microsoft${NBSP}365, no hay ninguna licencia que añadir.`,
+      `Las licencias no incluyen el trabajo: un compañero dedica tiempo a construir la aplicación y a ocuparse de ella, o sumas mi precio, de 1.500 a 5.000${NBSP}€ sin IVA. Si bastan los derechos ya incluidos en Microsoft${NBSP}365, no hay ninguna licencia que añadir.`,
       'Microsoft, Excel, SharePoint y Power Apps son marcas de Microsoft; SAP es una marca de SAP SE. Dibodev no es socio de estas empresas ni está afiliado a ellas.',
       `Precios sin IVA (20${NBSP}% en Francia). Trabajo a distancia, en toda Francia.`,
     ],
@@ -315,7 +315,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         title: 'Lo que ya he construido',
         description:
-          'En Kodeva, entre 2020 y 2022, trabajé con Power Apps para Initia y Prolib, un despacho contable de Rennes. En cuanto a aplicaciones web: Stockpme, la gestión de stock con etiquetas QR, y Gest-Time, el seguimiento de las horas por obra.',
+          'En Kodeva, entre 2020 y 2022, trabajé en una aplicación de Power Apps para Initia y Prolib, un despacho contable de Rennes. Creaba gráficos a partir de sus archivos. En cuanto a aplicaciones web: Stockpme, la gestión de stock con etiquetas QR, y Gest-Time, el seguimiento de las horas por obra.',
         link: { label: 'Ver los proyectos realizados', to: '/es/proyectos' },
       },
       {
@@ -375,7 +375,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
     questions: [
       {
         question: 'Power Apps o aplicación web a medida para reemplazar un archivo de Excel compartido: ¿qué elegir?',
-        answer: `Basta con Power Apps si todo el mundo tiene ya Microsoft${NBSP}365, si un formulario o una lista cubre la necesidad, si los datos están en SharePoint y si un compañero puede construir la aplicación y ocuparse de ella. Basta con un archivo de Excel compartido para un solo equipo y pocas reglas, una vez guardado en OneDrive o SharePoint. Una aplicación web a medida conviene cuando hay muchas reglas de negocio, cuando la usan muchas personas o personas ajenas a la empresa, o cuando no quieres pagar por usuario. Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, hace las dos a distancia, en toda Francia: una aplicación de Power Apps, de 2.500 a 7.000${NBSP}€ sin IVA, y una aplicación web a medida, de 5.000 a 15.000${NBSP}€ sin IVA. Su primera opinión es gratuita, en 48${NBSP}h, por correo, y te dice cuál elegir.`,
+        answer: `Basta con Power Apps si todo el mundo tiene ya Microsoft${NBSP}365, si un formulario o una lista cubre la necesidad, si los datos están en SharePoint y si un compañero puede construir la aplicación y ocuparse de ella. Basta con un archivo de Excel compartido para un solo equipo y pocas reglas, una vez guardado en OneDrive o SharePoint. Una aplicación web a medida conviene cuando hay muchas reglas de negocio, cuando la usan muchas personas o personas ajenas a la empresa, o cuando no quieres pagar por usuario. Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, en Francia, hace las dos a distancia, en toda Francia: una aplicación de Power Apps, de 1.500 a 5.000${NBSP}€ sin IVA, y una aplicación web a medida, de 5.000 a 15.000${NBSP}€ sin IVA. Su primera opinión es gratuita, en 48${NBSP}h, por correo, y te dice cuál elegir.`,
       },
       {
         question: 'Nuestro archivo de Excel compartido se alimenta de SAP: ¿se puede conectar Power Apps con SAP?',
@@ -389,6 +389,10 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
       {
         question: '¿Cuánto cuesta Power Apps para 20 personas?',
         answer: `Nada aparte de las suscripciones que ya pagas, si la aplicación se queda en Microsoft${NBSP}365 y los conectores estándar. Con la licencia Premium, a 17,30${NBSP}€ sin IVA por persona y mes con pago anual en Francia, 20 personas cuestan 4.152${NBSP}€ al año sin IVA, es decir, 12.456${NBSP}€ en tres años. Para 10 personas, calcula 2.076${NBSP}€ al año sin IVA, y para 50, 10.380${NBSP}€ al año. Para una sola aplicación, el pago por uso cuesta menos (hace falta una suscripción de Azure): 10 dólares al mes por cada persona que la abre, es decir, 2.400 dólares al año para 20 personas. Estos precios públicos se leyeron en las páginas de Microsoft el 29 de diciembre de 2026. Añade el trabajo de construir la aplicación y ocuparse de ella.`,
+      },
+      {
+        question: '¿Power Apps o Power BI para un cuadro de mando?',
+        answer: `Power BI si sobre todo quieres consultar cifras en detalle. Power Apps si también tienes que introducirlas, o si bastan unos gráficos sencillos. Power BI es la herramienta de análisis de Microsoft. Power Apps sirve para crear una aplicación: se introducen datos, se corrigen y se validan, con gráficos sencillos al lado. Los dos se combinan: los gráficos de Power BI pueden mostrarse dentro de una aplicación de Power Apps. En cuanto al precio (sitio francés de Microsoft, leído el 29 de diciembre de 2026), una licencia Power BI Pro cuesta 12,10${NBSP}€ sin IVA por persona y mes, con pago anual, y cada lector suele necesitar la suya. Si no quieres pagar por persona, un cuadro de mando a medida conectado a uno o dos programas cuesta de 2.500 a 7.000${NBSP}€ sin IVA, que se pagan una sola vez.`,
       },
       {
         question: '¿Se puede empezar con Power Apps y pasar a una aplicación a medida más tarde?',
@@ -406,7 +410,7 @@ export const POWER_APPS_COMPARISON_PAGE_ES: DibodevUpdateServicePageContent = {
       },
       {
         question: '¿Cuánto cuesta una aplicación web a medida para reemplazar un archivo de Excel compartido?',
-        answer: `De 5.000 a 15.000${NBSP}€ sin IVA para la mayoría de las herramientas, que se pagan una sola vez, y después de 100 a 300${NBSP}€ sin IVA al mes de mantenimiento si lo quieres. El precio depende del número de pantallas, de reglas y de archivos que importar, sin precio por persona. Cuando basta con Power Apps, una aplicación de Power Apps cuesta de 2.500 a 7.000${NBSP}€ sin IVA, licencias aparte. La primera opinión es gratuita, en 48${NBSP}h, y después recibes un presupuesto por opciones: no se desarrolla nada antes de tu acuerdo sobre un precio. Precios sin IVA (20${NBSP}% en Francia).`,
+        answer: `De 5.000 a 15.000${NBSP}€ sin IVA para la mayoría de las herramientas, que se pagan una sola vez, y después de 100 a 300${NBSP}€ sin IVA al mes de mantenimiento si lo quieres. El precio depende del número de pantallas, de reglas y de archivos que importar, sin precio por persona. Cuando basta con Power Apps, una aplicación de Power Apps cuesta de 1.500 a 5.000${NBSP}€ sin IVA, licencias aparte. La primera opinión es gratuita, en 48${NBSP}h, y después recibes un presupuesto por opciones: no se desarrolla nada antes de tu acuerdo sobre un precio. Precios sin IVA (20${NBSP}% en Francia).`,
       },
       {
         question: '¿Trabajas a distancia?',

@@ -136,6 +136,20 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
           'El saldo previsto a final de mes y las facturas que tardan en cobrarse están en la facturación y en la contabilidad. Nadie las mira juntas. El cuadro de mando las pone una frente a otra, con la lista de clientes que pagan tarde.',
       },
       {
+        title: 'Tus cifras llegan en archivos de Excel',
+        description:
+          'Una exportación de la contabilidad, un seguimiento de ventas, un registro de horas: cada mes, alguien abre los archivos y rehace los mismos gráficos. Subes el archivo nuevo y el cuadro de mando actualiza los gráficos.',
+        link: {
+          label: 'Con Microsoft 365: una aplicación de Power Apps',
+          to: '/es/desarrollador-power-apps-freelance',
+        },
+      },
+      {
+        title: 'Ya lo he hecho para un despacho contable',
+        description:
+          'En Kodeva, entre 2020 y 2022, trabajé en una aplicación de Power Apps para Initia y Prolib, un despacho de Rennes: gráficos sobre la contabilidad y las cifras del despacho, creados a partir de sus archivos.',
+      },
+      {
         title: 'Lo que ya he construido',
         description:
           'Gest-Time sigue el tiempo de trabajo, con hojas de horas, las horas por obra y un informe en tiempo real. Stockpme sigue los movimientos de inventario y saca estadísticas de ellos. He trabajado en Izidoor, un programa de reservas cuyo back-office gestiona la agenda, los pagos y la facturación, adoptado por una treintena de organizaciones. Tres aplicaciones de gestión que creé siguen en producción en pymes.',
@@ -153,7 +167,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_ES: DibodevUpdateServicePageContent
         isOutOfScope: true,
       },
       {
-        title: 'No es para: los grandes grupos ni la contabilidad',
+        title: 'No es para: los grandes grupos ni para llevar las cuentas',
         description:
           'Un gran grupo que ya tiene un equipo de control de gestión y una herramienta de análisis en marcha no me necesita. Y el cuadro de mando muestra cifras de gestión: no sustituye ni a tu gestor contable ni las declaraciones fiscales.',
         isOutOfScope: true,

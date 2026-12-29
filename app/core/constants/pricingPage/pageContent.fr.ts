@@ -1,13 +1,13 @@
 import type { DibodevPricingPageContent } from '~/core/types/DibodevPricingPage'
 import { NBSP } from '~/core/constants/typography'
 
-// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 21 December 2026.
+// Every amount is copied from the page that publishes it (see `PRICING_PAGE_LINE_SOURCES`), read again on 29 December 2026.
 // The barometer medians are the ones written in `public/llms.txt`.
 export const PRICING_PAGE_FR: DibodevPricingPageContent = {
   numberLocale: 'fr-FR',
   meta: {
     title: `Tarifs 2027 d’un développeur freelance${NBSP}: site, logiciel, IA`,
-    description: `Tous les prix HT de Léo Guillaume (Dibodev) au 28 décembre 2026${NBSP}: de 90${NBSP}€ pour une adresse Gmail à 15${NBSP}000${NBSP}€ pour une application métier. Devis gratuit.`,
+    description: `Tous les prix HT de Léo Guillaume (Dibodev) au 29 décembre 2026${NBSP}: de 90${NBSP}€ pour une adresse Gmail à 15${NBSP}000${NBSP}€ pour une application métier. Devis gratuit.`,
     serviceName: 'Création de sites, de logiciels et d’automatisations IA, mises à jour et reprises de projets',
   },
   breadcrumbLabel: 'Tarifs',
@@ -204,6 +204,15 @@ export const PRICING_PAGE_FR: DibodevPricingPageContent = {
             price: `De 2${NBSP}500 à 7${NBSP}000${NBSP}€ HT`,
             priceCondition: 'Payé une seule fois, selon ce que vos deux logiciels permettent.',
             linkLabel: 'L’offre pour relier deux logiciels',
+          },
+          {
+            id: 'powerAppsApp',
+            name: `Application Power Apps, dans votre Microsoft${NBSP}365`,
+            coverage:
+              'Un formulaire, un suivi d’équipe ou des graphiques à partir de vos fichiers, avec les droits de chacun. L’application est créée dans l’espace Microsoft de votre entreprise.',
+            price: `De 1${NBSP}500 à 5${NBSP}000${NBSP}€ HT`,
+            priceCondition: 'Payée une seule fois, licences Microsoft à part.',
+            linkLabel: 'L’offre développeur Power Apps',
           },
         ],
       },

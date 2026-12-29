@@ -27,7 +27,7 @@ export const POWER_APPS_COMPARISON_SERVICE_TYPES: string[] = [
 ]
 
 /** Starting prices of the JSON-LD offers in euros, in the order of the cards of the page (0 = free first opinion). */
-export const POWER_APPS_COMPARISON_OFFER_PRICES_EUR: number[] = [0, 2500, 5000, 100]
+export const POWER_APPS_COMPARISON_OFFER_PRICES_EUR: number[] = [0, 1500, 5000, 100]
 
 /** Articles listed at the bottom of the page; the untranslated or unpublished ones are left out automatically. */
 export const POWER_APPS_COMPARISON_RELATED_ARTICLE_SLUGS: string[] = [
@@ -58,7 +58,8 @@ export const POWER_APPS_COMPARISON_RELATED_ARTICLE_SLUGS: string[] = [
  * cleanup of environments (subscription expired: e-mails to the administrators, then the environments are disabled and deleted);
  * export and import of canvas apps (from one Power Apps environment to another);
  * Excel: co-authoring (Microsoft 365 subscription, file in OneDrive or SharePoint Online), show changes (who, what, when, over the past 365 days), protection (sheet protection "is not intended as a security feature"), limits (1,048,576 rows per sheet);
- * external sharing in SharePoint and OneDrive (a file can be shared with people outside the organisation when the company allows it).
+ * external sharing in SharePoint and OneDrive (a file can be shared with people outside the organisation when the company allows it);
+ * Power BI: Power Apps visual page (Power BI for insights and decisions, Power Apps for apps connected to business data), Power BI tile control (a dashboard inside an app), sharing page (readers need a Pro or Premium Per User licence too, unless the content is on a Premium capacity) and French pricing page (Pro: €12.10 excl. VAT per user per month, paid yearly).
  *
  * Licence costs shown on the page, excl. VAT: €17.30 × 12 = €207.60 per user per year.
  * 10 people: €2,076 a year, €6,228 over three years; 20 people: €4,152 and €12,456; 50 people: €10,380 and €31,140.
@@ -89,4 +90,8 @@ export const POWER_APPS_COMPARISON_OFFICIAL_SOURCES: string[] = [
   'https://support.microsoft.com/en-us/excel/protection-and-security-in-excel',
   'https://support.microsoft.com/en-us/excel/excel-specifications-and-limits',
   'https://learn.microsoft.com/en-us/sharepoint/external-sharing-overview',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/powerapps-custom-visual',
+  'https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-power-bi-tile',
+  'https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-share-dashboards',
+  'https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing',
 ]

@@ -23,6 +23,7 @@ export type DibodevPricingLineId =
   | 'mobileApp'
   | 'businessSoftware'
   | 'softwareAddOn'
+  | 'powerAppsApp'
   | 'aiAutomation'
   | 'takeoverFirstOpinion'
   | 'takeoverWebsiteUpdate'

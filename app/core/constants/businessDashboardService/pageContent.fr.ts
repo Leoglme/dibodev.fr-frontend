@@ -131,6 +131,18 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
           'Le solde attendu en fin de mois et les factures qui tardent à être payées sont dans la facturation et la comptabilité. Personne ne les regarde ensemble. Le tableau de bord les met en face, avec la liste des clients en retard.',
       },
       {
+        title: 'Vos chiffres arrivent dans des fichiers Excel',
+        description: `Un export de la comptabilité, un suivi des ventes, un relevé d’heures${NBSP}: chaque mois, quelqu’un ouvre les fichiers et refait les mêmes graphiques. Vous déposez le nouveau fichier, et le tableau de bord met les graphiques à jour.`,
+        link: {
+          label: `Avec Microsoft${NBSP}365${NBSP}: une application Power Apps`,
+          to: '/developpeur-power-apps-freelance',
+        },
+      },
+      {
+        title: 'Déjà fait pour un cabinet d’expertise comptable',
+        description: `Chez Kodeva, entre 2020 et 2022, j’ai travaillé sur une application Power Apps pour Initia et Prolib, un cabinet rennais${NBSP}: des graphiques sur la comptabilité et les chiffres du cabinet, construits à partir de leurs fichiers.`,
+      },
+      {
         title: 'Ce que j’ai déjà construit',
         description:
           'Gest-Time suit le temps de travail, avec des feuilles de temps, les heures par chantier et un reporting en temps réel. Stockpme suit les mouvements d’inventaire et en tire des statistiques. J’ai travaillé sur Izidoor, un logiciel de réservation dont le back-office gère le planning, les paiements et la facturation, adopté par une trentaine de structures. Trois applications métier que j’ai créées sont toujours en production chez des TPE et PME.',
@@ -148,7 +160,7 @@ export const BUSINESS_DASHBOARD_SERVICE_PAGE_FR: DibodevUpdateServicePageContent
         isOutOfScope: true,
       },
       {
-        title: `Pas fait pour${NBSP}: les grands groupes ni la comptabilité`,
+        title: `Pas fait pour${NBSP}: les grands groupes ni la tenue des comptes`,
         description: `Un grand groupe qui a déjà une équipe de contrôle de gestion et un outil d’analyse en place n’a pas besoin de moi. Et le tableau de bord montre des chiffres de gestion${NBSP}: il ne remplace ni votre expert-comptable, ni la liasse fiscale.`,
         isOutOfScope: true,
       },
