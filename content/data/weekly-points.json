@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "points": [
     {
       "id": "S1",
@@ -3785,7 +3785,8 @@
         "Les IA ont lu 454 pages du site pour répondre à quelqu’un (179 la semaine d’avant, 195 attendues).",
         "Trois objectifs manqués, pendant la semaine de Noël : 283 téléchargements pour 330, 9 tests lancés pour 12, 23 visites venues d’une IA pour 45.",
         "Test auprès des IA : Dibodev nommé dans 10 réponses sur 36 (7 la semaine d’avant, 9 attendues). Les trois assistants répondent maintenant juste à « Dibodev est-il fiable ? ». Aucun ne sait confirmer l’assurance professionnelle.",
-        "Les seize pages « une question d’acheteur » du 20 décembre restent sous leurs seuils : 1 question sur 8 et 3 sur 11 sur ChatGPT, 194 impressions Google à elles toutes, aucune demande."
+        "Les seize pages « une question d’acheteur » du 20 décembre restent sous leurs seuils : 1 question sur 8 et 3 sur 11 sur ChatGPT, 194 impressions Google à elles toutes, aucune demande.",
+        "Les 28 et 29 décembre, 28 pages de plus sont en ligne, chacune dans les trois langues : les jours fériés, les vacances scolaires et le test « Quelle IA » dans la nuit du 27, puis les 25 pages datées dans la liste des actions. Elles sont rangées dans ce point ; leurs effets se liront au point S19."
       ],
       "doneItems": [
         {
@@ -3866,7 +3867,76 @@
         {
           "kind": "action",
           "title": "Tableau de bord : une page de statistiques des points hebdo",
-          "detail": "Le tableau du point avec chaque objectif, douze graphiques du premier au dernier point avec l’objectif suivant, et la liste des pages créées à chaque point avec leurs impressions et leurs clics dans Google."
+          "detail": "Le tableau du point avec chaque objectif, ChatGPT suivi à côté de Google et de Bing, douze graphiques du premier au dernier point avec l’objectif suivant, et la liste des pages créées à chaque point avec leurs impressions et leurs clics dans Google."
+        },
+        {
+          "kind": "page",
+          "title": "28 décembre : cinq pages « une question d’acheteur »",
+          "detail": "Suivi des publications des revendeurs, maquette faite avec une IA, application pour un CSE, réservation de salles, application pour les bénévoles d’une association. Dans les trois langues.",
+          "url": "https://dibodev.fr/application-cse-sur-mesure"
+        },
+        {
+          "kind": "page",
+          "title": "28 décembre : numéros de semaine 2027",
+          "detail": "Troisième page de dates, après les jours fériés et les vacances scolaires. Dans les trois langues.",
+          "url": "https://dibodev.fr/numeros-de-semaine-2027"
+        },
+        {
+          "kind": "page",
+          "title": "28 décembre : deux pages « 2027 » pour les entreprises",
+          "detail": "Ce qui change en 2027 pour un site et des logiciels, avec treize échéances datées, et les dates des soldes pour un commerçant. Dans les trois langues.",
+          "url": "https://dibodev.fr/echeances-numeriques-2027"
+        },
+        {
+          "kind": "page",
+          "title": "28 décembre : six pages « place du prospect »",
+          "detail": "Trois sujets larges : SaaS et première version, développeur IA freelance, refonte de site. Trois sujets de niche : logiciel Windows et Mac, paiement en ligne, remplacer Airtable ou Bubble. Dans les trois langues.",
+          "url": "https://dibodev.fr/developpeur-ia-freelance"
+        },
+        {
+          "kind": "page",
+          "title": "28 décembre : quatre pages là où le site était absent",
+          "detail": "CRM sur mesure, automatisations avec n8n ou Make, WhatsApp Business relié à un logiciel, pass numérique avec QR code. Dans les trois langues.",
+          "url": "https://dibodev.fr/crm-sur-mesure-petite-entreprise"
+        },
+        {
+          "kind": "page",
+          "title": "29 décembre : un outil web à côté du logiciel d’entreprise",
+          "detail": "Cinq pages : à partir des exports SAP, à partir des exports Sage ou EBP, développeur Power Apps, Power Apps ou application sur mesure, remplacer une application WinDev. Dans les trois langues.",
+          "url": "https://dibodev.fr/outil-web-a-partir-export-sap"
+        },
+        {
+          "kind": "page",
+          "title": "29 décembre : deux outils gratuits pour Excel",
+          "detail": "L’aperçu d’un fichier Excel transformé en application web, et le test des macros qui dépendent de VBScript, que Microsoft désactive en 2027. Le fichier reste dans le navigateur. Dans les trois langues.",
+          "url": "https://dibodev.fr/outils/transformer-excel-en-application-web"
+        },
+        {
+          "kind": "update",
+          "title": "Prix affichés hors taxes sur tout le site",
+          "detail": "« HT » sur chaque prix, le montant TTC à côté des petits forfaits, le numéro de TVA aux mentions légales, six articles corrigés. Les prix eux-mêmes ne changent pas.",
+          "url": "https://dibodev.fr/tarifs"
+        },
+        {
+          "kind": "update",
+          "title": "Power Apps : prix affiché et exemple réel",
+          "detail": "Le prix est sur la page et sur celle des tarifs. Exemple d’un cabinet d’expertise comptable, et réponses sur les graphiques, Excel et Power BI.",
+          "url": "https://dibodev.fr/developpeur-power-apps-freelance"
+        },
+        {
+          "kind": "update",
+          "title": "Cinq comparatifs « alternative à » et les guides Gmail",
+          "detail": "Prix relevés de nouveau chez les éditeurs, et renvois entre les guides Gmail."
+        },
+        {
+          "kind": "action",
+          "title": "Mode IA de Google : 200 questions posées",
+          "detail": "Le site est présent dans 38 réponses, et Dibodev est nommé dans 7. Sur les 120 questions déjà posées le 20 décembre, il passe de 17 à 22 réponses. Gemini : nommé 0 fois sur 13."
+        },
+        {
+          "kind": "action",
+          "title": "Indexation des pages du 28 et du 29 décembre",
+          "detail": "Le 29 décembre à midi, 27 pages françaises sur 28 sont indexées. La dernière est prise pour un doublon de la page contact et a été redemandée. En anglais et en espagnol : 9 adresses sur 56."
         }
       ],
       "decisions": [
@@ -3879,19 +3949,23 @@
         "Aucun changement sur la page de l’outil « mise à jour Google » : celle de janvier n’a pas commencé.",
         "Gmail : les 19 guides qui annonçaient la fin de l’envoi gardent leur adresse et sont réécrits un par un, dans les trois langues, dès le 27 décembre. Les prix de l’intervention ne changent pas.",
         "Objectifs Google du prochain point relevés de 8 à 12 % au-dessus du résultat : le programme du 27 décembre a doublé dans la soirée, et les deux dernières semaines ont fait plus de 15 %.",
-        "Titres anglais et espagnols du modèle « calendrier 2027 » laissés tels quels malgré la nouvelle page des jours fériés : ce modèle est jugé le 17 janvier, on ne change pas son titre en cours de test."
+        "Titres anglais et espagnols du modèle « calendrier 2027 » laissés tels quels malgré la nouvelle page des jours fériés : ce modèle est jugé le 17 janvier, on ne change pas son titre en cours de test.",
+        "Les pages de service du 28 et du 29 décembre partent de la personne qui cherche un développeur, avec sa question en titre. Chaque page a son seuil et sa date : au-dessous, elle est retirée ou redirigée.",
+        "À côté de SAP, oui ; « remplacer SAP », tutoriels, AS/400 et Navision, non : la demande va aux spécialistes."
       ],
       "followUps": [
-        "Reposer le 3 janvier les douze questions, les questions des pages du 14 et du 20 décembre, et relever le départ des six questions « face-à-face ».",
+        "Reposer le 3 janvier les douze questions, celles des pages du 14, du 20, du 28 et du 29 décembre, et les six « face-à-face ».",
+        "Lire les chiffres du S19 avec et sans les pages de dates : celle des vacances scolaires a fait 5 223 impressions le 28 décembre, pour 1 clic.",
         "Commencer le test par les 14 questions que ChatGPT n’a pas eues le 27 décembre.",
         "Juger le 3 janvier les huit pages du 14 décembre, les titres des guides PHP et les tests coiffure et gîtes.",
-        "Relire l’indexation des deux pages vues comme doublons et des neuf articles du jour ; demander ensuite les pages en anglais et en espagnol restées inconnues de Google.",
+        "Demander à Google, à partir du 30 décembre au matin, la page des tarifs et les pages Power Apps dont le texte a changé, puis les pages anglaises et espagnoles du 28 et du 29.",
         "Relire la page d’aide de Google sur Gmail au début de chaque point, et déclencher l’alerte e-mail le jour où Google donne une date.",
-        "Mettre à jour les comparatifs « alternative à » dont les prix ont changé chez l’éditeur, et relire le face-à-face Kizeo Forms ou MoreApp après la hausse du 1er janvier.",
+        "Relire le face-à-face Kizeo Forms ou MoreApp après la hausse de prix du 1er janvier.",
         "Ajouter une ligne à l’outil « mise à jour Google » le jour où celle de janvier commence.",
-        "Relier entre eux les quatre guides Gmail du 28 décembre, et les deux derniers depuis le guide sur Gmailify.",
-        "Ajouter depuis le modèle « calendrier 2027 » un lien vers les pages des jours fériés et des vacances scolaires.",
-        "Relever les prix du test « Quelle IA pour mon entreprise ? » au premier point de chaque mois : ces formules changent souvent."
+        "Relever les prix du test « Quelle IA pour mon entreprise ? » au premier point de chaque mois : ces formules changent souvent.",
+        "Relever dans PostHog les fichiers ouverts dans l’aperçu Excel et dans le test des macros, et les demandes par sujet de contact.",
+        "Mesurer sur Bing la demande pour un logiciel de gestion interne de cabinet comptable avant de décider d’une page.",
+        "Ajouter depuis le modèle « calendrier 2027 » un lien vers les pages des jours fériés et des vacances scolaires."
       ],
       "nextTargets": [
         {
@@ -4008,6 +4082,18 @@
           "label": "Demandes sérieuses",
           "goal": 4,
           "metric": "contactRequests"
+        },
+        {
+          "label": "Questions des cinq pages du 28 décembre où ChatGPT nomme Dibodev, sur 5",
+          "goal": 1
+        },
+        {
+          "label": "Questions des six pages « place du prospect » où ChatGPT nomme Dibodev, sur 6",
+          "goal": 4
+        },
+        {
+          "label": "Questions des quatre pages CRM, n8n, WhatsApp et pass où le site est présent, sur 4",
+          "goal": 1
         }
       ],
       "experiments": [
@@ -4076,8 +4162,8 @@
         {
           "name": "Sept pages de service du 20 décembre, une par question d’acheteur",
           "deadline": "2027-01-10",
-          "deadlineLabel": "Relevées le 27 décembre (1 pour 2 attendues) et le 3 janvier, jugées le 10 janvier",
-          "stopRule": "Huit questions posées à ChatGPT : Dibodev nommé 0 fois au départ. Attendu : 2 le 27 décembre, 3 le 3 janvier, puis 4 le 10 janvier ou une demande venue d’une de ces pages. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "deadlineLabel": "Relevées le 3 janvier, jugées le 10 janvier",
+          "stopRule": "Huit questions posées à ChatGPT : Dibodev nommé 0 fois au départ. Attendu : 2 le 27 décembre (obtenu : 1), 3 le 3 janvier, puis 4 le 10 janvier ou une demande venue d’une de ces pages. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
           "progress": [
             {
               "label": "Questions où ChatGPT nomme Dibodev, sur 8",
@@ -4089,8 +4175,8 @@
         {
           "name": "Huit autres pages de service du 20 décembre, une par question d’acheteur",
           "deadline": "2027-01-10",
-          "deadlineLabel": "Relevées le 27 décembre (3 pour 4 attendues) et le 3 janvier, jugées le 10 janvier",
-          "stopRule": "Onze questions posées à ChatGPT : Dibodev nommé 2 fois au départ (espace client et migration Joomla 6 pour une agence). Attendu : 4 le 27 décembre, 5 le 3 janvier, puis 6 le 10 janvier ou une demande venue d’une de ces pages. Au départ, le Mode IA de Google cite le site en source sur 2 de ces questions et le nomme sur 1, par la page PHP générale. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
+          "deadlineLabel": "Relevées le 3 janvier, jugées le 10 janvier",
+          "stopRule": "Onze questions posées à ChatGPT : Dibodev nommé 2 fois au départ (espace client et migration Joomla 6 pour une agence). Attendu : 4 le 27 décembre (obtenu : 3), 5 le 3 janvier, puis 6 le 10 janvier ou une demande venue d’une de ces pages. Au départ, le Mode IA de Google cite le site en source sur 2 de ces questions et le nomme sur 1, par la page PHP générale. Une page ni nommée, ni lue par une IA, ni vue 50 fois sur Google en trois semaines est retirée.",
           "progress": [
             {
               "label": "Questions où ChatGPT nomme Dibodev, sur 11",
@@ -4247,15 +4333,15 @@
           ]
         },
         {
-          "name": "Deux pages de dates pour 2027 : jours fériés et vacances scolaires",
+          "name": "Trois pages de dates pour 2027 : jours fériés, vacances scolaires, numéros de semaine",
           "deadline": "2027-01-24",
-          "deadlineLabel": "Départ relevé le 3 janvier, jugées le 24 janvier",
-          "stopRule": "Premier essai d’une page de dates de référence, là où la demande se compte en dizaines de milliers de recherches. Attendu le 24 janvier : 2 000 impressions cumulées dans Google et Bing pour les deux pages, et 20 clics vers un modèle ou vers le test de planning. Seuil manqué : pages retirées et redirigées vers le modèle « calendrier 2027 ».",
+          "deadlineLabel": "Relevées le 3 janvier, jugées le 24 janvier",
+          "stopRule": "Premier essai d’une page de dates de référence, là où la demande se compte en dizaines de milliers de recherches. Au 29 décembre : 5 268 impressions Google, presque toutes sur « vacances scolaires 2027 », et 1 clic. Le seuil d’impressions est passé dès le premier jour, les clics décideront. Attendu le 24 janvier : 3 000 impressions cumulées dans Google et Bing pour les trois pages, et 20 clics vers un modèle ou vers le test de planning. Seuil manqué : pages retirées et redirigées vers le modèle « calendrier 2027 ».",
           "progress": [
             {
               "label": "Impressions cumulées, Google et Bing",
-              "value": 0,
-              "goal": 2000
+              "value": 5268,
+              "goal": 3000
             },
             {
               "label": "Clics vers un modèle ou le test de planning",
@@ -4277,6 +4363,142 @@
             },
             {
               "label": "Tests lancés",
+              "value": 0,
+              "goal": 10
+            }
+          ]
+        },
+        {
+          "name": "Cinq pages « une question d’acheteur » du 28 décembre",
+          "deadline": "2027-01-17",
+          "deadlineLabel": "Relevées le 3 et le 10 janvier, jugées le 17 janvier",
+          "stopRule": "Cinq questions posées à ChatGPT : Dibodev nommé 0 fois au départ. Attendu : 1 le 3 janvier, 2 le 10 janvier, puis 2 le 17 janvier ou une demande venue d’une de ces pages. Seuil manqué : pages retirées.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 5",
+              "value": 0,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Six pages « place du prospect » du 28 décembre",
+          "deadline": "2027-01-17",
+          "deadlineLabel": "Relevées le 3 et le 10 janvier, jugées le 17 janvier",
+          "stopRule": "Six questions posées à ChatGPT : Dibodev nommé 3 fois au départ. Attendu : 4 le 3 et le 10 janvier, puis 5 le 17 janvier ou une demande, et 500 impressions Google cumulées. Une page ni nommée ni vue 100 fois est retirée.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 6",
+              "value": 3,
+              "goal": 5
+            },
+            {
+              "label": "Impressions Google cumulées",
+              "value": 0,
+              "goal": 500
+            }
+          ]
+        },
+        {
+          "name": "Quatre pages CRM, n8n et Make, WhatsApp Business, pass numérique",
+          "deadline": "2027-01-17",
+          "deadlineLabel": "Relevées le 3 et le 10 janvier, jugées le 17 janvier",
+          "stopRule": "Quatre questions où le site était absent, sur Google comme sur ChatGPT. Attendu : présent sur 1 le 3 janvier, sur 2 le 10 janvier, puis sur 2 le 17 janvier ou une demande. Une page sans présence ni demande est retirée.",
+          "progress": [
+            {
+              "label": "Questions où le site est présent, sur 4",
+              "value": 0,
+              "goal": 2
+            }
+          ]
+        },
+        {
+          "name": "Page « ce qui change en 2027 » pour un site et des logiciels",
+          "deadline": "2027-01-17",
+          "deadlineLabel": "Relevée le 3 et le 10 janvier, jugée le 17 janvier",
+          "stopRule": "Attendu : Dibodev nommé par ChatGPT sur 1 question sur 2 le 10 janvier, puis 200 impressions Google le 17 janvier ou une demande. Seuil manqué : page redirigée vers le calendrier des fins de support.",
+          "progress": [
+            {
+              "label": "Questions où ChatGPT nomme Dibodev, sur 2",
+              "value": 0,
+              "goal": 1
+            },
+            {
+              "label": "Impressions Google",
+              "value": 0,
+              "goal": 200
+            }
+          ]
+        },
+        {
+          "name": "Page « soldes 2027 » pour les commerçants",
+          "deadline": "2027-01-24",
+          "deadlineLabel": "Relevée le 17 janvier, jugée le 24 janvier",
+          "stopRule": "Le pari le plus risqué : beaucoup de recherches, mais surtout de particuliers. Attendu dans Google et Bing le 17 janvier : 1 500 impressions et 15 clics. Sous 5 clics vers un service le 24 janvier, la page est redirigée vers « ce qui change en 2027 ».",
+          "progress": [
+            {
+              "label": "Impressions Google et Bing",
+              "value": 0,
+              "goal": 1500
+            },
+            {
+              "label": "Clics dans Google et Bing",
+              "value": 0,
+              "goal": 15
+            },
+            {
+              "label": "Clics vers un service",
+              "value": 0,
+              "goal": 5
+            }
+          ]
+        },
+        {
+          "name": "Un outil web à côté du logiciel d’entreprise : SAP, Sage et EBP, Power Apps, WinDev",
+          "deadline": "2027-01-24",
+          "deadlineLabel": "Relevées le 3 et le 10 janvier, jugées le 24 janvier",
+          "stopRule": "Onze questions posées à Google, ChatGPT et Copilot. Départ : 1 réponse sur 18 pour SAP, Sage, EBP et le comparatif, 0 sur 9 pour WinDev, 1 sur 6 pour le développeur Power Apps. Attendu le 24 janvier : 5, 2 et 3, ou une demande sérieuse. Seuil manqué : pages redirigées vers la page de service la plus proche.",
+          "progress": [
+            {
+              "label": "SAP, Sage, EBP et comparatif, sur 18",
+              "value": 1,
+              "goal": 5
+            },
+            {
+              "label": "WinDev, sur 9",
+              "value": 0,
+              "goal": 2
+            },
+            {
+              "label": "Développeur Power Apps, sur 6",
+              "value": 1,
+              "goal": 3
+            }
+          ]
+        },
+        {
+          "name": "Deux outils gratuits pour Excel : aperçu en application web, test des macros",
+          "deadline": "2027-01-24",
+          "deadlineLabel": "Départ relevé le 3 janvier, jugés le 24 janvier",
+          "stopRule": "Attendu : 300 impressions Google et 10 fichiers ouverts pour l’aperçu, 500 impressions et 10 fichiers testés pour les macros. Seuil manqué : outil redirigé vers la page « remplacer un fichier Excel ».",
+          "progress": [
+            {
+              "label": "Impressions Google de l’aperçu",
+              "value": 0,
+              "goal": 300
+            },
+            {
+              "label": "Fichiers ouverts dans l’aperçu",
+              "value": 0,
+              "goal": 10
+            },
+            {
+              "label": "Impressions Google du test des macros",
+              "value": 0,
+              "goal": 500
+            },
+            {
+              "label": "Fichiers testés",
               "value": 0,
               "goal": 10
             }

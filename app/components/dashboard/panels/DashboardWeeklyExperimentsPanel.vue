@@ -11,7 +11,9 @@
     >
       <DashboardCard v-for="(experiment, experimentIndex) in props.openedPoint.experiments" :key="experimentIndex">
         <div class="flex flex-col gap-3 px-4 py-4 @2xl/page:px-5 @2xl/page:py-[18px]">
-          <DashboardBadge tone="amber" icon="clock" class="self-start">{{ experiment.deadlineLabel }}</DashboardBadge>
+          <DashboardBadge tone="amber" icon="clock" class="self-start whitespace-normal!">{{
+            experiment.deadlineLabel
+          }}</DashboardBadge>
           <div>
             <h3 class="text-[15.5px] font-medium text-gray-100">{{ experiment.name }}</h3>
             <p class="mt-[3px] text-[13px] text-gray-200">{{ experiment.stopRule }}</p>
