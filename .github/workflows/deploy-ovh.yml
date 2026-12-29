@@ -19,6 +19,9 @@ jobs:
     steps:
       - name: 📥 Checkout repository
         uses: actions/checkout@v5
+        with:
+          # Whole history: the sitemap reads the date of the last change of each page in it.
+          fetch-depth: 0
 
       - name: ⚙️ Setup Node.js
         uses: actions/setup-node@v5

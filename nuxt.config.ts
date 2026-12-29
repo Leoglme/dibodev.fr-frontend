@@ -5,6 +5,7 @@ import { getPrerenderSectorIgnoreUrls } from './config/sector-prerender-ignore'
 import { getPrerenderCategoryIgnoreUrls } from './config/category-prerender-ignore'
 import { getStoryblokPrerenderRoutes, isUnpublishedStoryRoute } from './config/storyblok-prerender-routes'
 import { isQueryStringRoute } from './config/query-string-prerender-ignore'
+import { getPagesLastModified } from './config/page-last-modified'
 import {
   LEGACY_REDIRECTS,
   getLegacyRedirectPrerenderIgnoreUrls,
@@ -118,6 +119,8 @@ export default defineNuxtConfig({
     disallow: ['/dashboard', '/en/dashboard', '/es/dashboard', '/alertes', '/en/alerts', '/es/alertas'],
   },
   sitemap: {
+    // Tells Google which pages changed: without a date, it can keep the old version of a page for weeks.
+    urls: getPagesLastModified,
     exclude: [
       '/dashboard',
       '/dashboard/**',
