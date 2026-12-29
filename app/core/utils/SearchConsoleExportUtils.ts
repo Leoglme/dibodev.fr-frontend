@@ -7,6 +7,7 @@ import type {
   DibodevSearchConsoleReadResult,
 } from '~/core/types/DibodevGoogleUpdateImpact'
 import type { ZipArchiveEntry } from '~/core/utils/ZipArchiveUtils'
+import { CsvTextUtils } from '~/core/utils/CsvTextUtils'
 import { ZipArchiveUtils, ZipUnsupportedError } from '~/core/utils/ZipArchiveUtils'
 
 /** What a column of an export holds, read from its header in French, English or Spanish. */
@@ -48,12 +49,12 @@ export class SearchConsoleExportUtils {
       if (ZipArchiveUtils.isZip(file.bytes)) {
         try {
           const csvFiles: ZipArchiveEntry[] = await ZipArchiveUtils.readFiles(file.bytes, CSV_FILE_EXTENSION)
-          csvTexts.push(...csvFiles.map((csvFile: ZipArchiveEntry): string => this.decodeText(csvFile.data)))
+          csvTexts.push(...csvFiles.map((csvFile: ZipArchiveEntry): string => CsvTextUtils.decode(csvFile.data)))
         } catch (error: unknown) {
           return { isRead: false, errorKind: error instanceof ZipUnsupportedError ? 'zipUnsupported' : 'zipUnreadable' }
         }
       } else {
-        csvTexts.push(this.decodeText(file.bytes))
+        csvTexts.push(CsvTextUtils.decode(file.bytes))
       }
     }
     return this.readCsvTexts(csvTexts)
@@ -71,7 +72,7 @@ export class SearchConsoleExportUtils {
     let recognizedFileCount: number = 0
 
     for (const text of csvTexts) {
-      const table: string[][] = this.parseCsv(text)
+      const table: string[][] = CsvTextUtils.parse(text)
       const header: string[] | undefined = table[0]
 
       if (!header || table.length < 2) {
@@ -166,68 +167,6 @@ export class SearchConsoleExportUtils {
     const [, day, month, year] = dayFirst
 
     return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
-  }
-
-  /**
-   * Splits a CSV text into rows of cells: comma, semicolon or tab, quoted cells, doubled quotes, line breaks inside quotes.
-   * @param {string} text - The CSV text.
-   * @returns {string[][]} The rows, empty lines left out.
-   */
-  static parseCsv(text: string): string[][] {
-    const content: string = text.replace(/^﻿/, '')
-    const delimiter: string = this.detectDelimiter(content.split(/\r?\n/, 1)[0] ?? '')
-    const rows: string[][] = []
-    let row: string[] = []
-    let cell: string = ''
-    let isQuoted: boolean = false
-
-    for (let index: number = 0; index < content.length; index++) {
-      const character: string = content.charAt(index)
-
-      if (isQuoted) {
-        if (character === '"' && content.charAt(index + 1) === '"') {
-          cell += '"'
-          index++
-        } else if (character === '"') {
-          isQuoted = false
-        } else {
-          cell += character
-        }
-      } else if (character === '"') {
-        isQuoted = true
-      } else if (character === delimiter) {
-        row.push(cell)
-        cell = ''
-      } else if (character === '\n' || character === '\r') {
-        if (character === '\r' && content.charAt(index + 1) === '\n') {
-          index++
-        }
-        row.push(cell)
-        rows.push(row)
-        row = []
-        cell = ''
-      } else {
-        cell += character
-      }
-    }
-    row.push(cell)
-    rows.push(row)
-    return rows.filter((cells: string[]): boolean => cells.some((value: string): boolean => value.trim() !== ''))
-  }
-
-  /**
-   * Picks the separator of a CSV file from its header line, quoted parts left aside.
-   * @param {string} headerLine - The first line.
-   * @returns {string} A comma, a semicolon or a tab.
-   */
-  private static detectDelimiter(headerLine: string): string {
-    const unquoted: string = headerLine.replace(/"[^"]*"/g, '')
-    const counts: [string, number][] = [',', ';', '\t'].map((delimiter: string): [string, number] => [
-      delimiter,
-      unquoted.split(delimiter).length - 1,
-    ])
-    counts.sort((first: [string, number], second: [string, number]): number => second[1] - first[1])
-    return counts[0]?.[1] ? counts[0][0] : ','
   }
 
   /**
@@ -360,18 +299,5 @@ export class SearchConsoleExportUtils {
         }),
       )
     return { rows, isComparison }
-  }
-
-  /**
-   * Decodes a CSV file: UTF-8 first, Windows-1252 when the bytes are not valid UTF-8.
-   * @param {Uint8Array} bytes - The file bytes.
-   * @returns {string} The text.
-   */
-  private static decodeText(bytes: Uint8Array): string {
-    try {
-      return new TextDecoder('utf-8', { fatal: true }).decode(bytes)
-    } catch {
-      return new TextDecoder('windows-1252').decode(bytes)
-    }
   }
 }

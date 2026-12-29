@@ -147,7 +147,8 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_FR: DibodevUpdateServicePag
       {
         title: `Pas fait pour${NBSP}: les gros progiciels`,
         description:
-          'Je ne remets pas en route un progiciel d’entreprise comme SAP. Cette page concerne les logiciels écrits en PHP pour votre entreprise, dont le code est sur votre serveur ou chez votre hébergeur. Si ce n’est pas votre cas, je vous le dis dès le diagnostic.',
+          'Je ne remets pas en route un progiciel d’entreprise comme SAP. Cette page concerne les logiciels écrits en PHP pour votre entreprise, dont le code est sur votre serveur ou chez votre hébergeur. Si ce n’est pas votre cas, je vous le dis dès le diagnostic. À côté de SAP, je peux créer un outil web, à partir des fichiers que vous en exportez.',
+        link: { label: 'Un outil web à partir d’un export SAP', to: '/outil-web-a-partir-export-sap' },
         isOutOfScope: true,
       },
       {

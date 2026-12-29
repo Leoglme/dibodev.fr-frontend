@@ -189,3 +189,30 @@ export const EMAIL_DELIVERABILITY_SERVICE_TEASER: DibodevToolTeaserContent = {
     },
   },
 }
+
+/** Teaser of the service that replaces a shared Excel file with a web app, shown under the two free tools about spreadsheets. */
+export const EXCEL_MIGRATION_SERVICE_TEASER: DibodevToolTeaserContent = {
+  toolId: 'excel-migration-service',
+  routeName: 'excel-migration-service',
+  icon: 'FileSpreadsheet',
+  wording: {
+    fr: {
+      emphasizedIntro: `Votre fichier Excel mérite une vraie application${NBSP}?`,
+      text: `Je remplace le fichier partagé et ses macros par une application web, règles comprises, avec vos données reprises et vérifiées. Premier avis gratuit sous 48${NBSP}h, de 5${NBSP}000 à 15${NBSP}000${NBSP}€ HT payés une seule fois.`,
+      linkLabel: 'Remplacer mon fichier Excel',
+      listLabel: 'Remplacer un fichier Excel partagé',
+    },
+    en: {
+      emphasizedIntro: 'Does your Excel file deserve a real app?',
+      text: 'I replace the shared file and its macros with a web app, rules included, with your data taken over and checked. Free first opinion within 48 hours, €5,000 to €15,000 excl. VAT, paid once.',
+      linkLabel: 'Replace my Excel file',
+      listLabel: 'Replace a shared Excel file',
+    },
+    es: {
+      emphasizedIntro: '¿Tu archivo Excel merece una aplicación de verdad?',
+      text: `Sustituyo el archivo compartido y sus macros por una aplicación web, reglas incluidas, con tus datos recuperados y comprobados. Primera opinión gratuita en 48${NBSP}h, de 5000 a 15${NBSP}000${NBSP}€ sin IVA en un solo pago.`,
+      linkLabel: 'Sustituir mi archivo Excel',
+      listLabel: 'Sustituir un archivo Excel compartido',
+    },
+  },
+}

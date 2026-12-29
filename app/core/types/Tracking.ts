@@ -55,7 +55,10 @@ import type {
   DibodevSpfGeneratedRecordKind,
   DibodevSpfProviderKey,
 } from '~/core/types/DibodevSpfRecord'
+import type { DibodevSpreadsheetFileKind, DibodevSpreadsheetReadErrorKind } from '~/core/types/DibodevSpreadsheet'
+import type { DibodevSpreadsheetDemoKey, DibodevSpreadsheetDemoUse } from '~/core/types/DibodevSpreadsheetApp'
 import type { DibodevTradeWebsiteKey } from '~/core/types/DibodevTradeWebsite'
+import type { DibodevMacroReadErrorKind, DibodevVbscriptVerdict } from '~/core/types/DibodevVbscriptMacroCheck'
 import type { DibodevVatCalculatorMode, DibodevVatDirection } from '~/core/types/DibodevVat'
 import type {
   DibodevWebsiteHealthCheckKey,
@@ -268,6 +271,37 @@ export type TrackingEventPayloads = {
   [TRACKING_EVENTS.googleUpdateExportUnreadable]: {
     location: string
     errorKind: DibodevSearchConsoleReadErrorKind
+  }
+  [TRACKING_EVENTS.spreadsheetDemoUsed]: {
+    location: string
+    demo: DibodevSpreadsheetDemoKey
+    use: DibodevSpreadsheetDemoUse
+  }
+  [TRACKING_EVENTS.spreadsheetPreviewOpened]: {
+    location: string
+    fileKind: DibodevSpreadsheetFileKind
+    sheetCount: number
+    rowCount: number
+    columnCount: number
+    hasPersonColumn: boolean
+    hasDeadline: boolean
+    isNextFile: boolean
+  }
+  [TRACKING_EVENTS.spreadsheetPreviewUnreadable]: {
+    location: string
+    errorKind: DibodevSpreadsheetReadErrorKind
+  }
+  [TRACKING_EVENTS.spreadsheetPreviewExported]: { location: string }
+  [TRACKING_EVENTS.vbscriptMacrosChecked]: {
+    location: string
+    source: 'file' | 'code'
+    verdict: DibodevVbscriptVerdict
+    usageCount: number
+    moduleCount: number
+  }
+  [TRACKING_EVENTS.vbscriptMacrosUnreadable]: {
+    location: string
+    errorKind: DibodevMacroReadErrorKind
   }
   [TRACKING_EVENTS.gmailSendAsCheckStarted]: { location: string }
   [TRACKING_EVENTS.gmailSendAsChecked]: {

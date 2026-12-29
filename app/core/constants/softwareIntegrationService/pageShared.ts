@@ -1,7 +1,7 @@
 import type { LocationQueryRaw } from 'vue-router'
 
 /** Day the page was last updated. */
-export const SOFTWARE_INTEGRATION_SERVICE_UPDATED_ON: string = '2026-11-29'
+export const SOFTWARE_INTEGRATION_SERVICE_UPDATED_ON: string = '2026-12-29'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const SOFTWARE_INTEGRATION_SERVICE_PAGE_PATH: string = '/relier-deux-logiciels'

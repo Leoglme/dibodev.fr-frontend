@@ -159,7 +159,11 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageConte
       {
         title: 'No es para: los grandes programas de empresa, las urgencias, los desplazamientos',
         description:
-          'No conecto un software empresarial como SAP, ni un programa escrito con una tecnología con la que no trabajo. No hago reparaciones en la misma hora ni intervengo in situ.',
+          'No me conecto a un software empresarial como SAP, ni a un programa escrito con una tecnología con la que no trabajo. Pero si puedes sacar un archivo de él, creo una herramienta web que parte de ese archivo. No hago reparaciones en la misma hora ni intervengo in situ.',
+        link: {
+          label: 'Una herramienta web a partir de una exportación de SAP',
+          to: '/es/herramienta-web-a-partir-exportacion-sap',
+        },
         isOutOfScope: true,
       },
     ],

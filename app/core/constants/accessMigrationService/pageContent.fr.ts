@@ -211,6 +211,10 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         answer: `Léo Guillaume (Dibodev), développeur freelance près de Rennes, remplace les bases Access et les fichiers Excel à macros par des applications web, à distance, partout en France. Je reprends les tables et les données, les formulaires et les états les plus utilisés, j’ajoute des droits par personne et des sauvegardes automatiques, et l’outil s’ouvre depuis un navigateur. Une application métier sur mesure coûte de 5${NBSP}000 à 15${NBSP}000${NBSP}€ pour la plupart des outils de TPE et PME, sur devis par options. Le premier avis est gratuit, sous 48${NBSP}h, par e-mail. Prix hors taxes (HT), TVA de 20${NBSP}% en plus.`,
       },
       {
+        question: `Peut-on transformer une base Access en application web${NBSP}?`,
+        answer: `Oui, mais pas en un clic. Les tables et les données se reprennent. Les formulaires et les états, eux, ne se convertissent pas${NBSP}: je refais ceux dont vous vous servez. Microsoft a aussi un outil qui exporte les données d’Access vers Dataverse (page lue le 29${NBSP}décembre 2026)${NBSP}: vous continuez à les ouvrir dans Access, et les écrans web se créent ensuite avec Power Apps, sous licence.`,
+      },
+      {
         question: `Microsoft Access est-il abandonné${NBSP}?`,
         answer: `Non. Access fait toujours partie de Microsoft${NBSP}365, et sa page «${NBSP}Access specifications${NBSP}» (lue le 14${NBSP}décembre 2026) couvre Access pour Microsoft${NBSP}365, 2024, 2021, 2019 et 2016. Ce que Microsoft a arrêté, ce sont les applications web Access hébergées dans SharePoint Online${NBSP}: plus de nouvelles applications depuis juin 2017, les dernières fermées en avril 2018. Les bases Access de bureau (.accdb) n’ont pas été touchées. Si vous remplacez votre base, c’est pour l’accès à distance, le travail à plusieurs et la maintenance, pas parce qu’Access disparaît.`,
       },

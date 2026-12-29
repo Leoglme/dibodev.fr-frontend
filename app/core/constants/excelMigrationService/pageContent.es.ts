@@ -133,12 +133,26 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
       {
         title: 'Macros que ya nadie sabe modificar',
         description:
-          'Alguien las escribió hace años, siguen funcionando, pero nadie se atreve a tocarlas. Y Excel para la web no ejecuta macros VBA (página de Microsoft leída el 20 de diciembre de 2026): desde un navegador, el archivo se abre, pero sus macros no se ejecutan.',
+          'Alguien las escribió hace años, siguen funcionando, pero nadie se atreve a tocarlas. Y Excel para la web no ejecuta macros VBA (página de Microsoft leída el 20 de diciembre de 2026): desde un navegador, el archivo se abre, pero sus macros no se ejecutan. Microsoft prevé además desactivar VBScript por defecto en Windows 11 en 2027: algunas macros dejarán de funcionar.',
+        link: {
+          label: 'Comprobar si tus macros dependen de VBScript',
+          to: '/es/herramientas/macros-excel-vbscript-windows-11',
+        },
       },
       {
         title: 'Las cifras del ERP copiadas a mano',
         description:
-          'Cada mes, alguien saca una exportación de SAP o de otro programa, la pega en el archivo y después envía el informe a decenas de personas. Una columna desplazada, y todos trabajan con una cifra falsa.',
+          'Cada semana, alguien saca una exportación de SAP o de otro programa, la pega en el archivo y después envía el informe a sus compañeros. Una columna desplazada, y todos trabajan con una cifra falsa.',
+        link: {
+          label: 'Una herramienta web a partir de una exportación de SAP',
+          to: '/es/herramienta-web-a-partir-exportacion-sap',
+        },
+      },
+      {
+        title: 'El seguimiento del equipo comercial está en una hoja de cálculo',
+        description:
+          'Los presupuestos pendientes de respuesta, las visitas y las próximas llamadas están en un archivo que cada uno rellena a su manera. Con una aplicación, cada persona ve sus clientes y sus llamadas del día, y el repaso de la semana se lee sin volver a contar nada.',
+        link: { label: 'Un CRM a medida para una pequeña empresa', to: '/es/crm-a-medida-pequena-empresa' },
       },
       {
         title: 'Un seguimiento de producción repartido en quince archivos',
@@ -152,8 +166,18 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent = 
         link: { label: 'La oferta para sustituir una base Access', to: '/es/migrar-access-a-aplicacion-web' },
       },
       {
+        title: 'Quieres ver el resultado antes de pedir un precio',
+        description:
+          'Suelta una copia del archivo en la herramienta gratuita de este sitio: lo muestra como una pequeña aplicación, con una lista, filtros y estados. El archivo se queda en tu navegador.',
+        link: { label: 'Ver mi archivo como aplicación', to: '/es/herramientas/convertir-excel-en-aplicacion-web' },
+      },
+      {
         title: 'No es para: un archivo pequeño que lleva un solo equipo',
         description: `Si unos pocos compañeros comparten un archivo casi sin macros, Microsoft${NBSP}365 suele bastar: guardado en OneDrive o SharePoint Online, el archivo se edita entre varios a la vez. Algunas licencias de Microsoft${NBSP}365 incluyen además un derecho limitado a Power Apps, pensado para los datos de Microsoft${NBSP}365. Te lo diré en la primera opinión en lugar de venderte un desarrollo.`,
+        link: {
+          label: 'Comparar Power Apps y una aplicación a medida',
+          to: '/es/power-apps-o-aplicacion-web-a-medida',
+        },
         isOutOfScope: true,
       },
       {

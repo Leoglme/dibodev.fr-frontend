@@ -7,10 +7,26 @@
     :description="props.page.hero.description"
     :ctaText="props.page.hero.ctaText"
     :ctaPrimaryTo="contactRoute"
-    :secondaryCta="{ text: props.page.hero.secondaryCtaText, target: '#pricing' }"
+    :secondaryCta="{ text: props.page.hero.secondaryCtaText, target: props.secondaryCtaTarget }"
     :reassurances="props.page.hero.reassurances"
     :compactTitle="true"
     :decorated="true"
+  />
+
+  <slot name="demo" />
+
+  <DibodevComparisonTableSection
+    v-if="props.page.comparison"
+    :eyebrow="props.page.comparison.eyebrow"
+    :title="props.page.comparison.title"
+    :intro="props.page.comparison.intro"
+    :criterionLabel="props.page.comparison.criterionLabel"
+    :columns="props.page.comparison.columns"
+    :highlightedColumn="props.page.comparison.highlightedColumn"
+    :rows="props.page.comparison.rows"
+    :collapsedRowCount="COLLAPSED_COMPARISON_ROW_COUNT"
+    :trackingLocation="`${props.trackingLocation}_comparison`"
+    tone="tint"
   />
 
   <DibodevPricingSection
@@ -112,6 +128,7 @@ import { computed } from 'vue'
 import BlogRelatedArticles from '~/components/blog/BlogRelatedArticles.vue'
 import DibodevMobileContactBar from '~/components/data-displays/DibodevMobileContactBar.vue'
 import DibodevWebsiteRedesignPrompt from '~/components/data-displays/DibodevWebsiteRedesignPrompt.vue'
+import DibodevComparisonTableSection from '~/components/sections/DibodevComparisonTableSection.vue'
 import DibodevContactCtaSection from '~/components/sections/DibodevContactCtaSection.vue'
 import DibodevFaqSection from '~/components/sections/DibodevFaqSection.vue'
 import DibodevGuaranteesSection from '~/components/sections/DibodevGuaranteesSection.vue'
@@ -126,6 +143,9 @@ import { ArticleSelectionUtils } from '~/core/utils/ArticleSelectionUtils'
 
 /** Id of the landing section root: the contact bar of small screens waits until its buttons leave the screen. */
 const LANDING_SECTION_ID: string = 'landing'
+
+/** Criteria of the comparison shown on tablets and phones before the "show details" button. */
+const COLLAPSED_COMPARISON_ROW_COUNT: number = 4
 
 /**
  * Every section of an update service page (PHP, Joomla), with its meta tags, share image and Service JSON-LD.
@@ -174,6 +194,10 @@ const props: DibodevUpdateServicePageSectionsProps = defineProps({
   shouldShowWebsiteRedesignPrompt: {
     type: Boolean as PropType<boolean>,
     default: true,
+  },
+  secondaryCtaTarget: {
+    type: String as PropType<string>,
+    default: '#pricing',
   },
 })
 

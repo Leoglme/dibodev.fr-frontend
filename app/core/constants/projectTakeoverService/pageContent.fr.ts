@@ -141,9 +141,9 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
         link: { label: 'Reprendre une application faite avec l’IA', to: '/reprendre-application-lovable-bolt' },
       },
       {
-        title: 'Logiciel ou application écrits sur mesure',
+        title: 'Portail client, intranet ou logiciel écrit sur mesure',
         description:
-          'Je travaille avec PHP, Nuxt et Vue.js, TypeScript et Node.js, Python et .NET. Dans ma mission en cours, je passe mes journées dans du code que je n’ai pas écrit, et trois applications métier que j’ai créées entre 2020 et 2022 sont toujours en production.',
+          'Quelqu’un l’a écrit pour vous, et il faut le corriger ou le faire évoluer. Je travaille avec PHP, Nuxt et Vue.js, TypeScript et Node.js, Python et .NET. Dans ma mission en cours, je passe mes journées dans du code que je n’ai pas écrit, et trois applications métier que j’ai créées entre 2020 et 2022 sont toujours en production.',
       },
       {
         title: `Pas fait pour${NBSP}: l’urgence dans l’heure, ni le déplacement`,
@@ -154,7 +154,8 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       {
         title: `Pas fait pour${NBSP}: les gros progiciels`,
         description:
-          'Je ne reprends pas un progiciel d’entreprise comme SAP, ni une technologie que je ne pratique pas. Si c’est votre cas, je vous le dis dès le premier avis, plutôt que d’apprendre à vos frais.',
+          'Je ne reprends pas un progiciel d’entreprise comme SAP, ni une technologie que je ne pratique pas. Si c’est votre cas, je vous le dis dès le premier avis, plutôt que d’apprendre à vos frais. À côté de SAP, je peux en revanche créer un outil web, à partir des fichiers que vous en exportez.',
+        link: { label: 'Un outil web à partir d’un export SAP', to: '/outil-web-a-partir-export-sap' },
         isOutOfScope: true,
       },
     ],
@@ -202,7 +203,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_FR: DibodevUpdateServicePageContent =
       },
       {
         question: `Pouvez-vous reprendre un site ou une application faits par quelqu’un d’autre${NBSP}?`,
-        answer: `Oui, c’est le quotidien de mon métier. En novembre 2026, j’ai repris un site WordPress piraté, mis en sécurité puis refait, et un site Joomla dont le modèle datait de 2015, passé à Joomla 6 et PHP 8.3 sans changer d’apparence. J’ai aussi refait l’outil d’automatisation qu’un client avait construit avec Base44 puis Lovable. Je pratique WordPress, Joomla, PHP, Nuxt et Vue.js, TypeScript et Node.js, Python, .NET, et les applications faites avec Lovable, Bolt ou Cursor. Si votre projet est écrit avec autre chose, je vous le dis au premier avis.`,
+        answer: `Oui, c’est le quotidien de mon métier. En novembre 2026, j’ai repris un site WordPress piraté, mis en sécurité puis refait, et un site Joomla dont le modèle datait de 2015, passé à Joomla 6 et PHP 8.3 sans changer d’apparence. J’ai aussi refait l’outil d’automatisation qu’un client avait construit avec Base44 puis Lovable. Je pratique WordPress, Joomla, PHP, Nuxt et Vue.js, TypeScript et Node.js, Python, .NET, et les applications faites avec Lovable, Bolt ou Cursor. Un portail client ou un intranet écrit avec ces technologies se reprend de la même façon. Si votre projet est écrit avec autre chose, je vous le dis au premier avis.`,
       },
       {
         question: `Faut-il tout refaire${NBSP}?`,

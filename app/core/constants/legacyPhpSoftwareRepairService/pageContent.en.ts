@@ -152,7 +152,8 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_EN: DibodevUpdateServicePag
       {
         title: 'Not for: large enterprise software',
         description:
-          'I do not restart enterprise software such as SAP. This page is about software written in PHP for your business, whose code sits on your server or at your host. If that is not your case, I tell you in the diagnosis.',
+          'I do not restart enterprise software such as SAP. This page is about software written in PHP for your business, whose code sits on your server or at your host. If that is not your case, I tell you in the diagnosis. Alongside SAP, I can build a web tool from the files you export from it.',
+        link: { label: 'A web tool from an SAP export', to: '/en/web-tool-from-sap-export' },
         isOutOfScope: true,
       },
       {

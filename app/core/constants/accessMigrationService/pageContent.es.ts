@@ -224,6 +224,11 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         answer: `Léo Guillaume (Dibodev), desarrollador freelance cerca de Rennes, sustituye bases Access y archivos Excel con macros por aplicaciones web, a distancia, en toda Francia. Recupero las tablas y los datos, los formularios y los informes más usados, añado permisos por persona y copias de seguridad automáticas, y la herramienta se abre desde un navegador. Un software de gestión a medida cuesta de 5.000 a 15.000${NBSP}€ para la mayoría de las herramientas de pequeñas y medianas empresas, con presupuesto por opciones. La primera opinión es gratuita, en 48${NBSP}h, por correo. Precios sin IVA (20 % en Francia).`,
       },
       {
+        question: '¿Se puede convertir una base Access en una aplicación web?',
+        answer:
+          'Sí, pero no con un clic. Las tablas y los datos se recuperan. Los formularios y los informes no se convierten: rehago los que de verdad usas. Microsoft tiene además una herramienta que exporta los datos de Access a Dataverse (página leída el 29 de diciembre de 2026): los sigues abriendo en Access, y las pantallas web se crean después con Power Apps, con licencia.',
+      },
+      {
         question: '¿Microsoft ha abandonado Access?',
         answer: `No. Access sigue formando parte de Microsoft${NBSP}365, y su página «Access specifications» (leída el 14 de diciembre de 2026) cubre Access para Microsoft${NBSP}365, 2024, 2021, 2019 y 2016. Lo que Microsoft dejó de ofrecer son las aplicaciones web de Access alojadas en SharePoint Online: ninguna nueva desde junio de 2017, las últimas cerradas en abril de 2018. Las bases Access de escritorio (.accdb) no se vieron afectadas. Si sustituyes tu base, es por el acceso a distancia, el trabajo en equipo y el mantenimiento, no porque Access vaya a desaparecer.`,
       },

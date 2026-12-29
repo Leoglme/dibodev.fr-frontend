@@ -273,6 +273,11 @@
     "workflowAutomation": "n8n and Make automation",
     "whatsappBusinessIntegration": "WhatsApp Business integration",
     "digitalPass": "Digital QR code pass",
+    "sapExportWebTool": "Web tool from an SAP export",
+    "erpExportWebTool": "Web tool alongside Sage or EBP",
+    "powerAppsDevelopment": "Power Apps developer",
+    "powerAppsComparison": "Power Apps or custom",
+    "windevMigration": "Replace a WinDev application",
     "endOfLifeCalendar": "End of support calendar",
     "publicHolidays2027": "French public holidays 2027",
     "schoolHolidays2027": "French school holidays 2027",
@@ -327,6 +332,8 @@
       "coldCallingCheck": "Cold calling ban: can I still call?",
       "hostingStatus": "Is my web host down?",
       "workHoursCalculator": "Work hours calculator",
+      "spreadsheetAppPreview": "Excel file as a web app: preview",
+      "vbscriptMacroCheck": "Excel macros and VBScript: check a file",
       "spfRecordGenerator": "SPF and DMARC generator",
       "vatCalculator": "French VAT calculator",
       "budgetEstimator": "Budget estimator",
@@ -964,6 +971,27 @@
       },
       "digitalPass": {
         "message": "Hello,\nwe are looking for someone to build a digital pass with a QR code.\nWho buys the pass, and what it gives access to (visits, discounts, benefits…): \nNumber of partners taking part: \nPlanned selling price and number of passes expected per year: \nWhat already exists (website, ticketing, software…): "
+      },
+      "sapExportWebTool": {
+        "message": "Hello,\nwe work with SAP, and the tracking is done on the side in an Excel file made from an export. We are looking for someone to turn it into a small shared web tool.\nWhat the export contains (column headings, number of rows roughly): \nWho fills it in, and how many people: \nWhat gets in the way today (versions going around, answers to paste back, delays…): \nIs our IT department aware: "
+      },
+      "erpExportWebTool": {
+        "message": "Hello,\nwe are keeping our management software and we are looking for someone to build a web tool alongside it, from its exports.\nThe software (Sage 100, EBP, another ERP): \nWhat it does not cover, and how we manage today (Excel file, paper, whiteboard…): \nHow many people would use the tool, and where (office, workshop, depot, work site): \nWhat I can send (an export, a copy without the real data, the column headings): "
+      },
+      "powerAppsDevelopment": {
+        "message": "Hello,\nI am looking for a freelance Power Apps developer, to build an app or take over the one we have.\nWhat the app has to do, or what is wrong with the current one: \nWhere the data is (Excel file, SharePoint list, other software…): \nNumber of people who will use it: \nOur Microsoft 365 subscription, if I know it: "
+      },
+      "powerAppsComparison": {
+        "message": "Hello,\nour team shares an Excel file that has become too heavy, and we have been told to use Power Apps. I would like to know whether it is the right choice, or whether we need a custom web app.\nWhat the file does, and where its data comes from (SAP export, typed in by hand…): \nNumber of people who use it, including outside the company: \nOur Microsoft 365 subscription, if I know it: \nWhat gets in the way today (slowness, access rights, versions, complicated rules…): "
+      },
+      "windevMigration": {
+        "message": "Hello,\nour in-house software is written in WinDev and we are looking for someone to rebuild it as a web app, step by step, or to add a web tool next to it.\nWhat the software does, and how many people use it: \nWhat is missing today (access away from the office, phone, someone to change it…): \nThe data we can export (Excel, CSV, HFSQL database…): \nWhether the person who wrote it is still with us, and whether we have the code: "
+      },
+      "spreadsheetAppPreview": {
+        "message": "Hello,\nI saw your tool that shows an Excel file as a web app, and we are looking for someone to turn ours into a shared application.\nWhat the file is for: \nWho fills it in, and how many people: \nWhat is missing in the preview (access rights, calculations, other sheets, reminders…): \nWhat I can send (the file, a copy without the real data, screenshots): "
+      },
+      "vbscriptMacroCheck": {
+        "message": "Hello,\nI saw your Excel macro checker, and we are looking for someone to replace a file with macros before Windows 11 turns VBScript off.\nWhat the file does, and how many people use it: \nWhat the check found (lines flagged, protected file…): \nOur Excel and Windows versions, if I know them: \nWhat I can send (the file, a copy without the real data, screenshots): "
       },
       "dibodevReliability": {
         "message": "Hello,\nI may hire you for a project and I have a few questions before deciding.\nMy project (website, software, automation, taking over an existing site): \nWhat I would like to check (quote, code ownership, follow-up after delivery): \nMy deadline, if there is one: "

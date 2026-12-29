@@ -2,14 +2,14 @@ import type { DibodevSoftwareEndOfLifeCalendarPageContent } from '~/core/types/D
 import { SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES } from '~/core/constants/softwareEndOfLifeCalendar/pageShared'
 import { NBSP } from '~/core/constants/typography'
 
-/** English content of the calendar; every date was read on its official page on 13 December 2026 (addresses in `pageShared.ts`). */
+/** English content of the calendar; every date was read on its official page on 29 December 2026 (addresses in `pageShared.ts`). */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOfLifeCalendarPageContent = {
   meta: {
     title: 'End of support 2027: PHP, Windows, Joomla, WordPress',
     description: `PHP${NBSP}8.2, Windows${NBSP}10, Joomla${NBSP}5, Office, Node.js, Ubuntu: when each one stops getting security fixes, read on the official sources.`,
     inLanguage: 'en-GB',
     schemaAbout:
-      'End of security fixes for PHP, WordPress, Joomla, Drupal, PrestaShop, Windows, Office, Node.js, MySQL and Ubuntu',
+      'End of security fixes for PHP, WordPress, Joomla, Drupal, PrestaShop, Windows, Office, Node.js, MySQL, Ubuntu, Dynamics NAV, SAP ERP 6.0 and VBScript',
   },
   breadcrumbLabel: 'End of support calendar',
   hero: {
@@ -17,12 +17,12 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
     titleHighlight: 'PHP, WordPress, Joomla, Windows…',
     titlePart2: ' the calendar for small businesses',
     description:
-      'I am Léo Guillaume (Dibodev), a freelance developer near Rennes, France. I carry out these updates remotely, anywhere in France. Here, on one page, is the day each common piece of software stops getting security fixes, read on 13 December 2026 on the publisher’s official page, with what it means for your website or your computers. The page is written for French businesses first, but the dates apply everywhere.',
+      'I am Léo Guillaume (Dibodev), a freelance developer near Rennes, France. I update PHP, WordPress and Joomla remotely, anywhere in France. Here, on one page, is the day each common piece of software stops getting security fixes, read on 29 December 2026 on the publisher’s official page, with what it means for your website or your computers. The page is written for French businesses first, but the dates apply everywhere.',
     cta: 'See the calendar',
     ctaSecondary: 'Check my website’s PHP version',
-    reassurances: ['Dates read on 13 December 2026', 'One official source per row', 'Sorted by date, 2025 to 2028'],
+    reassurances: ['Dates read on 29 December 2026', 'One official source per row', 'Sorted by date, 2025 to 2028'],
     stats: [
-      { value: '26', label: 'software versions' },
+      { value: '29', label: 'software versions' },
       { value: '31 Dec 2026', label: `end of PHP${NBSP}8.2` },
       { value: '12 Oct 2027', label: `end of Joomla${NBSP}5 and of Windows${NBSP}10 ESU` },
     ],
@@ -36,13 +36,13 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
     readingNoteText:
       '“end of support” here means the end of the publisher’s security fixes. The next day, the website or the computer still works. But a flaw found afterwards will no longer be fixed in that version.',
     readingNoteFootnote:
-      'Each date comes from the publisher’s official page, linked on its row, read on 13 December 2026. When the publisher offers extended fixes (Microsoft, Ubuntu), the row says so.',
+      'Each date comes from the publisher’s official page, linked on its row, read on 29 December 2026. When the publisher offers extended fixes (Microsoft, Ubuntu), the row says so.',
   },
   periods: {
     endedOrEndingIn2026: {
       eyebrow: 'Already over, or ending in 2026',
       title: 'These versions are no longer supported, or not for long',
-      intro: `If your website, your shop or your computers use one of them, this comes first. PHP${NBSP}8.2 stops on 31 December 2026, in a few days.`,
+      intro: `If your website, your shop or your computers use one of them, this comes first. PHP${NBSP}8.2 gets no more fixes after 31 December 2026.`,
     },
     endingIn2027: {
       eyebrow: 'Ending in 2027',
@@ -57,8 +57,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
     },
     withoutFixedDate: {
       eyebrow: 'No date announced',
-      title: `WordPress and PrestaShop${NBSP}8.2 have no fixed date`,
-      intro: 'Their publishers do not give an end date per version. Here is what they actually write.',
+      title: `WordPress, PrestaShop${NBSP}8.2 and VBScript have no fixed date`,
+      intro: 'Their publishers do not give an exact day. Here is what they actually write.',
     },
   },
   entries: {
@@ -140,8 +140,15 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
     php82: {
       softwareName: `PHP${NBSP}8.2`,
       endOfSecurityFixesLabel: '31 December 2026',
-      endOfSecurityFixesNote: 'In a few days',
+      endOfSecurityFixesNote: 'End of security fixes',
       whatChanges: `The website keeps working, but a flaw found after this date will no longer be fixed. Update the website, then move to PHP${NBSP}8.4.`,
+    },
+    dynamicsNav2017And2018: {
+      softwareName: `Dynamics NAV${NBSP}2017 and 2018 (Navision)`,
+      endOfSecurityFixesLabel: '11 January 2027',
+      endOfSecurityFixesNote: `NAV${NBSP}2018: 11 January 2028`,
+      whatChanges:
+        'The ERP still opens, without fixes. The next step planned by Microsoft is Business Central: a migration to prepare with your integrator.',
     },
     windowsServer2016: {
       softwareName: 'Windows Server 2016',
@@ -186,6 +193,13 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
       endOfSecurityFixesNote: 'Security fixes only since the end of 2025',
       whatChanges: `Still supported throughout 2027. Move to PHP${NBSP}8.4 at the next update of the website.`,
     },
+    sapErp60: {
+      softwareName: `SAP ERP${NBSP}6.0 (ECC)`,
+      endOfSecurityFixesLabel: '31 December 2027',
+      endOfSecurityFixesNote: 'Paid extended maintenance until the end of 2030',
+      whatChanges:
+        'Applies to the last three enhancement packages. Moving to SAP S/4HANA is a long project, to run with an SAP integrator.',
+    },
     node24: {
       softwareName: `Node.js${NBSP}24`,
       endOfSecurityFixesLabel: '30 April 2028',
@@ -202,7 +216,7 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
       softwareName: `Drupal${NBSP}11`,
       endOfSecurityFixesLabel: 'Early December 2028',
       endOfSecurityFixesNote: 'Exact day not published yet',
-      whatChanges: `The version to aim for with a site still on Drupal${NBSP}10.`,
+      whatChanges: `The version to aim for with a site still on Drupal${NBSP}10. Drupal${NBSP}12, released on 9 December 2026, is supported until early December 2030.`,
     },
     php84: {
       softwareName: `PHP${NBSP}8.4`,
@@ -222,6 +236,12 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
       endOfSecurityFixesLabel: `When PrestaShop${NBSP}10 comes out`,
       endOfSecurityFixesNote: 'Critical and security fixes only',
       whatChanges: `In extended maintenance since PrestaShop${NBSP}9 came out. It will stop when PrestaShop${NBSP}10 is released, with no date announced: prepare the move to 9.`,
+    },
+    vbscript: {
+      softwareName: `VBScript in Windows${NBSP}11`,
+      endOfSecurityFixesLabel: 'Disabled by default in 2027',
+      endOfSecurityFixesNote: 'Then removed from versions released after 2027',
+      whatChanges: `Some Excel macros and .vbs scripts still use it. Check your files before installing the 2027 version of Windows${NBSP}11.`,
     },
   },
   actions: {
@@ -246,6 +266,17 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
         description:
           'Blank page, error 500 or “critical error” after the host changed the PHP version: repair from €190.',
         linkLabel: 'See the website repair service',
+      },
+      vbscriptMacroCheck: {
+        title: 'Find out whether your Excel macros depend on VBScript',
+        description: 'Drop your file: the free tool reads the macros in your browser and shows the lines to replace.',
+        linkLabel: 'Test my file',
+      },
+      erpExportWebTool: {
+        title: 'Keep your ERP, add the missing tool',
+        description:
+          'I replace neither SAP nor Dynamics NAV. I build a web tool alongside, from a file you export: shared tracking, with statuses and comments.',
+        linkLabel: 'See the web tool alongside an ERP',
       },
       maintenance: {
         title: 'Stop watching these dates yourself',
@@ -314,7 +345,7 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_CONTENT_EN: DibodevSoftwareEndOf
     questions: [
       {
         question: `Until when are PHP${NBSP}8.2 and PHP${NBSP}8.3 supported?`,
-        answer: `PHP${NBSP}8.2 gets security fixes until 31 December 2026, PHP${NBSP}8.3 until 31 December 2027. PHP${NBSP}8.4 runs until 31 December 2028, PHP${NBSP}8.5 until 31 December 2029. PHP${NBSP}8.1 and older get none. Source: php.net, read on 13 December 2026.`,
+        answer: `PHP${NBSP}8.2 gets security fixes until 31 December 2026, PHP${NBSP}8.3 until 31 December 2027. PHP${NBSP}8.4 runs until 31 December 2028, PHP${NBSP}8.5 until 31 December 2029. PHP${NBSP}8.1 and older get none. Source: php.net, read on 29 December 2026.`,
       },
       {
         question: 'Does my website stop on the end-of-support day?',

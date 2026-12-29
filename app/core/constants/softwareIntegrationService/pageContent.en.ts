@@ -160,7 +160,8 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageConte
       {
         title: 'Not for: large enterprise software, emergencies, on-site work',
         description:
-          'I do not connect enterprise software such as SAP, or software written with a technology I do not work with. I do not do repairs within the hour and I do not work on site.',
+          'I do not connect to enterprise software such as SAP, or to software written with a technology I do not work with. But if you can get a file out of it, I build a web tool that starts from that file. I do not do repairs within the hour and I do not work on site.',
+        link: { label: 'A web tool from an SAP export', to: '/en/web-tool-from-sap-export' },
         isOutOfScope: true,
       },
     ],

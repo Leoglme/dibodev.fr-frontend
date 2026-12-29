@@ -105,6 +105,15 @@ export class ZipArchiveUtils {
   }
 
   /**
+   * Lists the files of an archive without extracting them.
+   * @param {Uint8Array} bytes - The archive.
+   * @returns {string[]} Their paths, in lowercase.
+   */
+  static listPaths(bytes: Uint8Array): string[] {
+    return this.readCentralDirectory(bytes).map((entry: ZipCentralDirectoryEntry): string => entry.name.toLowerCase())
+  }
+
+  /**
    * Extracts the files of an archive whose name ends with an extension, stored or compressed with deflate.
    * @param {Uint8Array} bytes - The archive.
    * @param {string} extension - The end of the names kept, in lowercase (« .csv »).

@@ -73,6 +73,15 @@ export class CalendarDateUtils {
   }
 
   /**
+   * Gives today's date where the visitor is.
+   * @returns {string} The day, as `YYYY-MM-DD`.
+   */
+  public static getToday(): string {
+    const now: Date = new Date()
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
+  }
+
+  /**
    * Moves a day forward, or back with a negative number.
    * @param {string} isoDate - The day, as `YYYY-MM-DD`.
    * @param {number} dayCount - The number of days to add.

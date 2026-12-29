@@ -151,9 +151,9 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
         link: { label: 'Recuperar una aplicación hecha con IA', to: '/es/recuperar-aplicacion-lovable-bolt' },
       },
       {
-        title: 'Software o aplicación escritos a medida',
+        title: 'Portal de clientes, intranet o programa escrito a medida',
         description:
-          'Trabajo con PHP, Nuxt y Vue.js, TypeScript y Node.js, Python y .NET. En mi misión actual paso los días en código que no he escrito yo, y tres aplicaciones de gestión que creé entre 2020 y 2022 siguen en producción.',
+          'Alguien lo escribió para ti, y hay que corregirlo o hacerlo evolucionar. Trabajo con PHP, Nuxt y Vue.js, TypeScript y Node.js, Python y .NET. En mi misión actual paso los días en código que no he escrito yo, y tres aplicaciones de gestión que creé entre 2020 y 2022 siguen en producción.',
       },
       {
         title: 'No es para: una urgencia en la misma hora, ni un desplazamiento',
@@ -164,7 +164,11 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       {
         title: 'No es para: los grandes programas de empresa',
         description:
-          'No me hago cargo de un software empresarial como SAP, ni de una tecnología con la que no trabajo. Si es tu caso, te lo digo en la primera opinión, en lugar de aprender a tu costa.',
+          'No me hago cargo de un software empresarial como SAP, ni de una tecnología con la que no trabajo. Si es tu caso, te lo digo en la primera opinión, en lugar de aprender a tu costa. Junto a SAP, en cambio, puedo crear una herramienta web a partir de los archivos que exportas de él.',
+        link: {
+          label: 'Una herramienta web a partir de una exportación de SAP',
+          to: '/es/herramienta-web-a-partir-exportacion-sap',
+        },
         isOutOfScope: true,
       },
     ],
@@ -216,7 +220,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_ES: DibodevUpdateServicePageContent =
       {
         question: '¿Puedes hacerte cargo de una web o una aplicación hechas por otra persona?',
         answer:
-          'Sí, es mi trabajo de todos los días. En noviembre de 2026 me hice cargo de una web WordPress hackeada, puesta en seguridad y después rehecha, y de una web Joomla cuya plantilla era de 2015, que pasó a Joomla 6 y PHP 8.3 sin cambiar de aspecto. También rehíce la herramienta de automatización que un cliente había construido con Base44 y luego Lovable. Trabajo con WordPress, Joomla, PHP, Nuxt y Vue.js, TypeScript y Node.js, Python, .NET, y con las aplicaciones hechas con Lovable, Bolt o Cursor. Si tu proyecto está escrito con otra cosa, te lo digo en la primera opinión.',
+          'Sí, es mi trabajo de todos los días. En noviembre de 2026 me hice cargo de una web WordPress hackeada, puesta en seguridad y después rehecha, y de una web Joomla cuya plantilla era de 2015, que pasó a Joomla 6 y PHP 8.3 sin cambiar de aspecto. También rehíce la herramienta de automatización que un cliente había construido con Base44 y luego Lovable. Trabajo con WordPress, Joomla, PHP, Nuxt y Vue.js, TypeScript y Node.js, Python, .NET, y con las aplicaciones hechas con Lovable, Bolt o Cursor. Un portal de clientes o una intranet escritos con estas tecnologías se recuperan de la misma manera. Si tu proyecto está escrito con otra cosa, te lo digo en la primera opinión.',
       },
       {
         question: '¿Hay que rehacerlo todo?',

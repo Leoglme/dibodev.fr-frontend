@@ -136,12 +136,23 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
       {
         title: 'Macros nobody knows how to change any more',
         description:
-          'Someone wrote them years ago, they still run, but nobody dares touch them. And Excel for the web does not run VBA macros (Microsoft page read on 20 December 2026): in a browser, the file opens, but its macros do not run.',
+          'Someone wrote them years ago, they still run, but nobody dares touch them. And Excel for the web does not run VBA macros (Microsoft page read on 20 December 2026): in a browser, the file opens, but its macros do not run. Microsoft also plans to disable VBScript by default in Windows 11 in 2027: some macros will stop.',
+        link: {
+          label: 'Check whether your macros depend on VBScript',
+          to: '/en/tools/excel-macros-vbscript-deprecation',
+        },
       },
       {
         title: 'ERP figures copied by hand',
         description:
-          'Every month, someone pulls an export from SAP or other software, pastes it into the file, then sends the report to dozens of people. One shifted column, and everyone works with a wrong figure.',
+          'Every week, someone pulls an export from SAP or other software, pastes it into the file, then sends the report to colleagues. One shifted column, and everyone works with a wrong figure.',
+        link: { label: 'A web tool from an SAP export', to: '/en/web-tool-from-sap-export' },
+      },
+      {
+        title: 'The sales team is tracked in a spreadsheet',
+        description:
+          'Quotes to chase, visits and next calls sit in a file that everyone fills in their own way. With an application, each person sees their customers and the follow-ups of the day, and the weekly review can be read without recounting anything.',
+        link: { label: 'A custom CRM for a small business', to: '/en/custom-crm-small-business' },
       },
       {
         title: 'Production tracking spread over fifteen files',
@@ -155,9 +166,16 @@ export const EXCEL_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent = 
         link: { label: 'The offer to replace an Access database', to: '/en/access-database-to-web-app' },
       },
       {
+        title: 'You want to see the result before asking for a price',
+        description:
+          'Drop a copy of the file into the free tool on this site: it shows it as a small application, with a list, filters and statuses. The file stays in your browser.',
+        link: { label: 'See my file as an application', to: '/en/tools/excel-to-web-app' },
+      },
+      {
         title: 'Not for: a small file kept by a single team',
         description:
           'If a few colleagues share a file with hardly any macros, Microsoft 365 is often enough: stored in OneDrive or SharePoint Online, the file can be edited by several people at once. Some Microsoft 365 licences also include limited rights to Power Apps, meant for Microsoft 365 data. I will tell you in the first opinion rather than sell you a custom build.',
+        link: { label: 'Compare Power Apps and a custom web app', to: '/en/power-apps-or-custom-web-app' },
         isOutOfScope: true,
       },
       {

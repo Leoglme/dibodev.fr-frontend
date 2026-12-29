@@ -155,7 +155,8 @@ export const SOFTWARE_INTEGRATION_SERVICE_PAGE_FR: DibodevUpdateServicePageConte
       {
         title: `Pas fait pour${NBSP}: les gros progiciels, l’urgence, le déplacement`,
         description:
-          'Je ne relie pas un progiciel d’entreprise comme SAP, ni un logiciel écrit avec une technologie que je ne pratique pas. Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place.',
+          'Je ne me connecte pas à un progiciel d’entreprise comme SAP, ni à un logiciel écrit avec une technologie que je ne pratique pas. Mais si vous pouvez en sortir un fichier, je crée un outil web qui part de ce fichier. Je ne fais pas de dépannage dans l’heure et je n’interviens pas sur place.',
+        link: { label: 'Un outil web à partir d’un export SAP', to: '/outil-web-a-partir-export-sap' },
         isOutOfScope: true,
       },
     ],

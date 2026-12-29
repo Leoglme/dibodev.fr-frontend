@@ -8,9 +8,10 @@ import type {
 import { JOOMLA_VERSION_GUIDE_SLUGS } from '~/core/constants/joomlaVersionCheck/pageShared'
 import { PHP_UPDATE_SERVICE_ROUTE_NAME } from '~/core/constants/phpUpdateService/pageShared'
 import { PHP_VULNERABILITY_CHECK_TEASER } from '~/core/constants/tools/toolTeasers'
+import { VBSCRIPT_MACRO_CHECK_ROUTE_NAME } from '~/core/constants/vbscriptMacroCheck/pageShared'
 
 /** Day the dates of the calendar were last read on their official pages: move it at each re-read. */
-export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT: string = '2026-12-13'
+export const SOFTWARE_END_OF_LIFE_CALENDAR_PAGE_UPDATED_AT: string = '2026-12-29'
 
 /** Route name of the page (`app/pages/software-end-of-life-calendar.vue`). */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_ROUTE_NAME: string = 'software-end-of-life-calendar'
@@ -31,7 +32,7 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_PERIOD_ANCHOR_IDS: Record<DibodevSoft
   withoutFixedDate: 'sans-date-fixe',
 }
 
-/** Official pages read on 13 December 2026; Microsoft ends support at 6:59:59 AM PT the next day, the date printed is the last day. */
+/** Official pages read on 29 December 2026; Microsoft ends support at 6:59:59 AM PT the next day, the date printed is the last day. */
 export const SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES: Record<
   DibodevSoftwareEndOfLifeSourceKey,
   DibodevSoftwareEndOfLifeSource
@@ -112,6 +113,21 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_SOURCES: Record<
     publisherName: 'PrestaShop',
     url: 'https://build.prestashop-project.org/news/2025/82x-extended-support-phase/',
   },
+  // Dynamics NAV 2017 extended end 1/12/2027 6:59:59 AM PT; NAV 2018 1/12/2028 6:59:59 AM PT (same address, `dynamics-nav-2018`).
+  dynamicsNav2017: {
+    publisherName: 'Microsoft',
+    url: 'https://learn.microsoft.com/en-us/lifecycle/products/dynamics-nav-2017',
+  },
+  // "mainstream maintenance until end of 2027 [...] including the latest three enhancement packages of: SAP ERP 6.0", optional extended maintenance "until end of 2030".
+  sapBusinessSuite7Maintenance: {
+    publisherName: 'SAP',
+    url: 'https://support.sap.com/en/release-upgrade-maintenance/maintenance-information/maintenance-strategy/s4hana-business-suite7.html',
+  },
+  // Phase 2 "slated to align with the next annual feature update for Windows 11, planned for release in 2027": disabled by default; phase 3: removed from versions released after 2027.
+  vbscriptDeprecation: {
+    publisherName: 'Microsoft',
+    url: 'https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478',
+  },
 }
 
 /** Rows of the calendar, sorted by end date inside each table. */
@@ -129,6 +145,7 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_ENTRIES: DibodevSoftwareEndOfLifeEntr
   { entryKey: 'office2021', periodKey: 'endedOrEndingIn2026', sourceKey: 'office2021' },
   { entryKey: 'drupal10', periodKey: 'endedOrEndingIn2026', sourceKey: 'drupalReleaseSchedule' },
   { entryKey: 'php82', periodKey: 'endedOrEndingIn2026', sourceKey: 'phpSupportedVersions' },
+  { entryKey: 'dynamicsNav2017And2018', periodKey: 'endingIn2027', sourceKey: 'dynamicsNav2017' },
   { entryKey: 'windowsServer2016', periodKey: 'endingIn2027', sourceKey: 'windowsServer2016' },
   { entryKey: 'node22', periodKey: 'endingIn2027', sourceKey: 'nodejsReleaseSchedule' },
   { entryKey: 'ubuntu2204', periodKey: 'endingIn2027', sourceKey: 'ubuntuReleaseCycle' },
@@ -136,12 +153,14 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_ENTRIES: DibodevSoftwareEndOfLifeEntr
   { entryKey: 'joomla5', periodKey: 'endingIn2027', sourceKey: 'joomlaRoadmap' },
   { entryKey: 'windows11Version25h2', periodKey: 'endingIn2027', sourceKey: 'windows11HomeAndPro' },
   { entryKey: 'php83', periodKey: 'endingIn2027', sourceKey: 'phpSupportedVersions' },
+  { entryKey: 'sapErp60', periodKey: 'endingIn2027', sourceKey: 'sapBusinessSuite7Maintenance' },
   { entryKey: 'node24', periodKey: 'endingIn2028', sourceKey: 'nodejsReleaseSchedule' },
   { entryKey: 'windows11Version26h2', periodKey: 'endingIn2028', sourceKey: 'windows11HomeAndPro' },
   { entryKey: 'drupal11', periodKey: 'endingIn2028', sourceKey: 'drupalReleaseSchedule' },
   { entryKey: 'php84', periodKey: 'endingIn2028', sourceKey: 'phpSupportedVersions' },
   { entryKey: 'wordpress', periodKey: 'withoutFixedDate', sourceKey: 'wordpressSecurity' },
   { entryKey: 'prestashop82', periodKey: 'withoutFixedDate', sourceKey: 'prestashop82ExtendedSupport' },
+  { entryKey: 'vbscript', periodKey: 'withoutFixedDate', sourceKey: 'vbscriptDeprecation' },
 ]
 
 /** Steps of the "what to do" section, in display order. */
@@ -149,6 +168,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_ACTION_KEYS: DibodevSoftwareEndOfLife
   'phpVersionCheck',
   'phpUpdate',
   'websiteRepair',
+  'vbscriptMacroCheck',
+  'erpExportWebTool',
   'maintenance',
 ]
 
@@ -157,6 +178,8 @@ export const SOFTWARE_END_OF_LIFE_CALENDAR_ACTION_ROUTE_NAMES: Record<DibodevSof
   phpVersionCheck: PHP_VULNERABILITY_CHECK_TEASER.routeName,
   phpUpdate: PHP_UPDATE_SERVICE_ROUTE_NAME,
   websiteRepair: 'website-repair-service',
+  vbscriptMacroCheck: VBSCRIPT_MACRO_CHECK_ROUTE_NAME,
+  erpExportWebTool: 'erp-export-web-tool-service',
   maintenance: 'maintenance-service',
 }
 

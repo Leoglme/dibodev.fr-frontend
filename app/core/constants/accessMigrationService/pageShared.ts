@@ -1,7 +1,7 @@
 import type { LocationQueryRaw } from 'vue-router'
 
 /** Day the page was last updated. */
-export const ACCESS_MIGRATION_SERVICE_UPDATED_ON: string = '2026-12-14'
+export const ACCESS_MIGRATION_SERVICE_UPDATED_ON: string = '2026-12-29'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const ACCESS_MIGRATION_SERVICE_PAGE_PATH: string = '/remplacer-base-access-application-web'

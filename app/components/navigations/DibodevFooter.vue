@@ -294,6 +294,11 @@ const footerLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooter
   { title: t('footer.workflowAutomation'), to: localePath('workflow-automation-service') },
   { title: t('footer.whatsappBusinessIntegration'), to: localePath('whatsapp-business-integration-service') },
   { title: t('footer.digitalPass'), to: localePath('digital-pass-service') },
+  { title: t('footer.sapExportWebTool'), to: localePath('sap-export-web-tool-service') },
+  { title: t('footer.erpExportWebTool'), to: localePath('erp-export-web-tool-service') },
+  { title: t('footer.powerAppsDevelopment'), to: localePath('freelance-power-apps-developer-service') },
+  { title: t('footer.powerAppsComparison'), to: localePath('power-apps-or-custom-web-app') },
+  { title: t('footer.windevMigration'), to: localePath('windev-migration-service') },
   { title: t('footer.endOfLifeCalendar'), to: localePath('software-end-of-life-calendar') },
   { title: t('footer.publicHolidays2027'), to: localePath('french-public-holidays-2027') },
   { title: t('footer.schoolHolidays2027'), to: localePath('french-school-holidays-2027') },
@@ -484,6 +489,16 @@ const toolLinks: ComputedRef<DibodevFooterLink[]> = computed((): DibodevFooterLi
     key: 'workHoursCalculator',
     title: t('footer.tools.workHoursCalculator'),
     to: localePath('tools-work-hours-calculator'),
+  },
+  {
+    key: 'spreadsheetAppPreview',
+    title: t('footer.tools.spreadsheetAppPreview'),
+    to: localePath('tools-spreadsheet-web-app-preview'),
+  },
+  {
+    key: 'vbscriptMacroCheck',
+    title: t('footer.tools.vbscriptMacroCheck'),
+    to: localePath('tools-vbscript-macro-check'),
   },
   {
     key: 'spfRecordGenerator',

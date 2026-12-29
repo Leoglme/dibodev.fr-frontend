@@ -45,10 +45,17 @@ import { CUSTOM_CRM_SERVICE_CONTACT_TOPIC } from '~/core/constants/customCrmServ
 import { WORKFLOW_AUTOMATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/workflowAutomationService/pageShared'
 import { WHATSAPP_BUSINESS_INTEGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/whatsappBusinessIntegrationService/pageShared'
 import { DIGITAL_PASS_SERVICE_CONTACT_TOPIC } from '~/core/constants/digitalPassService/pageShared'
+import { SAP_EXPORT_WEB_TOOL_SERVICE_CONTACT_TOPIC } from '~/core/constants/sapExportWebToolService/pageShared'
+import { ERP_EXPORT_WEB_TOOL_SERVICE_CONTACT_TOPIC } from '~/core/constants/erpExportWebToolService/pageShared'
+import { FREELANCE_POWER_APPS_DEVELOPER_SERVICE_CONTACT_TOPIC } from '~/core/constants/freelancePowerAppsDeveloperService/pageShared'
+import { POWER_APPS_COMPARISON_CONTACT_TOPIC } from '~/core/constants/powerAppsComparison/pageShared'
+import { WINDEV_MIGRATION_SERVICE_CONTACT_TOPIC } from '~/core/constants/windevMigrationService/pageShared'
+import { SPREADSHEET_APP_PREVIEW_CONTACT_TOPIC } from '~/core/constants/spreadsheetAppPreview/pageShared'
+import { VBSCRIPT_MACRO_CHECK_CONTACT_TOPIC } from '~/core/constants/vbscriptMacroCheck/pageShared'
 import { DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC } from '~/core/constants/dibodevReliabilityPage/pageShared'
 import { PRICING_PAGE_CONTACT_TOPIC } from '~/core/constants/pricingPage/pageShared'
 
-/** Translation key of the prefilled contact message, for each `?topic=` sent by a service page. */
+/** Translation key of the prefilled contact message, for each `?topic=` sent by a service page or a free tool. */
 export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [HACKED_WORDPRESS_SERVICE_CONTACT_TOPIC]: 'contact.form.hackedWordpress.message',
   [SOFTWARE_INTEGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.softwareIntegration.message',
@@ -97,6 +104,13 @@ export const SERVICE_CONTACT_MESSAGE_KEYS_BY_TOPIC: Record<string, string> = {
   [WORKFLOW_AUTOMATION_SERVICE_CONTACT_TOPIC]: 'contact.form.workflowAutomation.message',
   [WHATSAPP_BUSINESS_INTEGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.whatsappBusinessIntegration.message',
   [DIGITAL_PASS_SERVICE_CONTACT_TOPIC]: 'contact.form.digitalPass.message',
+  [SAP_EXPORT_WEB_TOOL_SERVICE_CONTACT_TOPIC]: 'contact.form.sapExportWebTool.message',
+  [ERP_EXPORT_WEB_TOOL_SERVICE_CONTACT_TOPIC]: 'contact.form.erpExportWebTool.message',
+  [FREELANCE_POWER_APPS_DEVELOPER_SERVICE_CONTACT_TOPIC]: 'contact.form.powerAppsDevelopment.message',
+  [POWER_APPS_COMPARISON_CONTACT_TOPIC]: 'contact.form.powerAppsComparison.message',
+  [WINDEV_MIGRATION_SERVICE_CONTACT_TOPIC]: 'contact.form.windevMigration.message',
+  [SPREADSHEET_APP_PREVIEW_CONTACT_TOPIC]: 'contact.form.spreadsheetAppPreview.message',
+  [VBSCRIPT_MACRO_CHECK_CONTACT_TOPIC]: 'contact.form.vbscriptMacroCheck.message',
   [DIBODEV_RELIABILITY_PAGE_CONTACT_TOPIC]: 'contact.form.dibodevReliability.message',
   [PRICING_PAGE_CONTACT_TOPIC]: 'contact.form.pricing.message',
 }

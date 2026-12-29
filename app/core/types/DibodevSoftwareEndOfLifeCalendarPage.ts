@@ -24,6 +24,7 @@ export type DibodevSoftwareEndOfLifeEntryKey =
   | 'office2021'
   | 'drupal10'
   | 'php82'
+  | 'dynamicsNav2017And2018'
   | 'windowsServer2016'
   | 'node22'
   | 'ubuntu2204'
@@ -31,12 +32,14 @@ export type DibodevSoftwareEndOfLifeEntryKey =
   | 'joomla5'
   | 'windows11Version25h2'
   | 'php83'
+  | 'sapErp60'
   | 'node24'
   | 'windows11Version26h2'
   | 'drupal11'
   | 'php84'
   | 'wordpress'
   | 'prestashop82'
+  | 'vbscript'
 
 /** The official pages the dates were read on, one key per page. */
 export type DibodevSoftwareEndOfLifeSourceKey =
@@ -60,6 +63,9 @@ export type DibodevSoftwareEndOfLifeSourceKey =
   | 'prestashop17EndOfMaintenance'
   | 'prestashop9Release'
   | 'prestashop82ExtendedSupport'
+  | 'dynamicsNav2017'
+  | 'sapBusinessSuite7Maintenance'
+  | 'vbscriptDeprecation'
 
 export type DibodevSoftwareEndOfLifeSource = {
   publisherName: string
@@ -80,8 +86,14 @@ export type DibodevSoftwareEndOfLifeEntryWording = {
   whatChanges: string
 }
 
-/** The pages opened from the "what to do" section: the free PHP checker, then the update, repair and maintenance services. */
-export type DibodevSoftwareEndOfLifeActionKey = 'phpVersionCheck' | 'phpUpdate' | 'websiteRepair' | 'maintenance'
+/** The pages opened from the "what to do" section: the free PHP and macro checkers, then the update, repair, ERP side tool and maintenance services. */
+export type DibodevSoftwareEndOfLifeActionKey =
+  | 'phpVersionCheck'
+  | 'phpUpdate'
+  | 'websiteRepair'
+  | 'vbscriptMacroCheck'
+  | 'erpExportWebTool'
+  | 'maintenance'
 
 /** Texts of one step of the "what to do" section; its link target comes from `SOFTWARE_END_OF_LIFE_CALENDAR_ACTION_ROUTE_NAMES`. */
 export type DibodevSoftwareEndOfLifeAction = {

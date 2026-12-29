@@ -72,7 +72,7 @@ const EXPERIENCE_STEPS: DibodevAboutCareerStepConfig[] = [
     logoSrc: '/images/clients/kodeva.png',
     hasFullTileLogo: false,
     highlightKeys: ['stockpme', 'gestTime', 'production'],
-    technologies: ['C#', '.NET', 'Nuxt', 'Vue.js', 'SQL Server', 'MongoDB'],
+    technologies: ['C#', '.NET', 'Nuxt', 'Vue.js', 'SQL Server', 'MongoDB', 'Power Apps'],
     isCurrent: false,
   },
 ]

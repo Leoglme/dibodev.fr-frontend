@@ -136,6 +136,18 @@ export const TRACKING_EVENTS = {
   googleUpdateImpactChecked: 'google_update_impact_checked',
   /** An export the Google update checker could not read at all, with the reason: never a file name. */
   googleUpdateExportUnreadable: 'google_update_export_unreadable',
+  /** First use of the invented example of the web tool made from a spreadsheet, once per page view: the tool itself, or the export of the next day. */
+  spreadsheetDemoUsed: 'spreadsheet_demo_used',
+  /** A visitor's own file opened as a web tool: its type and its counts, never a cell, a header nor a file name. */
+  spreadsheetPreviewOpened: 'spreadsheet_preview_opened',
+  /** A file the spreadsheet preview could not read, with the reason: never a file name. */
+  spreadsheetPreviewUnreadable: 'spreadsheet_preview_unreadable',
+  /** The follow-up of the visitor's own file downloaded as CSV. */
+  spreadsheetPreviewExported: 'spreadsheet_preview_exported',
+  /** Macros checked for VBScript, from a file or from pasted code: the verdict and the counts, never a line of code, a module nor a file name. */
+  vbscriptMacrosChecked: 'vbscript_macros_checked',
+  /** A file the macro checker could not read, with the reason: never a file name. */
+  vbscriptMacrosUnreadable: 'vbscript_macros_unreadable',
   /** The result of a free checker asked by e-mail, with the tool, the verdict and the contact consent (never the site nor the e-mail). */
   siteCheckReportRequested: 'site_check_report_requested',
   /** A demo asked from the site workshop of a trade page, with the choices made (never the e-mail nor the phone). */

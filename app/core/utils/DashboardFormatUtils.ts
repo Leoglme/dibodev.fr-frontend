@@ -1,4 +1,5 @@
 import type { DashboardDelta, DashboardScoreLevel, DashboardTone } from '~/core/types/Dashboard'
+import { CalendarDateUtils } from '~/core/utils/CalendarDateUtils'
 
 /** French formatting helpers of the back-office: numbers, dates, relative times and variations. */
 export class DashboardFormatUtils {
@@ -140,8 +141,7 @@ export class DashboardFormatUtils {
    * @returns {string} Today's ISO date.
    */
   public static todayIso(): string {
-    const now: Date = new Date()
-    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
+    return CalendarDateUtils.getToday()
   }
 
   /**

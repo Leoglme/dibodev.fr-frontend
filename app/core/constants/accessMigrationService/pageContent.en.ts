@@ -226,6 +226,11 @@ export const ACCESS_MIGRATION_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
           'Léo Guillaume (Dibodev), a freelance developer near Rennes, replaces Access databases and Excel macro workbooks with web applications, remotely, anywhere in France. I carry over the tables and the data, the most used forms and reports, I add per-person access rights and automatic backups, and the tool opens in a browser. Custom business software costs €5,000 to €15,000 for most tools of small and medium businesses, on a quote by options. The first opinion is free, within 48 hours, by email. Prices exclude VAT (20% in France).',
       },
       {
+        question: 'Can an Access database be turned into a web app?',
+        answer:
+          'Yes, but not in one click. The tables and the data carry over. The forms and reports do not convert: I rebuild the ones you actually use. Microsoft also has a tool that exports Access data to Dataverse (page read on 29 December 2026): you keep opening it in Access, and the web screens are then built with Power Apps, under licence.',
+      },
+      {
         question: 'Has Microsoft abandoned Access?',
         answer: `No. Access is still part of Microsoft${NBSP}365, and its “Access specifications” page (read on 14 December 2026) covers Access for Microsoft${NBSP}365, 2024, 2021, 2019 and 2016. What Microsoft stopped are the Access web apps hosted in SharePoint Online: no new apps since June 2017, the last ones shut down in April 2018. Access desktop databases (.accdb) were not affected. If you replace your database, it is for remote access, team work and maintenance, not because Access is going away.`,
       },

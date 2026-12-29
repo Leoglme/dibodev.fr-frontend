@@ -149,9 +149,9 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
         link: { label: 'Take over an app built with AI', to: '/en/take-over-lovable-bolt-app' },
       },
       {
-        title: 'Custom-written software or application',
+        title: 'Customer portal, intranet or custom-written software',
         description:
-          'I work with PHP, Nuxt and Vue.js, TypeScript and Node.js, Python and .NET. In my current contract, I spend my days in code I did not write, and three business applications I built between 2020 and 2022 are still in production.',
+          'Someone wrote it for you, and it needs fixing or new features. I work with PHP, Nuxt and Vue.js, TypeScript and Node.js, Python and .NET. In my current contract, I spend my days in code I did not write, and three business applications I built between 2020 and 2022 are still in production.',
       },
       {
         title: 'Not for: an emergency within the hour, or on-site work',
@@ -162,7 +162,8 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       {
         title: 'Not for: large enterprise software',
         description:
-          'I do not take over enterprise software such as SAP, or a technology I do not work with. If that is your case, I tell you so in the first opinion, rather than learning at your expense.',
+          'I do not take over enterprise software such as SAP, or a technology I do not work with. If that is your case, I tell you so in the first opinion, rather than learning at your expense. Alongside SAP, though, I can build a web tool from the files you export from it.',
+        link: { label: 'A web tool from an SAP export', to: '/en/web-tool-from-sap-export' },
         isOutOfScope: true,
       },
     ],
@@ -215,7 +216,7 @@ export const PROJECT_TAKEOVER_SERVICE_PAGE_EN: DibodevUpdateServicePageContent =
       {
         question: 'Can you take over a website or an application built by someone else?',
         answer:
-          'Yes, it is my everyday work. In November 2026, I took over a hacked WordPress site, secured then rebuilt, and a Joomla site whose template dated from 2015, moved to Joomla 6 and PHP 8.3 without changing how it looks. I also rebuilt the automation tool a client had made with Base44, then Lovable. I work with WordPress, Joomla, PHP, Nuxt and Vue.js, TypeScript and Node.js, Python, .NET, and applications built with Lovable, Bolt or Cursor. If your project is written with something else, I tell you so in the first opinion.',
+          'Yes, it is my everyday work. In November 2026, I took over a hacked WordPress site, secured then rebuilt, and a Joomla site whose template dated from 2015, moved to Joomla 6 and PHP 8.3 without changing how it looks. I also rebuilt the automation tool a client had made with Base44, then Lovable. I work with WordPress, Joomla, PHP, Nuxt and Vue.js, TypeScript and Node.js, Python, .NET, and applications built with Lovable, Bolt or Cursor. A customer portal or an intranet written with these technologies is taken over in the same way. If your project is written with something else, I tell you so in the first opinion.',
       },
       {
         question: 'Does everything have to be rebuilt?',

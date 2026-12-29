@@ -1,7 +1,7 @@
 import type { LocationQueryRaw } from 'vue-router'
 
 /** Day the page was last updated. */
-export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_UPDATED_ON: string = '2026-12-20'
+export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_UPDATED_ON: string = '2026-12-29'
 
 /** French path of the page, the `@id` of its Service JSON-LD. */
 export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_PATH: string = '/vieux-logiciel-php-ne-fonctionne-plus'

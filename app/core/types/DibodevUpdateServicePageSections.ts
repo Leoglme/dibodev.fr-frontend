@@ -17,6 +17,7 @@ import type { DibodevUpdateServicePageContent } from '~/core/types/DibodevUpdate
  * @property {string} trackingLocation - PostHog `location` prefix of the buttons of the page.
  * @property {DibodevToolShareImageIcon} shareImageIcon - Icon drawn on the share image.
  * @property {boolean} shouldShowWebsiteRedesignPrompt - Whether the website redesign offer follows the prices.
+ * @property {string} secondaryCtaTarget - Where the second button of the landing leads: the prices, or the demo of the page.
  */
 export type DibodevUpdateServicePageSectionsProps = {
   page: DibodevUpdateServicePageContent
@@ -30,4 +31,5 @@ export type DibodevUpdateServicePageSectionsProps = {
   trackingLocation: string
   shareImageIcon: DibodevToolShareImageIcon
   shouldShowWebsiteRedesignPrompt: boolean
+  secondaryCtaTarget: string
 }

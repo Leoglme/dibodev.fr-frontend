@@ -154,7 +154,11 @@ export const LEGACY_PHP_SOFTWARE_REPAIR_SERVICE_PAGE_ES: DibodevUpdateServicePag
       {
         title: 'No es para: los grandes programas de empresa',
         description:
-          'No vuelvo a poner en marcha un software empresarial como SAP. Esta página trata del software escrito en PHP para tu empresa, cuyo código está en tu servidor o en tu hosting. Si no es tu caso, te lo digo en el diagnóstico.',
+          'No vuelvo a poner en marcha un software empresarial como SAP. Esta página trata del software escrito en PHP para tu empresa, cuyo código está en tu servidor o en tu hosting. Si no es tu caso, te lo digo en el diagnóstico. Junto a SAP, puedo crear una herramienta web a partir de los archivos que exportas de él.',
+        link: {
+          label: 'Una herramienta web a partir de una exportación de SAP',
+          to: '/es/herramienta-web-a-partir-exportacion-sap',
+        },
         isOutOfScope: true,
       },
       {

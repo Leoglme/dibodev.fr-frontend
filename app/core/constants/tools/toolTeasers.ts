@@ -17,7 +17,9 @@ import { SPF_RECORD_GENERATOR_ROUTE_NAME } from '~/core/constants/spfRecordGener
 import { E_INVOICING_SCOPE_QUIZ_ID } from '~/core/constants/eInvoicingScopeQuiz'
 import { NBSP } from '~/core/constants/typography'
 import { PROJECT_SPECIFICATION_TEASER } from '~/core/constants/projectSpecification/pageShared'
+import { SPREADSHEET_APP_PREVIEW_TEASER } from '~/core/constants/spreadsheetAppPreview/pageShared'
 import { VAT_CALCULATOR_TEASER } from '~/core/constants/vatCalculator/pageShared'
+import { VBSCRIPT_MACRO_CHECK_TEASER } from '~/core/constants/vbscriptMacroCheck/pageShared'
 import { WORK_HOURS_CALCULATOR_TEASER } from '~/core/constants/workHoursCalculator/pageShared'
 
 export const DRIVING_SCHOOL_SOFTWARE_TEASER: DibodevToolTeaserContent = {
@@ -978,7 +980,7 @@ export const TOOL_TEASERS_BY_ARTICLE_SLUG: Record<string, DibodevToolTeaserConte
   'alternative-gad-garage-logiciel-garage': BODY_SHOP_SOFTWARE_TEASER,
   'alternative-gestgarage-logiciel-garage': BODY_SHOP_SOFTWARE_TEASER,
   'logiciel-gestion-de-stock-sur-mesure-pme-inventaire': INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
-  'logiciel-metier-b2b-quitter-excel-signes': INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
+  'logiciel-metier-b2b-quitter-excel-signes': SPREADSHEET_APP_PREVIEW_TEASER,
   'alternative-rentman-logiciel-location-materiel': EVENT_RENTAL_SOFTWARE_TEASER,
   'alternative-current-rms-logiciel-location-materiel': EVENT_RENTAL_SOFTWARE_TEASER,
   'alternative-zoho-inventory-logiciel-gestion-de-stock': INVENTORY_MANAGEMENT_SOFTWARE_TEASER,
@@ -1151,12 +1153,14 @@ export const BUSINESS_SOFTWARE_TOOL_TEASERS: DibodevToolTeaserContent[] = [
   HAIR_SALON_SOFTWARE_TEASER,
   LODGING_SOFTWARE_TEASER,
   TIME_TRACKING_SOFTWARE_TEASER,
+  SPREADSHEET_APP_PREVIEW_TEASER,
   BUSINESS_AI_ASSISTANT_TEASER,
   AI_APP_CHECK_TEASER,
   PUBLIC_AID_SIMULATOR_TEASER,
   PHP_VULNERABILITY_CHECK_TEASER,
   WORDPRESS_HACK_CHECK_TEASER,
   JOOMLA_VERSION_CHECK_TEASER,
+  VBSCRIPT_MACRO_CHECK_TEASER,
   WEBSITE_HEALTH_CHECK_TEASER,
   GOOGLE_UPDATE_IMPACT_CHECK_TEASER,
   AI_READABILITY_CHECK_TEASER,

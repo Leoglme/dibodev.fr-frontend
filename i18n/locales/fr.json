@@ -274,6 +274,11 @@
     "workflowAutomation": "Automatisation n8n et Make",
     "whatsappBusinessIntegration": "WhatsApp dans votre logiciel",
     "digitalPass": "Pass numérique QR code",
+    "sapExportWebTool": "Outil web à partir d’un export SAP",
+    "erpExportWebTool": "Outil web à côté de Sage ou d’EBP",
+    "powerAppsDevelopment": "Développeur Power Apps",
+    "powerAppsComparison": "Power Apps ou sur mesure",
+    "windevMigration": "Remplacer un logiciel WinDev",
     "endOfLifeCalendar": "Calendrier des fins de support",
     "publicHolidays2027": "Jours fériés et ponts 2027",
     "schoolHolidays2027": "Vacances scolaires 2027",
@@ -327,6 +332,8 @@
       "coldCallingCheck": "Démarchage téléphonique interdit ?",
       "hostingStatus": "Mon hébergeur est-il en panne ?",
       "workHoursCalculator": "Calcul des heures de travail",
+      "spreadsheetAppPreview": "Fichier Excel en application web : l’aperçu",
+      "vbscriptMacroCheck": "Macros Excel et VBScript : tester un fichier",
       "spfRecordGenerator": "Générateur SPF et DMARC",
       "vatCalculator": "Calcul de TVA, HT et TTC",
       "budgetEstimator": "Estimateur de budget",
@@ -964,6 +971,27 @@
       },
       "digitalPass": {
         "message": "Bonjour,\nnous cherchons quelqu'un pour créer un pass numérique avec QR code.\nQui achète le pass, et ce qu'il ouvre (visites, réductions, avantages…) : \nNombre de partenaires qui participent : \nPrix de vente envisagé et nombre de pass attendus par an : \nCe qui existe déjà (site, billetterie, logiciel…) : "
+      },
+      "sapExportWebTool": {
+        "message": "Bonjour,\nnous travaillons avec SAP, et le suivi se fait à côté dans un fichier Excel tiré d'un export. Nous cherchons quelqu'un pour en faire un petit outil web partagé.\nCe que contient l'export (titres des colonnes, nombre de lignes à peu près) : \nQui le complète, et combien de personnes : \nCe qui coince aujourd'hui (versions qui circulent, réponses à recoller, retards…) : \nNotre service informatique est-il au courant : "
+      },
+      "erpExportWebTool": {
+        "message": "Bonjour,\nnous gardons notre logiciel de gestion et nous cherchons quelqu'un pour créer un outil web à côté, à partir de ses exports.\nLe logiciel (Sage 100, EBP, autre ERP) : \nCe qu'il ne couvre pas, et comment nous faisons aujourd'hui (fichier Excel, papier, tableau blanc…) : \nCombien de personnes s'en serviraient, et où (bureau, atelier, dépôt, chantier) : \nCe que je peux envoyer (un export, une copie sans les vraies données, les titres des colonnes) : "
+      },
+      "powerAppsDevelopment": {
+        "message": "Bonjour,\nje cherche un développeur Power Apps freelance, pour créer une application ou reprendre celle que nous avons.\nCe que l'application doit faire, ou ce qui ne va pas dans celle d'aujourd'hui : \nOù sont les données (fichier Excel, liste SharePoint, autre logiciel…) : \nNombre de personnes qui s'en serviront : \nNotre abonnement Microsoft 365, si je le connais : "
+      },
+      "powerAppsComparison": {
+        "message": "Bonjour,\nnotre équipe partage un fichier Excel devenu trop lourd, et on nous conseille Power Apps. Je voudrais savoir si c'est le bon choix, ou s'il nous faut une application web sur mesure.\nCe que fait le fichier, et d'où viennent ses données (export de SAP, saisie à la main…) : \nNombre de personnes qui s'en servent, y compris hors de l'entreprise : \nNotre abonnement Microsoft 365, si je le connais : \nCe qui coince aujourd'hui (lenteur, droits, versions, règles compliquées…) : "
+      },
+      "windevMigration": {
+        "message": "Bonjour,\nnotre logiciel interne est fait en WinDev et nous cherchons quelqu'un pour le refaire en application web, petit à petit, ou pour ajouter un outil web à côté.\nCe que fait le logiciel, et le nombre de personnes qui s'en servent : \nCe qui nous manque aujourd'hui (accès hors du bureau, téléphone, quelqu'un pour le modifier…) : \nLes données que l'on peut exporter (Excel, CSV, base HFSQL…) : \nSi la personne qui l'a écrit est encore là, et si nous avons le code : "
+      },
+      "spreadsheetAppPreview": {
+        "message": "Bonjour,\nj'ai vu votre outil qui affiche un fichier Excel en application web, et nous cherchons quelqu'un pour transformer le nôtre en application partagée.\nÀ quoi sert le fichier : \nQui le remplit, et combien de personnes : \nCe qui manque dans l'aperçu (droits, calculs, autres feuilles, relances…) : \nCe que je peux envoyer (le fichier, une copie sans les vraies données, des captures) : "
+      },
+      "vbscriptMacroCheck": {
+        "message": "Bonjour,\nj'ai vu votre testeur de macros Excel, et nous cherchons quelqu'un pour remplacer un fichier à macros avant que Windows 11 ne désactive VBScript.\nCe que fait le fichier, et combien de personnes s'en servent : \nCe que le test a trouvé (lignes signalées, fichier protégé…) : \nNos versions d'Excel et de Windows, si je les connais : \nCe que je peux envoyer (le fichier, une copie sans les vraies données, des captures) : "
       },
       "dibodevReliability": {
         "message": "Bonjour,\nje vais peut-être vous confier un projet et j'ai quelques questions avant de me décider.\nMon projet (site, logiciel, automatisation, reprise d'un site existant) : \nCe que je voudrais vérifier (devis, propriété du code, suivi après la livraison) : \nMon échéance, s'il y en a une : "
